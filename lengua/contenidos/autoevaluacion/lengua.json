@@ -36,7 +36,7 @@
    },
    {
     "tipo": "vf",
-    "texto": "El narrador de la épica cuenta en tercera persona.",
+    "texto": "En general, el narrador de la épica es omnisciente y cuenta en tercera persona.",
     "respuesta": true,
     "explicacion": "Con un tono solemne."
    }
@@ -46,13 +46,13 @@
     "tipo": "mc",
     "pregunta": "En \"Es que somos muy pobres\", ¿qué tipo de narrador hay?",
     "opciones": [
-     "Un niño de la familia",
-     "Un narrador omnisciente",
-     "Un coro que comenta",
-     "El autor de la obra"
+     "Un narrador en primera persona: un niño de la familia",
+     "Un narrador en tercera persona que lo sabe todo",
+     "Un coro que comenta lo que pasa en la historia",
+     "El autor de la obra, que cuenta su propia vida"
     ],
     "correcta": 0,
-    "explicacion": "Cuenta lo que ve y vive su familia."
+    "explicacion": "Cuenta en primera persona lo que ve y vive su familia."
    },
    {
     "tipo": "vf",
@@ -247,7 +247,7 @@
     "pregunta": "¿Qué diferencia hay entre un ensayo y un relato testimonial?",
     "opciones": [
      "El ensayo argumenta; el testimonio cuenta",
-     "Son lo mismo con otro nombre distinto",
+     "Son lo mismo con otro nombre",
      "El testimonio es inventado",
      "El ensayo es un poema"
     ],
@@ -434,7 +434,7 @@
   "l8|l6": [
    {
     "tipo": "vf",
-    "texto": "Antes de entregar un informe de lectura conviene revisar la puntuación y los acentos.",
+    "texto": "Antes de entregar un informe de lectura conviene revisar la puntuación y las tildes.",
     "respuesta": true,
     "explicacion": "Es un texto formal."
    }
@@ -649,7 +649,7 @@
     "pregunta": "¿Qué diferencia hay entre una noticia y un relato testimonial?",
     "opciones": [
      "La noticia informa; el testimonio da voz",
-     "Son lo mismo con otro nombre distinto",
+     "Son lo mismo con otro nombre",
      "El testimonio es publicidad",
      "La noticia es ficción"
     ],

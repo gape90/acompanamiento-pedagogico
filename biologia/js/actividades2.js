@@ -39,7 +39,18 @@ export function bMarcar(w, b, resuelto, marcar) {
     if (bien === total && !mal) { resolver(); fb.innerHTML = `<div class="fb ok"><b>¡Muy bien!</b> ${md(b.explicacion)}</div>`; marcar(); return; }
     fallos++;
     const faltan = total - bien;
-    fb.innerHTML = `<div class="fb mal"><b>${mal ? `Hay ${mal} ${mal === 1 ? 'palabra marcada que no va' : 'palabras marcadas que no van'} (en rojo).` : ''} ${faltan ? `Te ${faltan === 1 ? 'falta' : 'faltan'} ${faltan}.` : ''}</b> ${fallos >= 2 && b.pista ? md(b.pista) : 'Volvé a leer con atención y probá de nuevo.'}</div>`;
+    // Ayudas que crecen con cada intento: primero releer, después la pista conceptual, después la primera letra y luego las dos primeras de una palabra que falta
+    const falta = partes.find(p => p.ok && !botones.find(x => +x.dataset.i === p.i).classList.contains('on'));
+    const palabra = falta ? falta.t.replace(/^[¿¡("«]+|[.,;:!?)"»]+$/g, '') : '';
+    let ayuda = 'Volvé a leer el texto con atención y probá de nuevo.';
+    // si lo que falta es una frase ("se acelera"), la letra se da de su palabra más larga
+    const varias = palabra.includes(' '), clave = varias ? palabra.split(/\s+/).sort((x, y) => y.length - x.length)[0] : palabra;
+    const quien = varias ? 'Una de las que te faltan tiene una palabra que empieza con' : 'Una de las que te faltan empieza con';
+    if (palabra && fallos >= 4) ayuda = `${quien} "${esc(clave.slice(0, 2))}".`;
+    else if (palabra && fallos === 3) ayuda = `${quien} "${esc(clave[0])}".`;
+    else if (fallos >= 2 && b.pista) ayuda = md(b.pista);
+    else if (fallos >= 2 && mal && !palabra) ayuda = 'Revisá las que quedaron en rojo: tocalas para desmarcarlas.';
+    fb.innerHTML = `<div class="fb mal"><b>${mal ? `Hay ${mal} ${mal === 1 ? 'palabra marcada que no va' : 'palabras marcadas que no van'} (en rojo).` : ''} ${faltan ? `Te ${faltan === 1 ? 'falta' : 'faltan'} ${faltan}.` : ''}</b> ${ayuda}</div>`;
   };
   return true;
 }
@@ -191,19 +202,19 @@ export function bHistorieta(w, b, resuelto, marcar) {
 export function bSimulador(w, b, resuelto, marcar) {
   const P = b.prediccion;
   const organos = b.organos || [];
-  const W = 460, H = 250, X0 = 52, X1 = 446, Yp = g => 214 - g * 1.75;   // g: 0 a 110 (normal entre 39 y 74)
+  const W = 460, H = 250, X0 = 66, X1 = 446, Yp = g => 214 - g * 1.75;   // g: 0 a 110 (rango adecuado entre 39 y 74)
   w.innerHTML = caja('simulador', '🧪 Simulador', b, resuelto, `
     <div class="sm-cols"><div class="sm-izq">
       <div class="sm-graf-caja">
-        <div class="sm-cab"><span>Glucosa en la sangre</span><b class="sm-estado normal">Normal</b></div>
+        <div class="sm-cab"><span>Glucosa en la sangre</span><b class="sm-estado normal">Adecuada</b></div>
         <svg class="sm-graf" viewBox="0 0 ${W} ${H}" role="img" aria-label="Gráfico del nivel de glucosa en la sangre a lo largo del tiempo">
           <defs><linearGradient id="sm-area" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#B83A7A" stop-opacity=".16"/><stop offset="1" stop-color="#B83A7A" stop-opacity="0"/></linearGradient>
             <linearGradient id="sm-banda" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#DDF3E7"/><stop offset="1" stop-color="#EAF8F0"/></linearGradient></defs>
           ${[0, 1, 2, 3, 4].map(k => `<line x1="${X0}" y1="${Yp(k * 27.5)}" x2="${X1}" y2="${Yp(k * 27.5)}" stroke="#EEEAF7"/>`).join('')}
           <rect x="${X0}" y="${Yp(74)}" width="${X1 - X0}" height="${Yp(39) - Yp(74)}" fill="url(#sm-banda)"/>
           <line x1="${X0}" y1="${Yp(74)}" x2="${X1}" y2="${Yp(74)}" stroke="#7CC9A0" stroke-dasharray="5 5"/><line x1="${X0}" y1="${Yp(39)}" x2="${X1}" y2="${Yp(39)}" stroke="#7CC9A0" stroke-dasharray="5 5"/>
-          <text x="${X1 - 8}" y="${Yp(74) + 16}" text-anchor="end" class="sm-t-normal">nivel normal</text>
-          <text x="${X0 - 8}" y="${Yp(98) + 4}" text-anchor="end" class="sm-t-eje">alta</text><text x="${X0 - 8}" y="${Yp(56) + 4}" text-anchor="end" class="sm-t-eje">normal</text><text x="${X0 - 8}" y="${Yp(14) + 4}" text-anchor="end" class="sm-t-eje">baja</text>
+          <text x="${X1 - 8}" y="${Yp(74) + 16}" text-anchor="end" class="sm-t-normal">valores adecuados</text>
+          <text x="${X0 - 8}" y="${Yp(98) + 4}" text-anchor="end" class="sm-t-eje">alta</text><text x="${X0 - 8}" y="${Yp(56) + 4}" text-anchor="end" class="sm-t-eje">adecuada</text><text x="${X0 - 8}" y="${Yp(14) + 4}" text-anchor="end" class="sm-t-eje">baja</text>
           <text x="${(X0 + X1) / 2}" y="${H - 6}" text-anchor="middle" class="sm-t-eje">tiempo →</text>
           <g class="sm-marcas"></g>
           <path class="sm-relleno" fill="url(#sm-area)" d=""/>
@@ -232,7 +243,7 @@ export function bSimulador(w, b, resuelto, marcar) {
     const [x, y] = pts[pts.length - 1] || [X0, Yp(g)];
     relleno.setAttribute('d', pts.length > 1 ? `${d} L${x} ${Yp(0)} L${pts[0][0]} ${Yp(0)} Z` : '');
     punto.setAttribute('cx', x); punto.setAttribute('cy', y); halo.setAttribute('cx', x); halo.setAttribute('cy', y);
-    const n = g > 74 ? ['alta', 'Alta'] : g < 39 ? ['baja', 'Baja'] : ['normal', 'Normal'];
+    const n = g > 74 ? ['alta', 'Alta'] : g < 39 ? ['baja', 'Baja'] : ['normal', 'Adecuada'];
     estado.className = 'sm-estado ' + n[0]; estado.textContent = n[1];
   };
   const reiniciarSiHaceFalta = () => { if (t > X1 - X0 - 130) { pts = [[X0, Yp(g)]]; t = 0; marcas.innerHTML = ''; } };

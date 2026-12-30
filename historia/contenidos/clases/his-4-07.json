@@ -13,14 +13,14 @@
   "capsulas": [
     {
       "id": "c1",
-      "titulo": "1955-1966: una democracia con restricciones",
+      "titulo": "Una democracia con restricciones (1955-1966)",
       "tiempo": "30 a 40 min",
       "recordas": "¿Qué recordás de cómo terminó el gobierno de Perón en 1955?",
       "bloques": [
         {
           "t": "texto",
           "titulo": "Elecciones sin uno de los protagonistas",
-          "texto": "Después del golpe de 1955, el peronismo quedó **proscripto**: no podía presentarse a elecciones, aunque tenía un gran apoyo popular. Esa situación duró hasta 1973.\n\nEn esos años hubo presidentes civiles elegidos por el voto, pero en elecciones donde no podía participar una de las principales fuerzas políticas. Por eso muchos historiadores hablan de una **democracia con restricciones** o de un problema de **legitimidad**: los gobiernos eran elegidos, pero una parte importante de la sociedad no podía votar a quien prefería."
+          "texto": "Después del golpe de 1955, el peronismo quedó **proscripto**: un decreto disolvió el Partido Peronista, otro prohibió usar sus símbolos y nombrar a Perón, y Perón no podía ser candidato. Aun así, el peronismo conservó un gran apoyo popular, y en algunas elecciones compitieron candidatos peronistas con otros nombres de partido, como la Unión Popular en 1962 y 1965. Esa situación duró hasta 1973.\n\nEn esos años hubo presidentes civiles elegidos por el voto, pero en elecciones donde una de las principales fuerzas políticas no podía presentarse con su nombre ni con su líder. Por eso muchos historiadores hablan de una **democracia con restricciones** o de un problema de **legitimidad**: los gobiernos eran elegidos, pero una parte importante de la sociedad no podía votar a quien prefería."
         },
         {
           "t": "ejemplo",
@@ -79,6 +79,11 @@
           "t": "texto",
           "titulo": "Las Fuerzas Armadas y la resistencia",
           "texto": "En esta etapa, las **Fuerzas Armadas** intervinieron varias veces en la política: decidían si un gobierno civil podía seguir o no.\n\nAl mismo tiempo, muchos trabajadores y sindicatos se organizaron para reclamar por la vuelta de Perón y por sus derechos. A ese proceso se lo conoce como **Resistencia peronista**: incluyó huelgas, protestas y, en algunos casos, sabotajes."
+        },
+        {
+          "t": "destacado",
+          "titulo": "¿Por qué tanta inestabilidad?",
+          "texto": "Entre 1955 y 1983, la Argentina alternó constantes crisis y golpes de Estado. Para explicar este período, quienes lo investigan analizan cuatro factores clave que se combinaron en simultáneo:\n\n• **Ilegitimidad política**: la proscripción del peronismo recortó la representación democrática y debilitó a los gobiernos civiles de la época.\n• **Rol de las Fuerzas Armadas**: los militares actuaron como un actor político central, interviniendo o derrocando gobiernos.\n• **Pujas económicas**: el sector agroexportador y el sector industrial compitieron constantemente, provocando giros bruscos en los planes económicos.\n• **Resistencia social**: el movimiento obrero y estudiantil mantuvo una alta capacidad de movilización para oponerse a los planes de ajuste y reclamar por sus derechos.\n\nLa inestabilidad no se debe a una sola causa, sino al choque de estos distintos factores políticos, sociales y económicos."
         },
         {
           "t": "unir",
@@ -207,7 +212,7 @@
           "tipo": "vf",
           "texto": "Entre 1955 y 1966 el peronismo ganó varias elecciones presidenciales.",
           "respuesta": false,
-          "explicacion": "No podía presentarse: estaba proscripto."
+          "explicacion": "El peronismo estaba proscripto y no pudo presentar candidatos a presidente."
         },
         {
           "tipo": "vf",
@@ -349,7 +354,7 @@
     },
     {
       "id": "c2",
-      "titulo": "1966-1976: Onganía, protestas y violencia política",
+      "titulo": "Onganía, protestas y violencia política (1966-1976)",
       "tiempo": "30 a 40 min",
       "recordas": "¿Escuchaste hablar del Cordobazo o de la vuelta de Perón en 1973?",
       "bloques": [
@@ -380,7 +385,7 @@
             {
               "anio": "1973",
               "titulo": "Elecciones y vuelta de Perón",
-              "texto": "Se levanta la proscripción. En septiembre, Perón es elegido presidente por tercera vez."
+              "texto": "Se levanta la proscripción del peronismo, pero Perón todavía no puede ser candidato. El 11 de marzo gana la fórmula del FREJULI, Héctor J. Cámpora y Vicente Solano Lima, con casi la mitad de los votos. El 23 de septiembre, Perón es elegido presidente por tercera vez, con más del 61 % de los votos."
             },
             {
               "anio": "1974",
@@ -466,8 +471,8 @@
         },
         {
           "t": "revelar",
-          "pregunta": "Pensá: ¿por qué crees que, al prohibir los partidos políticos, crecieron otras formas de protesta?",
-          "respuesta": "Cuando no hay partidos ni elecciones, las personas no tienen canales legales para expresar su desacuerdo. Entonces los reclamos buscan otros caminos: huelgas, protestas masivas y, en algunos grupos, la violencia. Por eso muchos historiadores relacionan el cierre de la participación política con el aumento de los conflictos."
+          "pregunta": "Pensá: ¿por qué creés que, al prohibir los partidos políticos, crecieron otras formas de protesta?",
+          "respuesta": "Cuando no hay partidos ni elecciones, las personas no tienen canales legales para expresar su desacuerdo, y los reclamos buscan otros caminos, como las huelgas y las protestas masivas. Algunos grupos eligieron la violencia armada, que siguió aun después de las elecciones de 1973. Quienes estudian el período relacionan el cierre de la participación política con el aumento de los conflictos, pero no lo ven como la única causa."
         }
       ],
       "carpeta": {
@@ -518,7 +523,7 @@
             "p": "la crisis económica"
           }
         ],
-        "referencia": "En 1966 Onganía tomó el poder, prohibió los partidos e intervino las universidades (Noche de los Bastones Largos). En 1969 obreros y estudiantes protagonizaron el Cordobazo. En 1973 se levantó la proscripción y Perón fue elegido; murió en 1974 y asumió María Estela Martínez de Perón. Creció la violencia política de organizaciones armadas y de grupos paraestatales como la Triple A, y en 1975 el Rodrigazo agravó la crisis. El 24 de marzo de 1976 hubo un nuevo golpe.",
+        "referencia": "En 1966 Onganía tomó el poder, prohibió los partidos e intervino las universidades (Noche de los Bastones Largos). En 1969 obreros y estudiantes protagonizaron el Cordobazo. En 1973 el peronismo volvió a las elecciones: en marzo ganó Cámpora y en septiembre fue elegido Perón; murió en 1974 y asumió María Estela Martínez de Perón. Creció la violencia política de organizaciones armadas y de grupos paraestatales como la Triple A, y en 1975 el Rodrigazo agravó la crisis. El 24 de marzo de 1976 hubo un nuevo golpe.",
         "minPalabras": 40
       },
       "juegos": [
@@ -690,7 +695,7 @@
         },
         {
           "tipo": "vf",
-          "texto": "En 1973 Perón volvió a ser presidente después de 18 años de proscripción del peronismo.",
+          "texto": "En 1973 Perón volvió a ser presidente después de casi 18 años de proscripción del peronismo.",
           "respuesta": true,
           "explicacion": "La proscripción había empezado en 1955."
         }
@@ -698,19 +703,32 @@
     },
     {
       "id": "c3",
-      "titulo": "1976-1983: la última dictadura y el terrorismo de Estado",
+      "titulo": "La última dictadura y el terrorismo de Estado (1976-1983)",
       "tiempo": "40 a 50 min",
       "recordas": "¿Qué sabés sobre el 24 de marzo y por qué ese día es feriado en la Argentina?",
       "bloques": [
         {
           "t": "texto",
           "titulo": "El golpe del 24 de marzo de 1976",
-          "texto": "El **24 de marzo de 1976**, las Fuerzas Armadas derrocaron al gobierno de María Estela Martínez de Perón. Gobernó una **Junta Militar** formada por los jefes del Ejército, la Marina y la Aeronáutica. El gobierno militar se llamó a sí mismo \"Proceso de Reorganización Nacional\".\n\nSe cerró el Congreso, se prohibieron los partidos políticos y la actividad sindical, y hubo **censura** en los medios de comunicación, la educación y la cultura."
+          "texto": "El **24 de marzo de 1976**, las Fuerzas Armadas derrocaron al gobierno de María Estela Martínez de Perón. Gobernó una **Junta Militar** formada por los jefes del Ejército, la Marina y la Aeronáutica, que designaba al presidente. El primero fue el general Jorge Rafael Videla. El gobierno militar se llamó a sí mismo \"Proceso de Reorganización Nacional\".\n\nSe disolvió el Congreso, se suspendió la actividad de los partidos políticos y de los sindicatos, se intervino la CGT y se suspendió el derecho de huelga. Hubo **censura** en los medios de comunicación, la educación y la cultura."
         },
         {
           "t": "destacado",
           "titulo": "¿Qué es el terrorismo de Estado?",
-          "texto": "Se llama **terrorismo de Estado** a cuando el propio Estado, que debería proteger a las personas, usa sus fuerzas de manera **ilegal y clandestina** contra la población.\n\nEntre 1976 y 1983, la dictadura llevó adelante un **plan sistemático** de represión: miles de personas fueron secuestradas, llevadas a **centros clandestinos de detención**, torturadas y **desaparecidas**. También hubo **apropiación de bebés** nacidos en cautiverio. Todo esto fue probado por la Justicia argentina."
+          "texto": "Se llama **terrorismo de Estado** a la acción del propio Estado que, en lugar de proteger a las personas, usa sus fuerzas de manera **ilegal y clandestina** contra la población.\n\nEntre 1976 y 1983, la dictadura llevó adelante un **plan sistemático** de represión: miles de personas fueron secuestradas, llevadas a **centros clandestinos de detención**, torturadas y **desaparecidas**. También hubo **apropiación de bebés** nacidos en cautiverio. Todo esto fue probado por la Justicia argentina."
+        },
+        {
+          "t": "opcion",
+          "pregunta": "¿Por qué se habla de terrorismo de Estado y no solo de represión?",
+          "opciones": [
+            "Porque el propio Estado usó sus fuerzas de manera ilegal y clandestina contra la población",
+            "Porque hubo protestas en las calles",
+            "Porque se disolvió el Congreso",
+            "Porque hubo una guerra con otro país"
+          ],
+          "correcta": 0,
+          "explicacion": "Es la definición del recuadro: el Estado, que debería proteger a las personas, secuestró, torturó e hizo desaparecer personas en forma clandestina.",
+          "pista": "Releé el recuadro \"¿Qué es el terrorismo de Estado?\"."
         },
         {
           "t": "texto",
@@ -764,7 +782,7 @@
         {
           "t": "texto",
           "titulo": "Malvinas y la vuelta a la democracia",
-          "texto": "El **2 de abril de 1982**, el gobierno militar envió tropas a las **islas Malvinas**, que la Argentina reclama como parte de su territorio, para recuperarlas del Reino Unido. La guerra terminó el 14 de junio con la rendición argentina; murieron 649 soldados argentinos. La derrota debilitó al gobierno militar, que tuvo que llamar a elecciones.\n\nEl **30 de octubre de 1983** se votó y el **10 de diciembre** asumió **Raúl Alfonsín**. Ese mismo año se creó la **CONADEP**, que investigó las desapariciones y publicó el informe **\"Nunca Más\"** (1984). En 1985, el **Juicio a las Juntas** condenó a los máximos responsables."
+          "texto": "El **2 de abril de 1982**, el gobierno militar envió tropas a las **islas Malvinas**, sobre las que la Argentina reclama su soberanía, como establece la Constitución Nacional. La guerra terminó el 14 de junio con la rendición argentina; murieron 649 argentinos: soldados conscriptos, oficiales y suboficiales de las Fuerzas Armadas, y también personal civil. La derrota debilitó al gobierno militar, que tuvo que llamar a elecciones.\n\nEl **30 de octubre de 1983** se votó y el **10 de diciembre** asumió **Raúl Alfonsín**. Ese mismo año se creó la **CONADEP**, que investigó las desapariciones y publicó el informe **\"Nunca Más\"** (1984). En 1985, el **Juicio a las Juntas** condenó a los máximos responsables."
         },
         {
           "t": "unir",
@@ -796,16 +814,16 @@
         },
         {
           "t": "verificar",
-          "consigna": "Buscá en la línea de tiempo el año del golpe y el año de la vuelta de la democracia. ¿Cuántos años duró la última dictadura?",
+          "consigna": "Buscá en la línea de tiempo el año del golpe y el año de la vuelta de la democracia. ¿Cuántos años pasaron entre uno y otro?",
           "respuesta": "7",
-          "explicacion": "De 1976 a 1983 pasaron 7 años.",
+          "explicacion": "De 1976 a 1983 pasaron 7 años. Si contás desde el 24 de marzo de 1976 hasta el 10 de diciembre de 1983, la dictadura duró 7 años y 8 meses.",
           "pista": "Restá el año del golpe al año de la vuelta de la democracia.",
           "pista1": "Los dos años están en la línea de tiempo \"De la dictadura a la democracia\"."
         },
         {
           "t": "dato",
           "titulo": "¿Por qué el 24 de marzo es feriado?",
-          "texto": "Desde 2002, el 24 de marzo es el **Día Nacional de la Memoria por la Verdad y la Justicia**, para recordar a las víctimas y reafirmar el valor de la democracia y los derechos humanos."
+          "texto": "Una ley de 2002 estableció el 24 de marzo como **Día Nacional de la Memoria por la Verdad y la Justicia**, para recordar a las víctimas y reafirmar el valor de la democracia y los derechos humanos. Desde 2006, otra ley lo convirtió en feriado nacional."
         },
         {
           "t": "revelar",
@@ -872,7 +890,7 @@
             "p": "la vuelta de la democracia"
           }
         ],
-        "referencia": "El 24 de marzo de 1976 las Fuerzas Armadas tomaron el poder y gobernó una Junta Militar. Se cerró el Congreso, se prohibieron partidos y sindicatos y hubo censura. Hubo terrorismo de Estado: un plan sistemático de secuestros, centros clandestinos, torturas, desapariciones y apropiación de bebés. Madres y Abuelas de Plaza de Mayo reclamaron desde 1977. La derrota en Malvinas (1982) debilitó al gobierno; el 30 de octubre de 1983 hubo elecciones y asumió Alfonsín. La CONADEP publicó el \"Nunca Más\" y en 1985 el Juicio a las Juntas condenó a los máximos responsables.",
+        "referencia": "El 24 de marzo de 1976 las Fuerzas Armadas tomaron el poder y gobernó una Junta Militar. Se dispuso la disolución del Congreso, la intervención de la CGT y la suspensión de la actividad de los partidos políticos y los gremios, así como del derecho de huelga. Si bien en los textos normativos se utilizó el término \"suspensión\", en la práctica esta medida operó como una prohibición de la actividad política y sindical. Hubo censura. Hubo terrorismo de Estado: un plan sistemático de secuestros, centros clandestinos, torturas, desapariciones y apropiación de bebés. Madres y Abuelas de Plaza de Mayo reclamaron desde 1977. La derrota en Malvinas (1982) debilitó al gobierno; el 30 de octubre de 1983 hubo elecciones y asumió Alfonsín. La CONADEP publicó el \"Nunca Más\" y en 1985 el Juicio a las Juntas condenó a los máximos responsables.",
         "minPalabras": 45
       },
       "juegos": [
@@ -886,7 +904,7 @@
           "tipo": "vf",
           "texto": "Durante la dictadura funcionó el Congreso con normalidad.",
           "respuesta": false,
-          "explicacion": "Se cerró el Congreso y se prohibieron los partidos."
+          "explicacion": "Se disolvió el Congreso y se suspendió la actividad de los partidos."
         },
         {
           "tipo": "vf",
@@ -1079,20 +1097,6 @@
     {
       "palabra": "Desaparición forzada",
       "definicion": "Secuestro de una persona por fuerzas del Estado, que niega tenerla y oculta su destino."
-    }
-  ],
-  "errores_frecuentes": [
-    {
-      "error": "Entre 1955 y 1966 no hubo elecciones.",
-      "aclaracion": "Hubo elecciones y presidentes civiles, pero con el peronismo proscripto, y los dos fueron derrocados."
-    },
-    {
-      "error": "La Guerra de Malvinas fue en 1976.",
-      "aclaracion": "Fue en 1982, del 2 de abril al 14 de junio."
-    },
-    {
-      "error": "Los responsables de la dictadura nunca fueron juzgados.",
-      "aclaracion": "En 1985 el Juicio a las Juntas condenó a los máximos responsables."
     }
   ],
   "para_ir_mas_alla": {

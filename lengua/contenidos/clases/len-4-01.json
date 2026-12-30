@@ -39,7 +39,7 @@
      "animacion": "acercar-izq",
      "alt": "Fotografía de las ruinas de un teatro antiguo: gradas de piedra en semicírculo sobre una ladera, una fila de asientos de piedra con respaldo adelante y un piso de losas.",
      "epigrafe": "Teatro de Dioniso, en Atenas, al pie de la Acrópolis: allí se representaban las tragedias de Sófocles. Las ruinas que se ven hoy son de una reconstrucción romana posterior. Foto de 1967.",
-     "fuente": "Foto: roger4336, CC BY-SA 2.0, vía Wikimedia Commons."
+     "fuente": "[Teatro de Dioniso en Atenas](https://commons.wikimedia.org/wiki/File:Athens_-_Theater_of_Dionysus_-_3530615423.jpg). roger4336. [Flickr](https://www.flickr.com/photos/24736216@N07/3530615423/). Vía Wikimedia Commons. [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/deed.es)."
     },
     {
      "t": "imagen",
@@ -176,7 +176,7 @@
     },
     {
      "tipo": "vf",
-     "texto": "Antígona fue escrita por Sófocles.",
+     "texto": "_Antígona_ fue escrita por Sófocles.",
      "respuesta": true,
      "explicacion": "En Atenas, en el siglo V antes de Cristo."
     },
@@ -206,7 +206,7 @@
     },
     {
      "tipo": "mc",
-     "pregunta": "¿Dónde escribió Sófocles Antígona?",
+     "pregunta": "¿Dónde escribió Sófocles _Antígona_?",
      "opciones": [
       "En Atenas",
       "En Roma",
@@ -262,11 +262,11 @@
       "Porque dice cuántas páginas tiene la obra"
      ],
      "correcta": 0,
-     "explicacion": "Pensá en el ejemplo de Antígona y la sepultura."
+     "explicacion": "Pensá en el ejemplo de _Antígona_ y la sepultura."
     },
     {
      "tipo": "mc",
-     "pregunta": "¿Cuál de estos datos es de la historia de Antígona y no del contexto?",
+     "pregunta": "¿Cuál de estos datos es de la historia de _Antígona_ y no del contexto?",
      "opciones": [
       "Creonte prohíbe el entierro",
       "Sófocles vivió en Atenas",
@@ -354,7 +354,7 @@
      "animacion": "bajar",
      "alt": "Portada de un libro antiguo con el título \"El ingenioso hidalgo don Quixote de la Mancha\", el nombre de Miguel de Cervantes, un grabado y el año 1605.",
      "epigrafe": "Portada de la primera edición del Quijote, de Miguel de Cervantes (Madrid, 1605). Es una novela: pertenece al género narrativo.",
-     "fuente": "Juan de la Cuesta (impresor), vía Wikimedia Commons (dominio público)."
+     "fuente": "[Portada de la primera edición del Quijote (1605)](https://commons.wikimedia.org/wiki/File:Title_page_first_edition_Don_Quijote.jpg). Miguel de Cervantes (texto). Juan de la Cuesta (impresor). Vía Wikimedia Commons. [Dominio público según Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Title_page_first_edition_Don_Quijote.jpg#Licensing)."
     },
     {
      "t": "comparar",
@@ -368,9 +368,9 @@
      "filas": [
       [
        "Cómo está escrito",
-       "En prosa, con un narrador que cuenta",
+       "Un narrador cuenta una historia; hoy casi siempre en prosa (la épica antigua estaba en verso)",
        "En verso, con una voz que expresa lo que siente (el yo lírico)",
-       "Con diálogos entre personajes, para representar"
+       "Con diálogos entre personajes (parlamentos) y acotaciones: las indicaciones de quien escribe la obra sobre la escena, los gestos o el tono de voz"
       ],
       [
        "Para qué",
@@ -416,7 +416,7 @@
         "Dramático"
        ],
        "correcta": 0,
-       "explicacion": "El libro con prosa representa el género narrativo: un narrador cuenta una historia.",
+       "explicacion": "El libro con prosa representa el género narrativo: un narrador cuenta una historia. Hoy la mayoría de los textos narrativos están en prosa, aunque la épica antigua estaba en verso.",
        "pista": "Mirá la ilustración y releé el texto de esta parte."
       },
       {
@@ -525,7 +525,7 @@
     },
     {
      "tipo": "vf",
-     "texto": "Antígona pertenece al género dramático.",
+     "texto": "_Antígona_ pertenece al género dramático.",
      "respuesta": true,
      "explicacion": "Es una tragedia: se escribió para ser representada."
     },
@@ -687,7 +687,7 @@
     {
      "t": "texto",
      "titulo": "Quién cuenta la historia",
-     "texto": "En las obras narrativas, la historia la cuenta un **narrador**. El narrador **no es el autor**: es una voz que el autor inventa para contar.\n\nPuede contar en **primera persona** (\"yo\", \"nosotros\"), como protagonista o como testigo, o en **tercera persona** (\"él\", \"ella\"). Desde dónde mira el narrador se llama **punto de vista**: no es lo mismo contar algo desde adentro de un personaje que desde afuera."
+     "texto": "En las obras narrativas, la historia la cuenta un **narrador**. El narrador **no es el autor**: es una voz que el autor inventa para contar.\n\nPuede contar en **primera persona** (\"yo\", \"nosotros\"), desde adentro de la historia, como **protagonista** o como **testigo**. O puede contar en **tercera persona** (\"él\", \"ella\"), desde afuera, como **observador** (algunos libros lo llaman testigo en tercera persona) o como **omnisciente**. Desde dónde mira el narrador se llama **punto de vista**: no es lo mismo contar algo desde adentro de un personaje que desde afuera."
     },
     {
      "t": "comparar",
@@ -712,6 +712,12 @@
        "\"Desde mi ventana vi cómo el vecino escondía algo.\""
       ],
       [
+       "Observador",
+       "Tercera",
+       "Cuenta solo lo que se ve, como una cámara: no sabe lo que piensan los personajes",
+       "\"Ana vio a Noelia subir las escaleras.\""
+      ],
+      [
        "Omnisciente",
        "Tercera",
        "Sabe todo, incluso lo que piensan los personajes",
@@ -727,47 +733,60 @@
       "src": "img/clases/len-4-01-narrador.svg",
       "src_movil": "img/clases/len-4-01-narrador-movil.svg",
       "tipo": "grafico",
-      "alt": "Esquema de tres filas: narrador protagonista, testigo y omnisciente, cada uno con un casillero vacío para su descripción.",
+      "alt": "Esquema de cuatro filas: narrador protagonista, testigo, observador y omnisciente, cada uno con un casillero vacío para su descripción.",
       "epigrafe": "Esquema elaborado para esta clase."
      },
      "huecos": [
       {
        "x": 49.0,
-       "y": 21.83,
+       "y": 17.55,
        "w": 49.0,
-       "h": 20.3,
+       "h": 16.33,
        "respuesta": "Cuenta su propia historia, en primera persona",
        "movil": {
         "x": 4.0,
-        "y": 24.92,
+        "y": 19.42,
         "w": 92.0,
-        "h": 14.14
+        "h": 11.02
        }
       },
       {
        "x": 49.0,
-       "y": 46.19,
+       "y": 37.14,
        "w": 49.0,
-       "h": 20.3,
+       "h": 16.33,
        "respuesta": "Cuenta lo que vio, en primera persona",
        "movil": {
         "x": 4.0,
-        "y": 53.2,
+        "y": 41.47,
         "w": 92.0,
-        "h": 14.14
+        "h": 11.02
        }
       },
       {
        "x": 49.0,
-       "y": 70.56,
+       "y": 56.73,
        "w": 49.0,
-       "h": 20.3,
+       "h": 16.33,
+       "respuesta": "Cuenta solo lo que se ve, en tercera persona",
+       "movil": {
+        "x": 4.0,
+        "y": 63.52,
+        "w": 92.0,
+        "h": 11.02
+       }
+      },
+      {
+       "x": 49.0,
+       "y": 76.33,
+       "w": 49.0,
+       "h": 16.33,
        "respuesta": "Sabe todo y cuenta en tercera persona",
        "movil": {
         "x": 4.0,
-        "y": 81.48,
+        "y": 85.56,
         "w": 92.0,
-        "h": 14.14
+        "h": 11.02
        }
       }
      ],
@@ -824,6 +843,7 @@
      "categorias": [
       "Protagonista",
       "Testigo",
+      "Observador",
       "Omnisciente"
      ],
      "items": [
@@ -844,6 +864,14 @@
        "cat": "Testigo"
       },
       {
+       "texto": "\"Noelia subió la escalera y cerró la puerta sin decir nada.\"",
+       "cat": "Observador"
+      },
+      {
+       "texto": "\"El colectivo frenó y un hombre de traje gris bajó con una valija.\"",
+       "cat": "Observador"
+      },
+      {
        "texto": "\"Pedro sonreía, pero pensaba en lo que había perdido.\"",
        "cat": "Omnisciente"
       },
@@ -852,7 +880,7 @@
        "cat": "Omnisciente"
       }
      ],
-     "explicacion": "El protagonista cuenta lo que le pasa a él; el testigo, lo que vio; el omnisciente sabe incluso lo que piensan los personajes."
+     "explicacion": "El protagonista cuenta lo que le pasa a él; el testigo, lo que vio; el observador, en tercera persona, solo lo que se ve; el omnisciente sabe incluso lo que piensan los personajes."
     },
     {
      "t": "opcion",
@@ -884,7 +912,7 @@
     {
      "t": "revelar",
      "pregunta": "Pensá: ¿por qué una misma historia puede cambiar mucho si la cuenta otro narrador?",
-     "respuesta": "Porque cada narrador sabe y ve cosas distintas. Un protagonista cuenta lo que siente desde adentro; un testigo solo lo que ve desde afuera; un narrador omnisciente puede contar lo que piensan todos. Elegir el narrador es elegir qué va a saber quien lee."
+     "respuesta": "Porque cada narrador sabe y ve cosas distintas. Un protagonista cuenta lo que siente desde adentro; un testigo, lo que vio que le pasaba a otro; un observador, solo lo que se ve desde afuera, como una cámara; un narrador omnisciente puede contar lo que piensan todos. Elegir el narrador es elegir qué va a saber quien lee."
     }
    ],
    "carpeta": {
@@ -937,12 +965,12 @@
     },
     {
      "tipo": "mc",
-     "pregunta": "\"Esa noche yo no podía dormir.\" ¿Qué narrador es?",
+     "pregunta": "\"Esa noche yo no podía dormir\". ¿Qué narrador es?",
      "opciones": [
       "Protagonista",
       "Testigo",
       "Omnisciente",
-      "No tiene narrador"
+      "Observador"
      ],
      "correcta": 0,
      "explicacion": "Cuenta su propia historia en primera persona."
@@ -961,7 +989,7 @@
     },
     {
      "tipo": "mc",
-     "pregunta": "¿Cuál es el tema de Antígona?",
+     "pregunta": "¿Cuál es el tema de _Antígona_?",
      "opciones": [
       "El choque entre la ley y la conciencia",
       "Un viaje por el mar de regreso a casa",
@@ -997,25 +1025,25 @@
     },
     {
      "tipo": "mc",
-     "pregunta": "¿En qué persona cuenta el narrador omnisciente?",
+     "pregunta": "¿Qué narrador cuenta en tercera persona solo lo que se ve, sin saber lo que piensan los personajes?",
      "opciones": [
-      "En tercera persona",
-      "En primera persona",
-      "En segunda persona",
-      "No cuenta"
+      "Observador",
+      "Omnisciente",
+      "Testigo",
+      "Protagonista"
      ],
      "correcta": 0,
-     "explicacion": "\"Él\", \"ella\", \"ellos\"."
+     "explicacion": "Cuenta desde afuera, como una cámara."
     }
    ],
    "palabras": [
     {
-     "palabra": "NARRADOR",
-     "pista": "Voz que cuenta la historia."
+     "palabra": "OBSERVADOR",
+     "pista": "Narrador en tercera persona que cuenta solo lo que se ve."
     },
     {
      "palabra": "TESTIGO",
-     "pista": "Narrador que cuenta lo que vio."
+     "pista": "Narrador en primera persona que cuenta lo que vio."
     },
     {
      "palabra": "OMNISCIENTE",
@@ -1083,11 +1111,7 @@
   },
   {
    "palabra": "Narrador",
-   "definicion": "Voz que cuenta la historia; no es el autor."
-  },
-  {
-   "palabra": "Punto de vista",
-   "definicion": "Desde dónde mira y cuenta el narrador."
+   "definicion": "Voz que cuenta la historia; no es el autor. Su punto de vista es desde dónde mira y cuenta."
   },
   {
    "palabra": "Conflicto",
@@ -1100,20 +1124,6 @@
   {
    "palabra": "Intertextualidad",
    "definicion": "Relación entre una obra y otras obras que retoma, cita o reescribe."
-  }
- ],
- "errores_frecuentes": [
-  {
-   "error": "Pensar que el narrador es el autor.",
-   "aclaracion": "El narrador es una voz inventada por el autor: puede ser un niño, un animal o alguien muy distinto de quien escribe."
-  },
-  {
-   "error": "Confundir el tiempo de la historia con el contexto de producción.",
-   "aclaracion": "Una novela escrita hoy puede contar algo que pasó hace cien años."
-  },
-  {
-   "error": "Decir que el tema es el resumen de la historia.",
-   "aclaracion": "El tema es de qué trata en profundidad: la amistad, el poder, la injusticia, la identidad."
   }
  ],
  "para_ir_mas_alla": {

@@ -19,7 +19,7 @@
     {
      "t": "texto",
      "titulo": "Una pregunta para arrancar",
-     "texto": "¿Tenés en tu familia abuelos o bisabuelos que llegaron de otro país? Entre fines del siglo XIX y comienzos del XX, millones de personas llegaron a la Argentina desde Europa buscando trabajo. Hoy, el recorrido de muchas personas va en otra dirección: de África hacia Europa."
+     "texto": "Entre fines del siglo XIX y comienzos del XX, millones de personas llegaron a la Argentina desde Europa buscando trabajo. ¿Conocés algún rastro de esa inmigración en tu ciudad: un apellido común, una fiesta, un club, un barrio? Hoy, el recorrido de muchas personas va en otra dirección: de África hacia Europa."
     },
     {
      "t": "texto",
@@ -64,7 +64,7 @@
      "tipo": "foto",
      "alt": "Vista desde el espacio de dos costas separadas por un paso de mar angosto y azul: arriba a la derecha, el sur de España; abajo a la izquierda, el norte de Marruecos.",
      "epigrafe": "El estrecho de Gibraltar visto desde el espacio, en 2023. Arriba, el sur de España (Europa); abajo, el norte de Marruecos (África).",
-     "fuente": "NASA Earth Observatory, dominio público, vía Wikimedia Commons. Imagen reducida.",
+     "fuente": "[El estrecho de Gibraltar, abril de 2023](https://commons.wikimedia.org/wiki/File:The_Strait_of_Gibraltar,_April_2023.jpg). NASA Earth Observatory. [Dominio público en Estados Unidos según la ficha](https://commons.wikimedia.org/wiki/File:The_Strait_of_Gibraltar,_April_2023.jpg#Licensing).",
      "animacion": "acercar"
     },
     {
@@ -649,7 +649,7 @@
     {
      "t": "texto",
      "titulo": "No todos los que se van eligen irse",
-     "texto": "Un **refugiado** es una persona que tuvo que dejar su país porque teme ser perseguida por su origen, su religión, su nacionalidad, su grupo social o sus **opiniones políticas**, o porque huye de una guerra, y no puede volver sin correr peligro. La define la **Convención sobre el Estatuto de los Refugiados** de 1951.\n\nUn principio central de esa convención es la **no devolución**: un país no puede enviar a una persona refugiada a un lugar donde su vida o su libertad estén en peligro. El organismo de las Naciones Unidas que protege a los refugiados es el **ACNUR**, creado en 1950."
+     "texto": "Un **refugiado** es una persona que está fuera de su país porque teme ser perseguida por su origen, su religión, su nacionalidad, su grupo social o sus **opiniones políticas**, y no puede volver sin correr peligro. Así lo define la **Convención sobre el Estatuto de los Refugiados** de 1951. En la Argentina, la **Ley 26.165** amplía esa protección a quien huye de la violencia generalizada, de una agresión extranjera o de conflictos internos.\n\nUn principio central de esa convención es la **no devolución**: un país no puede enviar a una persona refugiada a un lugar donde su vida o su libertad estén en peligro. El organismo de las Naciones Unidas que protege a los refugiados es el **ACNUR**, creado en 1950."
     },
     {
      "t": "comparar",
@@ -665,7 +665,7 @@
       ],
       [
        "Refugiado",
-       "Tuvo que dejar su país por persecución o guerra, y no puede volver sin peligro"
+       "Está fuera de su país por persecución, violencia o conflicto, y no puede volver sin peligro"
       ],
       [
        "Solicitante de asilo",
@@ -707,7 +707,7 @@
      "tipo": "foto",
      "alt": "Vista aérea de un enorme conjunto de carpas y casillas prefabricadas color arena, ordenadas en calles rectas, con algunos edificios más grandes y una cancha.",
      "epigrafe": "El campamento de Zaatari (Jordania), en 2013. Se abrió el 28 de julio de 2012 para recibir a personas que huían de la guerra en Siria.",
-     "fuente": "Departamento de Estado de los Estados Unidos, dominio público, vía Wikimedia Commons. Imagen reducida.",
+     "fuente": "[Vista aérea del campamento de Zaatari](https://commons.wikimedia.org/wiki/File:An_Aerial_View_of_the_Za'atri_Refugee_Camp_%28cropped%29.jpg). Versión recortada. U.S. Department of State. [Dominio público en Estados Unidos según la ficha](https://commons.wikimedia.org/wiki/File:An_Aerial_View_of_the_Za'atri_Refugee_Camp_%28cropped%29.jpg#Licensing).",
      "animacion": "recorrer"
     },
     {
@@ -718,7 +718,7 @@
     {
      "t": "destacado",
      "titulo": "Para recordar",
-     "texto": "Un **refugiado** tuvo que dejar su país por persecución o guerra y no puede volver sin peligro. Lo protegen la **Convención de 1951** y el **ACNUR**, y el principio de **no devolución**. A fines de 2025 había **117,8 millones** de personas desplazadas por la fuerza en el mundo."
+     "texto": "Un **refugiado** está fuera de su país por persecución, violencia o conflicto, y no puede volver sin peligro. Lo protegen la **Convención de 1951** y el **ACNUR**, y el principio de **no devolución**. A fines de 2025 había **117,8 millones** de personas desplazadas por la fuerza en el mundo."
     },
     {
      "t": "clasificar",
@@ -821,7 +821,7 @@
      "tipo": "vf",
      "texto": "Un refugiado no puede volver a su país sin correr peligro.",
      "respuesta": true,
-     "explicacion": "Por persecución o guerra."
+     "explicacion": "Teme ser perseguido o huye de la violencia o de un conflicto."
     },
     {
      "tipo": "vf",
@@ -917,7 +917,7 @@
      "tipo": "mc",
      "pregunta": "¿Qué diferencia a un refugiado de un migrante?",
      "opciones": [
-      "El refugiado fue forzado a irse por persecución o guerra",
+      "El refugiado fue forzado a irse por persecución, violencia o conflicto",
       "El migrante no viaja",
       "Son lo mismo",
       "El refugiado siempre vuelve pronto"
@@ -929,7 +929,7 @@
    "palabras": [
     {
      "palabra": "REFUGIADO",
-     "pista": "Persona que huye de persecución o guerra y no puede volver."
+     "pista": "Persona que huye de su país por persecución, violencia o conflicto."
     },
     {
      "palabra": "ACNUR",
@@ -957,7 +957,7 @@
      "tipo": "mc",
      "pregunta": "¿Qué diferencia a un refugiado de un desplazado interno?",
      "opciones": [
-      "El refugiado cruzó una frontera; el desplazado interno sigue en su país",
+      "El refugiado salió de su país; el desplazado interno sigue en él",
       "Son lo mismo",
       "El desplazado interno eligió irse",
       "El refugiado nunca se fue"
@@ -1015,25 +1015,11 @@
   },
   {
    "palabra": "Refugiado",
-   "definicion": "Persona que tuvo que dejar su país por persecución o guerra y no puede volver sin peligro."
+   "definicion": "Persona que está fuera de su país y no puede volver sin correr peligro, porque teme ser perseguida o huye de la violencia o de un conflicto."
   },
   {
    "palabra": "No devolución",
    "definicion": "Principio que prohíbe enviar a un refugiado a un lugar donde corra peligro."
-  }
- ],
- "errores_frecuentes": [
-  {
-   "error": "Migrante y refugiado son lo mismo.",
-   "aclaracion": "El migrante suele elegir irse; el refugiado fue forzado por persecución o guerra y no puede volver sin peligro."
-  },
-  {
-   "error": "Las migraciones solo cambian el país al que se llega.",
-   "aclaracion": "También cambian el lugar de origen: se van jóvenes y llegan remesas."
-  },
-  {
-   "error": "La mayoría de las personas desplazadas se va a otro país.",
-   "aclaracion": "A fines de 2025 había más desplazados internos (68,7 millones) que refugiados (41,6 millones)."
   }
  ],
  "para_ir_mas_alla": {

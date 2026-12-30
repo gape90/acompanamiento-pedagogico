@@ -134,7 +134,7 @@
     "¿Cómo es el voto a los 16 y 17 años y qué es la ciudadanía activa?"
    ],
    "claves": [],
-   "referencia": "1912 Sáenz Peña (varones nativos, secreto y obligatorio); 1947 Ley 13.010 y primer voto femenino en 1951; 2012 Ley 26.774 (desde los 16, primera aplicación 2013). Democracia representativa, artículo 22. Artículo 37: universal, igual, secreto y obligatorio. Voto optativo a los 16 y 17; obligatorio desde los 18; ciudadanía activa.",
+   "referencia": "1912 Sáenz Peña (varones argentinos nativos o naturalizados, secreto y obligatorio); 1947 Ley 13.010 y primer voto femenino en 1951; 2012 Ley 26.774 (desde los 16, primera aplicación 2013). Democracia representativa, artículo 22. Artículo 37: universal, igual, secreto y obligatorio. A los 16 y 17, votar es un deber sin sanción (voto optativo); desde los 18, obligatorio con sanción; ciudadanía activa.",
    "minPalabras": 60,
    "modelo": "En 1912, la Ley Sáenz Peña estableció ……, pero dejaba afuera a ……. En 1947, …… y en 2012, …….\n\nLa Argentina tiene una democracia representativa: ……. El artículo 22 de la Constitución dice que …….\n\nSegún el artículo 37, el voto es universal, igual, secreto y obligatorio. Eso quiere decir que ……. A los 16 y 17 años, el voto es ……, y desde los 18 es ……. Además de votar, se puede participar ……"
   },
@@ -176,7 +176,7 @@
     "¿Qué decisiones cuidan y cómo puede participar la comunidad?"
    ],
    "claves": [],
-   "referencia": "Espacio público compartido. Peatón: prioridad en la senda, respeta el semáforo. Ciclista: señales y casco. Ley nacional 24.449; Santa Fe adhiere con la Ley 13.133, que fija 18 años para cualquier licencia. Casco, cinturón, sin celular; alcohol cero en rutas nacionales (Ley 27.714). Responsabilidad y peticionar al municipio.",
+   "referencia": "Espacio público compartido. Peatón: prioridad en la senda, respeta el semáforo. Ciclista: señales y casco. Ley nacional 24.449; Santa Fe adhiere con la Ley 13.133, que fija los 18 años como edad mínima (21 para camiones o colectivos). Casco, cinturón, sin celular; alcohol cero en rutas nacionales (Ley 27.714). Responsabilidad y peticionar al municipio.",
    "minPalabras": 60,
    "modelo": "El espacio público es ……. Lo comparten …….\n\nLa Ley 24.449 es ……. Santa Fe adhiere con ……, que establece que ……. Además, …….\n\nSer responsable en el tránsito es ……. Por ejemplo, ……. La comunidad puede ……."
   }
@@ -324,7 +324,7 @@
    "contenido": "ci2",
    "nivel": "Básica",
    "pregunta": "¿Qué estableció la Ley Sáenz Peña y a quiénes dejaba afuera?",
-   "orientacion": "En 1912 estableció el voto secreto y obligatorio para los varones argentinos nativos mayores de 18 años. Dejaba afuera a las mujeres, que votaron por primera vez en 1951."
+   "orientacion": "En 1912 estableció el voto secreto y obligatorio para los varones argentinos, nativos o naturalizados, desde los 18 años. Dejaba afuera a las mujeres, que votaron por primera vez en 1951."
   },
   {
    "id": "q-ci2-2",
@@ -338,7 +338,7 @@
    "contenido": "ci2",
    "nivel": "Media",
    "pregunta": "¿Cómo es el voto a los 16 y 17 años y en qué se diferencia del voto desde los 18?",
-   "orientacion": "Desde la Ley 26.774, las personas argentinas nativas o por opción pueden votar desde los 16 si figuran en el padrón. A los 16 y 17 es optativo, sin sanción; desde los 18 es obligatorio."
+   "orientacion": "Desde la Ley 26.774, las personas argentinas nativas o por opción pueden votar desde los 16 si figuran en el padrón. A los 16 y 17 votar también es un deber, pero no hay sanción si no votan (por eso se lo llama optativo); desde los 18, no votar sin justificación tiene sanción."
   },
   {
    "id": "q-ci2-4",
@@ -415,7 +415,7 @@
    "contenido": "ci5",
    "nivel": "Media",
    "pregunta": "¿Qué relación hay entre la Ley Nacional de Tránsito y la ley de Santa Fe? ¿Desde qué edad se saca la licencia en la provincia?",
-   "orientacion": "Santa Fe adhiere a la Ley 24.449 con la Ley 13.133 y fija reglas propias: 18 años para cualquier licencia, aunque la ley nacional permite desde los 16 y 17."
+   "orientacion": "Santa Fe adhiere a la Ley 24.449 con la Ley 13.133 y fija reglas propias: ninguna licencia antes de los 18 (21 para camiones o colectivos), aunque la ley nacional permite desde los 16 y 17."
   },
   {
    "id": "q-ci5-3",

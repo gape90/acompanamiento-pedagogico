@@ -59,9 +59,9 @@
      "_imagen": true,
      "src": "img/clases/geo-4-10-terrazas-sapa.jpg",
      "tipo": "foto",
-     "alt": "Paisaje de montaña con un camino que baja entre árboles y, en primer plano, una ladera con escalones de cultivo en forma de curvas.",
+     "alt": "Valle de montaña con laderas cubiertas de terrazas de cultivo en forma de curvas, algunas casas entre los campos y un pueblo en lo alto, al fondo.",
      "epigrafe": "Terrazas de arroz en Sapa (Vietnam), en 2019.",
-     "fuente": "Foto: Eerin25, CC0, vía Wikimedia Commons. Imagen reducida.",
+     "fuente": "[Terrazas de arroz en Sapa, Vietnam](https://commons.wikimedia.org/wiki/File:Rice_terraces_in_Sapa,_Vietnam.jpg). Eerin25. [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/).",
      "animacion": "bajar"
     },
     {
@@ -353,7 +353,7 @@
      "tipo": "foto",
      "alt": "Un agricultor con gorra camina por un campo inundado arrastrando una lona naranja cargada de plantines verdes; hay montones de plantines sobre el agua y casas al fondo.",
      "epigrafe": "Un agricultor traslada plantines de arroz para trasplantarlos en un campo inundado de Guiguinto (Filipinas), en 2022.",
-     "fuente": "Foto: FBenjr123, CC BY-SA 4.0, vía Wikimedia Commons. Imagen reducida.",
+     "fuente": "[Trasplante de arroz en Guiguinto, Filipinas](https://commons.wikimedia.org/wiki/File:Bulakenyo_farmer_transplanting_Oryza_sativa_palay_seedling_in_Guiguinto_rice_paddy_01.jpg). FBenjr123. [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).",
      "animacion": "recorrer"
     },
     {
@@ -1011,20 +1011,6 @@
   {
    "palabra": "Revolución verde",
    "definicion": "Cambios desde la década de 1960 que aumentaron la producción con semillas de alto rendimiento, fertilizantes y riego."
-  }
- ],
- "errores_frecuentes": [
-  {
-   "error": "Un país con mucha gente está siempre sobrepoblado.",
-   "aclaracion": "La sobrepoblación depende de la relación entre la población y los recursos, y de cómo se usan."
-  },
-  {
-   "error": "China es el país más poblado del mundo.",
-   "aclaracion": "Desde 2023 lo es la India."
-  },
-  {
-   "error": "La revolución verde solo tuvo efectos positivos.",
-   "aclaracion": "Aumentó la producción, pero también trajo problemas de agua, contaminación y endeudamiento de pequeños campesinos."
   }
  ],
  "para_ir_mas_alla": {

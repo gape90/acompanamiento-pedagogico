@@ -19,7 +19,7 @@
         {
           "t": "texto",
           "titulo": "Votar no siempre fue para todas las personas",
-          "texto": "El **sufragio** es el derecho a votar para elegir a quienes gobiernan. Hoy en la Argentina vota la gran mayoría de la población adulta, pero durante mucho tiempo ese derecho estuvo reservado a una parte de ella.\n\nEn 1912 se sancionó la **Ley Sáenz Peña** (Ley 8.871). Estableció el voto **secreto** y **obligatorio** para los varones argentinos nativos mayores de 18 años. Se la llamó \"universal\", pero las mujeres seguían sin poder votar."
+          "texto": "El **sufragio** es el derecho a votar para elegir a quienes gobiernan. Hoy en la Argentina vota la gran mayoría de la población adulta, pero durante mucho tiempo ese derecho estuvo reservado a una parte de ella.\n\nEn 1912 se sancionó la **Ley Sáenz Peña** (Ley 8.871). Estableció el voto **secreto** y **obligatorio** para los varones argentinos, nativos o naturalizados, desde los 18 años, siempre que figuraran en el padrón. Se la llamó \"universal\", pero las mujeres seguían sin poder votar."
         },
         {
           "t": "texto",
@@ -34,7 +34,7 @@
           "animacion": "recorrer",
           "alt": "Fotografía en blanco y negro de una larga fila de mujeres con vestidos de la época, algunas con un sobre o un documento en la mano, esperando en una galería.",
           "epigrafe": "Mujeres haciendo fila para votar en 1951, la primera elección nacional en la que votaron.",
-          "fuente": "autor sin identificar (1951), dominio público, vía Wikimedia Commons"
+          "fuente": "[Elecciones argentinas de 1951. Voto femenino](https://commons.wikimedia.org/wiki/File:Elecciones_1951_-_voto_femenino_01.jpg). Fotografía de autor sin identificar. Wikimedia Commons. [Dominio público en la Argentina según la ficha](https://commons.wikimedia.org/wiki/File:Elecciones_1951_-_voto_femenino_01.jpg#Licensing)."
         },
         {
           "t": "linea",
@@ -43,7 +43,7 @@
             {
               "anio": "1912",
               "titulo": "Ley Sáenz Peña",
-              "texto": "Voto secreto y obligatorio para los varones argentinos nativos mayores de 18 años."
+              "texto": "Voto secreto y obligatorio para los varones argentinos, nativos o naturalizados, desde los 18 años."
             },
             {
               "anio": "1947",
@@ -105,7 +105,7 @@
           "titulo": "Cada ley sumó a más personas",
           "src": "img/clases/ciu-4-02-ampliacion.svg",
           "src_movil": "img/clases/ciu-4-02-ampliacion-movil.svg",
-          "alt": "Esquema de tres óvalos, uno dentro del otro, que muestran cómo se amplió el derecho al voto. En el centro, 1912, Ley Sáenz Peña: varones argentinos nativos mayores de 18 años. Alrededor, 1947, Ley 13.010: también las mujeres, que votan por primera vez en 1951. Afuera, 2012, Ley 26.774: también jóvenes de 16 y 17 años, nativos o por opción, desde 2013.",
+          "alt": "Esquema de tres óvalos, uno dentro del otro, que muestran cómo se amplió el derecho al voto. En el centro, 1912, Ley Sáenz Peña: varones argentinos, nativos o naturalizados, desde los 18 años. Alrededor, 1947, Ley 13.010: también las mujeres, que votan por primera vez en 1951. Afuera, 2012, Ley 26.774: también jóvenes de 16 y 17 años, nativos o por opción, desde 2013.",
           "epigrafe": "Esquema elaborado para esta clase.",
           "animacion": "svg"
         },
@@ -124,7 +124,7 @@
             "La ley de Voto Joven permite votar desde los 16 años."
           ],
           "correcta": 2,
-          "explicacion": "Con la Ley Sáenz Peña votaban solo los varones argentinos nativos mayores de 18 años. Las mujeres quedaban afuera.",
+          "explicacion": "Con la Ley Sáenz Peña votaban los varones argentinos, nativos o naturalizados, desde los 18 años y siempre que figuraran en el padrón. Las mujeres quedaban afuera.",
           "pista": "Releé el primer texto de la parte: ¿a quiénes incluía la ley de 1912?"
         },
         {
@@ -156,7 +156,7 @@
         {
           "t": "revelar",
           "pregunta": "Pensá: una ley de 1912 decía que el voto era \"universal\" y dejaba afuera a las mujeres. ¿Qué te dice eso sobre la palabra \"universal\" en esa época?",
-          "respuesta": "Que \"universal\" no incluía a todas las personas: se refería al conjunto de varones nativos adultos. Lo que una sociedad considera \"todos\" cambia con el tiempo, y esos cambios se discuten y se ganan con leyes nuevas."
+          "respuesta": "Que \"universal\" no incluía a todas las personas: se refería a los varones argentinos de 18 años o más. Lo que una sociedad considera \"todos\" cambia con el tiempo, y esos cambios se discuten y se ganan con leyes nuevas."
         }
       ],
       "carpeta": {
@@ -213,7 +213,7 @@
             "p": "el artículo 37"
           }
         ],
-        "referencia": "Sufragio: derecho a votar. 1912, Ley Sáenz Peña: voto secreto y obligatorio para varones nativos mayores de 18. 1947, Ley 13.010: voto de las mujeres; primera votación en 1951. 1994: el artículo 37 dice que el sufragio es universal, igual, secreto y obligatorio. 2012, Ley 26.774: voto desde los 16; primera aplicación en 2013.",
+        "referencia": "Sufragio: derecho a votar. 1912, Ley Sáenz Peña: voto secreto y obligatorio para varones argentinos, nativos o naturalizados, desde los 18. 1947, Ley 13.010: voto de las mujeres; primera votación en 1951. 1994: el artículo 37 dice que el sufragio es universal, igual, secreto y obligatorio. 2012, Ley 26.774: voto desde los 16; primera aplicación en 2013.",
         "minPalabras": 45
       },
       "juegos": [
@@ -227,7 +227,7 @@
           "tipo": "vf",
           "texto": "Con la Ley Sáenz Peña podían votar las mujeres.",
           "respuesta": false,
-          "explicacion": "Votaban solo los varones argentinos nativos mayores de 18 años."
+          "explicacion": "Votaban solo los varones argentinos, nativos o naturalizados, desde los 18 años."
         },
         {
           "tipo": "vf",
@@ -363,7 +363,7 @@
             "Porque no era obligatorio para nadie"
           ],
           "correcta": 0,
-          "explicacion": "Votaban solo los varones argentinos nativos mayores de 18 años."
+          "explicacion": "Votaban solo los varones argentinos, nativos o naturalizados, desde los 18 años."
         },
         {
           "tipo": "mc",
@@ -781,7 +781,7 @@
             [
               "Personas argentinas nativas o por opción de 16 y 17 años",
               "Sí",
-              "No: el voto es optativo, no reciben sanción si no votan"
+              "Es un deber, pero no reciben sanción si no votan"
             ],
             [
               "Personas argentinas naturalizadas de 16 y 17 años",
@@ -791,7 +791,7 @@
             [
               "Personas argentinas desde los 18 años",
               "Sí",
-              "Sí: el voto es obligatorio"
+              "Sí: el voto es obligatorio y no votar sin justificar tiene sanción"
             ]
           ]
         },
@@ -799,26 +799,26 @@
           "t": "clasificar",
           "consigna": "🚦 Semáforo. En las elecciones nacionales, ¿qué le corresponde a cada persona? Si no te acordás, buscalo en la tabla de arriba.",
           "categorias": [
-            "🟢 Puede elegir si vota",
-            "🟡 Tiene que votar",
+            "🟢 Si no vota, no hay sanción",
+            "🟡 Si no vota sin justificar, hay sanción",
             "🔴 Todavía no puede votar"
           ],
           "items": [
             {
               "texto": "Una estudiante argentina nativa de 16 años",
-              "cat": "🟢 Puede elegir si vota"
+              "cat": "🟢 Si no vota, no hay sanción"
             },
             {
               "texto": "Un estudiante argentino nativo de 17 años",
-              "cat": "🟢 Puede elegir si vota"
+              "cat": "🟢 Si no vota, no hay sanción"
             },
             {
               "texto": "Una docente argentina de 35 años",
-              "cat": "🟡 Tiene que votar"
+              "cat": "🟡 Si no vota sin justificar, hay sanción"
             },
             {
               "texto": "Un vecino argentino de 25 años",
-              "cat": "🟡 Tiene que votar"
+              "cat": "🟡 Si no vota sin justificar, hay sanción"
             },
             {
               "texto": "Un estudiante de 15 años",
@@ -829,7 +829,7 @@
               "cat": "🔴 Todavía no puede votar"
             }
           ],
-          "explicacion": "A los 16 y 17 años el voto es optativo para las personas argentinas nativas o por opción. Desde los 18 es obligatorio. Las personas naturalizadas votan desde los 18."
+          "explicacion": "A los 16 y 17 años, las personas argentinas nativas o por opción que no votan no reciben sanción. Desde los 18 años, no votar sin justificación tiene sanción. Las personas naturalizadas votan desde los 18."
         },
         {
           "t": "dato",
@@ -859,12 +859,12 @@
           "animacion": "acercar",
           "alt": "Fotografía de una urna de cartón de la Junta Electoral Nacional sobre un banco escolar, en un aula con dibujos de chicos en la pared.",
           "epigrafe": "Una urna de las elecciones nacionales de 2019, en el aula de una escuela.",
-          "fuente": "BugWarp (2019), dominio público (CC0), vía Wikimedia Commons. Recortada para esta clase"
+          "fuente": "[Urna de las elecciones generales de 2019, Gonnet](https://commons.wikimedia.org/wiki/File:Urna_elecciones_generales_Argentina_2019_Gonnet.jpg). BugWarp. Wikimedia Commons. [CC0 1.0 Universal](https://creativecommons.org/publicdomain/zero/1.0/deed.es). Fotografía recortada para el aula."
         },
         {
           "t": "texto",
           "titulo": "Un debate con dos miradas",
-          "texto": "Cuando se discutió la ley, hubo posiciones distintas. **Quienes la defendían** sostenían que a los 16 y 17 años muchos jóvenes ya estudian, trabajan o participan en su comunidad, y que votar los acerca a las decisiones que los afectan. **Quienes la criticaban** sostenían que a esa edad muchos todavía no se interesan por la política o que podían ser más influenciables. La ley resolvió que el voto a esa edad fuera **optativo**: cada joven decide si va a votar."
+          "texto": "Cuando se discutió la ley, hubo posiciones distintas. **Quienes la defendían** sostenían que a los 16 y 17 años muchos jóvenes ya estudian, trabajan o participan en su comunidad, y que votar los acerca a las decisiones que los afectan. **Quienes la criticaban** sostenían que a esa edad muchos todavía no se interesan por la política o que podían ser más influenciables. La ley resolvió que a esa edad votar también fuera un deber, pero que no hubiera **sanción** para quien no vota. Por eso se lo suele llamar voto **optativo**."
         },
         {
           "t": "texto",
@@ -874,7 +874,7 @@
         {
           "t": "destacado",
           "titulo": "Para recordar",
-          "texto": "Desde la **Ley 26.774** (2012), las personas argentinas nativas o por opción pueden votar desde los **16 años**. A los 16 y 17, el voto es **optativo**; desde los 18, es **obligatorio**. La **ciudadanía activa** es participar en lo común también fuera de las elecciones."
+          "texto": "Desde la **Ley 26.774** (2012), las personas argentinas nativas o por opción pueden votar desde los **16 años**. A los 16 y 17, votar también es un deber, pero quien no vota no recibe **sanción**: por eso se lo llama voto **optativo**. Desde los 18, el voto es **obligatorio** y no votar sin justificación tiene sanción. La **ciudadanía activa** es participar en lo común también fuera de las elecciones."
         },
         {
           "t": "vf",
@@ -883,7 +883,7 @@
             {
               "texto": "Un joven argentino nativo de 16 años que no va a votar recibe una sanción.",
               "v": false,
-              "explicacion": "A los 16 y 17 años el voto es optativo: no hay sanción."
+              "explicacion": "A los 16 y 17 años votar también es un deber, pero quien no vota no recibe sanción."
             },
             {
               "texto": "Para votar hay que figurar en el padrón electoral.",
@@ -906,13 +906,13 @@
           "t": "opcion",
           "pregunta": "Volvé al texto del debate. ¿Qué decidió la ley sobre el voto a los 16 y 17 años?",
           "opciones": [
-            "Que sea obligatorio desde los 16",
+            "Que tenga multa quien no vota a los 16",
             "Que solo voten en su provincia",
             "Que voten solo en la escuela",
-            "Que sea optativo para cada joven"
+            "Que no haya sanción para quien no vota"
           ],
           "correcta": 3,
-          "explicacion": "La ley tomó un camino intermedio: los jóvenes de 16 y 17 años pueden votar, pero no están obligados.",
+          "explicacion": "La ley tomó un camino intermedio: a los 16 y 17 años votar también es un deber, pero quien no vota no recibe sanción.",
           "pista": "Buscá la última oración del texto sobre el debate."
         },
         {
@@ -923,7 +923,7 @@
       ],
       "carpeta": {
         "titulo": "Anotá en tu carpeta",
-        "instruccion": "Explicá qué cambió con la ley de Voto Joven: quiénes pueden votar a los 16 y 17 años y por qué el voto a esa edad es optativo. Presentá las dos miradas del debate y explicá qué es la ciudadanía activa, con dos ejemplos de participación más allá del voto.",
+        "instruccion": "Explicá qué cambió con la ley de Voto Joven: quiénes pueden votar a los 16 y 17 años y qué pasa si a esa edad no votan. Presentá las dos miradas del debate y explicá qué es la ciudadanía activa, con dos ejemplos de participación más allá del voto.",
         "guia": [
           "¿Qué son los derechos políticos?",
           "¿Quiénes pueden votar a los 16 y 17 años y qué hace falta para votar?",
@@ -948,9 +948,10 @@
           },
           {
             "k": [
-              "optativo"
+              "optativo",
+              "sancion"
             ],
-            "p": "el voto optativo"
+            "p": "qué pasa si no votan a los 16 y 17"
           },
           {
             "k": [
@@ -974,7 +975,7 @@
             "p": "la ciudadanía activa"
           }
         ],
-        "referencia": "Derechos políticos: votar, ser elegido, peticionar. Ley 26.774: argentinos nativos o por opción votan desde los 16 si están en el padrón; a los 16 y 17 el voto es optativo, desde los 18 obligatorio; naturalizados desde los 18. Quienes la defendían: los jóvenes ya participan y votar los acerca; quienes la criticaban: falta de interés o influencia. Ciudadanía activa: centro de estudiantes, club, organización del barrio.",
+        "referencia": "Derechos políticos: votar, ser elegido, peticionar. Ley 26.774: argentinos nativos o por opción votan desde los 16 si están en el padrón; a los 16 y 17 votar es un deber, pero no hay sanción si no votan (por eso se lo llama optativo); desde los 18, obligatorio con sanción; naturalizados desde los 18. Quienes la defendían: los jóvenes ya participan y votar los acerca; quienes la criticaban: falta de interés o influencia. Ciudadanía activa: centro de estudiantes, club, organización del barrio.",
         "minPalabras": 50
       },
       "juegos": [
@@ -986,9 +987,9 @@
         },
         {
           "tipo": "vf",
-          "texto": "A los 16 y 17 años el voto es obligatorio.",
+          "texto": "A los 16 y 17 años, quien no vota recibe una sanción.",
           "respuesta": false,
-          "explicacion": "Es optativo: no hay sanción si no votan."
+          "explicacion": "Votar también es un deber, pero a esa edad no hay sanción."
         },
         {
           "tipo": "vf",
@@ -1028,15 +1029,15 @@
         },
         {
           "tipo": "mc",
-          "pregunta": "¿Cómo es el voto a los 16 y 17 años?",
+          "pregunta": "¿Qué pasa si una persona de 16 años no va a votar?",
           "opciones": [
-            "Obligatorio",
-            "Optativo",
-            "Público",
-            "Prohibido"
+            "Recibe una multa",
+            "No recibe sanción",
+            "Pierde el documento",
+            "Sale del padrón"
           ],
           "correcta": 1,
-          "explicacion": "No hay sanción si no votan."
+          "explicacion": "A los 16 y 17 años votar también es un deber, pero no hay sanción."
         },
         {
           "tipo": "mc",
@@ -1090,7 +1091,7 @@
       "palabras": [
         {
           "palabra": "OPTATIVO",
-          "pista": "Así es el voto a los 16 y 17 años."
+          "pista": "Así se llama al voto a los 16 y 17 años, porque no hay sanción si no votan."
         },
         {
           "palabra": "PADRÓN",
@@ -1120,7 +1121,7 @@
           "opciones": [
             "Recibe una multa como las personas adultas",
             "Pierde el derecho a votar en la próxima",
-            "Nada: a su edad el voto es optativo",
+            "No recibe ninguna sanción por no votar",
             "Tiene que votar al día siguiente"
           ],
           "correcta": 2,
@@ -1140,9 +1141,9 @@
         },
         {
           "tipo": "vf",
-          "texto": "La ley de Voto Joven resolvió que a los 16 y 17 años cada joven decida si vota.",
+          "texto": "A los 16 y 17 años votar también es un deber, aunque no hay sanción.",
           "respuesta": true,
-          "explicacion": "Por eso el voto a esa edad es optativo."
+          "explicacion": "Por eso se lo suele llamar voto optativo."
         }
       ]
     }
@@ -1166,7 +1167,7 @@
     },
     {
       "palabra": "Voto optativo",
-      "definicion": "Voto que cada persona decide si emite; así es a los 16 y 17 años."
+      "definicion": "Así se llama al voto a los 16 y 17 años: votar también es un deber, pero quien no vota no recibe sanción."
     },
     {
       "palabra": "Padrón electoral",
@@ -1177,21 +1178,8 @@
       "definicion": "Participación en los asuntos comunes también fuera de las elecciones."
     }
   ],
-  "errores_frecuentes": [
-    {
-      "error": "Con la Ley Sáenz Peña votaba toda la población.",
-      "aclaracion": "Votaban solo los varones argentinos nativos mayores de 18 años. Las mujeres votaron por primera vez en 1951."
-    },
-    {
-      "error": "A los 16 años el voto es obligatorio.",
-      "aclaracion": "A los 16 y 17 años es optativo. Es obligatorio desde los 18."
-    },
-    {
-      "error": "En la Argentina la ciudadanía vota cada ley.",
-      "aclaracion": "Elige representantes que votan las leyes: es una democracia representativa."
-    }
-  ],
   "para_ir_mas_alla": {
+    "buscar": "Buscá en noticias, un podcast o un video un ejemplo actual sobre el voto: una elección, una campaña para que voten los jóvenes o una discusión sobre cómo se vota.",
     "pregunta": "Si en tu escuela se armara un centro de estudiantes, ¿cómo se elegiría a sus representantes para que el voto fuera universal, igual y secreto?",
     "conexion": "Con la clase 4: ahí vas a ver otras formas de participar que reconocen las Constituciones nacional y de Santa Fe, como los partidos, los movimientos sociales y los medios comunitarios."
   },

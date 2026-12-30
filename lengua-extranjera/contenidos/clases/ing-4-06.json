@@ -64,18 +64,18 @@
               "[[nice → nicer]], [[large → larger]]"
             ],
             [
-              "Termina en consonante + vocal + consonante",
+              "Una sílaba, termina en consonante + vocal + consonante",
               "Se duplica la última letra",
               "[[big → bigger]], [[hot → hotter]]"
             ],
             [
-              "Termina en -y",
+              "Dos sílabas, termina en -y",
               "La y cambia por **-ier**",
               "[[busy → busier]], [[funny → funnier]]"
             ],
             [
-              "Largo (dos sílabas o más)",
-              "Se pone **more** adelante",
+              "Otros de dos sílabas y los de tres o más",
+              "Se pone **more** adelante (algunos de dos sílabas aceptan las dos formas: [[cleverer]] o [[more clever]])",
               "[[more expensive]], [[more beautiful]]"
             ],
             [
@@ -137,11 +137,6 @@
           "t": "completar",
           "consigna": "Completá las comparaciones con el comparativo correcto.",
           "texto": "A train is [[faster]] than a bus. Summer is [[hotter]] than winter. A phone is [[more expensive]] than a pen.",
-          "distractores": [
-            "fastest",
-            "hoter",
-            "expensiver"
-          ],
           "explicacion": "Fast suma -er. Hot duplica la t: hotter. Expensive es largo: more expensive.",
           "pista": "Revisá en la tabla qué pasa con las palabras cortas como hot y con las largas como expensive."
         },
@@ -393,7 +388,7 @@
             },
             {
               "titulo": "Agregá the y el lugar o el grupo",
-              "texto": "[[It is the best day of the year.]] [[She is the youngest in her family.]]"
+              "texto": "[[It is the best place in my town.]] [[She is the youngest in her family.]]"
             }
           ]
         },
@@ -406,8 +401,8 @@
           "t": "pronunciar",
           "modo": "escuchar",
           "voz": "personaje",
-          "texto": "It is the best day of the year.",
-          "traduccion": "(Es el mejor día del año.)",
+          "texto": "It is the best place in my town.",
+          "traduccion": "(Es el mejor lugar de mi ciudad.)",
           "explicacion": "En best, la s y la t suenan juntas al final, sin agregar una e: \"best\"."
         },
         {
@@ -467,7 +462,7 @@
         {
           "t": "opcion",
           "etiqueta": "🗣️ ¿Quién lo diría?",
-          "pregunta": "Esta frase es inventada: \"It's the best day of the year: we won the final!\" ¿Quién la diría?",
+          "pregunta": "Esta frase es inventada: \"We are the best team in the city: we won the final!\" ¿Quién la diría?",
           "opciones": [
             "Una jugadora después de ganar un campeonato",
             "Alguien que perdió el partido más importante del año",
@@ -475,8 +470,8 @@
             "Alguien a quien no le gustan los deportes"
           ],
           "correcta": 0,
-          "explicacion": "The best es el superlativo de good: para esa persona es el mejor día del año, porque ganó la final.",
-          "pista": "The best quiere decir \"el mejor\". ¿Quién diría que es el mejor día del año?"
+          "explicacion": "The best es el superlativo de good: para esa persona, su equipo es el mejor de la ciudad, porque ganó la final.",
+          "pista": "The best quiere decir \"el mejor\". ¿Quién diría que su equipo es el mejor de la ciudad?"
         },
         {
           "t": "verificar",
@@ -954,12 +949,6 @@
           "t": "completar",
           "consigna": "Completá la descripción de un pueblo con las palabras que faltan.",
           "texto": "My town is [[quieter]] than the city, and the people are very friendly. The [[best]] place is the square. In summer it is as hot [[as]] the city, but it is [[cheaper]] to live here.",
-          "distractores": [
-            "quietest",
-            "better",
-            "than",
-            "more cheap"
-          ],
           "explicacion": "Quieter than compara dos lugares; the best elige uno entre todos; as hot as dice que son iguales; cheap es corto: cheaper.",
           "pista": "Mirá la palabra que viene después de cada espacio: than pide comparativo, the pide superlativo y as … as no cambia el adjetivo."
         },
@@ -986,7 +975,7 @@
             "liam": {
               "texto": "Conor is the best singer in our band.",
               "traduccion": "(Conor es el mejor cantante de nuestra banda.)",
-              "explicacion": "En singer la g casi no suena: \"sínguer\" muy suave."
+              "explicacion": "En singer no se dice la g: ng es un solo sonido nasal. Suena parecido a \"síngr\"."
             }
           }
         },
@@ -1055,7 +1044,8 @@
               "¿Agregaste un detalle que inventaste vos?"
             ]
           }
-        }
+        },
+        "titulo_hoja": "Biografía de {{nombre}}: el lugar donde vive"
       },
       "juegos": [
         {
@@ -1255,20 +1245,6 @@
     {
       "palabra": "[[cheap]] / [[expensive]]",
       "definicion": "Barato / caro."
-    }
-  ],
-  "errores_frecuentes": [
-    {
-      "error": "My brother is more tall than me.",
-      "aclaracion": "Tall es corto: My brother is taller than me."
-    },
-    {
-      "error": "It is the goodest film.",
-      "aclaracion": "Good es irregular: It is the best film."
-    },
-    {
-      "error": "She is as taller as her mum.",
-      "aclaracion": "Con as … as el adjetivo no cambia: She is as tall as her mum."
     }
   ]
 }

@@ -1339,6 +1339,31 @@ html.vis-baja .modal.juego.jg-antes .ad-pie{min-height:30px;padding-bottom:6px}
 @media (prefers-reduced-motion: reduce){.info-item{opacity:1;transform:none}.infografia.animar .info-item{animation:none}}
 @media (max-width:480px){.info-grid{grid-template-columns:repeat(2,1fr);gap:10px}.info-num{font-size:1.75rem}.info-item{padding:12px 8px}}
 
+/* ---- aviso de actividades sin realizar (js/aviso.js) ---- */
+.aviso-fondo{position:fixed;inset:0;z-index:9999;background:rgba(30,24,60,.55);display:flex;align-items:center;justify-content:center;padding:16px;animation:avisoFondo .2s ease-out}
+.aviso-caja{background:#fff;border-radius:18px;max-width:440px;width:100%;padding:22px 22px 18px;box-shadow:0 18px 50px rgba(30,24,60,.35);animation:avisoCaja .25s ease-out}
+.aviso-caja h3{margin:0 0 8px;font-size:1.2rem;color:var(--sf-rojo,#C0392B)}
+.aviso-caja p{margin:0 0 16px;line-height:1.5}
+.aviso-botones{display:flex;gap:10px;justify-content:flex-end;flex-wrap:wrap}
+.aviso-botones .btn{min-height:44px}
+@keyframes avisoFondo{from{opacity:0}to{opacity:1}}
+@keyframes avisoCaja{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.aviso-fondo,.aviso-caja{animation:none}}
+.fig-fuente a{color:inherit;text-decoration:underline;text-underline-offset:2px}
+
+/* ---- menú del TP: a la izquierda en la compu, plegado en el celular ---- */
+.tp-menu-toggle{display:none}
+.tp-titulo-parte{margin:0 0 12px}
+.indice-modelo{list-style:none;padding:0;margin:8px 0 0;font-family:inherit}
+.indice-modelo li{margin:6px 0}
+@media(max-width:860px){
+  .tp-menu-caja{background:#fff;border-radius:var(--radio);box-shadow:var(--sombra)}
+  .tp-menu-toggle{display:flex;flex-direction:column;align-items:flex-start;gap:2px;width:100%;border:0;background:transparent;padding:14px 16px;min-height:48px;text-align:left;color:var(--tinta);font:inherit;cursor:pointer}
+  .tp-menu-toggle .tp-mt-1{font-weight:800}
+  .tp-menu-toggle .tp-mt-2{font-size:.9rem;color:var(--sf-violeta)}
+  .tp-menu-caja .tp-menu{display:none;position:static;box-shadow:none;padding:0 10px 12px}
+  .tp-menu-caja.abierto .tp-menu{display:block}
+}
 
 /* Sitio acompanamiento-pedagogico: botón a la página de inicio */
 .barra-inicio{background:#E4E4EA;padding:8px 22px;display:flex;justify-content:flex-start}

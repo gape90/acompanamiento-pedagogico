@@ -269,8 +269,16 @@
    ]
   },
   {
+   "palabra": "Verbo auxiliar",
+   "definicion": "Verbo que ayuda a formar un tiempo, como haber en \"había llegado\". La acción la indica el otro verbo, el participio.",
+   "formas": [
+    "auxiliar",
+    "auxiliares"
+   ]
+  },
+  {
    "palabra": "Participio",
-   "definicion": "Forma del verbo que termina en -ado o -ido: llegado, comido.",
+   "definicion": "Forma del verbo que acompaña a \"haber\" en los tiempos compuestos. La mayoría termina en -ado o -ido (llegado, comido), pero algunos son irregulares (escrito, hecho, dicho, visto).",
    "formas": [
     "participios"
    ]
@@ -310,15 +318,37 @@
    ]
   },
   {
+   "palabra": "Acento",
+   "definicion": "Mayor fuerza con que se pronuncia una sílaba de la palabra: la sílaba tónica.",
+   "formas": [
+    "acentos"
+   ]
+  },
+  {
+   "palabra": "Tilde",
+   "definicion": "Marca (´) que se escribe sobre la vocal de la sílaba tónica en algunas palabras: camión, árbol, teléfono. También se la llama acento escrito o gráfico.",
+   "formas": [
+    "tildes",
+    "acento escrito",
+    "acento gráfico",
+    "acento ortográfico"
+   ]
+  },
+  {
+   "palabra": "Sí y si",
+   "definicion": "\"Sí\" con tilde afirma (\"sí, quiero\"), es pronombre (\"de sí mismo\") o sustantivo (\"me dio el sí\"). \"Si\" sin tilde es una conjunción (\"si llueve, no voy\"; \"no sé si viene\") o una nota musical.",
+   "formas": []
+  },
+  {
    "palabra": "Aguda",
-   "definicion": "Palabra con la sílaba tónica en la última sílaba. Lleva acento si termina en n, s o vocal.",
+   "definicion": "Palabra con la sílaba tónica en la última sílaba. Lleva tilde si termina en n, s o vocal.",
    "formas": [
     "agudas"
    ]
   },
   {
    "palabra": "Grave",
-   "definicion": "Palabra con la sílaba tónica en la anteúltima sílaba. Lleva acento si NO termina en n, s o vocal. También se la llama llana.",
+   "definicion": "Palabra con la sílaba tónica en la penúltima sílaba. Lleva tilde si NO termina en n, s o vocal. También se la llama llana.",
    "formas": [
     "graves",
     "llana",
@@ -327,21 +357,33 @@
   },
   {
    "palabra": "Esdrújula",
-   "definicion": "Palabra con la sílaba tónica en la antepenúltima sílaba. Lleva acento siempre.",
+   "definicion": "Palabra con la sílaba tónica en la antepenúltima sílaba. Lleva tilde siempre.",
    "formas": [
     "esdrujulas"
    ]
   },
   {
-   "palabra": "Acento diacrítico",
-   "definicion": "Acento que diferencia palabras que se escriben igual pero significan otra cosa: tú/tu, él/el, sí/si.",
+   "palabra": "Sobresdrújula",
+   "definicion": "Palabra con la sílaba tónica antes de la antepenúltima. Lleva tilde siempre: contándoselo.",
    "formas": [
-    "diacritico"
+    "sobresdrujula",
+    "sobreesdrújula",
+    "sobresdrújulas"
+   ]
+  },
+  {
+   "palabra": "Tilde diacrítica",
+   "definicion": "Tilde que diferencia palabras que se escriben igual pero significan otra cosa o cumplen otra función: tú/tu, mí/mi, él/el, sí/si, más/mas.",
+   "formas": [
+    "diacritico",
+    "diacrítica",
+    "diacrítico",
+    "acento diacrítico"
    ]
   },
   {
    "palabra": "Hiato",
-   "definicion": "Dos vocales juntas que se pronuncian en sílabas distintas. Si la i o la u son tónicas, llevan acento: día, país.",
+   "definicion": "Dos vocales juntas que se pronuncian en sílabas distintas. Si la i o la u son tónicas y están junto a a, e u o, llevan tilde: día, país.",
    "formas": [
     "hiatos"
    ]
@@ -385,10 +427,26 @@
   },
   {
    "palabra": "Narrativo",
-   "definicion": "Género que cuenta una historia en prosa, con un narrador: cuento, novela, leyenda.",
+   "definicion": "Género en el que un narrador cuenta una historia: cuento, novela, leyenda. Hoy se escribe casi siempre en prosa; la épica antigua estaba en verso.",
    "formas": [
     "genero narrativo",
     "narrativa"
+   ]
+  },
+  {
+   "palabra": "Acotación",
+   "definicion": "En una obra de teatro, indicación de quien la escribe sobre la escena, los gestos o el tono de los personajes. No se dice en voz alta: orienta a quienes la representan. También se la llama didascalia.",
+   "formas": [
+    "acotaciones",
+    "didascalia",
+    "didascalias"
+   ]
+  },
+  {
+   "palabra": "Parlamento",
+   "definicion": "En una obra de teatro, lo que dice cada personaje.",
+   "formas": [
+    "parlamentos"
    ]
   },
   {
@@ -454,6 +512,13 @@
    "formas": []
   },
   {
+   "palabra": "Narrador observador",
+   "definicion": "Narrador que cuenta en tercera persona solo lo que se ve, sin saber lo que piensan o sienten los personajes.",
+   "formas": [
+    "observador"
+   ]
+  },
+  {
    "palabra": "Narrador omnisciente",
    "definicion": "Narrador que cuenta en tercera persona y sabe todo, incluso lo que piensan los personajes.",
    "formas": [
@@ -508,7 +573,7 @@
   },
   {
    "palabra": "Epíteto",
-   "definicion": "Frase que acompaña siempre a un nombre, como \"Aquiles, el de los pies ligeros\".",
+   "definicion": "Frase que destaca una cualidad de un personaje y se repite muchas veces junto a su nombre, como \"Aquiles, el de los pies ligeros\". Ayudaba a los aedos a recitar de memoria.",
    "formas": [
     "epitetos"
    ]
@@ -631,7 +696,7 @@
   },
   {
    "palabra": "Crónica",
-   "definicion": "Relato de un hecho real, contado en orden, con escenas y detalles.",
+   "definicion": "Relato de un hecho real, contado en orden cronológico, con escenas y detalles.",
    "formas": [
     "cronicas",
     "cronista"
@@ -881,14 +946,14 @@
   },
   {
    "palabra": "Registro formal",
-   "definicion": "Registro cuidado, con palabras precisas y fórmulas de cortesía, para situaciones oficiales o con personas que no conocemos.",
+   "definicion": "Registro cuidado, con palabras precisas y fórmulas de cortesía, para situaciones oficiales o cuando hay distancia o jerarquía, como con una autoridad.",
    "formas": [
     "formal"
    ]
   },
   {
    "palabra": "Registro informal",
-   "definicion": "Registro espontáneo, con palabras cotidianas, para la familia y las amistades.",
+   "definicion": "Registro espontáneo, con palabras cotidianas, para situaciones de confianza, como con la familia y las amistades.",
    "formas": [
     "informal"
    ]
@@ -1467,7 +1532,7 @@
    "clase": "len-4-02",
    "capsula": "c3",
    "boton": "Las dos leyes enfrentadas",
-   "otra_manera": "Creonte defiende la **ley del Estado**: castigar al traidor para mantener el orden. Antígona defiende la **ley de los dioses** y su deber con la familia. Los dos tienen sus razones y ninguno cede: por eso es un conflicto trágico.",
+   "otra_manera": "Creonte defiende la **ley del Estado**: castigar al traidor para mantener el orden. Antígona defiende la **ley de los dioses** y su deber con la familia. Los dos tienen sus razones y ninguno cede a tiempo: por eso es un conflicto trágico.",
    "vida_real": "Es como cuando una regla de la escuela choca con algo que vos sentís que tenés que hacer por tu familia: las dos cosas parecen importantes.",
    "claves": [
     "conflicto",
@@ -1566,12 +1631,13 @@
    "clase": "len-4-01",
    "capsula": "c3",
    "boton": "El narrador",
-   "otra_manera": "El **narrador** es la voz que cuenta, y no es el autor. Puede ser **protagonista** (cuenta lo suyo), **testigo** (cuenta lo que vio) u **omnisciente** (sabe todo, en tercera persona).",
+   "otra_manera": "El **narrador** es la voz que cuenta, y no es el autor. En primera persona puede ser **protagonista** (cuenta lo suyo) o **testigo** (cuenta lo que vio). En tercera persona puede ser **observador** (cuenta solo lo que se ve) u **omnisciente** (sabe todo).",
    "vida_real": "Es como elegir desde qué cámara filmar una escena: cambia lo que se ve.",
    "claves": [
     "narrador",
     "protagonista",
     "testigo",
+    "observador",
     "omnisciente"
    ],
    "parte": "Por dentro de la obra: quién cuenta, quiénes actúan, de qué trata"
@@ -1949,7 +2015,7 @@
    "clase": "len-4-07",
    "capsula": "c1",
    "boton": "Dos cosmogonías",
-   "otra_manera": "En la griega, del **Caos** nacen la Tierra y el Cielo, y Zeus termina siendo rey. En el **Popol Vuh**, los dioses prueban con barro y madera, y al final crean seres de **maíz**.",
+   "otra_manera": "En la griega, primero existe el **Caos**; después surge Gea, la Tierra, que da origen a Urano, el Cielo, y al final Zeus se convierte en rey. En el **Popol Vuh**, los dioses prueban con barro y madera, y al final crean seres de **maíz**.",
    "vida_real": "Es como hacer una receta varias veces hasta que sale bien: los dioses mayas probaron tres veces.",
    "claves": [
     "popol vuh",
@@ -1964,7 +2030,7 @@
    "clase": "len-4-07",
    "capsula": "c2",
    "boton": "Mito y leyenda",
-   "otra_manera": "El **mito** habla de los orígenes del mundo, con dioses. La **leyenda** explica algo de un **lugar** (una planta, un nombre, una costumbre), con personas como protagonistas.",
+   "otra_manera": "El **mito** habla de los orígenes del mundo, con dioses, en un espacio sagrado y en el tiempo de los orígenes. La **leyenda** explica algo de un **lugar** reconocible (una planta, un nombre, una costumbre), en un tiempo histórico y con personas como protagonistas.",
    "vida_real": "El mito es la historia del universo; la leyenda, la historia de tu pueblo o de tu río.",
    "claves": [
     "leyenda",
@@ -1978,7 +2044,7 @@
    "clase": "len-4-07",
    "capsula": "c2",
    "boton": "La yerba mate",
-   "otra_manera": "Yasí (la Luna) y Araí (la nube) bajan a la tierra; un anciano las salva de un yaguareté, y en agradecimiento nace la **yerba mate**.",
+   "otra_manera": "Yasí (la Luna) y Araí (la nube) bajan a la Tierra; un anciano las salva de un yaguareté, y en agradecimiento nace la **yerba mate**.",
    "vida_real": "Es como un regalo de agradecimiento que se convirtió en costumbre: compartir el mate.",
    "claves": [
     "yerba mate",
@@ -2075,13 +2141,15 @@
    "clase": "len-4-08",
    "capsula": "c3",
    "boton": "Agudas, graves y esdrújulas",
-   "otra_manera": "Primero buscá la sílaba que suena más fuerte. Si es la última, es **aguda** (acento si termina en n, s o vocal). Si es la anteúltima, **grave** (acento si NO termina así). Si es la antepenúltima, **esdrújula** (acento siempre).",
+   "otra_manera": "Primero buscá la sílaba que suena más fuerte. Si es la última, es **aguda** (tilde si termina en n, s o vocal). Si es la penúltima, **grave** (tilde si NO termina así). Si es la antepenúltima, **esdrújula** (tilde siempre). Si es antes de la antepenúltima, **sobresdrújula** (tilde siempre: contándoselo).",
    "vida_real": "Probá decir la palabra como si llamaras a alguien de lejos: la sílaba que estirás es la tónica.",
    "claves": [
     "aguda",
     "grave",
     "esdrujula",
-    "acentuacion"
+    "acentuacion",
+    "tilde",
+    "tildes"
    ],
    "parte": "Las reglas de acentuación"
   },
@@ -2089,12 +2157,13 @@
    "id": "len-4-08-c3-2",
    "clase": "len-4-08",
    "capsula": "c3",
-   "boton": "Acento diacrítico e hiato",
-   "otra_manera": "El **acento diacrítico** distingue palabras iguales: tú (pronombre) y tu (de quién es algo). En el **hiato**, la i o la u tónicas junto a otra vocal llevan acento: día, país.",
-   "vida_real": "El acento diacrítico es como un apellido: dos personas pueden llamarse igual, y el apellido te dice cuál es cuál.",
+   "boton": "Tilde diacrítica e hiato",
+   "otra_manera": "La **tilde diacrítica** distingue palabras que se escriben igual: tú (pronombre) y tu (de quién es algo). También llevan tilde qué, cómo, dónde y cuándo cuando preguntan. En el **hiato**, la i o la u tónicas junto a otra vocal llevan tilde: día, país.",
+   "vida_real": "La tilde diacrítica es como un apellido: dos personas pueden llamarse igual, y el apellido te dice cuál es cuál.",
    "claves": [
     "diacritico",
-    "hiato"
+    "hiato",
+    "tilde diacrítica"
    ],
    "parte": "Las reglas de acentuación"
   },

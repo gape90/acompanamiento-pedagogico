@@ -27,16 +27,6 @@
      "texto": "La socióloga Saskia Sassen usó en 1991 el nombre de **ciudad global** para Nueva York, Londres y Tokio. Con ese concepto describió ciudades donde se concentran las **funciones de dirección** de la economía mundial: las sedes de grandes empresas, los bancos, las bolsas de valores y los **servicios avanzados**, como las finanzas, la consultoría, la contabilidad, el derecho de empresas y la publicidad.\n\nUna ciudad global no se define por la cantidad de habitantes. Hay ciudades enormes que no son globales, y ciudades más chicas que sí lo son. Lo que importa es su **conexión** con el resto del mundo y su capacidad de tomar decisiones que afectan a otros lugares."
     },
     {
-     "t": "imagen",
-     "_imagen": true,
-     "src": "img/clases/geo-4-06-londres.jpg",
-     "tipo": "foto",
-     "alt": "Vista desde lo alto del centro de Londres: rascacielos de oficinas, uno con forma de pepino, grúas de construcción y muchos edificios más bajos alrededor.",
-     "epigrafe": "La City, el centro financiero de Londres, en 2012. Allí se concentran bancos, aseguradoras y sedes de grandes empresas.",
-     "fuente": "Foto: Keith Edkins, CC BY-SA 2.0, vía Wikimedia Commons. Imagen reducida.",
-     "animacion": "recorrer"
-    },
-    {
      "t": "comparar",
      "titulo": "Palabras para entender la ciudad global",
      "columnas": [
@@ -121,9 +111,9 @@
      "t": "vf",
      "afirmaciones": [
       {
-       "texto": "En la City de Londres se concentran bancos y aseguradoras.",
+       "texto": "En una ciudad global se concentran bancos y bolsas de valores.",
        "v": true,
-       "explicacion": "Lo dice el epígrafe de la foto."
+       "explicacion": "Son parte de sus funciones de dirección."
       },
       {
        "texto": "La publicidad es uno de los servicios avanzados.",
@@ -174,9 +164,9 @@
     },
     {
      "tipo": "vf",
-     "texto": "La City es el centro financiero de Londres.",
+     "texto": "Las decisiones que se toman en una ciudad global pueden afectar a lugares lejanos.",
      "respuesta": true,
-     "explicacion": "Concentra bancos y aseguradoras."
+     "explicacion": "Por eso se habla de funciones de dirección."
     },
     {
      "tipo": "vf",
@@ -246,15 +236,15 @@
     },
     {
      "tipo": "mc",
-     "pregunta": "¿Qué se concentra en la City de Londres?",
+     "pregunta": "¿Qué se concentra en una ciudad global?",
      "opciones": [
-      "Bancos y aseguradoras",
+      "Sedes de empresas, bancos y bolsas",
       "Campos de trigo",
       "Minas",
       "Puertos pesqueros"
      ],
      "correcta": 0,
-     "explicacion": "Es su centro financiero."
+     "explicacion": "Son sus funciones de dirección de la economía mundial."
     },
     {
      "tipo": "mc",
@@ -350,8 +340,9 @@
      "src": "img/clases/geo-4-06-red-ciudades.svg",
      "tipo": "grafico",
      "alt": "Esquema de una red de ciudades unidas por líneas. Londres y Nueva York tienen los círculos más grandes y la mayor cantidad de conexiones. También aparecen París, Dubái, Singapur, Hong Kong, Shanghái, Tokio, Ciudad de México, São Paulo y Buenos Aires.",
-     "epigrafe": "Esquema elaborado para esta clase: no es un mapa. Las líneas representan conexiones en general, no rutas reales.",
-     "animacion": "aparecer"
+     "epigrafe": "Red de ciudades globales. No es un mapa: las líneas representan conexiones en general, no rutas reales.",
+     "animacion": "aparecer",
+     "fuente": "Esquema elaborado para el aula."
     },
     {
      "t": "texto",
@@ -365,7 +356,7 @@
      "tipo": "foto",
      "alt": "Interior de una terminal de aeropuerto con mucha gente caminando con valijas y mochilas, asientos ocupados y carteles que indican las puertas de embarque.",
      "epigrafe": "Pasajeros en el aeropuerto de Calcuta (India), en 2020. Los aeropuertos son una de las puertas por donde entran y salen los flujos de personas.",
-     "fuente": "Foto: shankar s., CC BY 2.0, vía Wikimedia Commons. Imagen reducida.",
+     "fuente": "[Netaji Subhas Chandra Bose International Airport January 2020 001](https://commons.wikimedia.org/wiki/File:Netaji_Subhas_Chandra_Bose_International_Airport_January_2020_001.jpg) (terminal de pasajeros de Calcuta). shankar s. [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/).",
      "animacion": "alejar"
     },
     {
@@ -972,20 +963,6 @@
   {
    "palabra": "Polarización social",
    "definicion": "Crecimiento simultáneo de trabajos muy bien pagos y de trabajos con salarios bajos."
-  }
- ],
- "errores_frecuentes": [
-  {
-   "error": "Una ciudad es global porque tiene muchos habitantes.",
-   "aclaracion": "Lo que la define es su conexión con el mundo y sus funciones de dirección, no su tamaño."
-  },
-  {
-   "error": "En una ciudad global todos viven bien.",
-   "aclaracion": "Están conectadas hacia afuera pero fragmentadas por dentro, con grandes diferencias entre barrios."
-  },
-  {
-   "error": "Buenos Aires no tiene nada que ver con las ciudades globales.",
-   "aclaracion": "Según GaWC (2024), está entre las 49 ciudades de nivel Alfa."
   }
  ],
  "para_ir_mas_alla": {

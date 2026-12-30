@@ -364,7 +364,7 @@
      "animacion": "subir",
      "alt": "Fotografía de un edificio grande de hormigón, elevado sobre columnas, detrás de un jardín con bancos y un camino de adoquines.",
      "epigrafe": "Biblioteca Nacional Mariano Moreno, en Buenos Aires, vista desde la Plaza del Lector.",
-     "fuente": "Foto: Gideoraielgave, CC BY-SA 4.0, vía Wikimedia Commons."
+     "fuente": "[Biblioteca Nacional Mariano Moreno desde la Plaza del Lector](https://commons.wikimedia.org/wiki/File:Biblioteca_Nacional_Mariano_Moreno_%28Argentina%29_-_Vista_Plaza_del_Lector.jpg). Gideoraielgave. Vía Wikimedia Commons. [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.es)."
     },
     {
      "t": "destacado",
@@ -374,7 +374,7 @@
     {
      "t": "texto",
      "titulo": "El informe de lectura",
-     "texto": "El **informe de lectura** se escribe **después de terminar** de leer. Es un texto más ordenado y formal, que presenta la obra y la analiza. Sirve para mostrar qué entendimos de una obra y para compartirlo con otras personas, por ejemplo con el o la docente."
+     "texto": "El **informe de lectura** se escribe **después de terminar** de leer. Es un texto más ordenado y formal, que presenta la obra y la analiza. Sirve para mostrar qué entendimos de una obra y para compartirlo con otras personas, por ejemplo con el o la docente.\n\nOjo: en el informe, **\"argumento\"** es lo que pasa en la historia. No es lo mismo que los argumentos de un texto argumentativo, que son razones."
     },
     {
      "t": "comparar",
@@ -528,7 +528,7 @@
      ],
      "correcta": 0,
      "explicacion": "\"Me gustó\" no tiene razones: la valoración tiene que estar fundamentada.",
-     "pista": "Releé la pregunta de \"Pensalo antes de mirar\" de esta parte.",
+     "pista": "Releé la tabla de las partes del informe: la valoración es una opinión fundamentada.",
      "etiqueta": "🔍 Encontrá el error"
     },
     {
@@ -1119,20 +1119,6 @@
   {
    "palabra": "Delimitar",
    "definicion": "Decidir qué incluye un tema y qué queda afuera."
-  }
- ],
- "errores_frecuentes": [
-  {
-   "error": "Copiar oraciones del texto y llamarlo resumen.",
-   "aclaracion": "Resumir es elegir lo importante y decirlo con tus palabras."
-  },
-  {
-   "error": "Escribir en la valoración solo \"me gustó\".",
-   "aclaracion": "La valoración necesita razones: por qué te gustó o no."
-  },
-  {
-   "error": "Leer de corrido en una exposición.",
-   "aclaracion": "Exponer es explicar mirando al público, con un esquema como apoyo."
   }
  ],
  "para_ir_mas_alla": {

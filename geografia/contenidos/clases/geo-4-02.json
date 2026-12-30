@@ -33,7 +33,7 @@
      "tipo": "foto",
      "alt": "Fotografía nocturna de rascacielos iluminados a orillas de un río ancho. A la izquierda se destaca una torre alta y fina con esferas, iluminada de rojo.",
      "epigrafe": "El distrito de Pudong, en Shanghái (China), visto desde el río Huangpu, en 2026.",
-     "fuente": "Foto: DvTor8303, CC0, vía Wikimedia Commons.",
+     "fuente": "[Distrito de Pudong, Shanghái](https://commons.wikimedia.org/wiki/File:Pudong_skyline_at_night_from_Huangpu_River_20260417_%281%29.jpg). DvTor8303. [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/).",
      "animacion": "recorrer"
     },
     {
@@ -418,8 +418,8 @@
      "src": "img/clases/geo-4-02-barco-santos.jpg",
      "tipo": "foto",
      "alt": "Fotografía de un gran barco de carga en el mar, con cientos de contenedores de colores apilados sobre la cubierta.",
-     "epigrafe": "Un barco portacontenedores sale del puerto de Santos (Brasil), en 2024. Santos es el puerto más grande de América del Sur.",
-     "fuente": "Foto: Wilfredor, CC0, vía Wikimedia Commons.",
+     "epigrafe": "Un barco portacontenedores cargado, en 2024.",
+     "fuente": "[Buque portacontenedores Kota Santos](https://commons.wikimedia.org/wiki/File:KOTA_SANTOS,_IMO_9293765,_Rio_de_Janeiro.jpg). Wilfredor. [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/).",
      "animacion": "alejar"
     },
     {
@@ -489,7 +489,7 @@
       {
        "texto": "Buena parte del comercio viaja por mar, en barcos con contenedores.",
        "v": true,
-       "explicacion": "Como el barco de la foto, que sale del puerto de Santos."
+       "explicacion": "Como el barco portacontenedores de la foto."
       },
       {
        "texto": "Los datos de la infografía cuentan a Arabia Saudita como miembro.",
@@ -548,9 +548,9 @@
     },
     {
      "tipo": "vf",
-     "texto": "Santos es un puerto de la India.",
+     "texto": "Brasil exporta sobre todo productos industriales.",
      "respuesta": false,
-     "explicacion": "Es un puerto de Brasil, el más grande de América del Sur."
+     "explicacion": "Exporta alimentos y minerales, como soja, carne y mineral de hierro."
     },
     {
      "tipo": "mc",
@@ -1027,20 +1027,6 @@
   {
    "palabra": "Cumbre",
    "definicion": "Reunión de los jefes de Estado o de gobierno de un grupo de países."
-  }
- ],
- "errores_frecuentes": [
-  {
-   "error": "El BRICS es un país.",
-   "aclaracion": "Es un grupo de países que se reúnen y coordinan algunas acciones, como el banco que crearon en 2014."
-  },
-  {
-   "error": "La Argentina es miembro del BRICS.",
-   "aclaracion": "Fue invitada en 2023, pero en diciembre de ese año el gobierno decidió no incorporarse."
-  },
-  {
-   "error": "El BRICS reúne la mitad de la producción del mundo porque tiene la mitad de la población.",
-   "aclaracion": "Reúne el 49,5 % de la población, pero alrededor del 40 % de la producción: producir depende también de la tecnología y los recursos."
   }
  ],
  "para_ir_mas_alla": {

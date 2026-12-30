@@ -28,13 +28,13 @@
           "src_movil": "img/clases/ing-4-02-gustos-movil.svg",
           "tipo": "grafico",
           "animacion": "svg",
-          "alt": "Escala de gustos con cinco caras, de la más contenta a la más disgustada: love, me encanta; like, me gusta; don't mind, me da igual; don't like, no me gusta; hate, odio.",
+          "alt": "Escala de gustos con cinco caras, de la más contenta a la más disgustada: love, me encanta; like, me gusta; don't mind, no me molesta; don't like, no me gusta; hate, odio.",
           "epigrafe": "Esquema elaborado para esta clase: de lo que más te gusta a lo que menos."
         },
         {
           "t": "destacado",
           "titulo": "Para recordar: cómo se escribe -ing",
-          "texto": "• Regla general: se agrega **-ing**: [[play]] → [[playing]], [[read]] → [[reading]].\n• Si termina en **e**, la e se va: [[dance]] → [[dancing]], [[ride]] → [[riding]].\n• Si es corto y termina en **consonante + vocal + consonante**, se duplica la última letra: [[swim]] → [[swimming]], [[run]] → [[running]].\nRecordá la -s de he, she e it en el verbo de gusto: [[she likes]], [[he loves]], [[she doesn't like]]."
+          "texto": "• Regla general: se agrega **-ing**: [[play]] → [[playing]], [[read]] → [[reading]].\n• Si termina en **e**, la e se va: [[dance]] → [[dancing]], [[ride]] → [[riding]].\n• Si tiene una sola sílaba y termina en **consonante + vocal + consonante**, se duplica la última letra: [[swim]] → [[swimming]], [[run]] → [[running]]. No se duplican w, x ni y: [[fix]] → [[fixing]].\nRecordá la -s de he, she e it en el verbo de gusto: [[she likes]], [[he loves]], [[she doesn't like]]."
         },
         {
           "t": "clasificar",
@@ -77,7 +77,7 @@
           "modo": "escuchar",
           "texto": "I love playing the guitar.",
           "traduccion": "(Me encanta tocar la guitarra.)",
-          "explicacion": "En playing, la terminación -ing se dice con la g muy suave, casi sin pronunciarla."
+          "explicacion": "En playing, -ing termina en un solo sonido nasal, como la n de \"tengo\", sin decir la g."
         },
         {
           "t": "completar",
@@ -87,40 +87,16 @@
           "pista": "Fijate en la palabra que está antes de cada espacio: después de love, like, don't mind y hate va el verbo con -ing. Repasá el recuadro \"Para recordar: cómo se escribe -ing\".",
           "porPersonaje": {
             "lucy": {
-              "texto": "I love [[acting]] in plays. I like [[dancing]] with my friends. I don't mind [[walking]] to school, but I hate [[tidying]] my room.",
-              "distractores": [
-                "act",
-                "dance",
-                "walk",
-                "tidy"
-              ]
+              "texto": "I love [[acting]] in plays. I like [[dancing]] with my friends. I don't mind [[walking]] to school, but I hate [[tidying]] my room."
             },
             "ben": {
-              "texto": "I love [[playing]] basketball. I like [[running]] in the park. I don't mind [[doing]] homework, but I hate [[getting]] up early.",
-              "distractores": [
-                "play",
-                "run",
-                "do",
-                "get"
-              ]
+              "texto": "I love [[playing]] basketball. I like [[running]] in the park. I don't mind [[doing]] homework, but I hate [[getting]] up early."
             },
             "mia": {
-              "texto": "I love [[swimming]] on Saturdays. I like [[reading]] on the train. I don't mind [[cooking]], but I hate [[waiting]] for the train.",
-              "distractores": [
-                "swim",
-                "read",
-                "cook",
-                "wait"
-              ]
+              "texto": "I love [[swimming]] on Saturdays. I like [[reading]] on the train. I don't mind [[cooking]], but I hate [[waiting]] for the train."
             },
             "liam": {
-              "texto": "I love [[cooking]] for my family. I like [[making]] music. I don't mind [[washing]] the dishes, but I hate [[running]].",
-              "distractores": [
-                "cook",
-                "make",
-                "wash",
-                "run"
-              ]
+              "texto": "I love [[cooking]] for my family. I like [[making]] music. I don't mind [[washing]] the dishes, but I hate [[running]]."
             }
           }
         },
@@ -200,7 +176,7 @@
         },
         {
           "tipo": "vf",
-          "texto": "Don't mind quiere decir \"me da igual\".",
+          "texto": "Don't mind quiere decir \"no me molesta\".",
           "respuesta": true,
           "explicacion": "Está en el medio de la escala."
         },
@@ -256,7 +232,7 @@
             "like"
           ],
           "correcta": 0,
-          "explicacion": "Don't mind = me da igual."
+          "explicacion": "Don't mind = no me molesta."
         },
         {
           "tipo": "mc",
@@ -338,7 +314,7 @@
           "tipo": "vf",
           "texto": "\"I don't mind doing homework\" quiere decir que hacer la tarea le da igual.",
           "respuesta": true,
-          "explicacion": "Don't mind = me da igual."
+          "explicacion": "Don't mind = no me molesta."
         }
       ]
     },
@@ -756,7 +732,7 @@
         {
           "t": "texto",
           "titulo": "Hacer planes con otras personas",
-          "texto": "Cuando querés hacer algo con alguien, lo invitás. La otra persona puede aceptar o rechazar, y si rechaza, lo amable es dar un motivo. Para el motivo se usa el **presente continuo**, porque es un plan que ya tiene: [[Sorry, I can't. I'm visiting my grandma.]] (Perdón, no puedo. Voy a visitar a mi abuela.)"
+          "texto": "Cuando querés hacer algo con alguien, lo invitás. La otra persona puede aceptar o rechazar, y si rechaza, lo amable es dar un motivo. Si el motivo es un plan que ya tiene, va en **presente continuo**: [[Sorry, I can't. I'm visiting my grandma.]] (Perdón, no puedo. Voy a visitar a mi abuela.)"
         },
         {
           "t": "comparar",
@@ -1076,7 +1052,7 @@
             "lucy": {
               "texto": "Sorry, I can't. I'm visiting my grandma on Friday.",
               "traduccion": "(Perdón, no puedo. El viernes visito a mi abuela.)",
-              "explicacion": "Así se rechaza con amabilidad: Sorry, I can't y un motivo en presente continuo.",
+              "explicacion": "Así se rechaza con amabilidad: Sorry, I can't y el plan que ya tenés, en presente continuo.",
               "acepta": [
                 "Sorry I cannot. I am visiting my grandma on Friday."
               ]
@@ -1084,7 +1060,7 @@
             "ben": {
               "texto": "Sorry, I can't. I'm working at my uncle's shop on Saturday.",
               "traduccion": "(Perdón, no puedo. El sábado trabajo en el negocio de mi tío.)",
-              "explicacion": "Así se rechaza con amabilidad: Sorry, I can't y un motivo en presente continuo.",
+              "explicacion": "Así se rechaza con amabilidad: Sorry, I can't y el plan que ya tenés, en presente continuo.",
               "acepta": [
                 "Sorry I cannot. I am working at my uncle's shop on Saturday."
               ]
@@ -1092,7 +1068,7 @@
             "mia": {
               "texto": "Sorry, I can't. I'm studying for a test.",
               "traduccion": "(Perdón, no puedo. Estoy estudiando para una prueba.)",
-              "explicacion": "Así se rechaza con amabilidad: Sorry, I can't y un motivo en presente continuo.",
+              "explicacion": "Así se rechaza con amabilidad: Sorry, I can't y el plan que ya tenés, en presente continuo.",
               "acepta": [
                 "Sorry I cannot. I am studying for a test."
               ]
@@ -1100,7 +1076,7 @@
             "liam": {
               "texto": "Sorry, I can't. I'm playing football on Wednesday.",
               "traduccion": "(Perdón, no puedo. El miércoles juego al fútbol.)",
-              "explicacion": "Así se rechaza con amabilidad: Sorry, I can't y un motivo en presente continuo.",
+              "explicacion": "Así se rechaza con amabilidad: Sorry, I can't y el plan que ya tenés, en presente continuo.",
               "acepta": [
                 "Sorry I cannot. I am playing football on Wednesday."
               ]
@@ -1158,7 +1134,8 @@
               "¿Agregaste un detalle que inventaste vos?"
             ]
           }
-        }
+        },
+        "titulo_hoja": "Biografía de {{nombre}}: su tiempo libre y sus planes"
       },
       "juegos": [
         {
@@ -1175,7 +1152,7 @@
         },
         {
           "tipo": "vf",
-          "texto": "Para dar un motivo se usa el presente continuo.",
+          "texto": "Para contar un plan que ya tengo se usa el presente continuo.",
           "respuesta": true,
           "explicacion": "I'm visiting my grandma."
         },
@@ -1237,13 +1214,31 @@
           "tipo": "mc",
           "pregunta": "¿A qué hora se encuentran?",
           "opciones": [
-            "A las cinco",
-            "A las seis",
-            "A las cuatro",
-            "A las siete"
+            "A las 5",
+            "A las 6",
+            "A las 4",
+            "A las 7"
           ],
           "correcta": 0,
-          "explicacion": "At five."
+          "explicacion": "At five.",
+          "porPersonaje": {
+            "lucy": {
+              "correcta": 3,
+              "explicacion": "At seven."
+            },
+            "ben": {
+              "correcta": 2,
+              "explicacion": "At four."
+            },
+            "mia": {
+              "correcta": 1,
+              "explicacion": "At six."
+            },
+            "liam": {
+              "correcta": 0,
+              "explicacion": "At five."
+            }
+          }
         },
         {
           "tipo": "mc",
@@ -1337,7 +1332,7 @@
     },
     {
       "palabra": "[[don't mind]]",
-      "definicion": "Me da igual."
+      "definicion": "No me molesta (según el contexto, también: no tengo problema)."
     },
     {
       "palabra": "[[Present continuous]]",
@@ -1358,20 +1353,6 @@
     {
       "palabra": "[[busy]]",
       "definicion": "Ocupado, ocupada."
-    }
-  ],
-  "errores_frecuentes": [
-    {
-      "error": "I like play football.",
-      "aclaracion": "Después de like va el verbo con -ing: I like playing football."
-    },
-    {
-      "error": "She is play tennis now.",
-      "aclaracion": "Al presente continuo le falta el -ing: She is playing tennis now."
-    },
-    {
-      "error": "Sorry, I can't. I visit my grandma.",
-      "aclaracion": "Para un plan se usa el presente continuo: I'm visiting my grandma."
     }
   ],
   "personaje_intro": {

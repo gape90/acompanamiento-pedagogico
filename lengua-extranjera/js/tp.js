@@ -4,6 +4,8 @@
 import { leer, guardar, esc, md, tpDe, consignaHTML, hayLMS, nombreDelLMS, completarPaquete } from './estado.js';
 import { renderBloque, guiaHTML } from './motor.js';
 import { AJUSTES } from './config.js';
+import { hablar, hablarMixto, RITMO } from './voz.js';
+import { montarLector, quitarLector } from './lector.js';
 
 const parr = s => (s || '').split(/\n\n+/).map(p => `<p>${md(p)}</p>`).join('');
 
@@ -16,10 +18,10 @@ export function montarTP({ root, tp, oral, contenidos, clases = {}, espacio }) {
   const ordenBio = bio ? (tp.orden || sel).filter(id => sel.includes(id) && tp.parrafos[id]) : [];
   const sec = bio ? [
     { id: 'formato', tipo: 'info', icono: '🧭', titulo: 'Cómo es tu trabajo práctico' },
-    { id: 'plan', tipo: 'escribir', icono: '🗺️', titulo: 'El plan de la biografía', cfg: tp.plan, texto: true },
-    ...ordenBio.map((id, k) => ({ id: 'des-' + id, tipo: 'parrafo', icono: '✍️', titulo: `Párrafo ${k + 1}: ${tp.parrafos[id].titulo}`, cfg: tp.parrafos[id], contenido: contenidos.find(c => c.id === id), texto: true })),
-    { id: 'revision', tipo: 'escribir', icono: '🔍', titulo: 'Revisión de la biografía', cfg: tp.revision, texto: true },
-    { id: 'version', tipo: 'escribir', icono: '📄', titulo: 'La versión final', cfg: tp.version_final, texto: true },
+    { id: 'plan', tipo: 'escribir', icono: '📄', titulo: 'Carátula', cfg: tp.plan, texto: true },
+    ...ordenBio.map((id, k) => ({ id: 'des-' + id, tipo: 'parrafo', icono: '✍️', titulo: tp.parrafos[id].titulo, cfg: tp.parrafos[id], contenido: contenidos.find(c => c.id === id), texto: true })),
+    { id: 'revision', tipo: 'escribir', icono: '🔍', titulo: 'Revisión de la biografía', cfg: tp.revision, texto: true, control: true },
+    { id: 'version', tipo: 'escribir', icono: '🏁', titulo: 'La versión final', cfg: tp.version_final, texto: true, control: true },
     { id: 'reglas', tipo: 'reglas', icono: '📚', titulo: 'Mis reglas: lo que usé y cómo se forma', cfg: tp.reglas, texto: true },
     ...(tp.practica ? [{ id: 'practica', tipo: 'practica', icono: '✏️', titulo: 'Ejercicios para resolver al presentar' }] : []),
     { id: 'consejos', tipo: 'consejos', icono: '🎤', titulo: 'Consejos para presentar y defender tu trabajo' },
@@ -45,15 +47,25 @@ export function montarTP({ root, tp, oral, contenidos, clases = {}, espacio }) {
 
   function pintar() {
     e = leer();
+    quitarLector();   // el Asistente solo está en "Consejos para presentar y defender tu trabajo"
     const total = sec.length - 1;
     const hechas = sec.filter(s => s.id !== 'final' && hecho(s.id)).length;
     root.innerHTML = `<div class="clase-cab"><div class="eje-nombre">Trabajo práctico · presentación y defensa</div><h1>${esc(tp.titulo)}</h1><p>${esc(tp.intro)}</p>
       <div class="barra" style="background:rgba(255,255,255,.35);max-width:100%"><i style="width:${Math.round(hechas / total * 100)}%;background:#fff"></i></div></div>
-      <div class="tp-layout"><nav class="tp-menu no-print" aria-label="Partes del trabajo">${sec.map(s => {
-        const h = hecho(s.id), d = T().secciones[s.id]?.estado === 'duda';
-        return `<button data-id="${s.id}" class="${s.id === actual ? 'activo' : ''}"><span>${s.icono}</span><span>${esc(s.titulo)}</span><span class="estado">${d ? '⚑' : h ? '✓' : ''}</span></button>`;
-      }).join('')}</nav><div id="secc"></div></div>`;
-    root.querySelectorAll('.tp-menu button').forEach(b => b.onclick = () => { actual = b.dataset.id; pintar(); window.scrollTo({ top: 0, behavior: 'smooth' }); });
+      <div class="tp-layout"><nav class="tp-menu no-print" aria-label="Partes del trabajo">
+        <button type="button" class="tp-plegar" aria-expanded="false" aria-controls="tp-partes"><span>☰ Partes del trabajo</span><small>${esc(sec.find(x => x.id === actual)?.titulo || '')}</small></button>
+        <div class="tp-partes" id="tp-partes">${sec.map(s => {
+        return `<button data-id="${s.id}" class="${s.id === actual ? 'activo' : ''}"><span>${s.icono}</span><span>${esc(s.titulo)}</span></button>`;
+      }).join('')}</div></nav><div id="secc"></div></div>`;
+    // En el celular, el menú va plegado: se abre con la franja y, al elegir una parte, se cierra y baja al contenido
+    const plegar = root.querySelector('.tp-plegar');
+    plegar.onclick = () => { const ab = root.querySelector('.tp-menu').classList.toggle('abierto'); plegar.setAttribute('aria-expanded', ab ? 'true' : 'false'); };
+    root.querySelectorAll('.tp-partes button').forEach(b => b.onclick = () => {
+      actual = b.dataset.id; pintar();
+      const enCelular = getComputedStyle(root.querySelector('.tp-plegar')).display !== 'none';
+      if (enCelular) root.querySelector('#secc').scrollIntoView({ behavior: 'smooth', block: 'start' });
+      else window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
     const s = sec.find(x => x.id === actual);
     const host = root.querySelector('#secc');
     ({ info: bio ? seccionFormatoBio : seccionFormato, escribir: seccionEscribir, parrafo: seccionParrafo, reglas: seccionReglas, desarrollo: seccionDesarrollo, integracion: seccionIntegracion, realidad: seccionRealidad, practica: seccionPractica, consejos: seccionConsejos, simulacro: seccionSimulacro, final: seccionFinal }[s.tipo])(host, s);
@@ -62,35 +74,52 @@ export function montarTP({ root, tp, oral, contenidos, clases = {}, espacio }) {
     const i = sec.findIndex(s => s.id === actual); const n = sec[i + 1];
     return n ? `<div class="acciones no-print"><button class="btn" id="sigsec">Siguiente: ${esc(n.titulo)} →</button></div>` : '';
   };
-  const enlazarSig = host => host.querySelector('#sigsec')?.addEventListener('click', () => { const i = sec.findIndex(s => s.id === actual); actual = sec[i + 1].id; pintar(); window.scrollTo({ top: 0, behavior: 'smooth' }); });
-  const marcarMenu = (id, txt = '✓') => { const el = root.querySelector(`[data-id="${id}"] .estado`); if (el) el.textContent = txt; };
+  const enlazarSig = host => host.querySelector('#sigsec')?.addEventListener('click', () => { const i = sec.findIndex(s => s.id === actual); actual = sec[i + 1].id; pintar(); root.querySelector('#secc').scrollIntoView({ behavior: 'smooth', block: 'start' }); });
+  const marcarMenu = () => {};   // el menú no muestra tildes (pedido de Gabi)
   const cab = s => `<div class="titulo-seccion"><div class="chip-icono">${s.icono}</div><h2>${esc(s.titulo)}</h2></div><div class="subrayado"></div>`;
 
   /* ---- bloque genérico: consigna + preguntas guía + modelo con espacios → se escribe en la carpeta ---- */
   const lista = xs => xs.length <= 1 ? (xs[0] || '') : xs.slice(0, -1).join(', ') + ' y ' + xs[xs.length - 1];
   function escritura(host, id, titulo, cfg, { instruccion, guia, extra = '', modelo } = {}) {
     const st = ref(id);
+    const casilla = cfg.casilla || (bio ? 'Ya lo escribí en mi trabajo práctico' : 'Ya lo escribí en mi carpeta');
     const ins = instruccion ?? cfg.instruccion;
     const mod = (modelo ?? cfg.modelo ?? '').replace('{temas}', lista(contenidos.map(c => `"${c.titulo}"`)));
     host.innerHTML = `<div class="carpeta" style="margin-top:12px"><h3>📒 ${esc(titulo)}</h3>
-      <p class="carpeta-intro">Esta parte la escribís en tu carpeta, con tus palabras. Tu profesor o profesora la va a corregir.</p>
       ${consignaHTML(ins)}
-      ${guiaHTML({ ...cfg, guia: guia ?? cfg.guia, modelo: null })}${extra}
+      ${(guia ?? cfg.guia ?? []).length ? guiaHTML({ ...cfg, guia: guia ?? cfg.guia, modelo: null }) : ''}${extra}
+      ${(cfg.revisar || []).length ? `<div class="consejo revisar-tp"><h4>✔️ Antes de seguir</h4><ul>${cfg.revisar.map(x => `<li>${md(x)}</li>`).join('')}</ul></div>` : ''}
+      ${cfg.caratula ? caratulaHTML() : ''}
+      ${cfg.ejemplo ? `<div class="modelo-tp"><h4>📝 Un ejemplo para orientarte</h4><p class="ayuda">Este es un ejemplo sobre una joven llamada Nora, que vive en Toronto, Canadá. Vos hacé el tuyo con tu personaje y sus datos.</p><p lang="en"><i>${esc(cfg.ejemplo)}</i></p></div>` : ''}
       ${mod ? `<div class="modelo-tp"><h4>📝 Un modelo para orientarte</h4><p class="ayuda">Así podría quedar tu texto. Donde hay una línea punteada va lo que vos sabés: completalo con tus palabras. Es solo una guía: podés armarlo a tu manera.</p>${parr(mod).replaceAll('……', '<span class="hueco-modelo" aria-label="espacio para completar"></span>')}</div>` : ''}
-      <div class="copiado"><input type="checkbox" id="chk" ${st.estado === 'ok' ? 'checked' : ''}><label for="chk">Ya lo escribí en mi carpeta</label></div></div>`;
+      <div class="copiado"><input type="checkbox" id="chk" ${st.estado === 'ok' ? 'checked' : ''}><label for="chk">${esc(casilla)}</label></div></div>`;
     // "Siguiente" se habilita recién cuando marca que ya lo escribió en la carpeta
     const sig = root.querySelector('#sigsec');
     if (sig) sig.closest('.acciones').insertAdjacentHTML('beforeend', '<p class="ayuda nota-sig" style="width:100%;margin:6px 0 0"></p>');
     const habilitar = ok => {
       if (!sig) return;
       sig.disabled = !ok && !AJUSTES.MODO_PRUEBA;
-      sig.closest('.acciones').querySelector('.nota-sig').textContent = (ok || AJUSTES.MODO_PRUEBA) ? '' : 'Para seguir, escribí esta parte en tu carpeta y marcá "Ya lo escribí en mi carpeta".';
+      sig.closest('.acciones').querySelector('.nota-sig').textContent = (ok || AJUSTES.MODO_PRUEBA) ? '' : cfg.casilla ? `Para seguir, marcá "${cfg.casilla}".` : bio ? 'Para seguir, escribí esta parte en tu trabajo práctico y marcá "Ya lo escribí en mi trabajo práctico".' : 'Para seguir, escribí esta parte en tu carpeta y marcá "Ya lo escribí en mi carpeta".';
     };
     habilitar(st.estado === 'ok');
     host.querySelector('#chk').onchange = ev => {
       e = leer(); const s2 = ref(id); s2.estado = ev.target.checked ? 'ok' : 'pendiente'; s2.copiado = ev.target.checked; s2.titulo = titulo; guardarE();
       marcarMenu(id, ev.target.checked ? '✓' : ''); habilitar(ev.target.checked);
     };
+  }
+
+  // Modelo de la carátula: una hoja como la que arma el estudiante a mano
+  function caratulaHTML() {
+    const n = esc(tp._pj?.nombre || '');
+    const fila = (et, cls = '') => `<div class="car-fila ${cls}"><span>${et}</span><span class="car-linea"></span></div>`;
+    return `<div class="modelo-tp"><h4>📝 Un modelo para orientarte</h4>
+      <p class="ayuda">Así puede quedar tu carátula. Hacela a mano, en una hoja aparte. Donde hay una línea punteada van tus datos y los de ${n}.</p>
+      <div class="hoja-car">
+        <div class="car-escuela">${fila('Escuela:')}<div>Lengua Extranjera Inglés</div></div>
+        <div class="car-centro" lang="en"><p class="car-titulo">The story<br>of ${n}</p><p class="car-sub">A short biography</p>
+          <div class="car-datos-pj">${fila('Age:')}${fila('City:')}${fila('Country:')}${fila('Family and friends:')}</div></div>
+        <div class="car-pie">${fila('Estudiante:')}${fila('Curso y división:')}${fila('Profesor o profesora:')}${fila('Año:')}</div>
+      </div></div>`;
   }
 
   /* ---- secciones ---- */
@@ -110,15 +139,22 @@ export function montarTP({ root, tp, oral, contenidos, clases = {}, espacio }) {
     const st = ref('formato'); if (st.estado !== 'ok') { st.estado = 'ok'; guardarE(); marcarMenu('formato'); }
   }
   function seccionFormatoBio(host) {
-    const partes = sec.filter(s => s.texto);
+    const partes = sec.filter(s => s.texto && !s.control);
+    const nom = esc(tp._pj?.nombre || '');
     host.innerHTML = `<div class="tarjeta"><h2>🧭 Cómo es tu trabajo práctico</h2><div class="subrayado"></div>
       ${parr(tp.intro)}
-      <h3>Las partes de tu trabajo</h3>
-      <ol>${partes.map(s => `<li><b>${esc(s.titulo)}</b></li>`).join('')}</ol>
-      <p>Cada párrafo sale de una clase: en la parte 3 de cada clase ya escribiste en tu carpeta un párrafo de esta historia. Ahora lo pasás en limpio, lo mejorás y lo unís con los demás.</p>
+      <h3>Lo que vas a entregar</h3>
+      <ol><li><b>La biografía de ${nom}</b>, en inglés: ${partes.filter(s => s.id !== 'reglas').map(s => esc(s.titulo)).join(', ')}.</li>
+        <li><b>"Mis reglas"</b>, en castellano: las reglas de inglés que usaste en la biografía, con ejemplos de tu texto.</li></ol>
+      <p>En cada clase ya escribiste en tu carpeta un párrafo de esta historia. Ahora lo revisás, lo mejorás y lo pasás a tu trabajo práctico.</p>
+      <p>Armar el trabajo práctico lleva más tiempo que una clase: calculá más de una hora y repartilo en varios días (por ejemplo, la carátula y un párrafo por día).</p>
+      <div class="destacado"><h4>Antes de pasar cada párrafo a tu trabajo</h4><ul style="margin:0">
+        <li>Releé en tu carpeta el párrafo de la clase.</li>
+        <li>Subrayá con un color cada verbo y fijate si está en el tiempo que corresponde.</li>
+        <li>Corregí y completá lo que haga falta. Recién ahí escribilo en tu trabajo práctico.</li></ul></div>
       ${tp.practica ? '<p>Además, vas a practicar <b>ejercicios</b> como los que te pueden pedir que resuelvas en el momento de presentar.</p>' : ''}
       <h3>Para que quede bien</h3>
-      <ul><li>Escribí la biografía en <b>tercera persona</b>: ${'<i>she lives…</i>, <i>he played…</i>'}.</li><li>Cada párrafo usa el tiempo verbal de su tema.</li><li>Agregá detalles que inventes vos: así el texto es tuyo.</li><li>Carpeta prolija: título en cada parte, letra clara y todo en orden.</li><li>Si algo no te sale después de intentarlo, anotalo como <b>duda</b> en tu carpeta y consultalo con tu docente antes de presentar el trabajo.</li></ul>
+      <ul><li>Escribí la biografía en <b>tercera persona</b>: ${'<i>she lives…</i>, <i>he played…</i>'}.</li><li>Cada párrafo usa el tiempo verbal de su tema.</li><li>Agregá detalles que inventes vos: así el texto es tuyo.</li><li>Trabajo prolijo: hojas aparte, letra clara y todo en orden.</li><li>Si algo no te sale después de intentarlo, anotalo como <b>duda</b> y consultalo con tu docente antes de presentar el trabajo.</li></ul>
       <h3>Qué suelen observar los docentes</h3><p class="ayuda">Es orientativo: quien te evalúa es tu docente.</p>
       <ul>${oral.que_observan.map(x => `<li>${esc(x)}</li>`).join('')}</ul>
       <div class="fb info">Nada de lo que hagas acá se envía a tu docente. El trabajo lo presentás y lo defendés vos.</div></div>${siguiente()}`;
@@ -128,8 +164,9 @@ export function montarTP({ root, tp, oral, contenidos, clases = {}, espacio }) {
   function seccionParrafo(host, s) {
     const clase = clases[s.contenido?.id];
     const c3 = clase?.capsulas?.[clase.capsulas.length - 1];
+    const tituloCarpeta = c3?.carpeta?.titulo_hoja || c3?.titulo;
     const aviso = c3 ? `<div class="destacado" style="margin:0 0 12px"><h4>📒 Partí de lo que ya escribiste</h4>
-      <p style="margin:0">Buscá en tu carpeta el párrafo de la parte <b>"${esc(c3.titulo)}"</b> de la clase <b>"${esc(clase.titulo)}"</b>. Pasalo en limpio y mejoralo con las preguntas de abajo.</p></div>` : '';
+      <p style="margin:0">Buscá en tu carpeta el párrafo con el título <b>"${esc(tituloCarpeta)}"</b>. Revisalo, mejoralo con las preguntas de abajo y pasalo a tu trabajo práctico.</p></div>` : '';
     host.innerHTML = `<div class="tarjeta">${cab(s)}${aviso}<div id="esc"></div></div>${siguiente()}`;
     escritura(host.querySelector('#esc'), s.id, s.titulo, s.cfg); enlazarSig(host);
   }
@@ -191,80 +228,130 @@ export function montarTP({ root, tp, oral, contenidos, clases = {}, espacio }) {
     const st = ref('practica'); st.bloques ??= {};
     host.innerHTML = `<div class="tarjeta">${cab(s)}${parr(p.intro)}
       <div class="consejo" style="margin-bottom:16px"><h4>Cuando te pidan resolver un ejercicio</h4><ul>${p.consejos.map(x => `<li>${md(x)}</li>`).join('')}</ul></div>
-      <p class="ayuda" id="pprog"></p><div id="ejs"></div></div>${siguiente()}`;
+      <div id="ejs"></div></div>${siguiente()}`;
     const prog = () => {
-      const n = bloques.filter(x => ref('practica').bloques[x.key]).length;
-      host.querySelector('#pprog').innerHTML = `<b>Resolviste ${n} de ${bloques.length} ejercicios.</b> Hacelos también en tu carpeta, con el procedimiento completo.`;
+      const n = bloques.filter(x => ref('practica').bloques?.[x.key]).length;
       if (n === bloques.length && ref('practica').estado !== 'ok') { e = leer(); ref('practica').estado = 'ok'; guardarE(); marcarMenu('practica'); }
     };
     let ultimo = '';
     bloques.forEach(x => {
       if (x.c.titulo !== ultimo) { host.querySelector('#ejs').insertAdjacentHTML('beforeend', `<h3 style="margin-top:18px">${esc(x.c.titulo)}</h3>`); ultimo = x.c.titulo; }
       const w = document.createElement('div'); w.className = 'bloque'; host.querySelector('#ejs').appendChild(w);
-      renderBloque(w, x.b, { resuelto: !!ref('practica').bloques[x.key], marcar: () => { e = leer(); ref('practica').bloques[x.key] = true; guardarE(); prog(); } });
+      const yaResuelto = !!ref('practica').bloques?.[x.key];
+      renderBloque(w, x.b, { resuelto: yaResuelto, marcar: () => { e = leer(); (ref('practica').bloques ??= {})[x.key] = true; guardarE(); prog(); conAudio(w, x.b, true); } });
+      if (yaResuelto) conAudio(w, x.b, false);
     });
     prog(); enlazarSig(host);
   }
+  // Ejercicios: al resolverlo se lee la oración completa; el botón queda como "Volver a escuchar"
+  function conAudio(w, b, leerYa) {
+    const oracion = b.oracion; if (!oracion) return;
+    let btn = w.querySelector('#ok');
+    if (btn) { const nuevo = btn.cloneNode(false); btn.replaceWith(nuevo); btn = nuevo; }
+    else {
+      btn = w.querySelector('.volver-escuchar');
+      if (!btn) { btn = document.createElement('button'); btn.type = 'button'; btn.className = 'btn chico volver-escuchar'; btn.style.marginTop = '10px'; w.querySelector('.interactivo').appendChild(btn); }
+    }
+    const listo = () => { btn.disabled = false; btn.textContent = '🔊 Volver a escuchar'; };
+    let reloj;
+    const leerla = () => {
+      btn.disabled = true; btn.textContent = '🔊 Escuchando…';
+      clearTimeout(reloj); reloj = setTimeout(listo, 2500 + oracion.length * 120);   // por si el navegador no avisa que terminó
+      hablar(oracion, { ritmo: RITMO, alTerminar: () => { clearTimeout(reloj); listo(); } });
+    };
+    btn.onclick = leerla;
+    if (leerYa) leerla(); else listo();
+  }
   function seccionConsejos(host, s) {
-    const partes = bio ? sec.filter(x => x.id === 'version' || x.id === 'reglas') : sec.filter(x => x.texto);
+    const partes = bio ? [{ titulo: `La biografía de ${tp._pj?.nombre || ''} (la leés en voz alta, en inglés)` }, { titulo: '"Mis reglas" (las explicás en castellano, con ejemplos de tu biografía)' }] : sec.filter(x => x.texto);
     host.innerHTML = `<div class="tarjeta">${cab(s)}
-      ${bio ? '<p>Presentar y defender tu trabajo es una habilidad que se entrena. Cuando presentes, primero <b>leé en voz alta la versión final de la biografía</b> y después <b>explicá en castellano las reglas</b> que usaste, con ejemplos de tu texto.</p>'
+      ${bio ? `<p>Presentar y defender tu trabajo es una habilidad que se entrena. Vas a presentar dos cosas: primero <b>leés en voz alta la biografía de ${esc(tp._pj?.nombre || '')}</b>, en inglés, y después <b>explicás en castellano "Mis reglas"</b>, con ejemplos de tu texto.</p>`
         : '<p>Presentar y defender tu trabajo es una habilidad que se entrena. La buena noticia: <b>tu trabajo ya tiene el orden de tu exposición</b>. No hace falta armar nada nuevo: presentalo en el mismo orden en que lo escribiste.</p>'}
       <div class="destacado" style="margin-bottom:16px"><h4>El orden de tu presentación</h4><ol style="margin:0">${partes.map(x => `<li>${esc(x.titulo)}</li>`).join('')}</ol></div>
       <div class="consejo-grid">${oral.consejos.map(c => `<div class="consejo"><h4>${c.icono} ${esc(c.titulo)}</h4><ul>${c.items.map(i => `<li>${md(i)}</li>`).join('')}</ul></div>`).join('')}</div>
       <div class="copiado"><input type="checkbox" id="leido" ${ref('consejos').estado === 'ok' ? 'checked' : ''}><label for="leido">Ya leí los consejos</label></div></div>${siguiente()}`;
+    if (bio && tp._pj) montarLector(tp._pj);
     host.querySelector('#leido').onchange = ev => { e = leer(); ref('consejos').estado = ev.target.checked ? 'ok' : 'pendiente'; guardarE(); marcarMenu('consejos', ev.target.checked ? '✓' : ''); };
     enlazarSig(host);
   }
   function seccionSimulacro(host, s) {
-    // Pocas preguntas, según cuántos contenidos eligió: de 2 a 5 sobre los contenidos y de 1 a 3 integradoras
+    // Pocas preguntas por tanda, según cuántos contenidos eligió: de 2 a 5 sobre los contenidos y de 1 a 3 integradoras.
+    // Con más de un contenido, "Otras preguntas" muestra otra tanda del mismo tamaño con el resto de las preguntas.
     const n = sel.length;
-    const deContenido = [], porNivel = ['Básica', 'Media'];
+    const deContenido = [], resto = [], porNivel = ['Básica', 'Media'];
     if (bio) {
       // biografía: una pregunta por contenido, alternando una en inglés sobre el personaje y una sobre las reglas
-      ordenBio.forEach((id, k) => { const qs = tp.preguntas.filter(p => p.contenido === id); const q = qs.find(p => p.nivel === porNivel[k % 2]) || qs[0]; if (q) deContenido.push(q); });
+      ordenBio.forEach((id, k) => {
+        const qs = tp.preguntas.filter(p => p.contenido === id && p.nivel !== 'Integradora');
+        const q = qs.find(p => p.nivel === porNivel[k % 2]) || qs[0];
+        if (q) deContenido.push(q);
+        resto.push(...qs.filter(p => p !== q));
+      });
     } else for (const nivel of porNivel) for (const id of sel)
       deContenido.push(...tp.preguntas.filter(p => p.contenido === id && p.nivel === nivel));
     const cantC = Math.min(5, Math.max(2, n + 1)), cantI = Math.min(3, Math.max(1, n));
     const generales = tp.preguntas.filter(p => p.contenido === 'general');
     const propias = tp.preguntas.filter(p => sel.includes(p.contenido) && p.nivel === 'Integradora');
     // con un solo contenido no tiene sentido "elegí dos temas"
-    const integradoras = n >= 2 ? [generales[0], ...propias, ...generales.slice(1)] : [...propias, ...generales.slice(1)];
-    const preguntas = [...deContenido.slice(0, cantC), ...integradoras.filter(Boolean).slice(0, cantI)];
+    const integradoras = (n >= 2 ? [generales[0], ...propias, ...generales.slice(1)] : [...propias, ...generales.slice(1)]).filter(Boolean);
+    const primera = [...deContenido.slice(0, cantC), ...integradoras.slice(0, cantI)];
+    const tam = primera.length;
+    const pool = [...primera, ...[...deContenido.slice(cantC), ...resto, ...integradoras.slice(cantI)].filter((p, i, xs) => !primera.includes(p) && xs.indexOf(p) === i)];
+    const totalTandas = n >= 2 ? Math.max(1, Math.ceil(pool.length / tam)) : 1;
+    const tanda = k => { const ini = k * tam; const t = pool.slice(ini, ini + tam); let j = 0; while (t.length < tam && j < pool.length) { if (!t.includes(pool[j])) t.push(pool[j]); j++; } return t; };
     const sim = () => T().simulacro;
-    const hechas = () => preguntas.filter(p => sim()[p.id]?.hecha).length;
+    let k = Math.min(T().simTanda || 0, totalTandas - 1);
     host.innerHTML = `<div class="tarjeta">${cab(s)}
-      <p>Estas son preguntas del tipo que pueden hacerte cuando defiendas tu trabajo. Para cada una: <b>respondé en voz alta</b>, como si estuvieras frente a tu docente. Después mirá la respuesta orientadora y fijate qué ideas te faltaron.</p>
-      <p class="ayuda" id="prog"></p><div id="lista"></div></div>${siguiente()}`;
-    const prog = () => { host.querySelector('#prog').innerHTML = `<b>Practicaste ${hechas()} de ${preguntas.length} preguntas.</b>`; };
+      <p>Estas son preguntas del tipo que pueden hacerte cuando defiendas tu trabajo. Para cada una: <b>respondé en voz alta</b>, como si estuvieras frente a tu docente. Después mirá la respuesta orientadora y fijate qué ideas te faltaron. Con 🔊 podés escuchar la pregunta y la respuesta.</p>
+      <p class="ayuda" id="prog"></p><div id="lista"></div>
+      ${totalTandas > 1 ? '<div class="acciones no-print otras-preg"><button class="btn sec" id="otras" type="button">🔄 Otras preguntas</button><span class="ayuda" id="tanda-n"></span></div>' : ''}</div>${siguiente()}`;
     const lista = host.querySelector('#lista');
-    preguntas.forEach(p => {
-      const d = document.createElement('div'); const est = sim()[p.id] || {};
-      d.className = 'pregunta-trib' + (est.hecha ? ' hecha' : '');
-      d.innerHTML = `<div class="nivel">${esc(p.nivel)}</div><div class="q">${md(p.pregunta)}</div>
-        <div class="acciones" style="margin-top:8px"><button class="btn sec chico" data-a="ver">Ver respuesta orientadora</button></div><div class="oz"></div>
-        <div class="copiado"><input type="checkbox" id="sim-${esc(p.id)}" ${est.hecha ? 'checked' : ''}><label for="sim-${esc(p.id)}">Ya la practiqué en voz alta</label></div>`;
-      lista.appendChild(d);
-      const oz = d.querySelector('.oz');
-      d.querySelector('[data-a=ver]').onclick = () => {
-        oz.innerHTML = oz.innerHTML ? '' : `<div class="fb info"><b>Respuesta orientadora:</b> ${md(p.orientacion)}<br><span class="ayuda">No la memorices: compará qué ideas te faltaron y volvé a decirla con tus palabras, en voz alta.</span></div>`;
-      };
-      d.querySelector('input').onchange = ev => {
-        e = leer(); sim()[p.id] = { ...(sim()[p.id] || {}), hecha: ev.target.checked }; d.classList.toggle('hecha', ev.target.checked);
-        ref('simulacro').estado = hechas() >= preguntas.length ? 'ok' : 'pendiente'; guardarE(); prog();
-        marcarMenu('simulacro', hechas() >= preguntas.length ? '✓' : '');
-      };
+    function pintarTanda() {
+      const preguntas = tanda(k);
+      const hechas = () => preguntas.filter(p => sim()[p.id]?.hecha).length;
+      const prog = () => { host.querySelector('#prog').innerHTML = `<b>Practicaste ${hechas()} de ${preguntas.length} preguntas.</b>`; };
+      if (totalTandas > 1) host.querySelector('#tanda-n').textContent = `Tanda ${k + 1} de ${totalTandas}`;
+      lista.innerHTML = '';
+      preguntas.forEach(p => {
+        const d = document.createElement('div'); const est = sim()[p.id] || {};
+        d.className = 'pregunta-trib' + (est.hecha ? ' hecha' : '');
+        // Las preguntas en inglés se escuchan primero, sin verlas escritas, como en la defensa
+        const enIngles = bio && !/[áéíóúñ¿¡]/i.test(p.pregunta) && (p.pregunta.match(/\b(what|where|when|who|how|does|did|is|are|has|have|your|you)\b/gi) || []).length >= 2;
+        d.innerHTML = `<div class="nivel">${esc(p.nivel)}</div>
+          ${enIngles ? `<p class="ayuda" style="margin:4px 0">Escuchá la pregunta en inglés y respondé en voz alta. Si no la entendés, escuchala de nuevo antes de leerla.</p><div class="q" hidden>${md(p.pregunta)}</div>` : `<div class="q">${md(p.pregunta)}</div>`}
+          <div class="acciones" style="margin-top:8px"><button class="btn sec chico" data-a="oir" type="button">🔊 Escuchar la pregunta</button>${enIngles ? '<button class="btn sec chico" data-a="leer" type="button">Ver la pregunta</button>' : ''}<button class="btn sec chico" data-a="ver" type="button">Ver respuesta orientadora</button></div><div class="oz"></div>
+          <div class="copiado"><input type="checkbox" id="sim-${esc(p.id)}" ${est.hecha ? 'checked' : ''}><label for="sim-${esc(p.id)}">Ya la practiqué en voz alta</label></div>`;
+        lista.appendChild(d);
+        const oz = d.querySelector('.oz');
+        d.querySelector('[data-a=oir]').onclick = () => hablarMixto(p.pregunta);
+        d.querySelector('[data-a=leer]')?.addEventListener('click', ev => { const q = d.querySelector('.q'); q.hidden = !q.hidden; ev.target.textContent = q.hidden ? 'Ver la pregunta' : 'Ocultar la pregunta'; });
+        d.querySelector('[data-a=ver]').onclick = () => {
+          oz.innerHTML = oz.innerHTML ? '' : `<div class="fb info"><b>Respuesta orientadora:</b> ${md(p.orientacion)}<br><button class="btn sec chico" data-a="oir-r" type="button" style="margin:8px 0 4px">🔊 Escuchar la respuesta</button><br><span class="ayuda">No la memorices: compará qué ideas te faltaron y volvé a decirla con tus palabras, en voz alta.</span></div>`;
+          oz.querySelector('[data-a=oir-r]')?.addEventListener('click', () => hablarMixto(p.orientacion));
+        };
+        d.querySelector('input').onchange = ev => {
+          e = leer(); sim()[p.id] = { ...(sim()[p.id] || {}), hecha: ev.target.checked }; d.classList.toggle('hecha', ev.target.checked);
+          ref('simulacro').estado = hechas() >= preguntas.length ? 'ok' : 'pendiente'; guardarE(); prog();
+          marcarMenu('simulacro', hechas() >= preguntas.length ? '✓' : '');
+        };
+      });
+      prog();
+    }
+    host.querySelector('#otras')?.addEventListener('click', () => {
+      window.speechSynthesis?.cancel();
+      k = (k + 1) % totalTandas; e = leer(); T().simTanda = k; guardarE();
+      pintarTanda(); lista.scrollIntoView({ behavior: 'smooth', block: 'start' });
     });
-    prog(); enlazarSig(host);
+    pintarTanda(); enlazarSig(host);
   }
   function seccionFinal(host) {
     e = leer();
-    const partes = sec.filter(s => s.texto);
+    const partes = sec.filter(s => s.texto && !s.control);
     const chk = ref('final'); chk.check ??= {};
     host.innerHTML = `<div class="tarjeta"><h2>📒 Mi trabajo completo</h2><div class="subrayado"></div>
-      <p class="ayuda no-print">Estas son las partes de tu trabajo, en el orden en que lo vas a presentar. Revisá que estén todas escritas en tu carpeta.</p>
-      <div class="hoja-tp"><h2 style="margin-top:0">${esc(tp.titulo)}</h2><p><b>Estudiante:</b> ${hayLMS() && nombreDelLMS() ? esc(nombreDelLMS()) : '<span class="linea-hueco" style="min-width:min(260px,60%)"></span>'}</p>
-      <ol class="indice-tp">${partes.map(s => `<li><b>${esc(s.titulo)}</b> ${hecho(s.id) ? '<span class="hecho-tag">✓ en mi carpeta</span>' : '<span class="falta-tag">todavía no la marcaste</span>'}</li>`).join('')}</ol></div></div>
+      <p class="ayuda no-print">Estas son las partes de tu trabajo, en el orden en que lo vas a presentar. Revisá que estén todas.</p>
+      <div class="hoja-tp"><h2 style="margin-top:0">${esc(tp.titulo)}</h2>
+      <ol class="indice-tp">${partes.map(s => `<li><b>${esc(s.titulo)}</b></li>`).join('')}</ol></div></div>
       <div class="tarjeta no-print"><h3>✅ Antes de presentar el Trabajo Práctico</h3><ul class="check-lista">${oral.antes_de_presentar.map((t, i) => `<li><input type="checkbox" id="pm${i}" ${chk.check[i] ? 'checked' : ''}><label for="pm${i}">${esc(t)}</label></li>`).join('')}</ul>
       <p class="ayuda">${hayLMS() ? 'Tu trabajo queda guardado en tu cuenta del aula: podés volver cuando quieras.' : 'Nada de esto se envía a tu docente.'} ¡Mucha suerte en febrero!</p>
       <div class="acciones"><a class="btn" href="index.html" id="fin">Finalizar</a></div></div>`;

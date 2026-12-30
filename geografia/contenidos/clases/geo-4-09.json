@@ -38,7 +38,7 @@
      "tipo": "foto",
      "alt": "Vista aérea de un enorme edificio circular con forma de anillo, con techo de paneles solares y un parque con árboles en el centro, rodeado de barrios de casas bajas.",
      "epigrafe": "Apple Park, la sede de Apple en Cupertino (Silicon Valley, Estados Unidos), en 2019.",
-     "fuente": "Foto: Arne Müseler / arne-mueseler.com / CC-BY-SA-3.0 (creativecommons.org/licenses/by-sa/3.0/de), vía Wikimedia Commons. Imagen reducida.",
+     "fuente": "[Apple Park, Cupertino](https://commons.wikimedia.org/wiki/File:Apple_park_cupertino_2019.jpg). Foto: Arne Müseler / arne-mueseler.com / [CC-BY-SA-3.0](https://creativecommons.org/licenses/by-sa/3.0/de/deed.de).",
      "animacion": "alejar"
     },
     {
@@ -376,16 +376,6 @@
      ]
     },
     {
-     "t": "imagen",
-     "_imagen": true,
-     "src": "img/clases/geo-4-09-sala-limpia.jpg",
-     "tipo": "foto",
-     "alt": "Técnicos con trajes blancos, guantes y barbijo trabajan en una sala muy limpia y luminosa, armando piezas metálicas brillantes.",
-     "epigrafe": "Técnicos en la sala limpia de un laboratorio de investigación en Estados Unidos (Jefferson Lab), en 2022. En estas salas se controla el polvo, porque una mínima partícula puede arruinar una pieza.",
-     "fuente": "Foto: Aileen Devlin / Jefferson Lab, dominio público, vía Wikimedia Commons. Imagen reducida.",
-     "animacion": "acercar"
-    },
-    {
      "t": "destacado",
      "titulo": "Para recordar",
      "texto": "En la nueva forma de producir, las empresas de los centros de innovación se quedan con la **investigación** y el **diseño**, y la **fabricación** y el **ensamblado** se hacen muchas veces en otros países. El producto recorre una **cadena** que cruza el mundo."
@@ -494,9 +484,9 @@
     },
     {
      "tipo": "vf",
-     "texto": "En una sala limpia se controla el polvo.",
+     "texto": "La investigación y el diseño son las etapas que requieren más conocimiento.",
      "respuesta": true,
-     "explicacion": "Una partícula puede arruinar una pieza."
+     "explicacion": "Por eso las empresas tecnológicas suelen quedarse con ellas."
     },
     {
      "tipo": "vf",
@@ -572,15 +562,15 @@
     },
     {
      "tipo": "mc",
-     "pregunta": "¿Qué se controla en una sala limpia?",
+     "pregunta": "¿Qué etapas requieren más conocimiento?",
      "opciones": [
-      "El ruido",
-      "La temperatura del mar",
-      "El polvo",
-      "La luz del sol"
+      "La investigación y el diseño",
+      "El transporte y la venta",
+      "El ensamblado de las piezas",
+      "El embalaje de los productos"
      ],
-     "correcta": 2,
-     "explicacion": "Una partícula puede arruinar una pieza."
+     "correcta": 0,
+     "explicacion": "Las empresas tecnológicas suelen quedarse con esas etapas."
     }
    ],
    "palabras": [
@@ -696,7 +686,7 @@
      "tipo": "foto",
      "alt": "Una sala grande con escritorios y computadoras; personas con camisolas y gorros blancos levantan los brazos y los pulgares en señal de festejo. En la pared hay una bandera argentina y un cartel de INVAP.",
      "epigrafe": "Operadores de INVAP, en Bariloche, festejan durante el lanzamiento del satélite SAOCOM 1B, el 30 de agosto de 2020.",
-     "fuente": "Foto: CONAE, CC BY 4.0, vía Wikimedia Commons. Imagen reducida.",
+     "fuente": "[Operadores de INVAP durante el lanzamiento del SAOCOM 1B](https://commons.wikimedia.org/wiki/File:SAOCOM_1B_operators_INVAP_launch_day.jpg). CONAE. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).",
      "animacion": "recorrer"
     },
     {
@@ -1000,20 +990,6 @@
   {
    "palabra": "INVAP",
    "definicion": "Empresa de tecnología argentina, creada en 1976 en Bariloche."
-  }
- ],
- "errores_frecuentes": [
-  {
-   "error": "Los productos tecnológicos se hacen todos en un solo lugar.",
-   "aclaracion": "Se investigan y diseñan en un lugar y muchas veces se fabrican y ensamblan en otros países."
-  },
-  {
-   "error": "La Argentina solo exporta materias primas.",
-   "aclaracion": "También exporta conocimiento: INVAP vendió un reactor nuclear de investigación a Australia."
-  },
-  {
-   "error": "Silicon Valley es una ciudad.",
-   "aclaracion": "Es una región del sur de la bahía de San Francisco, con varias ciudades, como Cupertino y Mountain View."
   }
  ],
  "para_ir_mas_alla": {

@@ -1312,6 +1312,41 @@ html.vis-baja .modal.juego.jg-antes .ad-pie{min-height:30px;padding-bottom:6px}
   .modal-fondo .modal.juego.jg-antes .modal-cab h3,.modal-fondo .modal.juego.jg-basket .modal-cab h3,.modal-fondo .modal.juego.jg-error .modal-cab h3,.modal-fondo .modal.juego.jg-autos .modal-cab h3{font-size:.96rem}
 }
 
+/* ---- TP: menú de partes (en el celular, plegado) ---- */
+.tp-menu .tp-menu-toggle{display:none}
+.tp-menu-lista button{display:flex;gap:10px;align-items:center;width:100%;border:0;background:transparent;text-align:left;padding:10px 12px;border-radius:12px;font-weight:700;color:var(--tinta)}
+.tp-titulo{margin:0 0 14px}
+.hueco-modelo.corto{width:2.6em}
+.sim-tandas{align-items:center;gap:12px;flex-wrap:wrap;margin-top:6px}
+@media(max-width:860px){
+  .tp-menu{position:relative;top:0;padding:8px}
+  .tp-menu .tp-menu-toggle{display:flex;flex-direction:column;align-items:flex-start;gap:2px;width:100%;border:0;background:transparent;text-align:left;padding:10px 12px;border-radius:12px;cursor:pointer}
+  .tp-menu-toggle .tp-menu-tit{font-weight:800;color:var(--sf-violeta)}
+  .tp-menu-toggle .tp-menu-actual{font-size:.9rem;color:var(--tinta);font-weight:700}
+  .tp-menu .tp-menu-lista{display:none}
+  .tp-menu.abierto .tp-menu-lista{display:block;border-top:1px solid var(--lavanda-2);margin-top:6px;padding-top:6px}
+}
+/* ---- aviso al avanzar con actividades pendientes ---- */
+.aviso-modal{max-width:440px;text-align:center;padding:26px 24px}
+.aviso-modal h3{margin:6px 0 10px;color:var(--sf-violeta)}
+.aviso-modal .aviso-icono{font-size:2rem}
+.aviso-botones{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:16px}
+@media(max-width:480px){.aviso-botones .btn{flex:1 1 100%;justify-content:center}}
+
+/* ---- TP: modelo de carátula (como en Inglés) ---- */
+.hoja-car{width:min(420px,100%);min-height:min(594px,140vw);margin:12px auto 4px;background:#fff;border:1.5px solid #D9D4E8;border-radius:6px;box-shadow:0 6px 20px rgba(27,26,74,.12);padding:clamp(14px,5%,34px);box-sizing:border-box;display:flex;flex-direction:column;gap:14px;color:var(--tinta);font-size:clamp(.78rem,2.8vw,.9rem);line-height:1.6}
+.car-escuela{text-align:center}
+.car-centro{flex:1;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;gap:8px}
+.car-titulo{font-size:clamp(1.6rem,7vw,2.1rem);font-weight:800;line-height:1.15;margin:0;color:var(--sf-violeta)}
+.car-sub{margin:0 0 6px;font-size:1.05em}
+.car-datos-pj{width:min(280px,100%);text-align:left}
+.car-pie{border-top:1.5px solid var(--tinta);padding-top:8px}
+.car-fila{display:flex;gap:6px;align-items:flex-end;margin:3px 0}
+.car-fila>span:first-child{white-space:nowrap}
+.car-linea{flex:1;min-width:40px;border-bottom:1.5px dotted #8a83ad;height:1.1em}
+
+/* ---- título que se escribe arriba de cada actividad de la carpeta ---- */
+.titulo-carpeta{background:var(--lavanda);border-left:4px solid var(--sf-violeta);border-radius:10px;padding:8px 12px;margin:8px 0 10px;font-size:.95rem}
 
 /* Sitio acompanamiento-pedagogico: botón a la página de inicio */
 .barra-inicio{background:#E4E4EA;padding:8px 22px;display:flex;justify-content:flex-start}

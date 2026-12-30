@@ -136,7 +136,7 @@
         "tipo": "mc",
         "pregunta": "La Semana Trágica (1919) y el 17 de octubre (1945) muestran a los trabajadores en la política. ¿Qué diferencia hay entre ambos hechos?",
         "opciones": [
-          "En 1919 fueron reprimidos; en 1945 llevaron a Perón al gobierno",
+          "En 1919 fueron reprimidos; en 1945 lograron la liberación de Perón",
           "En los dos casos los trabajadores ganaron elecciones",
           "En 1919 votaron por primera vez las mujeres",
           "No hay diferencias entre los dos hechos"
@@ -610,7 +610,7 @@
           "No cerró el Congreso ni prohibió los partidos"
         ],
         "correcta": 0,
-        "explicacion": "El primer golpe del siglo XX fue el de 1930."
+        "explicacion": "A diferencia de los golpes anteriores, la dictadura de 1976 aplicó un plan sistemático de secuestros, torturas y desapariciones: el terrorismo de Estado. El primer golpe del siglo XX había sido el de 1930."
       },
       {
         "tipo": "vf",

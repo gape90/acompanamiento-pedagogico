@@ -38,7 +38,7 @@
      "tipo": "foto",
      "alt": "Una gran plataforma petrolera en el mar, con grúas, tanques y estructuras metálicas, acompañada por dos remolcadores.",
      "epigrafe": "La plataforma P-51 de Petrobras, frente a las costas de Brasil, en 2009. Extrae petróleo y gas de debajo del fondo del mar.",
-     "fuente": "Foto: Divulgação Petrobras / Agência Brasil, CC BY 3.0 BR, vía Wikimedia Commons. Imagen reducida.",
+     "fuente": "[Oil platform P-51 (Brazil)](https://commons.wikimedia.org/wiki/File:Oil_platform_P-51_%28Brazil%29.jpg). Divulgação Petrobras / Agência Brasil (ABr). [CC BY 3.0 BR](https://creativecommons.org/licenses/by/3.0/br/).",
      "animacion": "acercar"
     },
     {
@@ -369,9 +369,10 @@
      "_imagen": true,
      "src": "img/clases/geo-4-05-produccion-consumo.svg",
      "tipo": "grafico",
-     "alt": "Gráfico de barras de producción y consumo de petróleo en millones de barriles diarios. Estados Unidos produce 21,91 y consume 20,01. China produce 5,26 y consume 15,15. Arabia Saudita produce 11,13 y consume 3,65. Rusia produce 10,75 y consume 3,68.",
-     "epigrafe": "Producción (2023) y consumo (2022) de petróleo en cuatro países, en millones de barriles por día. Datos: EIA. Gráfico elaborado para esta clase.",
-     "animacion": "aparecer"
+     "alt": "Gráfico de barras que compara, en 2024, cuánto petróleo produce y cuánto consume cada país. Estados Unidos produce un poco más de lo que consume. China consume mucho más de lo que produce. Arabia Saudita y Rusia producen mucho más de lo que consumen.",
+     "epigrafe": "Producción y consumo de petróleo en cuatro países, en 2024.",
+     "animacion": "aparecer",
+     "fuente": "Gráfico elaborado para el aula con datos del [Energy Institute, Statistical Review of World Energy 2025](https://www.energyinst.org/statistical-review). Petróleo crudo, condensados y líquidos del gas natural, año 2024."
     },
     {
      "t": "texto",
@@ -390,7 +391,7 @@
      "tipo": "foto",
      "alt": "Al atardecer, en una meseta árida con arbustos bajos, se levantan varias torres metálicas de perforación, rodeadas de caños, tanques y casillas.",
      "epigrafe": "Equipos de perforación en Vaca Muerta, Neuquén, en 2019.",
-     "fuente": "Foto: Sflexas, CC BY-SA 4.0, vía Wikimedia Commons. Imagen reducida.",
+     "fuente": "[Instalación de Tecpetrol en Vaca Muerta](https://commons.wikimedia.org/wiki/File:Tecpetrol_VacaMuerta.jpg). Sflexas. [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).",
      "animacion": "recorrer"
     },
     {
@@ -399,16 +400,31 @@
      "texto": "El mayor productor de petróleo es **Estados Unidos**. Un país es **exportador** si produce más de lo que consume e **importador** si consume más de lo que produce, como **China**. La **OPEP**, fundada en 1960, coordina la producción de varios exportadores. En la Argentina, **Vaca Muerta** aporta casi 6 de cada 10 barriles."
     },
     {
-     "t": "ordenar",
-     "consigna": "Mirá el gráfico y ordená los países de mayor a menor producción de petróleo.",
-     "items": [
-      "Estados Unidos",
-      "Arabia Saudita",
-      "Rusia",
-      "China"
+     "t": "vf",
+     "consigna": "Mirá el gráfico. ¿Cada afirmación es verdadera o falsa?",
+     "afirmaciones": [
+      {
+       "texto": "Arabia Saudita produce más petróleo del que consume.",
+       "v": true,
+       "explicacion": "Su barra azul es mucho más alta que la naranja: es exportadora."
+      },
+      {
+       "texto": "China produce todo el petróleo que consume.",
+       "v": false,
+       "explicacion": "Su barra naranja es mucho más alta que la azul: tiene que comprar petróleo afuera."
+      },
+      {
+       "texto": "Rusia es importadora de petróleo.",
+       "v": false,
+       "explicacion": "Produce mucho más de lo que consume: es exportadora."
+      },
+      {
+       "texto": "Un país importador tiene que comprar petróleo a otros países.",
+       "v": true,
+       "explicacion": "Consume más de lo que produce y compra la diferencia."
+      }
      ],
-     "explicacion": "21,91; 11,13; 10,75 y 5,26 millones de barriles por día.",
-     "pista": "Compará solo las barras azules, las de producción."
+     "pista": "En cada país, compará la barra azul (producción) con la naranja (consumo)."
     },
     {
      "t": "clasificar",
@@ -431,17 +447,21 @@
        "cat": "Exportador (produce más de lo que consume)"
       }
      ],
-     "explicacion": "Arabia Saudita y Rusia producen casi el triple de lo que consumen; China consume casi el triple de lo que produce.",
+     "explicacion": "Arabia Saudita y Rusia producen casi el triple de lo que consumen; China consume casi cuatro veces lo que produce.",
      "pista": "Compará en cada país la barra azul con la naranja."
     },
     {
-     "t": "verificar",
-     "consigna": "Buscá en el gráfico cuánto produce y cuánto consume China. ¿Cuántos millones de barriles por día le faltan, aproximadamente, para cubrir su consumo?",
-     "respuesta": "9,89",
-     "tolerancia": 0.2,
-     "explicacion": "Consume 15,15 y produce 5,26: le faltan unos 9,9 millones de barriles por día, que tiene que importar.",
-     "pista1": "Buscá las dos barras de China.",
-     "pista": "Restá la producción (5,26) al consumo (15,15)."
+     "t": "opcion",
+     "pregunta": "En el gráfico, la barra de consumo de China es mucho más alta que la de producción. ¿Qué tiene que hacer China para cubrir su consumo?",
+     "opciones": [
+      "Comprar petróleo a países exportadores",
+      "Vender petróleo a otros países",
+      "Dejar de usar petróleo",
+      "Nada, porque produce lo que necesita"
+     ],
+     "correcta": 0,
+     "explicacion": "Como consume más de lo que produce, es importadora: compra la diferencia a países exportadores.",
+     "pista": "Pensá qué significa que un país sea importador."
     },
     {
      "t": "opcion",
@@ -465,7 +485,7 @@
    ],
    "carpeta": {
     "titulo": "Anotá en tu carpeta",
-    "instruccion": "Explicá la diferencia entre países exportadores e importadores de petróleo usando los datos del gráfico. Contá qué es la OPEP y qué lugar ocupa Vaca Muerta en la producción argentina.",
+    "instruccion": "Explicá la diferencia entre países exportadores e importadores de petróleo usando el gráfico. Contá qué es la OPEP y qué lugar ocupa Vaca Muerta en la producción argentina.",
     "guia": [
      "¿Por qué tener reservas no es lo mismo que producir?",
      "¿Qué es un país exportador y uno importador? Da un ejemplo de cada uno.",
@@ -485,7 +505,7 @@
      "tipo": "vf",
      "texto": "China produce más petróleo del que consume.",
      "respuesta": false,
-     "explicacion": "Consume casi el triple de lo que produce."
+     "explicacion": "Consume mucho más de lo que produce."
     },
     {
      "tipo": "vf",
@@ -561,15 +581,15 @@
     },
     {
      "tipo": "mc",
-     "pregunta": "¿Quién publica los datos del gráfico?",
+     "pregunta": "Según el gráfico, ¿qué país es exportador de petróleo?",
      "opciones": [
-      "La OPEP",
-      "La Secretaría de Energía",
-      "La EIA, de Estados Unidos",
-      "La ONU"
+      "Arabia Saudita",
+      "China",
+      "Ninguno",
+      "Todos"
      ],
-     "correcta": 2,
-     "explicacion": "La Administración de Información Energética de Estados Unidos."
+     "correcta": 0,
+     "explicacion": "Produce mucho más de lo que consume y vende lo que le sobra."
     },
     {
      "tipo": "mc",
@@ -984,7 +1004,7 @@
  "vocabulario": [
   {
    "palabra": "Hidrocarburo",
-   "definicion": "Sustancia formada por restos de organismos, como el petróleo y el gas."
+   "definicion": "Así se llama a recursos como el petróleo y el gas natural, que se formaron a partir de restos de organismos acumulados durante millones de años."
   },
   {
    "palabra": "Recurso no renovable",
@@ -1009,20 +1029,6 @@
   {
    "palabra": "Estrecho",
    "definicion": "Paso de mar angosto entre dos tierras, como el de Ormuz."
-  }
- ],
- "errores_frecuentes": [
-  {
-   "error": "El país con más reservas es el que más petróleo produce.",
-   "aclaracion": "Venezuela tiene las mayores reservas, pero el mayor productor es Estados Unidos."
-  },
-  {
-   "error": "El petróleo se repone con el tiempo.",
-   "aclaracion": "Tarda millones de años en formarse: es un recurso no renovable."
-  },
-  {
-   "error": "Las disputas por el petróleo son solo guerras entre países.",
-   "aclaracion": "También hay disputas por las rutas de transporte y debates dentro de un país, como el de Vaca Muerta."
   }
  ],
  "para_ir_mas_alla": {

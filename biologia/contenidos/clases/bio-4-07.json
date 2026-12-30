@@ -33,7 +33,7 @@
     {
      "t": "texto",
      "titulo": "Mensajes que viajan por la sangre",
-     "texto": "El **sistema endocrino** es el otro gran sistema que coordina el cuerpo. Está formado por **glándulas endocrinas**, que fabrican unas sustancias llamadas **hormonas** y las vuelcan a la sangre.\n\nLa sangre lleva las hormonas a todo el cuerpo, pero cada hormona actúa solo sobre algunos órganos: sus **órganos blanco**. Son los que tienen células con **receptores** para esa hormona, como una cerradura que solo abre con su llave.\n\nNo todas las glándulas son endocrinas. Las **glándulas exocrinas**, como las salivales o las del sudor, vuelcan lo que fabrican por un conducto hacia afuera o hacia una cavidad. El páncreas hace las dos cosas: el jugo pancreático de la clase 3 va al intestino, y sus hormonas van a la sangre."
+     "texto": "El **sistema endocrino** es el otro gran sistema que coordina el cuerpo. Está formado por **glándulas endocrinas**, que fabrican unas sustancias llamadas **hormonas** y las vuelcan a la sangre.\n\nLa sangre lleva las hormonas a todo el cuerpo, pero cada hormona actúa solo sobre las células que tienen **receptores** para ella, como una cerradura que solo abre con su llave. Los órganos donde están esas células son sus **órganos blanco**.\n\nNo todas las glándulas son endocrinas. Las **glándulas exocrinas**, como las salivales o las del sudor, vuelcan lo que fabrican por un conducto hacia afuera o hacia una cavidad. El páncreas hace las dos cosas: el jugo pancreático de la clase 3 va al intestino, y sus hormonas van a la sangre."
     },
     {
      "t": "imagen",
@@ -41,7 +41,7 @@
      "src": "img/clases/bio-4-07-glandulas.svg",
      "tipo": "grafico",
      "alt": "Ilustración de dos personas de frente, una a cada lado, con sus glándulas endocrinas. En la cabeza, ampliados en un círculo, el hipotálamo y la hipófisis, debajo del encéfalo. En el cuello, ampliada en otro círculo, la tiroides. Sobre los riñones, las suprarrenales, y al lado, el páncreas. En la persona de la izquierda, los ovarios; en la de la derecha, los testículos.",
-     "epigrafe": "Ilustración: OpenStax, Tomáš Kebert y umimeto.org, CC BY-SA 4.0, vía Wikimedia Commons. Adaptada para esta clase.",
+     "epigrafe": "[Sistema endocrino](https://commons.wikimedia.org/wiki/File:Endocrine_English.svg). Ilustración: OpenStax, Tomáš Kebert y umimeto.org, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.es), vía Wikimedia Commons. Se quitaron algunas glándulas y se tradujeron los rótulos al castellano; esta versión adaptada se comparte con la misma licencia.",
      "src_movil": "img/clases/bio-4-07-glandulas-movil.svg",
      "animacion": "svg",
      "_imagen": true
@@ -50,6 +50,63 @@
      "t": "texto",
      "titulo": "Qué hace cada glándula",
      "texto": "El **hipotálamo**, que es parte del encéfalo, y la **hipófisis**, una glándula del tamaño de un garbanzo que cuelga debajo de él, controlan a muchas otras glándulas. La hipófisis también fabrica la **hormona del crecimiento**.\n\nLa **tiroides**, en el cuello, fabrica las **hormonas tiroideas**, que regulan cuánta energía usa el cuerpo. Para fabricarlas necesita **yodo**.\n\nLas **suprarrenales**, sobre los riñones, fabrican **adrenalina**, que prepara el cuerpo ante un peligro, y otras hormonas, como el **cortisol**.\n\nEl **páncreas** fabrica **insulina** y **glucagón**, que regulan la glucosa de la sangre.\n\nLos **ovarios** fabrican **estrógenos** y **progesterona**, y los **testículos**, **testosterona**. Estas hormonas producen los cambios del cuerpo en la pubertad."
+    },
+    {
+     "t": "texto",
+     "titulo": "Las hormonas según de qué están hechas",
+     "texto": "Las hormonas se pueden clasificar según de qué están hechas. Esa diferencia importa: la **insulina**, por ejemplo, es una proteína. Por eso, quienes necesitan insulina se la inyectan: si la tragaran, se digeriría como cualquier proteína de la comida."
+    },
+    {
+     "t": "fichas",
+     "titulo": "Tres grupos de hormonas",
+     "rotulos": [
+      "De qué están hechas",
+      "Ejemplos de esta clase"
+     ],
+     "items": [
+      {
+       "titulo": "Proteicas",
+       "filas": [
+        "Cadenas de aminoácidos, como las proteínas de la clase 1",
+        "Insulina, glucagón, hormona del crecimiento"
+       ]
+      },
+      {
+       "titulo": "Derivadas de aminoácidos",
+       "filas": [
+        "Se fabrican a partir de un aminoácido",
+        "Hormonas tiroideas, adrenalina"
+       ]
+      },
+      {
+       "titulo": "Esteroideas",
+       "filas": [
+        "Se fabrican a partir del colesterol, un lípido",
+        "Cortisol, estrógenos, progesterona, testosterona"
+       ]
+      }
+     ]
+    },
+    {
+     "t": "vf",
+     "consigna": "Leé cada afirmación y marcá si es verdadera o falsa.",
+     "afirmaciones": [
+      {
+       "texto": "Todas las hormonas son proteínas.",
+       "v": false,
+       "explicacion": "Hay hormonas proteicas, hormonas derivadas de aminoácidos y hormonas esteroideas."
+      },
+      {
+       "texto": "La insulina es una hormona proteica.",
+       "v": true,
+       "explicacion": "Es una cadena de aminoácidos. Por eso se inyecta: si se tragara, se digeriría."
+      },
+      {
+       "texto": "El cortisol y la testosterona se fabrican a partir del colesterol.",
+       "v": true,
+       "explicacion": "Son hormonas esteroideas."
+      }
+     ]
     },
     {
      "t": "marcar",
@@ -65,7 +122,7 @@
      "escala": 0.5,
      "consigna": "En este dibujo hay seis puntos marcados sobre las glándulas. Leé cada pregunta y tocá el punto que corresponde.",
      "alt": "Ilustración de dos personas de frente con seis puntos marcados sobre glándulas: uno en la ampliación del encéfalo, uno en la ampliación del cuello, uno sobre un riñón, uno al lado del otro riñón y uno en la parte baja del abdomen de cada persona.",
-     "fuente": "Ilustración: OpenStax, Tomáš Kebert y umimeto.org, CC BY-SA 4.0, vía Wikimedia Commons. Adaptada para esta clase.",
+     "fuente": "[Sistema endocrino](https://commons.wikimedia.org/wiki/File:Endocrine_English.svg). Ilustración: OpenStax, Tomáš Kebert y umimeto.org, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.es), vía Wikimedia Commons. Se quitaron algunas glándulas y se tradujeron los rótulos al castellano; esta versión adaptada se comparte con la misma licencia.",
      "puntos": [
       {
        "id": "hipofisis",
@@ -261,7 +318,7 @@
      "tipo": "vf",
      "texto": "Las hormonas viajan por la sangre.",
      "respuesta": true,
-     "explicacion": "Llegan a todo el cuerpo, pero actúan solo sobre sus órganos blanco."
+     "explicacion": "Llegan a todo el cuerpo, pero actúan solo sobre las células que tienen su receptor."
     },
     {
      "tipo": "vf",
@@ -433,7 +490,7 @@
     {
      "t": "texto",
      "titulo": "Para empezar",
-     "texto": "Después de un plato de fideos, la glucosa de tu sangre sube. Después de correr un rato, baja. Sin embargo, en una persona sana, nunca se va muy lejos de un nivel normal. ¿Quién la mantiene a raya?"
+     "texto": "Después de un plato de fideos, la glucosa de tu sangre sube. Después de correr un rato, baja. Sin embargo, en una persona sana, nunca se aleja mucho de sus valores adecuados. ¿Quién la mantiene a raya?"
     },
     {
      "t": "texto",
@@ -443,7 +500,7 @@
     {
      "t": "texto",
      "titulo": "La retroalimentación negativa",
-     "texto": "Cuando la glucosa sube, el páncreas lo detecta y libera insulina; la glucosa baja y el páncreas deja de liberarla. Cuando baja de más, libera glucagón. La respuesta siempre va en contra del cambio que la provocó. A ese mecanismo se lo llama **retroalimentación negativa**.\n\nPensalo así: es como un termostato. Si la casa se enfría, enciende la estufa; cuando llega a la temperatura buscada, la apaga."
+     "texto": "Cuando la glucosa sube, el páncreas lo detecta y libera insulina; la glucosa baja y el páncreas libera menos insulina. Cuando baja de más, libera glucagón. La respuesta siempre va en contra del cambio que la provocó. A ese mecanismo se lo llama **retroalimentación negativa**.\n\nPensalo así: es como un termostato. Si la casa se enfría, enciende la estufa; cuando llega a la temperatura buscada, la apaga."
     },
     {
      "t": "simulador",
@@ -460,9 +517,9 @@
        "organo2": "higado",
        "hormona2": "guarda glucógeno",
        "paso2": "El páncreas detecta el aumento y libera **insulina**. Las células toman glucosa y el hígado guarda una parte.",
-       "resumen": "La glucosa subió. El páncreas liberó insulina y volvió al nivel normal.",
+       "resumen": "La glucosa subió. El páncreas liberó insulina y volvió a sus valores adecuados.",
        "final": 58,
-       "paso3": "La glucemia vuelve al nivel normal y el páncreas deja de liberar insulina."
+       "paso3": "La glucemia vuelve a sus valores adecuados y el páncreas libera menos insulina."
       },
       {
        "icono": "<svg viewBox=\"0 0 24 24\" width=\"22\" height=\"22\" fill=\"none\" stroke=\"#6B3FA0\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"15\" cy=\"4.5\" r=\"2\"/><path d=\"M8 21l3-6 3 2v4M6 12l3-4 4 1 3 4 3 1M11 15l-2-3\"/></svg>",
@@ -474,9 +531,9 @@
        "organo2": "higado",
        "hormona2": "libera glucosa",
        "paso2": "El páncreas detecta la baja y libera **glucagón**. El hígado desarma el glucógeno y suelta glucosa a la sangre.",
-       "resumen": "La glucosa bajó. El páncreas liberó glucagón, el hígado soltó glucosa y volvió al nivel normal.",
+       "resumen": "La glucosa bajó. El páncreas liberó glucagón, el hígado soltó glucosa y volvió a sus valores adecuados.",
        "final": 54,
-       "paso3": "La glucemia vuelve al nivel normal."
+       "paso3": "La glucemia vuelve a sus valores adecuados."
       },
       {
        "icono": "<svg viewBox=\"0 0 24 24\" width=\"22\" height=\"22\" fill=\"none\" stroke=\"#6B3FA0\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"12\" cy=\"13\" r=\"7\"/><circle cx=\"12\" cy=\"13\" r=\"3.5\"/><path d=\"M4 4l16 16\"/></svg>",
@@ -516,12 +573,12 @@
        "b": "Hay insulina, pero las células no responden bien"
       },
       {
-       "a": "Bocio",
+       "a": "Bocio por falta de yodo",
        "b": "La tiroides crece porque no puede fabricar suficientes hormonas"
       },
       {
        "a": "Persona sin diabetes, después de comer",
-       "b": "El páncreas libera insulina y la glucosa vuelve a lo normal"
+       "b": "El páncreas libera insulina y la glucosa vuelve a sus valores adecuados"
       }
      ],
      "explicacion": "En las dos diabetes la glucosa queda alta, pero por razones distintas. En el bocio, el problema está en la tiroides.",
@@ -585,7 +642,7 @@
     "guia": [
      "¿Qué hacen la insulina y el glucagón?",
      "¿Qué pasa en el cuerpo después de comer y después de correr?",
-     "¿Qué es la retroalimentación negativa? Dá un ejemplo.",
+     "¿Qué es la retroalimentación negativa? Da un ejemplo.",
      "¿En qué se diferencian la diabetes tipo 1 y la tipo 2?",
      "¿Por qué la falta de yodo produce bocio y qué dispone la Ley 17.259?"
     ]
@@ -697,7 +754,7 @@
       "Una hormona que fabrica el hígado"
      ],
      "correcta": 0,
-     "explicacion": "El páncreas la mantiene en un nivel normal."
+     "explicacion": "El páncreas la mantiene en sus valores adecuados."
     }
    ],
    "palabras": [
@@ -788,12 +845,12 @@
     {
      "t": "texto",
      "titulo": "La cadena también se frena",
-     "texto": "Cuando las hormonas tiroideas llegan a la cantidad necesaria, actúan también sobre el hipotálamo y la hipófisis, y frenan la orden. Es otra vez la **retroalimentación negativa** de la parte 2. Así la cantidad de hormona se mantiene estable.\n\nEn el bocio pasa lo contrario: como falta yodo, la tiroides no fabrica suficientes hormonas, la orden no se frena y la tiroides recibe cada vez más estímulo."
+     "texto": "Cuando las hormonas tiroideas llegan a la cantidad necesaria, actúan también sobre el hipotálamo y la hipófisis, y frenan la orden. Es otra vez la **retroalimentación negativa** de la parte 2. Así la cantidad de hormona se mantiene estable.\n\nEn el bocio causado por falta de yodo pasa lo contrario: la tiroides no fabrica suficientes hormonas, la orden no se frena y la tiroides recibe cada vez más estímulo."
     },
     {
      "t": "completar",
      "consigna": "Completá el texto con las palabras que corresponden.",
-     "texto": "Cuando falta [[yodo]], la tiroides fabrica pocas hormonas. Entonces la orden del hipotálamo y la hipófisis no se [[frena]], y la glándula recibe cada vez más estímulo y [[crece]]. Eso es el [[bocio]].",
+     "texto": "Cuando falta [[yodo]], la tiroides fabrica pocas hormonas. Entonces la orden del hipotálamo y la hipófisis no se [[frena]], y la glándula recibe cada vez más estímulo y [[crece]]. Así se produce el [[bocio]] por falta de yodo.",
      "explicacion": "Sin yodo no hay suficientes hormonas tiroideas, y sin ellas la retroalimentación negativa no frena la cadena.",
      "pista": "Releé el texto La cadena también se frena."
     },
@@ -813,7 +870,7 @@
     {
      "t": "texto",
      "titulo": "La metamorfosis de la rana",
-     "texto": "En el renacuajo, cuando llega el momento, el hipotálamo y la hipófisis estimulan a la tiroides. Las **hormonas tiroideas** desencadenan la **metamorfosis**: la cola se reabsorbe, crecen las patas, los pulmones reemplazan a las branquias y cambia el sistema digestivo.\n\nLa misma cadena existe en todos los **vertebrados**: peces, anfibios, reptiles, aves y mamíferos. En las personas, por ejemplo, el hipotálamo y la hipófisis activan los ovarios y los testículos al comenzar la pubertad."
+     "texto": "En el renacuajo, cuando llega el momento, el hipotálamo y la hipófisis estimulan a la tiroides. Las **hormonas tiroideas** desencadenan la **metamorfosis**: la cola se reabsorbe, crecen las patas, los pulmones reemplazan a las branquias y cambia el sistema digestivo.\n\nLa misma cadena existe en todos los **vertebrados**: peces, anfibios, reptiles, aves y mamíferos. Cadenas parecidas, con otras hormonas de la hipófisis, activan los ovarios y los testículos al comenzar la pubertad."
     },
     {
      "t": "imagen",
@@ -828,6 +885,80 @@
      "t": "dato",
      "titulo": "Dato curioso",
      "texto": "En 1912, el investigador J. F. Gudernatsch alimentó renacuajos con trocitos de tiroides de caballo. Los renacuajos se transformaron en ranas antes de tiempo, y muy pequeñas. Fue una de las primeras pruebas de que la tiroides controla la metamorfosis."
+    },
+    {
+     "t": "texto",
+     "titulo": "El mismo plan en distintos animales",
+     "texto": "Todos los vertebrados tienen el mismo plan: un encéfalo protegido por el cráneo, una médula espinal dentro de la columna y la pareja hipotálamo-hipófisis que controla a otras glándulas. Lo que cambia es cuánto se desarrolla cada parte del encéfalo, según cómo vive cada animal.\n\nLos insectos y los crustáceos no son vertebrados y tienen otro plan: en lugar de médula espinal, tienen una cadena de ganglios en la parte de abajo del cuerpo."
+    },
+    {
+     "t": "fichas",
+     "titulo": "El sistema neuroendocrino en distintos animales",
+     "rotulos": [
+      "Qué se destaca",
+      "Por qué"
+     ],
+     "items": [
+      {
+       "titulo": "Peces",
+       "filas": [
+        "En muchos peces, lóbulos ópticos grandes en un encéfalo pequeño",
+        "La vista es muy importante para orientarse y encontrar alimento"
+       ]
+      },
+      {
+       "titulo": "Anfibios",
+       "filas": [
+        "La tiroides, controlada por la hipófisis, dispara la metamorfosis",
+        "El renacuajo cambia de forma para vivir fuera del agua"
+       ]
+      },
+      {
+       "titulo": "Aves",
+       "filas": [
+        "Un cerebelo muy desarrollado",
+        "Coordina los movimientos precisos del vuelo"
+       ]
+      },
+      {
+       "titulo": "Mamíferos",
+       "filas": [
+        "Hemisferios cerebrales grandes, con la corteza muy plegada en las personas",
+        "Permiten conductas complejas, como aprender y resolver problemas"
+       ]
+      },
+      {
+       "titulo": "Insectos y crustáceos",
+       "filas": [
+        "Una hormona, la ecdisona, controla la muda que viste en la clase 5",
+        "Su exoesqueleto no crece: para crecer, tienen que mudarlo"
+       ]
+      }
+     ]
+    },
+    {
+     "t": "unir",
+     "consigna": "Uní cada grupo de animales con lo que se destaca en su sistema neuroendocrino.",
+     "pares": [
+      {
+       "a": "Aves",
+       "b": "Un cerebelo muy desarrollado para el vuelo"
+      },
+      {
+       "a": "Mamíferos",
+       "b": "Hemisferios cerebrales grandes"
+      },
+      {
+       "a": "Anfibios",
+       "b": "La tiroides dispara la metamorfosis"
+      },
+      {
+       "a": "Insectos",
+       "b": "Una hormona controla la muda"
+      }
+     ],
+     "explicacion": "Los vertebrados comparten el mismo plan, y cada grupo desarrolla más las partes que necesita para su forma de vida. Los insectos tienen otro plan, pero también usan hormonas, como la que controla la muda.",
+     "pista": "Buscá cada grupo en las fichas de arriba."
     },
     {
      "t": "historieta",
@@ -1067,7 +1198,7 @@
  "vocabulario": [
   {
    "palabra": "Hormona",
-   "definicion": "Sustancia que fabrica una glándula endocrina y viaja por la sangre hasta sus órganos blanco."
+   "definicion": "Sustancia que fabrica una glándula endocrina, viaja por la sangre y actúa sobre las células que tienen receptores específicos para ella, en sus órganos blanco."
   },
   {
    "palabra": "Glándula endocrina",
@@ -1092,20 +1223,6 @@
   {
    "palabra": "Metamorfosis",
    "definicion": "Transformación del renacuajo en rana, desencadenada por las hormonas tiroideas."
-  }
- ],
- "errores_frecuentes": [
-  {
-   "error": "Las hormonas actúan sobre todas las células del cuerpo.",
-   "aclaracion": "Viajan a todo el cuerpo, pero actúan solo sobre las células que tienen su receptor."
-  },
-  {
-   "error": "La insulina sube el azúcar de la sangre.",
-   "aclaracion": "La baja. La que la sube es el glucagón."
-  },
-  {
-   "error": "El sistema nervioso y el endocrino funcionan por separado.",
-   "aclaracion": "Trabajan juntos: el hipotálamo, que es parte del encéfalo, controla la hipófisis, y el sistema nervioso ordena liberar adrenalina."
   }
  ],
  "para_ir_mas_alla": {

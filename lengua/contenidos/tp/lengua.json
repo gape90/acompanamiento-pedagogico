@@ -59,7 +59,8 @@
    "imperfecto",
    "pluscuamperfecto",
    "coma",
-   "acento"
+   "acento",
+   "tilde"
   ],
   "l9": [
    "variedad",
@@ -102,11 +103,11 @@
  "portada": {
   "instruccion": "Escribí la introducción de tu trabajo: presentá los temas que incluye, las obras o los textos con los que trabajaste y por qué te parece importante saber esto para leer y escribir mejor.",
   "guia": [
-   "¿Qué temas incluye tu trabajo y en qué orden los vas a presentar?",
+   "¿Qué temas incluye tu trabajo?",
    "¿Con qué obras o textos trabajaste?",
    "¿Para qué te sirven estos temas como lector o lectora y como escritor o escritora?"
   ],
-  "modelo": "Este trabajo práctico trata sobre {temas}. Para desarrollarlo trabajé con …… (obras o textos).\n\nPrimero voy a presentar ……; después, ……; y por último, ……. Elegí este orden porque …….\n\nEstos temas me sirven para leer y escribir mejor porque ……."
+  "modelo": "Este trabajo práctico trata sobre {temas}. Para desarrollarlo trabajé con …… (obras o textos).\n\nVoy a presentar los temas en el orden en que aparecen en el índice.\n\nEstos temas me sirven para leer y escribir mejor porque ……."
  },
  "desarrollo": {
   "l1": {
@@ -114,12 +115,12 @@
    "guia": [
     "¿Quién escribió la obra, cuándo y dónde?",
     "¿A qué género y subgénero pertenece?",
-    "¿Quién cuenta la historia y desde qué punto de vista?",
+    "¿Quién cuenta la historia y desde qué punto de vista? Si es una obra de teatro, no hay narrador: ¿cómo hablan los personajes?",
     "¿Quiénes son los personajes principales y cuál es el conflicto?",
     "¿Cuándo y dónde transcurre?",
     "¿De qué trata en profundidad y con qué otra obra la relacionás?"
    ],
-   "modelo": "La obra que analicé es ……, de ……. Se escribió en …… (lugar), en …… (época), cuando …….\n\nPertenece al género …… y, dentro de él, al subgénero ……, porque …….\n\nLa historia la cuenta ……, desde …….\nLos personajes principales son …… y el conflicto es …….\nTranscurre en …… (lugar), durante …… (tiempo).\n\nEn profundidad, la obra trata sobre ……. Se relaciona con …… porque ……."
+   "modelo": "La obra que analicé es ……, de ……. Se escribió en …… (lugar), en …… (época), cuando …….\n\nPertenece al género …… y, dentro de él, al subgénero ……, porque …….\n\nLa historia la cuenta ……, desde ……. (Si es teatro: no hay narrador; los personajes hablan ……)\nLos personajes principales son …… y el conflicto es …….\nTranscurre en …… (lugar), durante …… (tiempo).\n\nEn profundidad, la obra trata sobre ……. Se relaciona con …… porque ……."
   },
   "l2": {
    "instruccion": "Explicá qué es la tragedia griega y analizá una tragedia. Hacelo con la obra que trabajaste con tu docente; si no te indicaron ninguna, usá la obra de ejemplo de la clase. Contá cómo era el teatro griego, el argumento de la obra con sus personajes, cuál es el conflicto trágico y usá las palabras para analizar una tragedia.",
@@ -152,7 +153,7 @@
     "¿Qué rasgos de la región aparecen (paisaje, trabajos, lengua, historia)?",
     "¿En qué se diferencia un cuento realista de un relato testimonial?"
    ],
-   "modelo": "El relato que analicé es ……, de ……, escritor/a de ……. Cuenta que …….\n\nLo narra ……. Es verosímil porque usa recursos como …… y …….\n\nMuestra la identidad de su región a través de …… (paisaje, trabajos, lengua o historia).\n\nA diferencia de este cuento, que es una ficción, un relato testimonial como …… cuenta …….\nPor eso conviene confrontar versiones: ……."
+   "modelo": "El relato que analicé es ……. Lo escribió ……, de …… (país o región). Cuenta que …….\n\nLo narra ……. Es verosímil porque usa recursos como …… y …….\n\nMuestra la identidad de su región a través de …… (paisaje, trabajos, lengua o historia).\n\nA diferencia de este cuento, que es una ficción, un relato testimonial como …… cuenta …….\nPor eso conviene confrontar versiones: ……."
   },
   "l5": {
    "instruccion": "Explicá qué es un texto argumentativo, sus partes, sus estrategias y conectores, y qué son el ensayo y el debate. Incluí un párrafo argumentativo propio sobre un tema de tu escuela o de tu ciudad.",
@@ -166,7 +167,7 @@
    "modelo": "Un texto argumentativo busca ……. Sus partes son la tesis, que es ……; los argumentos, que ……; y la conclusión, que …….\n\nPara convencer se usan estrategias como …… y ……, y conectores como …… (para agregar) o …… (para oponer).\n\nEl ensayo es …… y el debate es ……. Se parecen en …… y se diferencian en …….\n\nMi párrafo argumentativo: …… (tesis). En primer lugar, ……. Además, ……. Por lo tanto, ……."
   },
   "l6": {
-   "instruccion": "Explicá qué son el resumen, la toma de notas, el diario de lector, el informe de lectura y la exposición oral, y para qué sirve cada uno. Incluí el informe de lectura que escribiste en tu carpeta.",
+   "instruccion": "Explicá qué son el resumen, la toma de notas, el diario de lector, el informe de lectura y la exposición oral, y para qué sirve cada uno. Incluí, pasado en limpio, el informe de lectura que escribiste en tu carpeta.",
    "guia": [
     "¿Qué conserva un resumen y qué deja afuera?",
     "¿En qué se diferencian las notas del resumen?",
@@ -174,7 +175,7 @@
     "¿Qué partes tiene el informe de lectura?",
     "¿Cómo se prepara una exposición oral?"
    ],
-   "modelo": "Para estudiar me sirven el resumen, que ……, y las notas, que …….\n\nMientras leo, puedo escribir un diario de lector, donde anoto ……. Al terminar, escribo un informe de lectura con cinco partes: …….\n\nPara exponer un tema, primero ……, después pienso en ……, ordeno la información en ……, preparo …… y ensayo.\n\nMi informe de lectura sobre …… está en mi carpeta."
+   "modelo": "Para estudiar me sirven el resumen, que ……, y las notas, que …….\n\nMientras leo, puedo escribir un diario de lector, donde anoto ……. Al terminar, escribo un informe de lectura con cinco partes: …….\n\nPara exponer un tema, primero ……, después pienso en ……, ordeno la información en ……, preparo …… y ensayo."
   },
   "l7": {
    "instruccion": "Explicá qué es un mito y qué es una cosmogonía, en qué se diferencia el mito de la leyenda y qué es la transculturación. Usá como ejemplo las cosmogonías de esta clase y una leyenda latinoamericana (la que trabajaste con tu docente o la de la yerba mate).",
@@ -183,20 +184,20 @@
     "¿Qué cuentan las cosmogonías griega y maya?",
     "¿En qué se diferencia una leyenda de un mito?",
     "¿Qué origen explica la leyenda que elegiste?",
-    "¿Qué es la transculturación? Dá ejemplos."
+    "¿Qué es la transculturación? Da ejemplos."
    ],
    "modelo": "Un mito es ……. Una cosmogonía es un mito que …….\nEn la cosmogonía griega, ……. En el Popol Vuh, en cambio, …….\n\nUna leyenda se diferencia del mito porque ……. La leyenda de …… cuenta que …… y explica el origen de …….\n\nLa transculturación es ……. Un ejemplo en la lengua es ……, y en la literatura, ……."
   },
   "l8": {
-   "instruccion": "Explicá los tiempos verbales del pasado al narrar, los usos de los signos de puntuación y las reglas de acentuación. Incluí un breve relato propio que use bien los tres pretéritos, la puntuación y los acentos.",
+   "instruccion": "Explicá los tiempos verbales del pasado al narrar, los usos de los signos de puntuación y las reglas de acentuación. Incluí un breve relato propio que use bien los tres pretéritos, la puntuación y las tildes.",
    "guia": [
     "¿Para qué se usan el pretérito perfecto simple, el imperfecto y el pluscuamperfecto?",
     "¿Cuáles son los usos principales de la coma?",
     "¿Para qué sirven el punto y coma y los dos puntos?",
-    "¿Cuándo llevan acento las agudas, las graves y las esdrújulas?",
-    "¿Qué son el acento diacrítico y el hiato?"
+    "¿Cuándo llevan tilde las agudas, las graves y las esdrújulas?",
+    "¿Qué son la tilde diacrítica y el hiato?"
    ],
-   "modelo": "Para narrar en pasado, el pretérito perfecto simple sirve para ……, el imperfecto para …… y el pluscuamperfecto para …….\n\nLa coma se usa para …… y ……. El punto y coma sirve para ……, y los dos puntos, para …….\n\nLas agudas llevan acento cuando ……; las graves, cuando ……; y las esdrújulas, …….\nEl acento diacrítico sirve para ……, como en …… y …….\n\nMi relato: ……."
+   "modelo": "Para narrar en pasado, el pretérito perfecto simple sirve para ……, el imperfecto para …… y el pluscuamperfecto para …….\n\nLa coma se usa para …… y ……. El punto y coma sirve para ……, y los dos puntos, para …….\n\nLas agudas llevan tilde cuando ……; las graves, cuando ……; y las esdrújulas, …….\nLa tilde diacrítica sirve para ……, como en …… y …….\n\nMi relato: ……."
   },
   "l9": {
    "instruccion": "Explicá qué son las variedades regionales, qué es el registro y la adecuación, y cómo son los discursos en la web. Incluí ejemplos de palabras de tu región y un mismo pedido escrito en registro formal y en registro informal.",
@@ -240,14 +241,14 @@
     "¿Qué pistas y qué hipótesis aparecen en el relato que analizaste?",
     "¿Qué cambian Borges y otros autores argentinos?"
    ],
-   "modelo": "El relato policial gira alrededor de ……. Sus elementos son ……. Su estructura tiene tres partes: ……, …… y …….\n\nEl detective trabaja como un científico: ……, formula ……, la …… y llega a …….\n\nEl relato que analicé es ……, de ……. El enigma es ……. Las pistas principales son ……, y llevan a …….\n\nBorges y otros autores argentinos cambiaron el policial clásico, por ejemplo ……."
+   "modelo": "El relato policial gira alrededor de ……. Sus elementos son ……. Su estructura tiene tres partes: ……, …… y …….\n\nEl detective trabaja como un científico: ……, formula ……, la …… y llega a …….\n\nEl relato que analicé es ……, de …… (si usás el caso de la llave de torque, decilo así). El enigma es ……. Las pistas principales son ……, y llevan a …….\n\nBorges y otros autores argentinos cambiaron el policial clásico, por ejemplo ……."
   },
   "l13": {
    "instruccion": "Explicá por qué la lengua es un producto social, los niveles de Coseriu, las dimensiones de la variación lingüística y qué pasa cuando las lenguas entran en contacto. Incluí ejemplos de la jerga de tu especialidad.",
    "guia": [
     "¿Por qué la lengua es un producto social?",
     "¿Qué son el sistema, la norma y el habla?",
-    "¿Cuáles son las dimensiones de la variación? Dá ejemplos.",
+    "¿Cuáles son las dimensiones de la variación? Da ejemplos.",
     "¿Qué palabras de la jerga de tu especialidad conocés?",
     "¿Qué préstamos tomó el español de la Argentina?"
    ],
@@ -460,7 +461,7 @@
     ]
    },
    "l8": {
-    "pregunta": "¿Dónde ves hoy que la puntuación o los acentos cambian el sentido de un mensaje?",
+    "pregunta": "¿Dónde ves hoy que la puntuación o las tildes cambian el sentido de un mensaje?",
     "ideas": [
      "Un mensaje de chat que se entendió mal por una coma.",
      "Carteles o publicidades con errores.",
@@ -554,7 +555,7 @@
    "contenido": "l1",
    "nivel": "Media",
    "pregunta": "¿Qué tipos de narrador hay y qué diferencia hay entre el narrador y el autor?",
-   "orientacion": "Protagonista y testigo (primera persona) y omnisciente (tercera). El narrador es una voz que el autor inventa."
+   "orientacion": "En primera persona, protagonista y testigo; en tercera persona, observador y omnisciente. El narrador es una voz que el autor inventa."
   },
   {
    "id": "q-l1-3",
@@ -575,7 +576,7 @@
    "contenido": "l2",
    "nivel": "Media",
    "pregunta": "¿Cuál es el conflicto trágico de la obra que analizaste?",
-   "orientacion": "En Antígona, la ley del Estado (Creonte) contra la ley de los dioses y la conciencia (Antígona). Los dos tienen sus razones y ninguno cede."
+   "orientacion": "En Antígona, la ley del Estado (Creonte) contra la ley de los dioses y la conciencia (Antígona). Los dos tienen sus razones y ninguno cede a tiempo."
   },
   {
    "id": "q-l2-3",
@@ -707,7 +708,7 @@
    "id": "q-l8-3",
    "contenido": "l8",
    "nivel": "Integradora",
-   "pregunta": "¿Por qué la puntuación y los acentos importan para que un texto se entienda?",
+   "pregunta": "¿Por qué la puntuación y las tildes importan para que un texto se entienda?",
    "orientacion": "Porque cambian el sentido: \"No, quiero ir\" y \"No quiero ir\"; \"tú\" y \"tu\"."
   },
   {

@@ -104,11 +104,6 @@
           "t": "completar",
           "consigna": "Completá lo que hacía cada persona ayer a las ocho de la noche.",
           "texto": "At eight o'clock, my dad [[was]] cooking dinner. My sisters [[were]] doing homework, and I [[was]] [[listening]] to music.",
-          "distractores": [
-            "did",
-            "listen",
-            "are"
-          ],
           "explicacion": "My dad (he) y I van con was; my sisters (they) va con were. Después va el verbo con -ing.",
           "pista": "Fijate quién hace cada acción: una persona o varias. Y no te olvides del -ing."
         },
@@ -354,7 +349,7 @@
         {
           "t": "destacado",
           "titulo": "Para recordar: when y while",
-          "texto": "• [[when]] (cuando) va casi siempre con la acción **corta**, en pasado simple: [[I was having a shower when the lights went out.]]\n• [[while]] (mientras) va con la acción **larga**, en pasado continuo: [[While I was walking to school, I saw a friend.]]\nSi la oración empieza con when o while, se pone una coma en el medio."
+          "texto": "Para contar que algo interrumpe una acción que estaba pasando:\n• [[when]] (cuando) va con la acción **corta**, en pasado simple: [[I was having a shower when the lights went out.]]\n• [[while]] (mientras) va con la acción **larga**, en pasado continuo: [[While I was walking to school, I saw a friend.]]\nSi la oración empieza con when o while, se pone una coma en el medio."
         },
         {
           "t": "ordenar",
@@ -371,7 +366,7 @@
         },
         {
           "t": "opcion",
-          "pregunta": "¿Qué oración usa bien los dos tiempos?",
+          "pregunta": "¿Qué oración dice \"Estaba durmiendo cuando me llamó mi mamá\"?",
           "opciones": [
             "I was sleeping when my mum called.",
             "I slept when my mum was calling me.",
@@ -387,7 +382,7 @@
           "modo": "decir",
           "texto": "I was reading when the phone rang.",
           "traduccion": "(Estaba leyendo cuando sonó el teléfono.)",
-          "explicacion": "Rang se dice con una sola sílaba, y la g casi no suena."
+          "explicacion": "Rang se dice con una sola sílaba; ng es un solo sonido nasal, sin g."
         },
         {
           "t": "unir",
@@ -395,19 +390,19 @@
           "pares": [
             {
               "a": "I was having a shower",
-              "b": "when the lights went out."
+              "b": "when the water went cold."
             },
             {
               "a": "We were watching a film",
-              "b": "when somebody knocked on the door."
+              "b": "when somebody paused it."
             },
             {
               "a": "She was walking home",
-              "b": "when she found a wallet."
+              "b": "when she found a wallet in the street."
             },
             {
               "a": "They were sleeping",
-              "b": "when the alarm rang."
+              "b": "when the alarm woke them up."
             }
           ],
           "explicacion": "Cada acción larga va en pasado continuo, y la corta que la interrumpe, en pasado simple, con when.",
@@ -479,7 +474,7 @@
             "when",
             "while",
             "during",
-            "until"
+            "at"
           ],
           "correcta": 0,
           "explicacion": "La acción corta va con when."
@@ -834,11 +829,6 @@
           "t": "completar",
           "consigna": "Completá el comienzo de un relato inventado.",
           "texto": "It was a cold night. It [[was]] raining and I [[was]] walking home. Suddenly, I [[heard]] a strange noise. I [[turned]] around…",
-          "distractores": [
-            "were",
-            "hearing",
-            "turning"
-          ],
           "explicacion": "El fondo va en pasado continuo (was raining, was walking). Los hechos, en pasado simple (heard, turned).",
           "pista": "Después de suddenly empiezan los hechos: van en pasado simple."
         },
@@ -934,7 +924,8 @@
               "¿Agregaste un detalle que inventaste vos?"
             ]
           }
-        }
+        },
+        "titulo_hoja": "Biografía de {{nombre}}: lo que estaba pasando aquel día"
       },
       "juegos": [
         {
@@ -1113,7 +1104,7 @@
     },
     {
       "palabra": "[[when]]",
-      "definicion": "Cuando. Va casi siempre con la acción corta."
+      "definicion": "Cuando. En esta clase, va con la acción corta que interrumpe."
     },
     {
       "palabra": "[[while]]",
@@ -1134,20 +1125,6 @@
     {
       "palabra": "[[mould]]",
       "definicion": "Moho."
-    }
-  ],
-  "errores_frecuentes": [
-    {
-      "error": "They was playing.",
-      "aclaracion": "Con they se usa were: They were playing."
-    },
-    {
-      "error": "Did you sleeping?",
-      "aclaracion": "En el pasado continuo no se usa did: Were you sleeping?"
-    },
-    {
-      "error": "I was reading when the phone was ringing.",
-      "aclaracion": "La acción corta que interrumpe va en pasado simple: I was reading when the phone rang."
     }
   ],
   "personaje_intro": {

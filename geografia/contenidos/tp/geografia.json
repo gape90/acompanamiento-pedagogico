@@ -1,5 +1,6 @@
 {
  "espacio": "geografia",
+ "materia": "Geografía",
  "titulo": "Mi trabajo práctico de Geografía",
  "intro": "En un buen trabajo práctico de Geografía no alcanza con ubicar lugares en el mapa: tenés que explicar por qué las cosas pasan donde pasan, quiénes intervienen, cómo se relacionan la sociedad y la naturaleza, y qué tiene que ver todo eso con el lugar donde vivís. Eso es lo que vas a presentar y defender.",
  "portada": {
@@ -9,19 +10,20 @@
    "¿En qué regiones del mundo ocurren?",
    "¿Por qué sirve conocerlos para entender el mundo de hoy y la Argentina?"
   ],
-  "modelo": "Este trabajo práctico trata sobre {temas}. Son temas que ocurren en …… (regiones del mundo).\n\nPrimero voy a presentar ……; después, ……; y por último, ……. Elegí este orden porque …….\n\nConocer estos temas es importante para entender el mundo de hoy y la Argentina porque ……."
+  "modelo": "Este trabajo práctico trata sobre {temas}. Son temas que ocurren en …… (regiones del mundo).\n\nPrimero voy a presentar ……; después, ……; y por último, …….\n\nConocer estos temas es importante para entender el mundo de hoy y la Argentina porque ……."
  },
  "desarrollo": {
   "g1": {
-   "instruccion": "Explicá qué son el Estado, el territorio y la frontera, y usalos para presentar el conflicto entre israelíes y palestinos. Contá cómo fue cambiando el mapa entre 1947 y 1995, qué reclama cada parte (sin tomar partido) y qué fue la Primavera Árabe.",
+   "instruccion": "Explicá qué son el Estado, el territorio, el límite y la frontera, y usalos para presentar el conflicto territorial de Medio Oriente. Contá cómo fue cambiando el mapa entre 1947 y 1995, qué reclama cada parte (sin tomar partido) y qué fue la Primavera Árabe.",
    "guia": [
-    "¿Qué son el Estado, el territorio y la frontera?",
+    "¿Qué son el Estado, el territorio y la soberanía?",
+    "¿Qué diferencia hay entre un límite y una frontera?",
     "¿Qué proponía el plan de la ONU de 1947 y qué pasó en 1948, 1949 y 1967?",
     "¿Qué se acordó en Oslo y qué temas quedaron sin resolver?",
-    "¿Qué reclama cada parte sobre Jerusalén y las fronteras?",
+    "¿Qué reclama cada parte sobre Jerusalén y los límites?",
     "¿Qué fue la Primavera Árabe y qué relación tiene con el control del territorio?"
    ],
-   "modelo": "Un Estado ejerce su autoridad sobre un territorio, que termina en ……. En Medio Oriente, israelíes y palestinos reclaman ……\n\nEn 1947 la ONU propuso ……, pero ……. En 1949 ……, y en 1967 ……. Con los Acuerdos de Oslo ……, aunque quedaron sin resolver …….\n\nQuienes defienden la posición israelí sostienen ……; quienes defienden la posición palestina sostienen …….\n\nEn el mundo árabe, la Primavera Árabe empezó en …… en 2010. En algunos países ……, y en otros el Estado ……."
+   "modelo": "Un Estado ejerce su soberanía sobre un territorio, que termina en los límites internacionales. El límite es ……, y la frontera es …… En Medio Oriente, israelíes y palestinos reclaman ……\n\nEn 1947 la ONU propuso ……, pero ……. En 1949 ……, y en 1967 ……. Con los Acuerdos de Oslo ……, aunque quedaron sin resolver …….\n\nQuienes defienden la posición israelí sostienen ……; quienes defienden la posición palestina sostienen …….\n\nEn el mundo árabe, la Primavera Árabe empezó en …… en 2010. En algunos países ……, y en otros el Estado ……."
   },
   "g2": {
    "instruccion": "Explicá cómo el BRIC pasó de ser una sigla a ser un grupo de países, qué peso tiene en la economía mundial y cómo cambió el reparto del poder en el mundo. Presentá las dos miradas sobre el grupo.",
@@ -218,7 +220,7 @@
   },
   "individual": {
    "g1": [
-    "¿Por qué las líneas de 1949 no son fronteras reconocidas y qué consecuencias tiene eso?",
+    "¿Por qué las líneas de 1949 no son límites internacionales reconocidos y qué consecuencias tiene eso?",
     "¿Qué relación hay entre la guerra de 1967 y los reclamos actuales sobre Cisjordania y Jerusalén Este?",
     "¿Cómo se relaciona la Primavera Árabe con la idea de que un Estado puede perder el control de su territorio?"
    ],
@@ -287,10 +289,10 @@
   "modelo_uno": "Las partes de este tema se relacionan entre sí. Primero ……, y eso lleva a ……. Por eso, …….\n\nTambién, …… se conecta con …… porque ……."
  },
  "realidad": {
-  "intro": "Relacionar con la realidad es mostrar cómo estos temas están presentes cerca tuyo. Para cada contenido que elegiste tenés una pregunta y algunas ideas: elegí un ejemplo concreto (de tu familia, tu barrio, tu ciudad o el país).",
+  "intro": "Relacionar con la realidad es mostrar cómo estos temas están presentes cerca tuyo. Para cada contenido que elegiste tenés una pregunta y algunas ideas: elegí un ejemplo concreto de tu barrio, tu ciudad, la Argentina o el mundo.",
   "por_contenido": {
    "g1": {
-    "pregunta": "¿Dónde aparecen en tu vida cotidiana noticias o debates sobre fronteras y territorios en disputa?",
+    "pregunta": "¿Dónde aparecen en tu vida cotidiana noticias o debates sobre límites y territorios en disputa?",
     "ideas": [
      "Las noticias internacionales que ves en la televisión o en las redes.",
      "Otros lugares del mundo donde dos Estados reclaman el mismo territorio.",
@@ -370,11 +372,11 @@
     ]
    },
    "g11": {
-    "pregunta": "¿Conocés historias de migración en tu familia, tu escuela o tu ciudad?",
+    "pregunta": "¿Qué migraciones recibió tu ciudad o la Argentina?",
     "ideas": [
-     "Abuelos o bisabuelos que llegaron de otro país.",
-     "Personas que llegaron hace poco de países vecinos.",
-     "Familiares o conocidos que se fueron a vivir afuera."
+     "Colectividades que llegaron a tu ciudad y cómo se notan hoy: clubes, fiestas, comidas o apellidos.",
+     "Personas que llegan hoy a la Argentina desde países vecinos, según lo que muestran las noticias.",
+     "Argentinos y argentinas que se van a vivir a otros países, según lo que muestran las noticias."
     ]
    },
    "g12": {
@@ -386,7 +388,7 @@
     ]
    }
   },
-  "modelo": "Hoy, el tema de …… está presente en ……. Por ejemplo, en …… (mi familia, mi ciudad o el país) …….\n\nEsto se relaciona con lo que estudié porque ……."
+  "modelo": "Hoy, el tema de …… está presente en ……. Por ejemplo, en …… (mi barrio, mi ciudad o el país) …….\n\nEsto se relaciona con lo que estudié porque ……."
  },
  "conclusion": {
   "instruccion": "Escribí la conclusión de tu trabajo: contá qué aprendiste, qué idea une a los temas que estudiaste y por qué es importante conocerlos hoy.",
@@ -403,8 +405,8 @@
    "id": "q-g1-1",
    "contenido": "g1",
    "nivel": "Básica",
-   "pregunta": "¿Qué son el Estado, el territorio y la frontera?",
-   "orientacion": "El Estado gobierna y organiza una sociedad; ejerce su autoridad sobre un territorio, que termina en la frontera. Las fronteras las acuerdan o imponen las sociedades y pueden cambiar."
+   "pregunta": "¿Qué diferencia hay entre un límite y una frontera?",
+   "orientacion": "El límite es la línea imaginaria que divide el alcance de la soberanía de cada Estado. La frontera es una franja de transición social, económica y cultural a ambos lados del límite, donde interactúan las poblaciones vecinas."
   },
   {
    "id": "q-g1-2",
@@ -418,7 +420,7 @@
    "contenido": "g1",
    "nivel": "Integradora",
    "pregunta": "¿Por qué el conflicto entre israelíes y palestinos sigue sin resolverse?",
-   "orientacion": "Porque quedaron pendientes las fronteras, Jerusalén y los refugiados, y cada parte tiene reclamos distintos sobre esos temas."
+   "orientacion": "Porque quedaron pendientes los límites definitivos, Jerusalén y los refugiados, y cada parte tiene reclamos distintos sobre esos temas."
   },
   {
    "id": "q-g2-1",
@@ -628,7 +630,7 @@
    "contenido": "g11",
    "nivel": "Integradora",
    "pregunta": "¿Qué diferencia hay entre un migrante y un refugiado?",
-   "orientacion": "El migrante suele elegir irse; el refugiado fue forzado por persecución o guerra y no puede volver sin peligro. Lo protegen la Convención de 1951 y el ACNUR."
+   "orientacion": "El migrante suele elegir irse; el refugiado fue forzado a irse por persecución, violencia o conflicto y no puede volver sin peligro. Lo protegen la Convención de 1951 y el ACNUR."
   },
   {
    "id": "q-g12-1",

@@ -12,7 +12,7 @@
   <div id="cuerpo"></div>
 </main>
 <script type="module">
-import { leer, actualizar, reiniciar, esc, cargarJSON, cabecera, progresoClase, dudas, tpDe } from './js/estado.js';
+import { leer, actualizar, reiniciar, esc, cargarJSON, cabecera, progresoClase, dudas, tpDe, etiquetaModalidad } from './js/estado.js';
 import { AJUSTES, MATERIA } from './js/config.js';
 
 const e = leer();
@@ -31,13 +31,13 @@ for (const c of contenidos) {
 let todoCompleto = true, html = '';
 const totalPartes = clases.reduce((n, x) => n + (x.clase?.capsulas.length || 0), 0);
 clases.forEach(({ c, clase }, i) => {
-  if (!clase) { html += `<div class="paso-rec bloqueado"><div class="num">${i + 1}</div><div><h3>${esc(c.titulo)}</h3><p>Esta clase todavía no está disponible.</p></div></div>`; todoCompleto = false; return; }
+  if (!clase) { html += `<div class="paso-rec bloqueado"><div class="num">${i + 1}</div><div><h3>${esc(c.titulo)}</h3>${etiquetaModalidad(c)}<p>Esta clase todavía no está disponible.</p></div></div>`; todoCompleto = false; return; }
   const p = progresoClase(e, clase);
   if (p.pct < 100) todoCompleto = false;
   const estado = p.pct === 100 ? 'completo' : '';
   html += `<div class="paso-rec ${estado}">
     <div class="num">${p.pct === 100 ? '✓' : i + 1}</div>
-    <div><h3>${esc(c.titulo)}</h3><p>${esc(c.eje)} · Partes: ${p.partesHechas} de ${p.partesTotal}${p.conAutoev ? ` · Autoevaluación: ${p.autoev ? `✓ ${p.autoev.bien} de ${p.autoev.total}` : 'pendiente'}` : ''}</p>
+    <div><h3>${esc(c.titulo)}</h3>${etiquetaModalidad(c)}<p>${esc(c.eje)} · Partes: ${p.partesHechas} de ${p.partesTotal}${p.conAutoev ? ` · Autoevaluación: ${p.autoev ? `✓ ${p.autoev.bien} de ${p.autoev.total}` : 'pendiente'}` : ''}</p>
     <div class="barra"><i style="width:${p.pct}%"></i></div></div>
     <a class="btn" href="clase.html?c=${c.clase}">${p.pct === 100 ? 'Repasar' : p.hechas ? (p.partesListas ? 'Ir a la autoevaluación' : 'Seguir') : 'Empezar'}</a></div>`;
 });
@@ -56,7 +56,7 @@ if (clases.length >= 2) {
 }
 
 const secc = tpDe(e, e.espacio).secciones;
-const tpTotal = 8 + contenidos.length + 0;
+const tpTotal = 10 + contenidos.length; // partes del TP sin contar "Mi trabajo completo"
 const tpHechas = Object.entries(secc).filter(([k, s]) => k !== 'final' && (s.estado === 'ok' || s.estado === 'duda')).length;
 const tpEmpezado = Object.values(secc).some(s => s.texto || s.estado === 'ok');
 html += `<div class="paso-rec tp ${tpAbierto ? '' : 'bloqueado'}">
@@ -79,8 +79,7 @@ document.getElementById('cuerpo').innerHTML = `
   <div class="tarjeta lavanda organiza"><h3>📅 Organizá tus tiempos</h3>
     <p>Este recorrido te prepara para presentarte en las instancias de examen de febrero: vas a aprender los temas que te faltan, practicarlos y armar el trabajo práctico que vas a presentar y defender. Tenés tiempo desde diciembre, pero no lo dejes para último momento: <b>es muy importante que organices tus tiempos</b>.</p>
     <ul>
-      <li>Tenés <b>${clases.length} clase${clases.length > 1 ? 's' : ''}</b> con <b>${totalPartes} partes</b> en total. Cada parte lleva entre 30 y 45 minutos.</li>
-      <li>Si hacés <b>una parte por día, cinco días por semana</b>, terminás las clases en unas <b>${Math.max(1, Math.ceil(totalPartes / 5))} semana${Math.ceil(totalPartes / 5) > 1 ? 's' : ''}</b>.</li>
+      <li>Tenés <b>${clases.length} clase${clases.length > 1 ? 's' : ''}</b> con <b>${totalPartes} partes</b> en total. Cada parte lleva aproximadamente 30 minutos.</li>
       <li>Dejá las últimas semanas antes de febrero para el trabajo práctico y para prepararte para defenderlo.</li>
       <li>Trabajá en un lugar tranquilo, con tu carpeta a mano, y anotá tus dudas para las clases de consulta.</li>
     </ul></div>

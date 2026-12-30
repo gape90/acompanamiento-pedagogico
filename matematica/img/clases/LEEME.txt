@@ -5,15 +5,38 @@ Nombre de cada archivo: código de la clase + tema (ej.: mat-4-01-cuadrados.svg)
 Criterio de Matemática (ver CRITERIOS-IMAGENES-MATEMATICA.md en el proyecto):
   · Imágenes solo si son necesarias. Una parte puede no tener ninguna.
   · Ilustraciones propias en SVG, con versión para celular (-movil.svg). Se animan cuando el movimiento
-    muestra la idea; al terminar quedan quietas y completas. Con «reducir movimiento», quietas desde el principio.
+    muestra la idea; al terminar quedan quietas y completas. Con "reducir movimiento", quietas desde el principio.
   · Fotos reales solo cuando la clase habla de un objeto del mundo real. Derechos en CREDITOS.md.
-Si una imagen todavía no está en esta carpeta, la clase muestra «Imagen en preparación» y sigue funcionando.
+Si una imagen todavía no está en esta carpeta, la clase muestra "Imagen en preparación" y sigue funcionando.
 
 Clase 1 · Números irracionales y aproximaciones
-  mat-4-01-cuadrados(.svg / -movil.svg)           parte 1 · animada: 49, 50 y 64 puntos (por qué √50 no es exacta)
-  mat-4-01-truncar-redondear(.svg / -movil.svg)   parte 2 · animada: π cortado a 3 decimales
-  mat-4-01-zoom-pi(.svg / -movil.svg)             parte 3 · animada: tres acercamientos a la recta para acotar π
+  mat-4-01-cuadrados(.svg / -movil.svg)            parte 1 · animada: 49, 50 y 64 puntos (por qué √50 no es exacta)
+  mat-4-01-truncar-redondear(.svg / -movil.svg)    parte 2 · animada: π cortado a 3 decimales
+  mat-4-01-medida-puerta(.svg / -movil.svg)        parte 3 · animada: medir el ancho de una puerta (por defecto y por exceso)
+  mat-4-01-zoom-pi(.svg / -movil.svg)              parte 4 · animada: tres acercamientos a la recta para acotar π
 Clase 2 · Números reales y número áureo
-  mat-4-02-girasol.jpg      parte 3 · foto (CC BY-SA 2.5), movimiento «acercar»: espirales del girasol
+  mat-4-02-conjuntos(.svg / -movil.svg)            parte 1 · esquema: naturales, enteros, racionales e irracionales dentro de los reales
+  mat-4-02-raiz2-compas(.svg / -movil.svg)         parte 1 · animada: ubicar √2 en la recta con la diagonal del cuadrado
+  mat-4-02-unidad-comun(.svg / -movil.svg)         parte 2 · animada: una unidad de 4 cm entra justo en 12 cm y en 8 cm
+  mat-4-02-segmento-aureo(.svg / -movil.svg)       parte 3 · animada: segmento dividido en proporción áurea (a, b, a + b)
+  mat-4-02-girasol.jpg                             parte 3 · foto (CC BY-SA 2.5), movimiento "acercar": espirales del girasol
+Clase 3 · Radicales aritméticos
+  mat-4-03-suma-raices(.svg / -movil.svg)          parte 1 · esquema: √9 + √16 no es √25 (cuadrados de lado 3, 4 y 5)
+Clase 4 · Sucesiones aritméticas y geométricas
+  mat-4-04-palitos(.svg / -movil.svg)              parte 1 · animada: guarda de cuadrados con palitos (4, 7, 10…)
+  mat-4-04-barras(.svg / -movil.svg)               parte 3 · gráfico: aritmética y geométrica con la misma escala
+Clase 5 · Ecuación completa de segundo grado
+  mat-4-05-completar-cuadrado(.svg / -movil.svg)   parte 1 · animada: completar el cuadrado de x² + 6x con áreas
+Clase 7 · Razones trigonométricas y circunferencia trigonométrica
+  mat-4-07-triangulo(.svg / -movil.svg)            parte 1 · esquema: hipotenusa, cateto opuesto y cateto adyacente a α
+  mat-4-07-cuadrantes(.svg / -movil.svg)           parte 2 · animada: los cuatro cuadrantes, sus rangos y signos
+  mat-4-07-simetria(.svg / -movil.svg)             parte 3 · esquema: 30°, 150°, 210° y 330° en la circunferencia
 Clase 8 · Mediciones indirectas
-  mat-4-08-teodolito.jpg    parte 1 · foto (dominio público), movimiento «acercar-izq»: medición de ángulos con teodolito
+  mat-4-08-teodolito.jpg                           parte 1 · foto (CC BY-SA 3.0), movimiento "acercar-izq": medición de ángulos con teodolito
+  mat-4-08-rio(.svg / -movil.svg)                  parte 2 · animada: el río, la base AB, el árbol C y los tres ángulos
+Clase 9 · Medidas de dispersión
+  mat-4-09-dos-ciudades(.svg / -movil.svg)         parte 1 · gráfico: temperaturas de las dos ciudades sobre una recta
+Clase 10 · Probabilidades
+  mat-4-10-dado(.svg / -movil.svg)                 parte 1 · esquema: sucesos "sacar par" y "sacar más que 3" en las caras del dado
+  mat-4-10-interseccion(.svg / -movil.svg)         parte 2 · animada: A ∩ B y la regla del producto
+  mat-4-10-arbol(.svg / -movil.svg)                parte 2 · esquema: árbol de dos extracciones sin reposición

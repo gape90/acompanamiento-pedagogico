@@ -113,7 +113,7 @@
 - geo-4-09-silicon-valley.jpg: Apple Park (Cupertino, California), vista aérea, 4 may. 2019. Arne Müseler. CC BY-SA 3.0 DE. El autor exige que el crédito quede siempre visible con esta forma: "Foto: Arne Müseler / arne-mueseler.com / CC-BY-SA-3.0", con enlace a https://creativecommons.org/licenses/by-sa/3.0/de/deed.de. (Reemplaza a la planta de tratamiento de agua, descartada.)
 - geo-4-09-sala-limpia.jpg: sala limpia del Jefferson Lab (EE. UU.), 14 dic. 2022. Aileen Devlin/Jefferson Lab. Dominio público (PDM). Archivo en Commons: File:Semiconductor_clean_room.
 - geo-4-09-invap.jpg: sala de soporte de misión de INVAP, Bariloche, lanzamiento del SAOCOM 1B, 30 ago. 2020. CONAE. CC BY 4.0. Archivo en Commons: File:SAOCOM_1B_operators_INVAP_launch_day.
-- geo-4-10-terrazas-sapa.jpg: terrazas de arroz en Sapa (Vietnam), 16 dic. 2019. Eerin25. CC0. Archivo en Commons: File:Rice_terraces_in_Vietnam.
+- geo-4-10-terrazas-sapa.jpg: terrazas de arroz en Sapa (Vietnam), 16 dic. 2019. Eerin25. CC0 1.0. Archivo en Commons: File:Rice terraces in Sapa, Vietnam.jpg, https://commons.wikimedia.org/wiki/File:Rice_terraces_in_Sapa,_Vietnam.jpg (reemplaza a File:Rice terraces in Vietnam.jpg, del mismo autor; reducida a 1400 px de ancho).
 - geo-4-10-arrozal.jpg: agricultor trasplantando arroz en Guiguinto (Filipinas), 24 feb. 2022. FBenjr123. CC BY-SA 4.0. Archivo en Commons: File:Bulakenyo_farmer_transplanting_Oryza_sativa_palay_seedling_in_Guiguinto_rice_paddy_01.
 - geo-4-11-gibraltar.jpg: estrecho de Gibraltar, 14 abr. 2023. NASA Earth Observatory. Dominio público. Archivo en Commons: File:The_Strait_of_Gibraltar,_April_2023.
 - geo-4-11-zaatari.jpg: campo de refugiados de Zaatari (Jordania), 18 jul. 2013. Departamento de Estado de EE. UU. Dominio público. Archivo en Commons: File:An_Aerial_View_of_the_Za'atri_Refugee_Camp_(cropped).
@@ -163,3 +163,20 @@
 ## geo-4-12 · Uso en la clase
 
 - Parte 3, `geo-4-12-reclamo-mundial.svg`: esquema elaborado para esta clase. Animación por etapas. La clase no lleva fotos: no se encontró una de una marcha sin carteles legibles.
+
+
+## Cambios del 24/11/2026
+
+- Se quitaron tres fotos: geo-4-06-londres.jpg (clase 6, parte 1), geo-4-07-shibuya.jpg (clase 7, parte 2) y geo-4-09-sala-limpia.jpg (clase 9, parte 2). Se reemplazaron las preguntas que dependían de ellas.
+- Se cambió la foto de la clase 10, parte 1, por File:Rice terraces in Sapa, Vietnam.jpg (Eerin25, CC0 1.0).
+- Las fuentes en pantalla se rehicieron según el listado de créditos revisado: el título lleva a la ficha de la obra y el último enlace, a la licencia o declaración de derechos.
+- Jerusalén: el archivo en Commons es File:Panorama, steden, Jordanië, Bestanddeelnr 254-6116a Panorama of Jerusalem's Old City and Wadi al-Joz before 1937.png. El original ya estaba en blanco y negro; la copia del aula se redujo y se convirtió para la web, sin otra modificación.
+- Sahel: la variante usada es File:Desert greenery ESA19443666.tiff. Se mantiene la fórmula de atribución de ESA y Copernicus.
+- Para revisión institucional: comprobar la aplicabilidad del régimen argentino de dominio público pagante a la foto de San Juan (1944).
+- Barco de la clase 2: el epígrafe ya no menciona el puerto de Santos, porque la ficha de Commons lo ubica en Río de Janeiro. Se reemplazaron las dos preguntas que dependían de ese dato.
+- Apple Park: el crédito usa la forma que pide el autor, "Foto: Arne Müseler / arne-mueseler.com / CC-BY-SA-3.0", con enlace a la licencia.
+
+## Cambios del 30/11/2026
+
+- geo-4-05-produccion-consumo.svg: se rehizo sin cifras, con producción y consumo del mismo año (2024), según el Energy Institute, Statistical Review of World Energy 2025 (miles de barriles diarios): Estados Unidos 20.135 y 18.995; China 4.264 y 16.373,5; Arabia Saudita 10.856 y 3.958,6; Rusia 10.752 y 3.846,3. Producción: crudo, condensados y líquidos del gas natural. Consumo: demanda interna más combustible de aviación y marítimo internacional, sin biocombustibles. Gráfico elaborado para el aula.
+- geo-4-01-mapa-etapas.svg (30/11/2026): el Golán se dibuja junto con Siria, sin línea entre los dos en ninguna etapa; en 1967 queda solo la trama de "Territorios bajo control israelí desde 1967". En el plan de 1947, Jaffa aparece como enclave del Estado árabe. Generado con scripts/mapa_mo.js.

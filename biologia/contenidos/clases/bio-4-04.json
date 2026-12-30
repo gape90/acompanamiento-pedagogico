@@ -24,7 +24,7 @@
     {
      "t": "texto",
      "titulo": "Un sistema de transporte",
-     "texto": "En la clase 3 viste que los nutrientes pasan a la sangre en el intestino delgado y que el oxígeno pasa a la sangre en los alvéolos. Desde ahí, alguien tiene que llevarlos a cada una de tus células. Ese trabajo lo hace el **sistema circulatorio**.\n\nTiene tres partes: el **corazón**, que impulsa la sangre; los **vasos sanguíneos**, por donde la sangre viaja; y la **sangre**, que lleva las sustancias. A las células les entrega oxígeno y nutrientes, y se lleva el dióxido de carbono y los otros desechos que ellas producen."
+     "texto": "En la clase 3 viste que la mayoría de los nutrientes pasa directamente a la sangre en el intestino delgado (las grasas, primero a la linfa), y que el oxígeno pasa a la sangre en los alvéolos. Desde ahí, alguien tiene que llevarlos a cada una de tus células. Ese trabajo lo hace el **sistema circulatorio**.\n\nTiene tres partes: el **corazón**, que impulsa la sangre; los **vasos sanguíneos**, por donde la sangre viaja; y la **sangre**, que lleva las sustancias. A las células les entrega oxígeno y nutrientes, y se lleva el dióxido de carbono y los otros desechos que ellas producen."
     },
     {
      "t": "texto",
@@ -155,10 +155,9 @@
      "titulo": "El sistema circulatorio",
      "src": "img/clases/bio-4-04-circulatorio.svg",
      "tipo": "grafico",
-     "alt": "Ilustración del sistema circulatorio de una persona, de frente. En el centro del pecho está el corazón, entre los dos pulmones. Del corazón salen las arterias, dibujadas en rojo, que en la circulación mayor llevan sangre cargada de oxígeno a todo el cuerpo; la más grande es la arteria aorta. Las venas, dibujadas en azul, devuelven al corazón la sangre con poco oxígeno; las más grandes son las venas cavas.",
-     "epigrafe": "Ilustración: Mariana Ruiz Villarreal (LadyofHats). Los rótulos y la animación se agregaron para esta clase.",
+     "alt": "Ilustración del sistema circulatorio de una persona, de frente. En el centro del pecho está el corazón, entre los dos pulmones. Del corazón salen las arterias, dibujadas en rojo, que en la circulación mayor llevan sangre cargada de oxígeno a todo el cuerpo; la más grande es la arteria aorta. Las venas, dibujadas en azul, devuelven al corazón la sangre con poco oxígeno; las más grandes son las venas cavas. Una nota aclara que el rojo y el azul son colores del dibujo: en el cuerpo, la sangre siempre es roja.",
+     "epigrafe": "[Sistema circulatorio](https://commons.wikimedia.org/wiki/File:Circulatory_System_es.svg). Ilustración: Edoarado, basada en un dibujo de Mariana Ruiz Villarreal (LadyofHats), con modificaciones de Jmarchn. [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/deed.es), vía Wikimedia Commons. Se quitaron los rótulos originales; los rótulos en castellano y la animación se agregaron para esta clase.",
      "src_movil": "img/clases/bio-4-04-circulatorio-movil.svg",
-     "fuente": "Wikimedia Commons (dominio público).",
      "animacion": "svg",
      "_imagen": true
     },
@@ -390,12 +389,12 @@
     {
      "t": "texto",
      "titulo": "Excretar: sacar los desechos de las células",
-     "texto": "Mientras trabajan, tus células producen desechos. En la respiración celular se forma **dióxido de carbono**. Cuando el cuerpo descompone las proteínas que no usa, se forma **urea**, una sustancia que en cantidad sería tóxica. La sangre recoge estos desechos y los lleva hasta los órganos que los sacan del cuerpo. Eso es la **excreción**.\n\nLos desechos salen por tres caminos. El dióxido de carbono sale por los **pulmones**, con el aire que espirás. La **piel** elimina agua, sales y un poco de urea con el **sudor**. Y los **riñones** eliminan la urea, el agua y las sales que sobran con la **orina**.\n\nAtención con una confusión común: la materia fecal no es excreción. Son restos de alimento que nunca entraron a la sangre ni a las células. Su salida se llama **egestión**."
+     "texto": "Mientras trabajan, tus células producen desechos. En la respiración celular se forma **dióxido de carbono**. Cuando el cuerpo descompone las proteínas que no usa, se forma **urea**, una sustancia que en cantidad sería tóxica. La sangre recoge estos desechos y los lleva hasta los órganos que los sacan del cuerpo. Eso es la **excreción**.\n\nLos desechos salen por tres caminos. El dióxido de carbono sale por los **pulmones**, con el aire que espirás. La **piel** elimina agua, sales y un poco de urea con el **sudor**. Y los **riñones** eliminan la urea, el agua y las sales que sobran con la **orina**.\n\nAtención con una confusión común: la materia fecal no es excreción. Está formada sobre todo por restos de alimento que no se absorbieron, bacterias del intestino y células que se desprenden de su pared. Su salida se llama **egestión**."
     },
     {
      "t": "texto",
      "titulo": "El sistema urinario",
-     "texto": "Los **riñones** son dos órganos con forma de poroto, ubicados en la espalda, a los costados de la columna, a la altura de la cintura. Les llega sangre por una arteria y la sangre ya limpia sale por una vena.\n\nLa orina que fabrican baja por dos tubos finos, los **uréteres**, hasta la **vejiga**, una bolsa elástica que la guarda. Cuando la vejiga se llena, sentís ganas de orinar, y la orina sale al exterior por la **uretra**."
+     "texto": "Los **riñones** son dos órganos con forma de poroto, ubicados en la espalda, a los costados de la columna, a la altura de la cintura. Les llega sangre por una arteria y la sangre filtrada sale por una vena.\n\nLa orina que fabrican baja por dos tubos finos, los **uréteres**, hasta la **vejiga**, una bolsa elástica que la guarda. Cuando la vejiga se llena, sentís ganas de orinar, y la orina sale al exterior por la **uretra**."
     },
     {
      "t": "imagen",
@@ -403,7 +402,7 @@
      "src": "img/clases/bio-4-04-urinario.svg",
      "tipo": "grafico",
      "alt": "Ilustración del abdomen de una persona, vista de frente, con el sistema urinario. A los dos lados de la columna están los riñones; el de la derecha del dibujo está cortado al medio. A cada riñón llegan una arteria y sale una vena. De cada riñón baja un uréter hasta la vejiga, y de la vejiga sale la uretra. En transparencia se ven el hígado, el intestino grueso y los huesos de la cadera.",
-     "epigrafe": "Ilustración: Jordi March i Nogué, CC BY-SA 3.0, vía Wikimedia Commons. Adaptada para esta clase.",
+     "epigrafe": "[Sistema urinario](https://commons.wikimedia.org/wiki/File:Urinary_system.svg). Ilustración: Jordi March i Nogué, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/deed.es), vía Wikimedia Commons. Se reemplazaron los números por rótulos en castellano; esta versión adaptada se comparte con la misma licencia.",
      "src_movil": "img/clases/bio-4-04-urinario-movil.svg",
      "animacion": "svg",
      "_imagen": true
@@ -414,7 +413,7 @@
      "vista": "95 15 245 360",
      "consigna": "En este dibujo del cuerpo hay seis puntos marcados. Leé cada pregunta y tocá el punto que corresponde.",
      "alt": "Ilustración del cuerpo humano con sus arterias y venas, el corazón, los pulmones y los riñones. Hay seis puntos para tocar: en la cabeza, en el corazón, en cada pulmón y en cada riñón.",
-     "fuente": "Ilustración: Mariana Ruiz Villarreal (LadyofHats), vía Wikimedia Commons (dominio público).",
+     "fuente": "[Sistema circulatorio](https://commons.wikimedia.org/wiki/File:Circulatory_System_es.svg). Ilustración: Edoarado, basada en un dibujo de Mariana Ruiz Villarreal (LadyofHats), con modificaciones de Jmarchn. [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/deed.es), vía Wikimedia Commons. Se quitaron los rótulos originales; los rótulos en castellano y la animación se agregaron para esta clase.",
      "puntos": [
       {
        "id": "cerebro",
@@ -490,15 +489,15 @@
     {
      "t": "texto",
      "titulo": "Cómo limpian la sangre los riñones",
-     "texto": "Cada riñón tiene alrededor de un millón de unidades microscópicas que filtran la sangre: las **nefronas**. El trabajo tiene dos pasos.\n\nPrimero, el **filtrado**. De la sangre pasa a la nefrona un líquido con agua, sales, glucosa y urea. Las células de la sangre y las proteínas grandes no pasan: se quedan en la sangre.\n\nDespués, la **reabsorción**. Lo que el cuerpo todavía necesita vuelve a la sangre: toda la glucosa, gran parte del agua y las sales que hacen falta. Lo que queda en la nefrona (la urea, el agua y las sales que sobran) forma la **orina**."
+     "texto": "Cada riñón tiene alrededor de un millón de unidades microscópicas que filtran la sangre: las **nefronas**. El trabajo tiene tres pasos.\n\nPrimero, el **filtrado**. De la sangre pasa a la nefrona un líquido con agua, sales, glucosa y urea. Las células de la sangre y las proteínas grandes no pasan: se quedan en la sangre.\n\nDespués, la **reabsorción**. Lo que el cuerpo todavía necesita vuelve a la sangre: toda la glucosa, gran parte del agua, las sales que hacen falta y una parte de la urea.\n\nAl mismo tiempo ocurre la **secreción**: algunas sustancias de desecho pasan directamente de la sangre a la nefrona para eliminarse.\n\nLo que queda en la nefrona (el resto de la urea, el agua, las sales que sobran y lo que se secretó) forma la **orina**."
     },
     {
      "t": "imagen",
      "titulo": "La sangre antes y después de pasar por el riñón",
      "src": "img/clases/bio-4-04-rinon.svg",
      "tipo": "grafico",
-     "alt": "Ilustración de un riñón cortado al medio. Por la arteria renal llega la sangre, que trae agua, sales, glucosa y urea. Por la vena renal sale la sangre limpia, con agua, sales y glucosa, y sin urea. Por el uréter baja la orina, con urea, agua y las sales que sobran. Unos puntos de colores recorren los tres caminos.",
-     "epigrafe": "Ilustración: Piotr Michał Jaworski, CC BY-SA 3.0, vía Wikimedia Commons. Adaptada para esta clase.",
+     "alt": "Ilustración de un riñón cortado al medio. Por la arteria renal llega la sangre, que trae agua, sales, glucosa y urea. Por la vena renal sale la sangre filtrada, con agua, sales, glucosa y menos urea. Por el uréter baja la orina, con urea, agua y las sales que sobran. Unos puntos de colores recorren los tres caminos.",
+     "epigrafe": "[Estructuras del riñón](https://commons.wikimedia.org/wiki/File:KidneyStructures_PioM.svg). Ilustración: Piotr Michał Jaworski (PioM), [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/deed.es), vía Wikimedia Commons. Se reemplazaron los rótulos originales por rótulos en castellano y se agregó animación; esta versión adaptada se comparte con la misma licencia.",
      "src_movil": "img/clases/bio-4-04-rinon-movil.svg",
      "animacion": "svg",
      "_imagen": true
@@ -506,12 +505,12 @@
     {
      "t": "ejemplo",
      "titulo": "Pensalo así: ordenar la mochila",
-     "texto": "Al final de la semana das vuelta la mochila sobre la cama: cae lo chico, y lo grande, como la carpeta, queda adentro. Eso es el filtrado. Después volvés a guardar lo que vas a usar, como la cartuchera y los cuadernos: eso es la reabsorción. Lo que queda en la cama, como los papelitos y los envoltorios, va a la basura: esa es la orina."
+     "texto": "Al final de la semana das vuelta la mochila sobre la cama: cae lo chico, y lo grande, como la carpeta, queda adentro. Eso es el filtrado. Después volvés a guardar lo que vas a usar, como la cartuchera y los cuadernos: eso es la reabsorción. Y si en el fondo de la mochila encontrás algo que no sirve, lo sacás vos para tirarlo: eso es la secreción. Lo que queda en la cama, como los papelitos y los envoltorios, va a la basura: esa es la orina."
     },
     {
      "t": "completar",
      "consigna": "Completá el texto con las palabras que corresponden.",
-     "texto": "En las [[nefronas]] la sangre se filtra. Después, la glucosa y gran parte del agua vuelven a la sangre: es la [[reabsorción]]. Lo que queda forma la orina, que baja por los [[uréteres]] hasta la [[vejiga]] y sale por la uretra.",
+     "texto": "En las [[nefronas]] la sangre se filtra. Después, la glucosa y gran parte del agua vuelven a la sangre: es la [[reabsorción]]. Algunos desechos pasan directamente de la sangre a la nefrona: es la secreción. Lo que queda forma la orina, que baja por los [[uréteres]] hasta la [[vejiga]] y sale por la uretra.",
      "explicacion": "Ese es el camino completo: del filtrado en las nefronas a la salida de la orina.",
      "pista": "Releé los textos Cómo limpian la sangre los riñones y El sistema urinario."
     },
@@ -537,7 +536,7 @@
     {
      "t": "destacado",
      "titulo": "Para recordar",
-     "texto": "La **excreción** saca del cuerpo los desechos de las células: el dióxido de carbono sale por los pulmones, el sudor por la piel y la **urea** por los riñones, con la orina. En las **nefronas** de los riñones hay **filtrado** y **reabsorción**. La orina pasa por los **uréteres**, se guarda en la **vejiga** y sale por la **uretra**. Los riñones también regulan el agua y las sales del medio interno."
+     "texto": "La **excreción** saca del cuerpo los desechos de las células: el dióxido de carbono sale por los pulmones, el sudor por la piel y la **urea** por los riñones, con la orina. En las **nefronas** de los riñones hay **filtrado**, **reabsorción** y **secreción**. La orina pasa por los **uréteres**, se guarda en la **vejiga** y sale por la **uretra**. Los riñones también regulan el agua y las sales del medio interno."
     },
     {
      "t": "verificar",
@@ -571,7 +570,7 @@
      "¿Qué desechos producen las células y de dónde salen?",
      "¿Por qué la materia fecal no es excreción?",
      "¿Qué órganos forman el sistema urinario?",
-     "¿Qué pasa en el filtrado y en la reabsorción?",
+     "¿Qué pasa en el filtrado, en la reabsorción y en la secreción?",
      "¿Cómo ayudan los riñones a la homeostasis?"
     ]
    },
@@ -586,7 +585,7 @@
      "tipo": "vf",
      "texto": "La materia fecal es un producto de la excreción.",
      "respuesta": false,
-     "explicacion": "Es egestión: son restos de alimento que no entraron a las células."
+     "explicacion": "Es egestión: está formada sobre todo por restos de alimento que no se absorbieron, bacterias y células del intestino."
     },
     {
      "tipo": "vf",
@@ -716,7 +715,7 @@
      "tipo": "mc",
      "pregunta": "¿Por qué la materia fecal no se considera excreción?",
      "opciones": [
-      "Porque son restos que no entraron a las células",
+      "Porque son sobre todo restos que no se absorbieron",
       "Porque sale del cuerpo a través de los riñones",
       "Porque tiene mucha urea",
       "Porque la fabrican los pulmones"
@@ -1084,20 +1083,6 @@
   {
    "palabra": "Nefrona",
    "definicion": "Unidad del riñón que filtra la sangre y forma la orina."
-  }
- ],
- "errores_frecuentes": [
-  {
-   "error": "Las arterias siempre llevan sangre con oxígeno.",
-   "aclaracion": "Una arteria es la que saca la sangre del corazón. La arteria pulmonar lleva sangre con poco oxígeno hacia los pulmones."
-  },
-  {
-   "error": "La materia fecal es un desecho de la excreción.",
-   "aclaracion": "Son restos de alimento que no entraron a las células. Su salida se llama egestión; la excreción saca los desechos de las células."
-  },
-  {
-   "error": "Los riñones fabrican la urea.",
-   "aclaracion": "La urea se forma cuando el cuerpo descompone proteínas. Los riñones la sacan de la sangre y la eliminan con la orina."
   }
  ],
  "para_ir_mas_alla": {

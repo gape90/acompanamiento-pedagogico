@@ -29,7 +29,7 @@
     {
      "t": "texto",
      "titulo": "De qué está hecho un hueso",
-     "texto": "El hueso es un tejido vivo: tiene células, vasos sanguíneos y nervios. Sus células se llaman **osteocitos** y están rodeadas de una **matriz**, el material que las envuelve, que tiene dos componentes:\n\nUna proteína, el **colágeno**, que le da cierta flexibilidad. Si no lo tuviera, el hueso se partiría como una tiza.\n\nSales minerales de **calcio** y **fósforo**, que le dan dureza.\n\nPor fuera, el hueso es macizo: es el **hueso compacto**. Por dentro y en los extremos tiene una trama con muchos huecos, como una esponja dura: es el **hueso esponjoso**."
+     "texto": "El hueso es un tejido vivo: tiene células, vasos sanguíneos y nervios. Sus células principales son los **osteocitos**, rodeados de una **matriz**, el material que los envuelve, que tiene dos componentes:\n\nUna proteína, el **colágeno**, que le da cierta flexibilidad. Si no lo tuviera, el hueso se partiría como una tiza.\n\nSales minerales de **calcio** y **fósforo**, que le dan dureza.\n\nPor fuera, el hueso es macizo: es el **hueso compacto**. Por dentro y en los extremos tiene una trama con muchos huecos, como una esponja dura: es el **hueso esponjoso**.\n\nAdemás de los osteocitos, hay otras células: los **osteoblastos** fabrican hueso nuevo y los **osteoclastos** eliminan el viejo. Por eso el hueso se renueva toda la vida."
     },
     {
      "t": "imagen",
@@ -37,7 +37,7 @@
      "src": "img/clases/bio-4-05-esqueleto.svg",
      "tipo": "grafico",
      "alt": "Ilustración de un esqueleto humano de frente. Están coloreados según su forma: en azul, huesos largos, como el fémur del muslo y el húmero del brazo; en verde, huesos cortos, como los de la muñeca; en rosa, huesos planos, como los del cráneo, las costillas y el omóplato.",
-     "epigrafe": "Ilustración: Mikael Häggström, dominio público, vía Wikimedia Commons. Adaptada para esta clase.",
+     "epigrafe": "[Esqueleto humano](https://commons.wikimedia.org/wiki/File:Human_skeleton_front_-_no_labels.svg). Ilustración: Mikael Häggström, dominio público, vía Wikimedia Commons. Adaptada para esta clase.",
      "src_movil": "img/clases/bio-4-05-esqueleto-movil.svg",
      "animacion": "svg",
      "_imagen": true
@@ -80,7 +80,7 @@
     {
      "t": "texto",
      "titulo": "Cómo es una articulación móvil",
-     "texto": "En una articulación móvil, los extremos de los huesos están cubiertos por **cartílago**, un tejido liso y algo elástico que evita que hueso roce contra hueso. Entre ellos hay una cavidad con **líquido sinovial**, que lubrica como el aceite en una bisagra. Una **envoltura** fibrosa cierra la articulación, y los **ligamentos**, unas bandas muy resistentes, unen un hueso con el otro."
+     "texto": "En una articulación móvil, los extremos de los huesos están cubiertos por **cartílago**, un tejido liso y algo elástico que evita que un hueso roce contra el otro. Entre ellos hay una cavidad con **líquido sinovial**, que lubrica como el aceite en una bisagra. Una **envoltura** fibrosa cierra la articulación, y los **ligamentos**, unas bandas muy resistentes, unen un hueso con el otro."
     },
     {
      "t": "opcion",
@@ -147,7 +147,7 @@
      "¿Qué funciones cumplen los huesos, además de sostener?",
      "¿Qué aporta el colágeno y qué aportan las sales de calcio y fósforo?",
      "¿En qué se diferencian el hueso compacto y el esponjoso?",
-     "¿Cómo se clasifican los huesos por su forma? Dá un ejemplo de cada uno.",
+     "¿Cómo se clasifican los huesos por su forma? Da un ejemplo de cada uno.",
      "¿Qué tipos de articulaciones hay y qué partes tiene una articulación móvil?"
     ]
    },
@@ -369,7 +369,7 @@
     {
      "t": "texto",
      "titulo": "Cómo se contrae un músculo",
-     "texto": "Cada músculo esquelético está formado por miles de **fibras musculares**, células largas y finas. Dentro de ellas hay dos proteínas, la **actina** y la **miosina**, que se deslizan una sobre otra y acortan la fibra. Cuando muchas fibras se acortan a la vez, el músculo se **contrae**.\n\nPara deslizarse, esas proteínas gastan energía del **ATP**, la \"pila recargable\" de la clase 1. Por eso, cuando hacés ejercicio, tus músculos usan más glucosa y más oxígeno.\n\nLos músculos esqueléticos se unen a los huesos por medio de los **tendones**, unos cordones muy resistentes. Cuando el músculo se contrae, tira del tendón y el tendón tira del hueso."
+     "texto": "Cada músculo esquelético está formado por miles de **fibras musculares**, células largas y finas. Dentro de ellas hay dos proteínas, la **actina** y la **miosina**, que se deslizan una sobre otra y generan tensión, lo que puede acortar la fibra. Cuando muchas fibras trabajan a la vez, el músculo se **contrae**: genera tensión y puede acortarse, y así produce un movimiento.\n\nPara deslizarse, esas proteínas gastan energía del **ATP**, la \"pila recargable\" de la clase 1. Por eso, cuando hacés ejercicio, tus músculos usan más glucosa y más oxígeno.\n\nLos músculos esqueléticos se unen a los huesos por medio de los **tendones**, unos cordones muy resistentes. Cuando el músculo se contrae, tira del tendón y el tendón tira del hueso."
     },
     {
      "t": "opcion",
@@ -377,7 +377,7 @@
      "pregunta": "Una de estas frases sobre los músculos tiene un error. ¿Cuál?",
      "opciones": [
       "Los tendones unen los músculos con los huesos.",
-      "La actina y la miosina se deslizan y acortan la fibra.",
+      "La actina y la miosina se deslizan y generan tensión en la fibra.",
       "El músculo cardíaco se contrae cuando vos lo decidís.",
       "Para contraerse, el músculo gasta energía del ATP."
      ],
@@ -388,7 +388,7 @@
     {
      "t": "texto",
      "titulo": "Los músculos tiran, pero no empujan",
-     "texto": "Un músculo solo puede hacer fuerza cuando se contrae, y al contraerse tira. No puede empujar. Por eso los músculos trabajan **en pares**: mientras uno se contrae, el otro se relaja. A esos pares se los llama **músculos antagonistas**."
+     "texto": "Un músculo solo puede hacer fuerza cuando se contrae, y al contraerse tira. No puede empujar. Por eso los músculos trabajan **en pares**: en general, mientras uno se contrae, el otro se relaja. A esos pares se los llama **músculos antagonistas**."
     },
     {
      "t": "brazo",
@@ -472,12 +472,12 @@
     {
      "t": "destacado",
      "titulo": "Para recordar",
-     "texto": "Hay tres tipos de tejido muscular: **esquelético** (voluntario), **liso** y **cardíaco** (involuntarios). La **contracción** ocurre cuando la **actina** y la **miosina** se deslizan y acortan las fibras, gastando ATP. Los **tendones** unen músculo y hueso. Los músculos solo tiran, por eso trabajan en pares **antagonistas**, como el bíceps y el tríceps. La **locomoción** es el movimiento que traslada todo el cuerpo."
+     "texto": "Hay tres tipos de tejido muscular: **esquelético** (voluntario), **liso** y **cardíaco** (involuntarios). La **contracción** ocurre cuando la **actina** y la **miosina** se deslizan y generan tensión, gastando ATP; así las fibras pueden acortarse. Los **tendones** unen músculo y hueso. Los músculos generan fuerza al contraerse. Muchos trabajan en pares **antagonistas**, como el bíceps y el tríceps. La **locomoción** es el movimiento que traslada todo el cuerpo."
     },
     {
      "t": "revelar",
      "pregunta": "Pensá: ¿por qué después de correr mucho respirás rápido aunque ya estés quieto? Usá lo que viste sobre el ATP y la respiración celular.",
-     "respuesta": "Tus músculos gastaron mucho ATP y lo recargan con la respiración celular, que necesita oxígeno. Por un rato siguen pidiendo más oxígeno y produciendo dióxido de carbono, y por eso respirás rápido hasta que todo vuelve a lo normal."
+     "respuesta": "Tus músculos gastaron mucho ATP y lo recargan con la respiración celular, que necesita oxígeno. Por un rato siguen pidiendo más oxígeno y produciendo dióxido de carbono, y por eso respirás rápido hasta que todo vuelve al equilibrio."
     }
    ],
    "carpeta": {
@@ -539,7 +539,7 @@
       "Gluten y caseína"
      ],
      "correcta": 0,
-     "explicacion": "Al deslizarse, acortan la fibra muscular."
+     "explicacion": "Al deslizarse, generan tensión y pueden acortar la fibra muscular."
     },
     {
      "tipo": "mc",
@@ -563,7 +563,7 @@
       "Músculos cardíacos"
      ],
      "correcta": 0,
-     "explicacion": "Uno se contrae mientras el otro se relaja."
+     "explicacion": "En general, uno se contrae mientras el otro se relaja."
     },
     {
      "tipo": "mc",
@@ -674,7 +674,7 @@
     {
      "t": "texto",
      "titulo": "No todos los esqueletos están adentro",
-     "texto": "Los animales sostienen su cuerpo de distintas maneras:\n\nLos **vertebrados**, como los peces, las aves y las personas, tienen un **endoesqueleto**: un esqueleto interno de huesos que crece junto con el animal.\n\nLos **artrópodos**, como los insectos, las arañas y los cangrejos, tienen un **exoesqueleto**: una cubierta externa dura, hecha de una sustancia llamada **quitina**. Como no crece, el animal tiene que cambiarla por una nueva cada tanto: es la **muda**.\n\nOtros, como la lombriz de tierra, tienen un **esqueleto hidrostático**: un líquido a presión dentro del cuerpo, sobre el que hacen fuerza los músculos."
+     "texto": "Los animales sostienen su cuerpo de distintas maneras:\n\nLos **vertebrados**, como los peces, las aves y las personas, tienen un **endoesqueleto**: un esqueleto interno que crece junto con el animal. En casi todos es de hueso; en los tiburones y las rayas, de cartílago.\n\nLos **artrópodos**, como los insectos, las arañas y los cangrejos, tienen un **exoesqueleto**: una cubierta externa dura, hecha de una sustancia llamada **quitina**. Como no crece, cada tanto el animal la reemplaza: la nueva cubierta se forma debajo de la vieja, el animal se desprende de la vieja y la nueva se estira antes de endurecerse. Es la **muda**.\n\nOtros, como la lombriz de tierra, tienen un **esqueleto hidrostático**: un líquido a presión dentro del cuerpo, sobre el que hacen fuerza los músculos."
     },
     {
      "t": "imagen",
@@ -704,7 +704,7 @@
       [
        "De qué está hecho",
        "Huesos (y cartílago)",
-       "Quitina",
+       "Quitina y proteínas; en los crustáceos, como el cangrejo, también sales de calcio",
        "Líquido rodeado de músculos"
       ],
       [
@@ -722,9 +722,14 @@
      ]
     },
     {
+     "t": "dato",
+     "titulo": "Una armadura sobre el esqueleto",
+     "texto": "Los armadillos tienen placas de hueso en la piel que los protegen como una armadura. En las tortugas, esas placas se sueldan a las costillas y a la columna y forman el caparazón."
+    },
+    {
      "t": "verificar",
      "etiqueta": "Completá el dato",
-     "consigna": "¿Cómo se llama el proceso en el que un insecto cambia su exoesqueleto por uno nuevo y más grande?",
+     "consigna": "¿Cómo se llama el proceso en el que un insecto reemplaza su exoesqueleto por uno más grande?",
      "respuesta": "muda",
      "acepta": [
       "muda",
@@ -732,7 +737,7 @@
       "mudar"
      ],
      "formato": "Escribí una sola palabra.",
-     "explicacion": "Como el exoesqueleto de quitina no crece, el animal lo deja y forma uno nuevo.",
+     "explicacion": "Como el exoesqueleto no crece, el animal lo reemplaza: el nuevo se forma debajo del viejo y se endurece después de la muda.",
      "pista1": "Pensá en qué le pasa a un animal cuyo esqueleto externo no puede crecer.",
      "relee": "Releé el texto No todos los esqueletos están adentro."
     },
@@ -747,7 +752,7 @@
      "src": "img/clases/bio-4-05-homologos.svg",
      "tipo": "grafico",
      "alt": "Ilustración de los huesos de la extremidad de adelante de cuatro vertebrados: una persona, un perro, un ave y una ballena. En los cuatro, los huesos equivalentes tienen el mismo color: el húmero, el radio y el cúbito, los huesos de la muñeca y los de la mano. Cambian la forma y el tamaño: en el ave los huesos de la mano son pocos y largos, y en la ballena son anchos y forman la aleta.",
-     "epigrafe": "Ilustración: Vladlen666, traducción de Angelito7, CC0, vía Wikimedia Commons. Adaptada para esta clase. Las extremidades no están a la misma escala.",
+     "epigrafe": "[Extremidades homólogas](https://commons.wikimedia.org/wiki/File:Homology_vertebrates-es.svg). Ilustración: Vladlen666, traducción de Angelito7, [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/deed.es), vía Wikimedia Commons. Adaptada para esta clase. Las extremidades no están a la misma escala.",
      "src_movil": "img/clases/bio-4-05-homologos-movil.svg",
      "animacion": "svg",
      "_imagen": true
@@ -827,7 +832,7 @@
      "¿Dónde está y de qué está hecho cada tipo de esqueleto?",
      "¿Por qué los artrópodos tienen que mudar?",
      "¿Qué huesos comparten la persona, el perro, el ave y la ballena?",
-     "¿Qué es una adaptación? Dá un ejemplo.",
+     "¿Qué es una adaptación? Da un ejemplo.",
      "¿Qué diferencia hay entre estructuras homólogas y análogas?"
     ]
    },
@@ -878,7 +883,7 @@
       "Colágeno"
      ],
      "correcta": 0,
-     "explicacion": "Es una cubierta externa y dura."
+     "explicacion": "Sobre todo de quitina, con proteínas. En los crustáceos, como el cangrejo, también tiene sales de calcio."
     },
     {
      "tipo": "mc",
@@ -938,7 +943,7 @@
       "Porque se le rompe el cartílago"
      ],
      "correcta": 0,
-     "explicacion": "Lo deja y forma uno nuevo, más grande."
+     "explicacion": "El nuevo se forma debajo del viejo: el cangrejo se desprende del viejo y el nuevo se estira antes de endurecerse."
     }
    ],
    "palabras": [
@@ -948,7 +953,7 @@
     },
     {
      "palabra": "MUDA",
-     "pista": "Cambio del exoesqueleto por uno nuevo."
+     "pista": "Reemplazo del exoesqueleto, que no crece."
     },
     {
      "palabra": "HOMÓLOGAS",
@@ -1016,7 +1021,7 @@
   },
   {
    "palabra": "Músculos antagonistas",
-   "definicion": "Pares de músculos que trabajan opuestos: uno se contrae mientras el otro se relaja."
+   "definicion": "Pares de músculos que trabajan opuestos: en general, uno se contrae mientras el otro se relaja."
   },
   {
    "palabra": "Exoesqueleto",
@@ -1025,20 +1030,6 @@
   {
    "palabra": "Estructuras homólogas",
    "definicion": "Estructuras con el mismo origen y la misma organización de huesos, cumplan o no la misma función; son evidencia de un antepasado común."
-  }
- ],
- "errores_frecuentes": [
-  {
-   "error": "Los huesos son materiales sin vida.",
-   "aclaracion": "Son tejido vivo: tienen células, vasos sanguíneos y nervios, y en su médula se fabrican células de la sangre."
-  },
-  {
-   "error": "Un músculo puede empujar el hueso.",
-   "aclaracion": "Los músculos solo tiran al contraerse. Por eso trabajan en pares antagonistas."
-  },
-  {
-   "error": "El ala de un ave y la de una mariposa son estructuras homólogas.",
-   "aclaracion": "Son análogas: cumplen la misma función, pero tienen distinto origen. La de la mariposa no tiene huesos."
   }
  ],
  "para_ir_mas_alla": {

@@ -5,6 +5,7 @@ import { leer, guardar, capsula, capHecha, progresoClase, esc, md, norm, consign
 import { AJUSTES } from './config.js';
 import { montarSim } from './simulaciones.js';
 import { juegosPara, abrirJuego } from './juegos.js';
+import { confirmarAvance } from './aviso.js';
 
 const parr = s => (s || '').split(/\n\n+/).map(p => `<p>${md(p)}</p>`).join('');
 const mezclar = a => { const b = [...a]; for (let i = b.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [b[i], b[j]] = [b[j], b[i]]; } return b; };
@@ -45,7 +46,8 @@ export function montarClase(root, clase) {
   const guardarE = () => guardar(e);
   // Avisa al asistente qué parte se ve en pantalla, para que solo ofrezca los temas de esa parte
   const contexto = parte => { document.body.dataset.capsula = `${clase.id}|${parte}`; document.dispatchEvent(new Event('capsula')); };
-  const disponible = i => i === 0 || AJUSTES.MODO_PRUEBA || capHecha(e, clase.id, clase.capsulas[i - 1].id);
+  // Nada queda bloqueado: todas las partes y el cierre están siempre disponibles
+  const disponible = () => true;
 
   function pintar() {
     e = leer();
@@ -58,7 +60,7 @@ export function montarClase(root, clase) {
       <div class="tabs-caps" role="tablist">${clase.capsulas.map((c, i) => {
         const h = capHecha(e, clase.id, c.id), d = disponible(i);
         return `<button class="tab-cap ${i === actual ? 'activa' : ''} ${h ? 'hecha' : ''} ${d ? '' : 'bloq'}" data-i="${i}" ${d ? '' : 'disabled'} role="tab">${h ? '✓' : d ? (i + 1) : '🔒'} ${esc(c.titulo)}</button>`;
-      }).join('')}${(p.partesListas || AJUSTES.MODO_PRUEBA) ? `<button class="tab-cap ${actual === 'cierre' ? 'activa' : ''} ${p.autoev ? 'hecha' : ''}" data-i="cierre">${p.autoev ? '✓' : '🎓'} Cierre</button>` : ''}</div>
+      }).join('')}<button class="tab-cap ${actual === 'cierre' ? 'activa' : ''} ${p.autoev ? 'hecha' : ''}" data-i="cierre">${p.autoev ? '✓' : '🎓'} Cierre</button></div>
       <div id="cap"></div>`;
     root.querySelectorAll('.tab-cap').forEach(b => b.onclick = () => { actual = b.dataset.i === 'cierre' ? 'cierre' : +b.dataset.i; pintar(); window.scrollTo({ top: 0, behavior: 'smooth' }); });
     if (actual === 'cierre') cierre(root.querySelector('#cap')); else capsulaUI(root.querySelector('#cap'), actual);
@@ -84,51 +86,39 @@ export function montarClase(root, clase) {
         e = leer(); const c2 = capsula(e, clase.id, cap.id);
         if (c2.bloques[k]) return;
         c2.bloques[k] = true; guardarE();
-        actualizarCandado();
+        pintarFinales();
       };
       const cuenta = renderBloque(w, b, { resuelto, marcar });
       if (cuenta) interactivos.push(k);
     });
 
     const carpetaHost = host.querySelector('.carpeta-zona');
-    function actualizarCandado() {
-      const e2 = leer(); const c2 = capsula(e2, clase.id, cap.id);
-      const falta = interactivos.filter(k => !c2.bloques?.[k]).length;
-      carpetaUI(carpetaHost, cap, falta, () => { pintarFinales(); });
-    }
+    // "Tu carpeta" está siempre visible: se dibuja una sola vez
+    function actualizarCandado() { carpetaUI(carpetaHost, cap, () => { pintarFinales(); }); }
+    const pendientes = () => { const c2 = capsula(leer(), clase.id, cap.id); return interactivos.filter(k => !c2.bloques?.[k]).length; };
     function pintarFinales() {
       const e2 = leer();
       const hecha = capHecha(e2, clase.id, cap.id);
-      const libre = hecha || AJUSTES.MODO_PRUEBA;
-      juegosUI(host.querySelector('.juegos-zona'), cap, i, libre);
+      juegosUI(host.querySelector('.juegos-zona'), cap, i, hecha);
       const nav = host.querySelector('.nav-zona');
-      if (libre) {
-        const ult = i === clase.capsulas.length - 1;
-        nav.innerHTML = `<div class="acciones no-print">${ult
-          ? `<button class="btn" id="sig">Ir al cierre de la clase →</button>`
-          : `<button class="btn" id="sig">Siguiente parte →</button>`}</div>`;
-        nav.querySelector('#sig').onclick = () => { actual = ult ? 'cierre' : i + 1; pintar(); window.scrollTo({ top: 0, behavior: 'smooth' }); };
-        const tabs = root.querySelectorAll('.tab-cap');
-        tabs.forEach((t, n) => { if (n === i && hecha) { t.classList.add('hecha'); t.textContent = '✓ ' + cap.titulo; } if (n === i + 1 && !ult) { t.disabled = false; t.classList.remove('bloq'); if (!capHecha(e2, clase.id, clase.capsulas[n].id)) t.textContent = (n + 1) + ' ' + clase.capsulas[n].titulo; } });
-        const p = progresoClase(e2, clase); root.querySelector('.clase-cab .barra i').style.width = p.pct + '%';
-        if (ult && !root.querySelector('[data-i="cierre"]')) {
-          const b = document.createElement('button'); b.className = 'tab-cap'; b.dataset.i = 'cierre'; b.textContent = '🎓 Cierre';
-          b.onclick = () => { actual = 'cierre'; pintar(); }; root.querySelector('.tabs-caps').appendChild(b);
-        }
-      } else nav.innerHTML = '';
+      const ult = i === clase.capsulas.length - 1;
+      nav.innerHTML = `<div class="acciones no-print"><button class="btn" id="sig">${ult ? 'Ir al cierre de la clase →' : 'Siguiente parte →'}</button></div>`;
+      nav.querySelector('#sig').onclick = async () => {
+        if (!(await confirmarAvance(pendientes()))) return;
+        actual = ult ? 'cierre' : i + 1; pintar(); window.scrollTo({ top: 0, behavior: 'smooth' });
+      };
+      const tabs = root.querySelectorAll('.tab-cap');
+      if (hecha) tabs.forEach((t, n) => { if (n === i) { t.classList.add('hecha'); t.textContent = '✓ ' + cap.titulo; } });
+      const p = progresoClase(e2, clase); root.querySelector('.clase-cab .barra i').style.width = p.pct + '%';
     }
     actualizarCandado(); pintarFinales();
   }
 
   /* ---------- carpeta ---------- */
   // La actividad de la carpeta se hace en la carpeta de papel y la corrige el docente: acá solo se muestra la consigna.
-  function carpetaUI(host, cap, falta, alCambiar) {
+  function carpetaUI(host, cap, alCambiar) {
     const cp = cap.carpeta; if (!cp) { host.innerHTML = ''; return; }
     e = leer(); const est = capsula(e, clase.id, cap.id);
-    if (falta > 0 && !AJUSTES.MODO_PRUEBA) {
-      host.innerHTML = `<div class="carpeta bloqueada"><p class="aviso-bloqueo"><span>🔒</span><span>Para desbloquear la última sección, "Tu carpeta", resolvé las actividades propuestas.<small>Te ${falta === 1 ? 'falta 1 actividad' : `faltan ${falta} actividades`}: están arriba, con fondo blanco. Las que ya resolviste quedan en verde.</small></span></p></div>`;
-      return;
-    }
     host.innerHTML = `<div class="carpeta">
       <h3>📒 Tu carpeta</h3>
       <p class="carpeta-intro">Esta actividad la hacés en tu carpeta, con tus palabras. Tu profesor o profesora la va a corregir.</p>
@@ -142,9 +132,9 @@ export function montarClase(root, clase) {
   function juegosUI(host, cap, i, hecha) {
     const lista = juegosPara(cap, clase.id, i);
     if (!lista.length) { host.innerHTML = ''; return; }
-    host.innerHTML = `<div class="juegos-panel ${hecha ? '' : 'bloq'}"><h3>🎮 Practicá con juegos</h3>
-      <p class="ayuda" style="margin:0">${hecha ? 'Terminaste esta parte: jugá para fijar lo aprendido. No es obligatorio, pero ayuda mucho.' : 'Los juegos se habilitan cuando terminás esta parte: actividades resueltas y la casilla "Ya lo escribí en mi carpeta" marcada.'}</p>
-      <div class="juegos-grid">${lista.map(j => `<button class="juego-card" data-j="${j.id}" ${hecha ? '' : 'disabled'}><span class="ic">${hecha ? j.icono : '🔒'}</span>${j.nombre}<small>${j.desc}</small></button>`).join('')}</div></div>`;
+    host.innerHTML = `<div class="juegos-panel"><h3>🎮 Practicá con juegos</h3>
+      <p class="ayuda" style="margin:0">Jugá para fijar lo aprendido en esta parte. No es obligatorio, pero ayuda mucho.</p>
+      <div class="juegos-grid">${lista.map(j => `<button class="juego-card" data-j="${j.id}"><span class="ic">${j.icono}</span>${j.nombre}<small>${j.desc}</small></button>`).join('')}</div></div>`;
     host.querySelectorAll('.juego-card').forEach(b => b.onclick = () => {
       abrirJuego(b.dataset.j, cap, {
         onFin: (t, p) => { e = leer(); const c = capsula(e, clase.id, cap.id); c.juegos ??= {}; c.juegos[t] = Math.max(c.juegos[t] || 0, p); guardarE(); },
@@ -171,7 +161,13 @@ export function montarClase(root, clase) {
     <div class="tarjeta no-print siguiente-paso"><h3>👉 ¿Y ahora?</h3>
       <p>Si ya terminaste <b>todas las clases que elegiste</b>, volvé a "Mi recorrido" y entrá a <b>"Mi trabajo práctico y la defensa"</b>: ahí armás el trabajo que vas a presentar y te preparás para defenderlo.</p>
       ${hayLMS() ? '<p>Para salir de la clase, tocá el botón <b>"Salir de la actividad"</b>, arriba a la derecha de la pantalla. Tu avance queda guardado.</p>' : ''}</div>
-    <div class="acciones no-print"><a class="btn" href="recorrido.html">Volver a mi recorrido →</a></div>`;
+    <div class="acciones no-print"><a class="btn" id="volver-rec" href="recorrido.html">Volver a mi recorrido →</a></div>`;
+    host.querySelector('#volver-rec').onclick = async ev => {
+      const falta = leer().clases[clase.id]?.autoev ? 0 : (clase.capsulas.some(c => (c.autoevaluacion || []).length) ? 1 : 0);
+      if (!falta) return;
+      ev.preventDefault();
+      if (await confirmarAvance(falta)) location.href = 'recorrido.html';
+    };
     host.querySelectorAll('[id^="obj"]').forEach((x, k) => x.onchange = () => { e = leer(); e.clases[clase.id] ??= { caps: {} }; (e.clases[clase.id].objetivos ??= {})[k] = x.checked; guardarE(); });
     const mejor = e.clases[clase.id]?.autoev;
     montarAutoevaluacion(host.querySelector('#autoev'), clase.capsulas.flatMap(c => (c.autoevaluacion || []).map(q => ({ ...q, parte: c.titulo }))),
@@ -488,6 +484,8 @@ function bCompletar(w, b, resuelto, marcar) {
    Una imagen lleva siempre epígrafe y fuente. tipo: 'foto' (fotografía de la época), 'recreada' (ilustración hecha hoy,
    se aclara que no es de la época) o 'grafico' (esquemas, gráficos y mapas hechos para la clase).
    Los .svg se insertan en la página para que usen la tipografía de la plataforma. Tocando la imagen se ve más grande. */
+// En la fuente de una imagen, [texto](https://...) se muestra como enlace (abre en otra pestaña)
+const conEnlaces = h => h.replace(/\[([^\]]+)\]\((https?:\/\/[^)\s]+)\)/g, '<a href="$2" target="_blank" rel="noopener">$1</a>');
 const AVISO_RECREADA = 'Ilustración recreada: no es una fotografía de la época.';
 // En pantallas angostas (celular) se usa la versión vertical del esquema o gráfico, si existe
 const angosto = () => window.innerWidth < 560;
@@ -496,8 +494,8 @@ function figuraHTML(f, { zoom = true } = {}) {
   const svg = /\.svg$/i.test(src);
   const media = svg ? `<div class="fig-svg" data-svg="${esc(src)}" role="img" aria-label="${esc(f.alt || '')}"></div>`
     : `<img src="${esc(src)}" alt="${esc(f.alt || '')}" loading="lazy">`;
-  const pie = [f.epigrafe ? md(f.epigrafe) : '', f.tipo === 'recreada' ? `<span class="fig-aviso-recreada">🎨 ${AVISO_RECREADA}</span>` : '', f.fuente ? `<span class="fig-fuente">Fuente: ${md(f.fuente)}</span>` : ''].filter(Boolean).join(' ');
-  return `${f.titulo ? `<h3>${esc(f.titulo)}</h3>` : ''}<figure class="fig fig-${esc(f.tipo || 'grafico')}" data-alt="${esc(f.alt || '')}">
+  const pie = [f.epigrafe ? md(f.epigrafe) : '', f.tipo === 'recreada' ? `<span class="fig-aviso-recreada">🎨 ${AVISO_RECREADA}</span>` : '', f.fuente ? `<span class="fig-fuente">Fuente: ${conEnlaces(md(f.fuente))}</span>` : ''].filter(Boolean).join(' ');
+  return `${f.titulo ? `<h3>${esc(f.titulo)}</h3>` : ''}<figure class="fig fig-${esc(f.tipo || 'grafico')}${f.formato === 'vertical' ? ' fig-vertical' : ''}" data-alt="${esc(f.alt || '')}">
     <div class="fig-media ${zoom ? 'zoomable' : ''} ${f.animacion ? (svg ? 'anim anim-svg' : `anim anim-${esc(f.animacion)}`) : ''}" ${zoom ? 'tabindex="0" title="Tocá para ver la imagen más grande"' : ''}>${media}${zoom ? '<span class="fig-lupa" aria-hidden="true">🔍</span>' : ''}</div>
     ${pie ? `<figcaption>${pie}</figcaption>` : ''}</figure>`;
 }

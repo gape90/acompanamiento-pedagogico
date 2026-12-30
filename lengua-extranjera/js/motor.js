@@ -6,6 +6,7 @@ import { AJUSTES } from './config.js';
 import { montarSim } from './simulaciones.js';
 import { bPronunciar, bDictado } from './pronunciar.js';
 import { juegosPara, abrirJuego } from './juegos.js';
+import { confirmarAvance } from './aviso.js';
 
 const parr = s => (s || '').split(/\n\n+/).map(p => `<p>${md(p)}</p>`).join('');
 const mezclar = a => { const b = [...a]; for (let i = b.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [b[i], b[j]] = [b[j], b[i]]; } return b; };
@@ -28,8 +29,8 @@ export function textosDe(bloques = []) {
 export const NOTA_DOCENTE = `<p class="nota-docente">✍️ Recordá copiar esta actividad en tu carpeta para que la corrija tu docente. La revisión de esta página te ayuda a mejorar tu texto, pero quien te va a confirmar si está correcto es tu profesor o profesora.</p>`;
 
 export function guiaHTML(cfg) {
-  if (cfg.guia?.length) return `<div class="guia"><b>Preguntas que te ayudan a armar tu texto:</b><ul>${cfg.guia.map(q => `<li>${md(q)}</li>`).join('')}</ul>
-    <p class="guia-nota">Las preguntas son una guía: no las contestes una por una. Escribí un texto con oraciones completas, que se conecten entre sí y se entiendan de principio a fin.</p></div>`;
+  if (cfg.guia?.length) return `<div class="guia"><b>${esc(cfg.guia_titulo || 'Preguntas que te ayudan a armar tu texto:')}</b><ul>${cfg.guia.map(q => `<li>${md(q)}</li>`).join('')}</ul>
+    ${cfg.sin_nota ? '' : '<p class="guia-nota">Las preguntas son una guía: no las contestes una por una. Escribí un texto con oraciones completas, que se conecten entre sí y se entiendan de principio a fin.</p>'}</div>`;
   if (cfg.modelo) return `<div class="guia"><b>Cómo podés organizarlo:</b><br>${md(cfg.modelo)}</div>`;
   return '';
 }
@@ -55,7 +56,6 @@ export function montarClase(root, clase, { personaje = null } = {}) {
   const guardarE = () => guardar(e);
   // Avisa al asistente qué parte se ve en pantalla, para que solo ofrezca los temas de esa parte
   const contexto = parte => { document.body.dataset.capsula = `${clase.id}|${parte}`; document.dispatchEvent(new Event('capsula')); };
-  const disponible = i => i === 0 || AJUSTES.MODO_PRUEBA || capHecha(e, clase.id, clase.capsulas[i - 1].id);
 
   function pintar() {
     e = leer();
@@ -67,9 +67,9 @@ export function montarClase(root, clase, { personaje = null } = {}) {
         ${(clase.objetivos || []).length ? `<div class="objetivos"><b>Al terminar esta clase vas a poder:</b><ul>${clase.objetivos.map(o => `<li>${esc(o)}</li>`).join('')}</ul></div>` : ''}
         <div class="barra" style="background:rgba(255,255,255,.35);max-width:100%"><i style="width:${p.pct}%;background:#fff"></i></div></div>
       <div class="tabs-caps" role="tablist">${clase.capsulas.map((c, i) => {
-        const h = capHecha(e, clase.id, c.id), d = disponible(i);
-        return `<button class="tab-cap ${i === actual ? 'activa' : ''} ${h ? 'hecha' : ''} ${d ? '' : 'bloq'}" data-i="${i}" ${d ? '' : 'disabled'} role="tab">${h ? '✓' : d ? (i + 1) : '🔒'} ${esc(c.titulo)}</button>`;
-      }).join('')}${(p.partesListas || AJUSTES.MODO_PRUEBA) ? `<button class="tab-cap ${actual === 'cierre' ? 'activa' : ''} ${p.autoev ? 'hecha' : ''}" data-i="cierre">${p.autoev ? '✓' : '🎓'} Cierre</button>` : ''}</div>
+        const h = capHecha(e, clase.id, c.id);
+        return `<button class="tab-cap ${i === actual ? 'activa' : ''} ${h ? 'hecha' : ''}" data-i="${i}" role="tab">${h ? '✓' : (i + 1)} ${esc(c.titulo)}</button>`;
+      }).join('')}<button class="tab-cap ${actual === 'cierre' ? 'activa' : ''} ${p.autoev ? 'hecha' : ''}" data-i="cierre" role="tab">${p.autoev ? '✓' : '🎓'} Cierre</button></div>
       <div id="cap"></div>`;
     root.querySelectorAll('.tab-cap').forEach(b => b.onclick = () => { actual = b.dataset.i === 'cierre' ? 'cierre' : +b.dataset.i; pintar(); window.scrollTo({ top: 0, behavior: 'smooth' }); });
     if (actual === 'cierre') cierre(root.querySelector('#cap')); else capsulaUI(root.querySelector('#cap'), actual);
@@ -98,7 +98,7 @@ export function montarClase(root, clase, { personaje = null } = {}) {
         e = leer(); const c2 = capsula(e, clase.id, cap.id);
         if (c2.bloques[k]) return;
         c2.bloques[k] = true; guardarE();
-        actualizarCandado();
+        mostrarCarpeta();
       };
       const cuenta = renderBloque(w, b, { resuelto, marcar });
       if (b.habla && personaje) hablaPersonaje(w, personaje);
@@ -106,48 +106,41 @@ export function montarClase(root, clase, { personaje = null } = {}) {
     });
 
     const carpetaHost = host.querySelector('.carpeta-zona');
-    function actualizarCandado() {
-      const e2 = leer(); const c2 = capsula(e2, clase.id, cap.id);
-      const falta = interactivos.filter(k => !c2.bloques?.[k]).length;
-      carpetaUI(carpetaHost, cap, falta, () => { pintarFinales(); });
-    }
+    function mostrarCarpeta() { carpetaUI(carpetaHost, cap, () => { pintarFinales(); }); }
     function pintarFinales() {
       const e2 = leer();
       const hecha = capHecha(e2, clase.id, cap.id);
-      const libre = hecha || AJUSTES.MODO_PRUEBA;
-      juegosUI(host.querySelector('.juegos-zona'), cap, i, libre);
+      juegosUI(host.querySelector('.juegos-zona'), cap, i, hecha);
       const nav = host.querySelector('.nav-zona');
-      if (libre) {
-        const ult = i === clase.capsulas.length - 1;
-        nav.innerHTML = `<div class="acciones no-print">${ult
-          ? `<button class="btn" id="sig">Ir al cierre de la clase →</button>`
-          : `<button class="btn" id="sig">Siguiente parte →</button>`}</div>`;
-        nav.querySelector('#sig').onclick = () => { actual = ult ? 'cierre' : i + 1; pintar(); window.scrollTo({ top: 0, behavior: 'smooth' }); };
-        const tabs = root.querySelectorAll('.tab-cap');
-        tabs.forEach((t, n) => { if (n === i && hecha) { t.classList.add('hecha'); t.textContent = '✓ ' + cap.titulo; } if (n === i + 1 && !ult) { t.disabled = false; t.classList.remove('bloq'); if (!capHecha(e2, clase.id, clase.capsulas[n].id)) t.textContent = (n + 1) + ' ' + clase.capsulas[n].titulo; } });
-        const p = progresoClase(e2, clase); root.querySelector('.clase-cab .barra i').style.width = p.pct + '%';
-        if (ult && !root.querySelector('[data-i="cierre"]')) {
-          const b = document.createElement('button'); b.className = 'tab-cap'; b.dataset.i = 'cierre'; b.textContent = '🎓 Cierre';
-          b.onclick = () => { actual = 'cierre'; pintar(); }; root.querySelector('.tabs-caps').appendChild(b);
-        }
-      } else nav.innerHTML = '';
+      const ult = i === clase.capsulas.length - 1;
+      nav.innerHTML = `<div class="acciones no-print">${ult
+        ? `<button class="btn" id="sig">Ir al cierre de la clase →</button>`
+        : `<button class="btn" id="sig">Siguiente parte →</button>`}</div>`;
+      // Nada queda bloqueado: si faltan actividades, se avisa y el estudiante decide
+      nav.querySelector('#sig').onclick = async () => {
+        const e3 = leer(); const c3 = capsula(e3, clase.id, cap.id);
+        const falta = interactivos.filter(k => !c3.bloques?.[k]).length;
+        if (falta > 0 && !(await confirmarAvance(falta))) return;
+        actual = ult ? 'cierre' : i + 1; pintar(); window.scrollTo({ top: 0, behavior: 'smooth' });
+      };
+      const tab = root.querySelectorAll('.tab-cap')[i];
+      if (hecha) { tab.classList.add('hecha'); tab.textContent = '✓ ' + cap.titulo; }
+      else { tab.classList.remove('hecha'); tab.textContent = (i + 1) + ' ' + cap.titulo; }
+      const p = progresoClase(e2, clase); root.querySelector('.clase-cab .barra i').style.width = p.pct + '%';
     }
-    actualizarCandado(); pintarFinales();
+    mostrarCarpeta(); pintarFinales();
   }
 
   /* ---------- carpeta ---------- */
   // La actividad de la carpeta se hace en la carpeta de papel y la corrige el docente: acá solo se muestra la consigna.
-  function carpetaUI(host, cap, falta, alCambiar) {
+  function carpetaUI(host, cap, alCambiar) {
     const cp = cap.carpeta; if (!cp) { host.innerHTML = ''; return; }
     e = leer(); const est = capsula(e, clase.id, cap.id);
-    if (falta > 0 && !AJUSTES.MODO_PRUEBA) {
-      host.innerHTML = `<div class="carpeta bloqueada"><p class="aviso-bloqueo"><span>🔒</span><span>Para desbloquear la última sección, "Tu carpeta", resolvé las actividades propuestas.<small>Te ${falta === 1 ? 'falta 1 actividad' : `faltan ${falta} actividades`}: están arriba, con fondo blanco. Las que ya resolviste quedan en verde.</small></span></p></div>`;
-      return;
-    }
+    if (host.querySelector('.carpeta')) return;   // ya está a la vista: no se vuelve a dibujar al resolver actividades
     host.innerHTML = `<div class="carpeta">
       <h3>📒 Tu carpeta</h3>
-      <p class="carpeta-intro">Esta actividad la hacés en tu carpeta, con tus palabras. Tu profesor o profesora la va a corregir.</p>
       ${cp.habla && personaje ? `<span class="pj-dice"><img src="${personaje.img}" alt=""><span>${esc(personaje.nombre)}</span></span>` : ''}
+      <p class="titulo-carpeta">Título para tu carpeta: <b>"${esc(cp.titulo_hoja || cap.titulo)}"</b></p>
       ${consignaHTML(cp.instruccion)}
       ${guiaHTML(cp)}
       <div class="copiado" id="cop"><input type="checkbox" id="chk" ${est.copiado ? 'checked' : ''}><label for="chk">Ya lo escribí en mi carpeta</label></div></div>`;
@@ -158,9 +151,9 @@ export function montarClase(root, clase, { personaje = null } = {}) {
   function juegosUI(host, cap, i, hecha) {
     const lista = juegosPara(cap, clase.id, i);
     if (!lista.length) { host.innerHTML = ''; return; }
-    host.innerHTML = `<div class="juegos-panel ${hecha ? '' : 'bloq'}"><h3>🎮 Practicá con juegos</h3>
-      <p class="ayuda" style="margin:0">${hecha ? 'Terminaste esta parte: jugá para fijar lo aprendido. No es obligatorio, pero ayuda mucho.' : 'Los juegos se habilitan cuando terminás esta parte: actividades resueltas y la casilla "Ya lo escribí en mi carpeta" marcada.'}</p>
-      <div class="juegos-grid">${lista.map(j => `<button class="juego-card" data-j="${j.id}" ${hecha ? '' : 'disabled'}><span class="ic">${hecha ? j.icono : '🔒'}</span>${j.nombre}<small>${j.desc}</small></button>`).join('')}</div></div>`;
+    host.innerHTML = `<div class="juegos-panel"><h3>🎮 Practicá con juegos</h3>
+      <p class="ayuda" style="margin:0">Jugá para fijar lo aprendido. No es obligatorio, pero ayuda mucho.</p>
+      <div class="juegos-grid">${lista.map(j => `<button class="juego-card" data-j="${j.id}"><span class="ic">${j.icono}</span>${j.nombre}<small>${j.desc}</small></button>`).join('')}</div></div>`;
     host.querySelectorAll('.juego-card').forEach(b => b.onclick = () => {
       abrirJuego(b.dataset.j, cap, {
         onFin: (t, p) => { e = leer(); const c = capsula(e, clase.id, cap.id); c.juegos ??= {}; c.juegos[t] = Math.max(c.juegos[t] || 0, p); guardarE(); },
@@ -169,13 +162,14 @@ export function montarClase(root, clase, { personaje = null } = {}) {
   }
 
   /* ---------- cierre de la clase ---------- */
+  // En el cierre, la actividad pendiente es la autoevaluación de la clase
+  function tieneAutoevPendiente() { const e4 = leer(); return clase.capsulas.some(c => (c.autoevaluacion || []).length) && !e4.clases[clase.id]?.autoev; }
   function cierre(host) {
     contexto('cierre');
     e = leer();
     host.innerHTML = `<div class="tarjeta"><div class="titulo-seccion"><div class="chip-icono">🎓</div><h2>Cierre de la clase</h2></div><div class="subrayado"></div>
       <p><b>¡Terminaste "${esc(clase.titulo)}"!</b> ${esc(clase.tp_aporte || '')}</p>
       ${(clase.vocabulario || []).length ? `<h3>🔑 Mis palabras clave</h3><p class="ayuda">Copialas en tu carpeta, con su significado.</p><div class="tabla-wrap"><table class="tabla-comp"><tr><th>Palabra</th><th>Qué significa</th></tr>${clase.vocabulario.map(v => `<tr><td><b>${md(v.palabra)}</b></td><td>${md(v.definicion)}</td></tr>`).join('')}</table></div>` : ''}
-      ${(clase.errores_frecuentes || []).length ? `<h3 style="margin-top:20px">Errores frecuentes</h3>${clase.errores_frecuentes.map(x => `<div class="fb mal" style="margin-bottom:8px"><b>✗ ${md(x.error)}</b><br>✓ ${md(x.aclaracion)}</div>`).join('')}` : ''}
     </div>
     <div class="tarjeta"><h3>📒 Revisá tu carpeta</h3><p class="ayuda">Antes de seguir, fijate que en tu carpeta tengas:</p>
       <ul class="lista-carpeta">${clase.capsulas.map(c => `<li><b>${esc(c.titulo)}</b>${c.carpeta?.instruccion ? ` <span class="consigna-carpeta">(${esc(c.carpeta.instruccion)})</span>` : ''}</li>`).join('')}
@@ -183,10 +177,15 @@ export function montarClase(root, clase, { personaje = null } = {}) {
     ${(clase.objetivos || []).length ? `<div class="tarjeta no-print"><h3>🎯 ¿Lograste los objetivos de esta clase?</h3><p class="ayuda">Marcá lo que ya podés hacer. Si algo todavía no te sale, volvé a esa parte de la clase.</p>
       <ul class="check-lista">${clase.objetivos.map((o, k) => `<li><input type="checkbox" id="obj${k}" ${e.clases[clase.id]?.objetivos?.[k] ? 'checked' : ''}><label for="obj${k}">${esc(o)}</label></li>`).join('')}</ul></div>` : ''}
     <div class="tarjeta no-print" id="autoev"></div>
-    <div class="tarjeta no-print siguiente-paso"><h3>👉 ¿Y ahora?</h3><div id="y-ahora"></div>
+    <div class="tarjeta no-print siguiente-paso"><h3>👉 ¿Y ahora?</h3>
+      <p>Si ya terminaste <b>todas las clases que elegiste</b>, volvé a "Mi recorrido" y entrá a <b>"Mi trabajo práctico y la defensa"</b>: ahí armás el trabajo que vas a presentar y te preparás para defenderlo.</p>
       ${hayLMS() ? '<p>Para salir de la clase, tocá el botón <b>"Salir de la actividad"</b>, arriba a la derecha de la pantalla. Tu avance queda guardado.</p>' : ''}</div>
-    <div class="acciones no-print"><a class="btn" href="recorrido.html">Volver a mi recorrido →</a></div>`;
-    yAhora(host.querySelector('#y-ahora'), clase);
+    <div class="acciones no-print"><a class="btn" id="volver" href="recorrido.html">Volver a mi recorrido →</a></div>`;
+    host.querySelector('#volver').onclick = async ev => {
+      if (!tieneAutoevPendiente()) return;
+      ev.preventDefault();
+      if (await confirmarAvance(1)) location.href = 'recorrido.html';
+    };
     host.querySelectorAll('[id^="obj"]').forEach((x, k) => x.onchange = () => { e = leer(); e.clases[clase.id] ??= { caps: {} }; (e.clases[clase.id].objetivos ??= {})[k] = x.checked; guardarE(); });
     const mejor = e.clases[clase.id]?.autoev;
     montarAutoevaluacion(host.querySelector('#autoev'), clase.capsulas.flatMap(c => (c.autoevaluacion || []).map(q => ({ ...q, parte: c.titulo }))),
@@ -198,7 +197,6 @@ export function montarClase(root, clase, { personaje = null } = {}) {
           if (!m || bien / total >= m.bien / m.total) e.clases[clase.id].autoev = { bien, total };
           guardarE();
           const p2 = progresoClase(e, clase); root.querySelector('.clase-cab .barra i').style.width = p2.pct + '%';
-          yAhora(host.querySelector('#y-ahora'), clase);
           const t = root.querySelector('.tab-cap[data-i="cierre"]'); if (t) { t.classList.add('hecha'); t.textContent = '✓ Cierre'; }
         } });
   }
@@ -248,7 +246,7 @@ export function montarAutoevaluacion(host, preguntas, { titulo = 'Autoevaluació
 }
 
 /* ---------- bloques ---------- */
-// devuelve true si el bloque es interactivo y cuenta para habilitar la carpeta
+// devuelve true si el bloque es interactivo y cuenta para el aviso de "Siguiente"
 // Clave estable de una actividad: tipo + un resumen numérico de su contenido principal
 function claveBloque(b, i) {
   if (b.id) return b.id;
@@ -366,7 +364,7 @@ function bVerificar(w, b, resuelto, marcar) {
       const r = revelarDe(b.respuesta, fallos - 1);
       fb.innerHTML = r.completo
         ? `<div class="fb mal"><b>La respuesta es:</b> ${r.html}. Escribila para seguir, y fijate por qué es así: ${donde}</div>`
-        : `<div class="fb mal"><b>Seguí intentando.</b> ${donde} <br>Empieza así: ${r.html}</div>`;
+        : `<div class="fb mal"><b>Seguí intentando.</b> ${donde} <br>Empieza con ${r.html}.</div>`;
     }
   };
   w.querySelector('#ok').onclick = comprobar; inp.onkeydown = ev => { if (ev.key === 'Enter') comprobar(); };
@@ -503,7 +501,7 @@ function bCompletar(w, b, resuelto, marcar) {
   const html = esc(b.texto).replace(/\[\[(.+?)\]\]/g, () => { const k = n++; return `<select class="hueco" data-k="${k}" aria-label="Espacio ${k + 1}" ${resuelto ? 'disabled' : ''}><option value="">…</option>${opciones.map(o => `<option ${resuelto && o === huecos[k] ? 'selected' : ''}>${esc(o)}</option>`).join('')}</select>`; })
     .replace(/\*\*(.+?)\*\*/g, '<b>$1</b>').split(/\n\n+/).map(x => `<p>${x}</p>`).join('');
   w.innerHTML = `<div class="interactivo ${resuelto ? 'resuelto' : ''}"><div class="etq">${esc(b.etiqueta || 'Completá')}</div><div class="consigna">${md(b.consigna)}</div>
-    <p class="instr-act">✍️ En cada espacio, elegí la palabra que corresponde. Ojo: sobran algunas.</p><div class="completar">${html}</div>
+    <p class="instr-act">✍️ En cada espacio, elegí la palabra que corresponde.${b.distractores?.length ? " Ojo: sobran algunas." : ""}</p><div class="completar">${html}</div>
     <div class="acciones"><button class="btn chico" id="cmp" ${resuelto ? 'disabled' : ''}>Comprobar</button></div><div class="fbz"></div></div>`;
   const fb = w.querySelector('.fbz'); let fallos = 0;
   w.querySelectorAll('.hueco').forEach(sel => sel.onchange = () => sel.classList.remove('bien', 'mal'));
@@ -707,28 +705,3 @@ function bVF(w, b, resuelto, marcar) {
   return true;
 }
 
-/* "¿Y ahora?" del cierre: según lo que le falta al estudiante, lo manda a la clase que sigue o al trabajo práctico */
-async function yAhora(caja, clase) {
-  if (!caja) return;
-  const e = leer();
-  let pendientes = [];
-  try {
-    const cat = await (await fetch('contenidos/catalogo.json')).json();
-    const elegidos = (cat.contenidos[e.espacio] || []).filter(c => (e.seleccion || []).includes(c.id) && c.clase);
-    for (const c of elegidos) {
-      const cl = c.clase === clase.id ? clase : await (await fetch(`contenidos/clases/${c.clase}.json`)).json();
-      if (progresoClase(e, cl).pct < 100) pendientes.push({ id: c.clase, titulo: cl.titulo });
-    }
-  } catch { pendientes = null; }
-  const estaPendiente = pendientes && pendientes.some(p => p.id === clase.id);
-  const otras = pendientes ? pendientes.filter(p => p.id !== clase.id) : [];
-  let html;
-  if (pendientes === null) html = '<p>Volvé a "Mi recorrido" para ver qué te falta.</p>';
-  else if (!pendientes.length) html = '<p><b>¡Terminaste todas las clases que elegiste!</b> Ya se habilitaron la <b>autoevaluación general</b> y <b>"Mi trabajo práctico y la defensa"</b>: ahí armás el trabajo que vas a presentar y te preparás para defenderlo.</p><div class="acciones"><a class="btn" href="recorrido.html">Ir a mi trabajo práctico →</a></div>';
-  else {
-    html = estaPendiente ? '<p>Antes de seguir, terminá esta clase: revisá que tengas todas las partes hechas y hacé la autoevaluación de arriba.</p>' : '';
-    if (otras.length) html += `<p>${estaPendiente ? 'Después te' : 'Te'} ${otras.length === 1 ? 'queda una clase' : `quedan ${otras.length} clases`}: ${otras.map(p => `<b>${esc(p.titulo)}</b>`).join(', ')}. Seguí desde "Mi recorrido".</p>`;
-    html += '<p class="ayuda">El trabajo práctico se habilita cuando termines todas las clases que elegiste.</p>';
-  }
-  caja.innerHTML = html;
-}

@@ -189,7 +189,7 @@
     ],
     "referencia": "Período (entre 1912 y 1955, según los temas), temas incluidos en orden y por qué es importante conocerlos.",
     "minPalabras": 25,
-    "modelo": "Este trabajo práctico trata sobre {temas}. Abarca el período de la historia argentina que va desde …… hasta …….\n\nPrimero voy a presentar ……; después, ……; y por último, ……. Elegí este orden porque …….\n\nConocer este período es importante para entender la Argentina de hoy porque ……."
+    "modelo": "Este trabajo práctico trata sobre {temas}. Abarca el período de la historia argentina que va desde …… hasta …….\n\nPrimero voy a presentar ……; después, ……; y por último, …….\n\nConocer este período es importante para entender la Argentina de hoy porque ……."
   },
   "desarrollo": {
     "h1": {
@@ -477,7 +477,7 @@
           "p": "el final en 1955"
         }
       ],
-      "referencia": "Desde la Secretaría de Trabajo (1943) Perón se acercó a los sindicatos; detenido el 9/10/1945, el 17 de octubre una movilización pidió su liberación; ganó en 1946. Derechos: aguinaldo, vacaciones pagas, indemnizaciones, voto femenino (1947, primera votación 1951), gratuidad universitaria (1949). Estado planificador: planes quinquenales, nacionalización de ferrocarriles (1948), IAPI. Apoyo de trabajadores y empresarios industriales. Democracia de masas con restricciones a la oposición y control de la prensa. Golpe de 1955.",
+      "referencia": "Desde la Secretaría de Trabajo (1943) Perón se acercó a los sindicatos; obligado a renunciar el 9/10/1945 y detenido días después; el 17 de octubre una movilización pidió su liberación; ganó en 1946. Derechos: aguinaldo, vacaciones pagas, indemnizaciones, voto femenino (1947, primera votación 1951), gratuidad universitaria (1949). Estado planificador: planes quinquenales, nacionalización de ferrocarriles (1948), IAPI. Apoyo de trabajadores y empresarios industriales. Democracia de masas con restricciones a la oposición y control de la prensa. Golpe de 1955.",
       "minPalabras": 60,
       "modelo": "Después del golpe de 1943, Perón ……. El 17 de octubre de 1945 ……, y en 1946 …….\n\nDurante el primer peronismo se ampliaron derechos como …… y ……. El Estado intervino en la economía mediante ……, con el apoyo de …….\n\nSe habla de democracia de masas porque ……; sin embargo, hubo límites como ……. Esta etapa terminó en …… con ……."
     },
@@ -665,7 +665,7 @@
           "p": "la vuelta de la democracia"
         }
       ],
-      "referencia": "Desde 1955 el peronismo estuvo proscripto; Frondizi e Illia fueron elegidos sin él y derrocados (1962, 1966). Onganía (1966) prohibió los partidos; en 1969 hubo el Cordobazo. En 1973 volvió Perón; tras su muerte (1974) creció la violencia de organizaciones armadas y grupos paraestatales. El 24 de marzo de 1976 una Junta Militar tomó el poder y aplicó un plan sistemático de represión ilegal: terrorismo de Estado. Tras Malvinas (1982), en 1983 volvió la democracia; la CONADEP publicó el \"Nunca Más\" y en 1985 se juzgó a las Juntas.",
+      "referencia": "Desde 1955 el peronismo estuvo proscripto; Frondizi e Illia fueron elegidos sin él y derrocados (1962, 1966). Onganía (1966) prohibió los partidos; en 1969 hubo el Cordobazo. En 1973 volvió Perón, que murió en 1974. Desde fines de los años 60 había crecido la violencia política de organizaciones armadas y, desde 1973, de grupos paraestatales como la Triple A. El 24 de marzo de 1976 una Junta Militar tomó el poder y aplicó un plan sistemático de represión ilegal: terrorismo de Estado. Tras Malvinas (1982), en 1983 volvió la democracia; la CONADEP publicó el \"Nunca Más\" y en 1985 se juzgó a las Juntas.",
       "minPalabras": 60,
       "modelo": "Entre 1955 y 1966, la Argentina vivió ……, porque el peronismo ……. Los presidentes …… y …… fueron derrocados por …….\n\nEn 1966 ……, y en 1969 ocurrió ……. En los años 70 creció la violencia política, ejercida por …….\n\nEl 24 de marzo de 1976 ……. Se habla de terrorismo de Estado porque ……. En 1983 ……; después, la CONADEP …… y el Juicio a las Juntas ……."
     },
@@ -815,7 +815,7 @@
       "h4|h9": "En 1948 se nacionalizaron los ferrocarriles y en 2012 volvió al Estado la mayoría de las acciones de YPF. ¿Qué argumentos se dan, a favor y en contra, sobre que el Estado maneje empresas?",
       "h5|h9": "Los sindicatos (1930-1955) y los movimientos de desocupados (años 90 y 2001): ¿por qué cambiaron las formas de organizarse para reclamar?",
       "h6|h9": "Los No Alineados se unieron para no depender de las potencias; el Mercosur y la Unasur buscan la integración regional. ¿En qué se parecen esas estrategias?",
-      "h7|h8": "¿Por qué el diseño curricular relaciona las primeras políticas neoliberales con la dictadura de 1976? ¿Qué cambió cuando se aplicaron políticas parecidas en democracia, en los años 90?",
+      "h7|h8": "¿Por qué las primeras políticas neoliberales se relacionan con la dictadura de 1976? ¿Qué cambió cuando se aplicaron políticas parecidas en democracia, en los años 90?",
       "h7|h9": "En 1983 volvió la democracia y en 2001 hubo una crisis muy profunda. ¿Por qué, a pesar de la crisis, la salida de 2001 fue por medio de las instituciones y no por un golpe de Estado?",
       "h8|h9": "¿Cómo se relacionan la convertibilidad y la crisis de 2001? ¿Qué cambió después en el rol del Estado?"
     },
@@ -1008,7 +1008,7 @@
       "contenido": "h1",
       "nivel": "Básica",
       "pregunta": "¿Qué cambió con la Ley Sáenz Peña y por qué fue importante?",
-      "orientacion": "Desde 1912 el voto pasó a ser secreto, universal para los varones argentinos mayores de 18 años y obligatorio. Antes había fraude y voto público. Con la nueva ley, en 1916 ganó Yrigoyen, de la UCR."
+      "orientacion": "Desde 1912 el voto pasó a ser secreto, universal para los varones argentinos, nativos o naturalizados, de 18 años o más, y obligatorio. Antes había fraude y voto público. Con la nueva ley, en 1916 ganó Yrigoyen, de la UCR."
     },
     {
       "id": "q-h1-2",
@@ -1064,7 +1064,7 @@
       "contenido": "h4",
       "nivel": "Básica",
       "pregunta": "¿Qué pasó el 17 de octubre de 1945?",
-      "orientacion": "Perón había sido detenido el 9 de octubre. El 17, miles de trabajadores llegaron a la Plaza de Mayo y reclamaron su liberación. Al año siguiente ganó las elecciones."
+      "orientacion": "Perón había sido obligado a renunciar el 9 de octubre y días después fue detenido. El 17, miles de trabajadores llegaron a la Plaza de Mayo y reclamaron su liberación. Al año siguiente ganó las elecciones."
     },
     {
       "id": "q-h4-2",
@@ -1120,7 +1120,7 @@
       "contenido": "h6",
       "nivel": "Integradora",
       "pregunta": "¿Por qué la Revolución Cubana tuvo tanto impacto en América Latina y cómo respondió Estados Unidos?",
-      "orientacion": "Mostró que un cambio profundo era posible y en varios países surgieron guerrillas inspiradas en ella. Cuba se acercó a la URSS en plena Guerra Fría. Estados Unidos respondió con el bloqueo, la Alianza para el Progreso y el apoyo a golpes de Estado, como en Brasil (1964) y Chile (1973). Conviene mencionar logros (educación, salud) y límites (partido único)."
+      "orientacion": "Para muchos jóvenes, trabajadores y estudiantes de América Latina mostró que un cambio profundo era posible, y en varios países surgieron guerrillas inspiradas en ella. Cuba se acercó a la URSS en plena Guerra Fría. Estados Unidos respondió con el bloqueo, la Alianza para el Progreso y el apoyo a golpes de Estado, como en Brasil (1964) y Chile (1973). Conviene mencionar logros (educación, salud) y límites (partido único)."
     },
     {
       "id": "q-h5-1",
@@ -1148,7 +1148,7 @@
       "contenido": "h7",
       "nivel": "Básica",
       "pregunta": "¿Qué pasó el 24 de marzo de 1976?",
-      "orientacion": "Las Fuerzas Armadas derrocaron al gobierno de María Estela Martínez de Perón. Gobernó una Junta Militar hasta 1983; se cerró el Congreso, se prohibieron partidos y sindicatos y hubo censura."
+      "orientacion": "Las Fuerzas Armadas derrocaron al gobierno de María Estela Martínez de Perón. Gobernó una Junta Militar hasta 1983; se disolvió el Congreso, se suspendió la actividad de partidos y sindicatos y hubo censura."
     },
     {
       "id": "q-h7-2",
@@ -1176,14 +1176,14 @@
       "contenido": "h8",
       "nivel": "Media",
       "pregunta": "¿Cómo se aplicaron las primeras políticas neoliberales en Chile y la Argentina?",
-      "orientacion": "Durante dictaduras: Chile desde 1973 y la Argentina desde 1976, sin Congreso, partidos ni sindicatos. En la Argentina hubo apertura, reforma financiera y crecimiento de la deuda externa."
+      "orientacion": "Durante dictaduras: Chile desde 1973 y la Argentina desde 1976, sin Congreso y con partidos y sindicatos sin poder actuar. En la Argentina hubo apertura, reforma financiera y crecimiento de la deuda externa."
     },
     {
       "id": "q-h8-3",
       "contenido": "h8",
       "nivel": "Integradora",
       "pregunta": "¿Qué fueron la convertibilidad y las privatizaciones, y por qué hay visiones distintas sobre los años 90?",
-      "orientacion": "La convertibilidad (1991) fijó un peso igual a un dólar y bajó la inflación; se privatizaron muchas empresas públicas. Sus defensores destacan la estabilidad y las inversiones; sus críticos, el cierre de fábricas, la desocupación y el endeudamiento."
+      "orientacion": "La convertibilidad (1991) ató la moneda al dólar (desde 1992, un peso igual a un dólar) y bajó la inflación; se privatizaron muchas empresas públicas. Sus defensores destacan la estabilidad y las inversiones; sus críticos, el cierre de fábricas, la desocupación y el endeudamiento."
     },
     {
       "id": "q-h9-1",

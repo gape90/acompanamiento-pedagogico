@@ -28,7 +28,7 @@
   },
   {
    "palabra": "Biomolécula orgánica",
-   "definicion": "Biomolécula que tiene carbono: los glúcidos, los lípidos, las proteínas y los ácidos nucleicos.",
+   "definicion": "Biomolécula formada por cadenas de carbono: los glúcidos, los lípidos, las proteínas y los ácidos nucleicos.",
    "formas": [
     "organica",
     "organicas",
@@ -104,7 +104,7 @@
   },
   {
    "palabra": "Enzima",
-   "definicion": "Proteína que acelera las reacciones químicas de la célula.",
+   "definicion": "Molécula, generalmente una proteína, que acelera las reacciones químicas de las células.",
    "formas": [
     "enzimas"
    ]
@@ -146,7 +146,7 @@
   },
   {
    "palabra": "Sales minerales",
-   "definicion": "Biomoléculas inorgánicas. Forman los huesos y ayudan a que nervios y músculos funcionen.",
+   "definicion": "Biomoléculas inorgánicas. Forman huesos y dientes, regulan el agua y la acidez del medio interno y participan en el impulso nervioso y en la contracción de los músculos.",
    "formas": [
     "sal mineral",
     "minerales",
@@ -438,7 +438,7 @@
   },
   {
    "palabra": "Agua",
-   "definicion": "Biomolécula inorgánica y la más abundante en los seres vivos. Disuelve y transporta sustancias.",
+   "definicion": "Biomolécula inorgánica y la más abundante en los seres vivos. Disuelve y transporta sustancias, y ayuda a regular la temperatura.",
    "formas": []
   },
   {
@@ -605,7 +605,7 @@
   },
   {
    "palabra": "Alimentación",
-   "definicion": "Todo lo que hacés para conseguir, elegir, preparar y comer los alimentos. Es voluntaria y se puede aprender y cambiar.",
+   "definicion": "Todo lo que hacés para conseguir, elegir, preparar y comer los alimentos. Es voluntaria, se puede aprender y cambiar, y forma parte de la nutrición.",
    "formas": [
     "alimentacion",
     "alimentarse"
@@ -613,7 +613,7 @@
   },
   {
    "palabra": "Digestión",
-   "definicion": "Proceso en el que el sistema digestivo parte los nutrientes de los alimentos en unidades tan chicas que pueden pasar a la sangre.",
+   "definicion": "Proceso en el que el sistema digestivo parte las moléculas grandes de los alimentos en otras tan chicas que pueden pasar a la sangre.",
    "formas": [
     "digestion",
     "digerir",
@@ -622,7 +622,7 @@
   },
   {
    "palabra": "Sistema digestivo",
-   "definicion": "Sistema que parte los nutrientes de los alimentos en unidades más chicas. Lo vas a estudiar en detalle en la clase 3.",
+   "definicion": "Sistema que parte las moléculas grandes de los alimentos en otras más chicas. Lo vas a estudiar en detalle en la clase 3.",
    "formas": [
     "digestivo",
     "aparato digestivo"
@@ -647,7 +647,7 @@
   },
   {
    "palabra": "Octógonos",
-   "definicion": "Sellos negros que llevan muchos alimentos envasados en el frente. Avisan cuando un producto tiene exceso de azúcares, grasas, sodio o calorías.",
+   "definicion": "Sellos negros que llevan muchos alimentos envasados en el frente. Avisan cuando un producto tiene exceso de azúcares, sodio, grasas totales, grasas saturadas o calorías.",
    "formas": [
     "octogono",
     "octogonos",
@@ -862,7 +862,7 @@
   },
   {
    "palabra": "Materia fecal",
-   "definicion": "Restos de lo que no se absorbió. Se forma en el intestino grueso y se elimina por el ano.",
+   "definicion": "Restos de alimento que no se absorbieron, bacterias del intestino y células que se desprenden de su pared. Se forma en el intestino grueso y se elimina por el ano.",
    "formas": [
     "heces",
     "materia fecal"
@@ -1016,7 +1016,7 @@
   },
   {
    "palabra": "Gluten",
-   "definicion": "Proteína del trigo, la avena, la cebada y el centeno. Daña el intestino de las personas celíacas.",
+   "definicion": "Grupo de proteínas del trigo, la avena, la cebada y el centeno. Daña el intestino de las personas celíacas.",
    "formas": []
   },
   {
@@ -1233,7 +1233,7 @@
   },
   {
    "palabra": "Egestión",
-   "definicion": "Salida de la materia fecal, que son restos de alimento que no entraron a las células. No es excreción.",
+   "definicion": "Salida de la materia fecal, formada sobre todo por restos de alimento que no se absorbieron. No es excreción.",
    "formas": [
     "egestion"
    ]
@@ -1509,7 +1509,7 @@
   },
   {
    "palabra": "Fibra muscular",
-   "definicion": "Célula larga y fina del músculo. Se acorta cuando el músculo se contrae.",
+   "definicion": "Célula larga y fina del músculo. Cuando el músculo se contrae, genera tensión y puede acortarse.",
    "formas": [
     "fibras musculares",
     "fibra"
@@ -1517,7 +1517,7 @@
   },
   {
    "palabra": "Actina y miosina",
-   "definicion": "Proteínas de las fibras musculares que se deslizan una sobre otra y acortan el músculo.",
+   "definicion": "Proteínas de las fibras musculares que se deslizan una sobre otra y generan tensión, lo que puede acortar el músculo.",
    "formas": [
     "actina",
     "miosina"
@@ -1525,7 +1525,7 @@
   },
   {
    "palabra": "Contracción",
-   "definicion": "Acortamiento del músculo, que tira del hueso a través del tendón.",
+   "definicion": "Tensión que genera un músculo. Puede acortarlo, y así tira del hueso a través del tendón.",
    "formas": [
     "contraccion",
     "contraerse",
@@ -1534,7 +1534,7 @@
   },
   {
    "palabra": "Músculos antagonistas",
-   "definicion": "Pares de músculos que trabajan opuestos: uno se contrae mientras el otro se relaja, como el bíceps y el tríceps.",
+   "definicion": "Pares de músculos que trabajan opuestos: en general, uno se contrae mientras el otro se relaja, como el bíceps y el tríceps.",
    "formas": [
     "antagonistas",
     "antagonista"
@@ -1563,7 +1563,7 @@
   },
   {
    "palabra": "Endoesqueleto",
-   "definicion": "Esqueleto interno de huesos, propio de los vertebrados. Crece con el animal.",
+   "definicion": "Esqueleto interno de los vertebrados, casi siempre de hueso (en tiburones y rayas, de cartílago). Crece con el animal.",
    "formas": [
     "endoesqueletos"
    ]
@@ -1589,7 +1589,7 @@
   },
   {
    "palabra": "Muda",
-   "definicion": "Cambio del exoesqueleto por uno nuevo y más grande.",
+   "definicion": "Reemplazo del exoesqueleto. El nuevo se forma debajo del viejo y se endurece después.",
    "formas": [
     "mudar"
    ]
@@ -1781,7 +1781,7 @@
   },
   {
    "palabra": "Células de la glía",
-   "definicion": "Células del tejido nervioso que sostienen, alimentan y protegen a las neuronas, y forman la mielina.",
+   "definicion": "Células del tejido nervioso que sostienen, alimentan y protegen a las neuronas y participan en la comunicación entre ellas. Algunas forman la mielina. No transmiten impulsos nerviosos.",
    "formas": [
     "glia",
     "neuroglia"
@@ -1847,7 +1847,7 @@
   },
   {
    "palabra": "Impulso nervioso",
-   "definicion": "Señal eléctrica que recorre la neurona, desde las dendritas hasta el axón.",
+   "definicion": "Señal eléctrica que se propaga por el axón de la neurona hasta sus terminales.",
    "formas": [
     "impulso",
     "impulsos"
@@ -1855,7 +1855,7 @@
   },
   {
    "palabra": "Sinapsis",
-   "definicion": "Zona de comunicación entre una neurona y otra célula, donde el mensaje pasa con neurotransmisores.",
+   "definicion": "Zona de comunicación entre una neurona y otra célula. En la mayoría, la química, el mensaje pasa con neurotransmisores.",
    "formas": [
     "sinapsis"
    ]
@@ -1919,7 +1919,7 @@
   },
   {
    "palabra": "Hormona",
-   "definicion": "Sustancia que fabrica una glándula endocrina y viaja por la sangre hasta sus órganos blanco.",
+   "definicion": "Sustancia que fabrica una glándula endocrina, viaja por la sangre y actúa sobre las células que tienen receptores específicos para ella, en sus órganos blanco.",
    "formas": [
     "hormonas"
    ]
@@ -2180,6 +2180,97 @@
     "coagular",
     "coagulo"
    ]
+  },
+  {
+   "palabra": "Regeneración",
+   "definicion": "Capacidad de un tejido de repararse después de una lesión. En el tejido nervioso es limitada: las neuronas maduras no se dividen, pero los nervios periféricos pueden repararse en parte.",
+   "formas": [
+    "regenerarse",
+    "regenera",
+    "regeneracion"
+   ]
+  },
+  {
+   "palabra": "Hormona esteroidea",
+   "definicion": "Hormona que se fabrica a partir del colesterol, como el cortisol, los estrógenos, la progesterona y la testosterona.",
+   "formas": [
+    "esteroidea",
+    "esteroideas",
+    "hormonas esteroideas",
+    "esteroide",
+    "esteroides"
+   ]
+  },
+  {
+   "palabra": "Hormona proteica",
+   "definicion": "Hormona formada por una cadena de aminoácidos, como la insulina, el glucagón y la hormona del crecimiento.",
+   "formas": [
+    "proteica",
+    "proteicas",
+    "hormonas proteicas"
+   ]
+  },
+  {
+   "palabra": "Ecdisona",
+   "definicion": "Hormona que controla la muda en los insectos y los crustáceos.",
+   "formas": [
+    "ecdisona"
+   ]
+  },
+  {
+   "palabra": "Lóbulos ópticos",
+   "definicion": "Partes del encéfalo que procesan lo que se ve. En muchos peces y en las aves son grandes.",
+   "formas": [
+    "lobulo optico",
+    "lobulos opticos"
+   ]
+  },
+  {
+   "palabra": "Hemisferios cerebrales",
+   "definicion": "Las dos mitades del cerebro. En los mamíferos son grandes y en ellas se aprende, se recuerda y se decide.",
+   "formas": [
+    "hemisferio",
+    "hemisferios",
+    "hemisferio cerebral"
+   ]
+  },
+  {
+   "palabra": "Corteza cerebral",
+   "definicion": "Capa externa de los hemisferios cerebrales. En las personas está muy plegada.",
+   "formas": [
+    "corteza",
+    "corteza cerebral"
+   ]
+  },
+  {
+   "palabra": "Secreción",
+   "definicion": "Proceso del trabajo de la nefrona en el que algunas sustancias de desecho pasan directamente de la sangre a la nefrona para eliminarse con la orina.",
+   "formas": [
+    "secrecion",
+    "secrecion tubular"
+   ]
+  },
+  {
+   "palabra": "Osteoblasto",
+   "definicion": "Célula del hueso que fabrica hueso nuevo.",
+   "formas": [
+    "osteoblastos"
+   ]
+  },
+  {
+   "palabra": "Osteoclasto",
+   "definicion": "Célula del hueso que elimina el hueso viejo, para que se renueve.",
+   "formas": [
+    "osteoclastos"
+   ]
+  },
+  {
+   "palabra": "Linfa",
+   "definicion": "Líquido que circula por vasos propios y después se vuelca en la sangre. A ella pasa primero la mayor parte de las grasas absorbidas.",
+   "formas": [
+    "linfatico",
+    "vasos linfaticos"
+   ]
   }
  ],
  "temas": [
@@ -2202,8 +2293,8 @@
    "clase": "bio-4-01",
    "capsula": "c1",
    "boton": "Biomoléculas orgánicas e inorgánicas",
-   "otra_manera": "Los bioelementos se combinan y forman biomoléculas. Las inorgánicas son el agua y las sales minerales. Las orgánicas son los glúcidos, los lípidos, las proteínas y los ácidos nucleicos, y todas tienen carbono.",
-   "vida_real": "Pensalo como dos cajones: en uno guardás lo que no tiene carbono (agua y sales) y en el otro, las cuatro biomoléculas con carbono.",
+   "otra_manera": "Los bioelementos se combinan y forman biomoléculas. Las inorgánicas son el agua y las sales minerales. Las orgánicas son los glúcidos, los lípidos, las proteínas y los ácidos nucleicos, y todas están formadas por cadenas de átomos de carbono.",
+   "vida_real": "Pensalo como dos cajones: en uno guardás el agua y las sales, y en el otro, las cuatro biomoléculas formadas por cadenas de carbono.",
    "claves": [
     "biomoleculas",
     "organicas",
@@ -2271,7 +2362,7 @@
    "clase": "bio-4-01",
    "capsula": "c2",
    "boton": "La homeostasis y sus cuatro pasos",
-   "otra_manera": "Cuando algo se aleja de lo normal, el organismo sigue cuatro pasos: cambia algo, el cuerpo lo detecta, responde y vuelve al equilibrio. Así mantiene estable su medio interno.",
+   "otra_manera": "Cuando algo se aleja de sus valores adecuados, el organismo sigue cuatro pasos: cambia algo, el cuerpo lo detecta, responde y vuelve al equilibrio. Así mantiene estable su medio interno.",
    "vida_real": "Es como el termostato de una estufa: cuando la habitación se calienta de más, la estufa se apaga, y cuando se enfría, se enciende.",
    "claves": [
     "homeostasis",
@@ -2429,8 +2520,8 @@
    "clase": "bio-4-02",
    "capsula": "c3",
    "boton": "Alimentación y nutrición",
-   "otra_manera": "La alimentación es voluntaria: elegir, preparar y comer. La nutrición empieza cuando el alimento entra a la boca, y casi todo ocurre sin que lo decidas: digestión, transporte, uso en las células y eliminación de desechos.",
-   "vida_real": "Elegir qué cargar en la mochila es como la alimentación; lo que pasa con eso dentro del cuerpo es la nutrición.",
+   "otra_manera": "La alimentación (elegir, preparar y comer) es voluntaria y forma parte de la nutrición. Desde que el alimento entra a la boca, los procesos internos de la nutrición ocurren casi siempre sin que lo decidas: digestión, transporte, uso en las células y eliminación de desechos.",
+   "vida_real": "Elegir qué cargar en la mochila es como la alimentación; lo que pasa con los alimentos dentro del cuerpo son los procesos internos de la nutrición.",
    "claves": [
     "alimentacion",
     "nutricion"
@@ -2442,7 +2533,7 @@
    "clase": "bio-4-02",
    "capsula": "c3",
    "boton": "Los cuatro sistemas de la nutrición",
-   "otra_manera": "El digestivo parte los nutrientes en unidades más chicas, el circulatorio los lleva por la sangre, el respiratorio aporta el oxígeno que usan las células y el excretor saca los desechos.",
+   "otra_manera": "El digestivo parte las moléculas grandes de los alimentos en otras más chicas, el circulatorio los lleva por la sangre, el respiratorio aporta el oxígeno que usan las células y el excretor saca los desechos.",
    "vida_real": "Es como una cadena de reparto: uno prepara, otro transporta, otro entrega lo necesario y otro se lleva lo que sobra.",
    "claves": [
     "sistemas",
@@ -2500,7 +2591,7 @@
    "clase": "bio-4-03",
    "capsula": "c1",
    "boton": "La absorción en el intestino delgado",
-   "otra_manera": "Cuando termina la digestión, los nutrientes atraviesan la pared del intestino delgado y pasan a la sangre. Las vellosidades aumentan mucho la superficie para que entren más.",
+   "otra_manera": "Cuando termina la digestión, los nutrientes atraviesan la pared del intestino delgado y la mayoría pasa a la sangre; gran parte de las grasas pasa primero a la linfa. Las vellosidades aumentan mucho la superficie para que entren más.",
    "vida_real": "Es como una toalla con muchos pelitos: absorbe más que una tela lisa del mismo tamaño.",
    "claves": [
     "absorcion",
@@ -2782,7 +2873,7 @@
    "clase": "bio-4-05",
    "capsula": "c2",
    "boton": "Cómo se contrae un músculo",
-   "otra_manera": "En las fibras musculares, la actina y la miosina se deslizan y acortan la fibra, gastando ATP. El músculo tira del tendón, y el tendón del hueso.",
+   "otra_manera": "En las fibras musculares, la actina y la miosina se deslizan y generan tensión, lo que puede acortar la fibra, gastando ATP. El músculo tira del tendón, y el tendón del hueso.",
    "vida_real": "Es como un equipo que tira de una soga: cada uno avanza un poco y la soga se acorta.",
    "claves": [
     "contraccion",
@@ -2797,7 +2888,7 @@
    "clase": "bio-4-05",
    "capsula": "c2",
    "boton": "Músculos antagonistas",
-   "otra_manera": "Los músculos solo tiran. Por eso trabajan en pares: para doblar el codo se contrae el bíceps y se relaja el tríceps; para estirarlo, al revés.",
+   "otra_manera": "Los músculos solo pueden tirar, no empujar. Por eso muchos trabajan en pares: para doblar el codo se contrae el bíceps y se relaja el tríceps; para estirarlo, al revés.",
    "vida_real": "Es como abrir y cerrar una puerta con dos sogas, una de cada lado: con una sola, no podrías volver.",
    "claves": [
     "antagonistas",
@@ -2811,7 +2902,7 @@
    "clase": "bio-4-05",
    "capsula": "c3",
    "boton": "Tipos de esqueleto",
-   "otra_manera": "El endoesqueleto es interno, de huesos (vertebrados). El exoesqueleto es externo, de quitina (artrópodos), y obliga a mudar. El hidrostático es un líquido a presión (lombriz).",
+   "otra_manera": "El endoesqueleto es interno, casi siempre de hueso (vertebrados). El exoesqueleto es externo, de quitina (artrópodos), y obliga a mudar. El hidrostático es un líquido a presión (lombriz).",
    "vida_real": "El exoesqueleto es como una armadura que no se agranda: cuando quedás chico, tenés que cambiarla.",
    "claves": [
     "endoesqueleto",
@@ -2921,7 +3012,7 @@
    "clase": "bio-4-06",
    "capsula": "c2",
    "boton": "La sinapsis",
-   "otra_manera": "Llega el impulso, se liberan neurotransmisores, se unen a los receptores de la neurona siguiente y nace un nuevo impulso.",
+   "otra_manera": "Llega el impulso, se liberan neurotransmisores, se unen a los receptores de la neurona siguiente y pueden favorecer o frenar un nuevo impulso.",
    "vida_real": "Como pasar un mensaje en un papelito a alguien que está del otro lado de una zanja.",
    "claves": [
     "sinapsis",
@@ -3041,7 +3132,7 @@
    "clase": "bio-4-07",
    "capsula": "c2",
    "boton": "Diabetes y bocio",
-   "otra_manera": "Diabetes tipo 1: falta insulina. Tipo 2: las células no responden bien. Bocio: la tiroides crece por falta de yodo; por eso la sal tiene yodo por ley desde 1967.",
+   "otra_manera": "Diabetes tipo 1: falta insulina. Tipo 2: las células no responden bien. Bocio: crecimiento de la tiroides que puede producirse por falta de yodo; por eso la sal tiene yodo por ley desde 1967.",
    "vida_real": "En la diabetes falla la llave (insulina) o la cerradura (la célula).",
    "claves": [
     "diabetes",
@@ -3087,6 +3178,47 @@
    "claves": [
     "metamorfosis",
     "renacuajo"
+   ],
+   "parte": "Nervios y hormonas juntos"
+  },
+  {
+   "id": "bio-4-06-c2-9",
+   "clase": "bio-4-06",
+   "capsula": "c2",
+   "boton": "¿Se regenera el tejido nervioso?",
+   "otra_manera": "Las neuronas maduras no se dividen, por eso una lesión en el encéfalo o la médula suele dejar secuelas. En los nervios periféricos, si el cuerpo de la neurona queda sano, el axón cortado puede volver a crecer.",
+   "vida_real": "Por eso, después de cortarse un dedo, a veces se recupera la sensibilidad con el tiempo, pero una lesión en la médula suele ser permanente.",
+   "claves": [
+    "regeneracion",
+    "regenera"
+   ],
+   "parte": "Neuronas e impulso nervioso"
+  },
+  {
+   "id": "bio-4-07-c1-9",
+   "clase": "bio-4-07",
+   "capsula": "c1",
+   "boton": "Hormonas según de qué están hechas",
+   "otra_manera": "Hay hormonas proteicas (insulina), derivadas de aminoácidos (hormonas tiroideas, adrenalina) y esteroideas, que se fabrican a partir del colesterol (cortisol, estrógenos, testosterona).",
+   "vida_real": "Por eso la insulina se inyecta: es una proteína y, si se tragara, se digeriría.",
+   "claves": [
+    "proteica",
+    "esteroidea",
+    "hormonas"
+   ],
+   "parte": "Hormonas y glándulas"
+  },
+  {
+   "id": "bio-4-07-c3-9",
+   "clase": "bio-4-07",
+   "capsula": "c3",
+   "boton": "El sistema en distintos animales",
+   "otra_manera": "Los vertebrados tienen el mismo plan (encéfalo, médula, hipotálamo e hipófisis), pero cada grupo desarrolla más lo que necesita: lóbulos ópticos en muchos peces, cerebelo en las aves, hemisferios en los mamíferos. Los insectos tienen otro plan y una hormona que controla la muda.",
+   "vida_real": "Un ave necesita coordinar el vuelo, por eso su cerebelo es grande.",
+   "claves": [
+    "comparada",
+    "vertebrados",
+    "ecdisona"
    ],
    "parte": "Nervios y hormonas juntos"
   }

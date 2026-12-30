@@ -20,12 +20,12 @@
         {
           "t": "texto",
           "titulo": "¿Para qué se usa el pasado simple?",
-          "texto": "El **pasado simple** ([[Past simple]]) cuenta **acciones terminadas en el pasado**. Muchas veces va con una expresión de tiempo: [[yesterday]] (ayer), [[last week]] (la semana pasada), [[in 1990]] (en 1990), [[two years ago]] (hace dos años).\n\nTiene una ventaja sobre el castellano: el verbo es **igual para todas las personas**. Se dice [[I worked]], [[she worked]], [[they worked]], mientras que en castellano cambia: trabajé, trabajó, trabajaron."
+          "texto": "El **pasado simple** ([[Past simple]]) cuenta **acciones terminadas en el pasado**. Muchas veces va con una expresión de tiempo: [[yesterday]] (ayer), [[last week]] (la semana pasada), [[in 1990]] (en 1990), [[two years ago]] (hace dos años).\n\nTiene una ventaja sobre el castellano: en casi todos los verbos, la forma es **igual para todas las personas**. Se dice [[I worked]], [[she worked]], [[they worked]], mientras que en castellano cambia: trabajé, trabajó, trabajaron. La excepción es be (was, were), que vas a ver en la parte 2."
         },
         {
           "t": "destacado",
           "titulo": "Para recordar: cómo se escribe el pasado de los verbos regulares",
-          "texto": "La regla general es agregar **-ed**: [[work]] → [[worked]], [[play]] → [[played]].\n• Si el verbo termina en **e**, se agrega solo **-d**: [[live]] → [[lived]], [[dance]] → [[danced]].\n• Si termina en **consonante + y**, la y cambia por **-ied**: [[study]] → [[studied]], [[try]] → [[tried]].\n• Si termina en **vocal + y**, se agrega -ed: [[play]] → [[played]], [[enjoy]] → [[enjoyed]].\n• Si es corto y termina en **consonante + vocal + consonante**, se duplica la última letra: [[stop]] → [[stopped]], [[plan]] → [[planned]]."
+          "texto": "La regla general es agregar **-ed**: [[work]] → [[worked]], [[play]] → [[played]].\n• Si el verbo termina en **e**, se agrega solo **-d**: [[live]] → [[lived]], [[dance]] → [[danced]].\n• Si termina en **consonante + y**, la y cambia por **-ied**: [[study]] → [[studied]], [[try]] → [[tried]].\n• Si termina en **vocal + y**, se agrega -ed: [[play]] → [[played]], [[enjoy]] → [[enjoyed]].\n• Si tiene una sola sílaba y termina en **consonante + vocal + consonante**, se duplica la última letra: [[stop]] → [[stopped]], [[plan]] → [[planned]]. No se duplican w, x ni y: [[fix]] → [[fixed]]."
         },
         {
           "t": "comparar",
@@ -52,6 +52,11 @@
               "[[wanted]], [[needed]], [[invented]]"
             ]
           ]
+        },
+        {
+          "t": "texto",
+          "titulo": "¿Sordo o sonoro? Probalo con la garganta",
+          "texto": "Para saber si un sonido es **sordo** o **sonoro**, apoyá los dedos en la garganta y decilo en voz alta:\n• Si **vibra**, es **sonoro**: l, n, v y las vocales. Después de esos sonidos, -ed suena /d/: [[played]], [[lived]].\n• Si **no vibra**, es **sordo**: p, k, s, sh y ch. Después de esos sonidos, -ed suena /t/: [[worked]], [[watched]].\nProbalo vos: decí \"vvvv\" y después \"ssss\". Con la v la garganta vibra; con la s, no."
         },
         {
           "t": "ejemplo",
@@ -107,11 +112,6 @@
           "t": "completar",
           "consigna": "Completá el relato de un fin de semana con el pasado de los verbos.",
           "texto": "Last Saturday I [[visited]] my grandmother. We [[cooked]] pasta and [[watched]] a movie. On Sunday it [[rained]], so I [[stayed]] at home.",
-          "distractores": [
-            "visit",
-            "watch",
-            "played"
-          ],
           "explicacion": "Todos son regulares: visit + ed, cook + ed, watch + ed, rain + ed. Stay termina en vocal + y, así que lleva -ed: stayed.",
           "pista": "Revisá el recuadro de las reglas: ¿qué pasa con los verbos que terminan en vocal + y, como stay?"
         },
@@ -166,13 +166,13 @@
           "¿Para qué se usa el pasado simple? ¿Cambia el verbo según la persona?",
           "¿Qué pasa con los verbos terminados en e, en consonante + y, y con los cortos como stop?",
           "¿Cuáles son las tres pronunciaciones de -ed? Dá un ejemplo de cada una.",
-          "¿Qué hiciste el fin de semana pasado? (visited, watched, played, cooked…)"
+          "¿Qué hizo {{nombre}} el fin de semana pasado? (visited, watched, played, cooked…)"
         ]
       },
       "juegos": [
         {
           "tipo": "vf",
-          "texto": "En el pasado simple, el verbo es igual para todas las personas.",
+          "texto": "En el pasado simple, worked es igual con I, she y they.",
           "respuesta": true,
           "explicacion": "I worked, she worked, they worked."
         },
@@ -349,9 +349,130 @@
           "texto": "Algunos verbos muy usados **no siguen la regla de -ed**: su pasado es una palabra distinta, que hay que **aprender de memoria**. Son los **verbos irregulares**. También son iguales para todas las personas: [[I went]], [[he went]], [[we went]]."
         },
         {
-          "t": "destacado",
-          "titulo": "Para recordar: los irregulares de esta clase (tocá 🔊 para escucharlos)",
-          "texto": "• [[go]] → [[went]] (ir)\n• [[have]] → [[had]] (tener)\n• [[make]] → [[made]] (hacer, fabricar)\n• [[find]] → [[found]] (encontrar)\n• [[become]] → [[became]] (convertirse, llegar a ser)\n• [[win]] → [[won]] (ganar)\n• [[write]] → [[wrote]] (escribir)\n• [[build]] → [[built]] (construir)\n• [[see]] → [[saw]] (ver)"
+          "t": "comparar",
+          "titulo": "Para recordar: los verbos irregulares (tocá 🔊 para escucharlos)",
+          "columnas": [
+            "Forma base",
+            "Pasado simple",
+            "Significado"
+          ],
+          "filas": [
+            [
+              "[[become]]",
+              "[[became]]",
+              "convertirse, llegar a ser"
+            ],
+            [
+              "[[break]]",
+              "[[broke]]",
+              "romper"
+            ],
+            [
+              "[[build]]",
+              "[[built]]",
+              "construir"
+            ],
+            [
+              "[[buy]]",
+              "[[bought]]",
+              "comprar"
+            ],
+            [
+              "[[come]]",
+              "[[came]]",
+              "venir"
+            ],
+            [
+              "[[do]]",
+              "[[did]]",
+              "hacer"
+            ],
+            [
+              "[[fall]]",
+              "[[fell]]",
+              "caer"
+            ],
+            [
+              "[[feel]]",
+              "[[felt]]",
+              "sentir"
+            ],
+            [
+              "[[find]]",
+              "[[found]]",
+              "encontrar"
+            ],
+            [
+              "[[forget]]",
+              "[[forgot]]",
+              "olvidar"
+            ],
+            [
+              "[[go]]",
+              "[[went]]",
+              "ir"
+            ],
+            [
+              "[[have]]",
+              "[[had]]",
+              "tener"
+            ],
+            [
+              "[[hear]]",
+              "[[heard]]",
+              "oír, escuchar"
+            ],
+            [
+              "[[lose]]",
+              "[[lost]]",
+              "perder"
+            ],
+            [
+              "[[make]]",
+              "[[made]]",
+              "hacer, fabricar"
+            ],
+            [
+              "[[read]]",
+              "[[read]]",
+              "leer (el pasado suena \"red\")"
+            ],
+            [
+              "[[ring]]",
+              "[[rang]]",
+              "sonar (un timbre, un teléfono)"
+            ],
+            [
+              "[[run]]",
+              "[[ran]]",
+              "correr"
+            ],
+            [
+              "[[see]]",
+              "[[saw]]",
+              "ver"
+            ],
+            [
+              "[[send]]",
+              "[[sent]]",
+              "enviar, mandar"
+            ],
+            [
+              "[[sit]]",
+              "[[sat]]",
+              "sentarse"
+            ],
+            [
+              "[[win]]",
+              "[[won]]",
+              "ganar"
+            ],
+            [
+              "[[write]]",
+              "[[wrote]]",
+              "escribir"
+            ]
+          ]
         },
         {
           "t": "destacado",
@@ -414,7 +535,7 @@
             }
           ],
           "explicacion": "Son irregulares: el pasado no termina en -ed y hay que aprenderlo de memoria.",
-          "pista": "Si dudás, buscá el verbo en el recuadro de los irregulares."
+          "pista": "Si dudás, buscá el verbo en la tabla de los irregulares."
         },
         {
           "t": "ordenar",
@@ -679,11 +800,11 @@
         {
           "t": "texto",
           "titulo": "Cómo se cuenta una vida en inglés",
-          "texto": "Una **biografía** cuenta la vida de una persona en orden, desde que nació. Por eso usa el **pasado simple**. Estas frases aparecen en casi todas:\n• Nacimiento: [[He was born in Scotland in 1847.]] (Nació en Escocia en 1847.)\n• Estudios y trabajo: [[She studied physics.]] / [[He worked as a journalist.]]\n• Mudanzas: [[He moved to Argentina.]] (Se mudó a la Argentina.)\n• Logros: [[He invented…]], [[She discovered…]], [[He patented…]] (patentó), [[She won…]]\n\nOjo: \"nació\" se dice [[was born]], con el verbo be."
+          "texto": "Una **biografía** cuenta la vida de una persona, casi siempre en orden desde que nació. Los hechos terminados van en **pasado simple**. Estas frases aparecen en casi todas:\n• Nacimiento: [[He was born in Scotland in 1847.]] (Nació en Escocia en 1847.)\n• Estudios y trabajo: [[She studied physics.]] / [[He worked as a journalist.]]\n• Mudanzas: [[He moved to Argentina.]] (Se mudó a la Argentina.)\n• Logros: [[He invented…]], [[She discovered…]], [[He patented…]] (patentó), [[She won…]]\n\nOjo: \"nació\" se dice [[was born]], con el verbo be."
         },
         {
           "t": "linea",
-          "titulo": "Inventores e inventoras en una línea de tiempo (tocá 🔊 para escuchar)",
+          "titulo": "Personas que hicieron historia: inventos y logros (tocá 🔊 para escuchar)",
           "eventos": [
             {
               "anio": "1876",
@@ -701,9 +822,9 @@
               "texto": "[[She was born in Poland in 1867.]] [[She won two Nobel Prizes, in 1903 and in 1911.]]"
             },
             {
-              "anio": "1943",
+              "anio": "1938",
               "titulo": "Ladislao Biro",
-              "texto": "[[He was born in Hungary in 1899.]] [[He moved to Argentina and patented the ballpoint pen in 1943.]]"
+              "texto": "[[He was born in Hungary in 1899.]] [[He patented the ballpoint pen in 1938.]] [[Later, he moved to Argentina.]]"
             },
             {
               "anio": "1989",
@@ -720,17 +841,12 @@
         {
           "t": "destacado",
           "titulo": "Para recordar: palabras para ordenar una biografía",
-          "texto": "[[First]] (primero), [[then]] (luego), [[later]] (más tarde), [[after that]] (después de eso), [[in 1943]] (en 1943), [[when he was 20]] (cuando tenía 20 años), [[finally]] (finalmente)."
+          "texto": "[[First]] (primero), [[then]] (luego), [[later]] (más tarde), [[after that]] (después de eso), [[in 1938]] (en 1938), [[when he was 20]] (cuando tenía 20 años), [[finally]] (finalmente)."
         },
         {
           "t": "completar",
           "consigna": "Completá la biografía de Ladislao Biro con los verbos que faltan.",
-          "texto": "Ladislao Biro [[was]] born in Hungary in 1899. First, he [[worked]] as a journalist. Later, he [[moved]] to Argentina. In 1943 he [[patented]] the ballpoint pen.",
-          "distractores": [
-            "were",
-            "work",
-            "patent"
-          ],
+          "texto": "Ladislao Biro [[was]] born in Hungary in 1899. First, he [[worked]] as a journalist. In 1938 he [[patented]] the ballpoint pen. Later, he [[moved]] to Argentina.",
           "explicacion": "Nació = was born (Biro es he: was). Los demás son regulares en pasado: worked, moved, patented.",
           "pista": "Toda la biografía va en pasado simple. Para el nacimiento, releé cómo se dice \"nació\"."
         },
@@ -929,7 +1045,7 @@
           "t": "ordenar",
           "consigna": "Ayudame a ordenar lo que me pasó, del principio al final.",
           "habla": true,
-          "explicacion": "Así fue, en orden. Las biografías se cuentan siempre en el orden en que pasaron las cosas.",
+          "explicacion": "Así fue, en orden: en este relato las cosas se cuentan en el orden en que pasaron.",
           "pista": "Releé lo que te conté arriba: las oraciones están en el mismo orden en que pasaron.",
           "porPersonaje": {
             "lucy": {
@@ -1002,13 +1118,13 @@
               "respuesta": "Por ejemplo: cuándo pasó ([[Last December, Lucy acted in the school play.]]), qué pasó ([[She forgot one line.]]) y cómo terminó ([[Everybody clapped.]]). Fijate que con Lucy el verbo en pasado no cambia: acted, forgot."
             },
             "ben": {
-              "respuesta": "Por ejemplo: cuándo pasó ([[Last March, Ben's team played in the city final.]]), qué pasó ([[They lost by two points.]]) y cómo terminó ([[He learned a lot.]]). En pasado, el verbo es igual para todas las personas."
+              "respuesta": "Por ejemplo: cuándo pasó ([[Last March, Ben's team played in the city final.]]), qué pasó ([[They lost by two points.]]) y cómo terminó ([[He learned a lot.]]). En pasado, casi todos los verbos son iguales para todas las personas; be cambia: was, were."
             },
             "mia": {
-              "respuesta": "Por ejemplo: cuándo pasó ([[Two years ago, Mia's family moved to Sydney.]]), qué pasó ([[She didn't know anybody at her new school.]]) y cómo terminó ([[Zoe became her best friend.]]). En pasado, el verbo es igual para todas las personas."
+              "respuesta": "Por ejemplo: cuándo pasó ([[Two years ago, Mia's family moved to Sydney.]]), qué pasó ([[She didn't know anybody at her new school.]]) y cómo terminó ([[Zoe became her best friend.]]). En pasado, casi todos los verbos son iguales para todas las personas; be cambia: was, were."
             },
             "liam": {
-              "respuesta": "Por ejemplo: cuándo pasó ([[Last spring, Liam's band played at the school festival.]]), qué pasó ([[He wrote one of the songs.]]) y cómo terminó ([[Everybody danced.]]). En pasado, el verbo es igual para todas las personas."
+              "respuesta": "Por ejemplo: cuándo pasó ([[Last spring, Liam's band played at the school festival.]]), qué pasó ([[He wrote one of the songs.]]) y cómo terminó ([[Everybody danced.]]). En pasado, casi todos los verbos son iguales para todas las personas; be cambia: was, were."
             }
           }
         }
@@ -1058,7 +1174,8 @@
               "¿Agregaste un detalle que inventaste vos?"
             ]
           }
-        }
+        },
+        "titulo_hoja": "Biografía de {{nombre}}: algo que le pasó"
       },
       "juegos": [
         {
@@ -1081,9 +1198,9 @@
         },
         {
           "tipo": "vf",
-          "texto": "Ladislao Biro patentó la birome en la Argentina.",
+          "texto": "Ladislao Biro fabricó la birome en la Argentina.",
           "respuesta": true,
-          "explicacion": "Fue en 1943."
+          "explicacion": "La fabricó con su socio Juan Jorge Meyne."
         },
         {
           "tipo": "vf",
@@ -1211,7 +1328,7 @@
         },
         {
           "tipo": "mc",
-          "pregunta": "¿En qué orden se cuenta una biografía?",
+          "pregunta": "¿Qué orden sigue la mayoría de las biografías?",
           "opciones": [
             "Nacimiento, trabajo, logros",
             "Logros, nacimiento, trabajo",
@@ -1219,7 +1336,7 @@
             "Logros, trabajo, nacimiento"
           ],
           "correcta": 0,
-          "explicacion": "Se cuenta la vida en orden, desde el nacimiento."
+          "explicacion": "La mayoría cuenta la vida en orden, desde el nacimiento."
         },
         {
           "tipo": "vf",
@@ -1258,20 +1375,6 @@
     {
       "palabra": "[[patented]]",
       "definicion": "Patentó (pasado de patent)."
-    }
-  ],
-  "errores_frecuentes": [
-    {
-      "error": "She didn't won the prize.",
-      "aclaracion": "Después de didn't, el verbo va en forma base: She didn't win the prize."
-    },
-    {
-      "error": "He born in 1847.",
-      "aclaracion": "\"Nació\" lleva el verbo be: He was born in 1847."
-    },
-    {
-      "error": "Pronunciar worked con dos sílabas (work-ed).",
-      "aclaracion": "Después de k, -ed suena /t/: worked tiene una sola sílaba. Tocá 🔊 en la tabla de pronunciación para escucharlo."
     }
   ],
   "personaje_intro": {

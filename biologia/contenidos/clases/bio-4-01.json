@@ -106,7 +106,7 @@
     {
      "t": "texto",
      "titulo": "Las biomoléculas",
-     "texto": "Los bioelementos se combinan entre sí y forman las **biomoléculas**: las moléculas que componen a los seres vivos. Hay dos grandes grupos. Las **inorgánicas** son el agua y las sales minerales. Las **orgánicas** son los glúcidos, los lípidos, las proteínas y los ácidos nucleicos, y todas tienen carbono."
+     "texto": "Los bioelementos se combinan entre sí y forman las **biomoléculas**: las moléculas que componen a los seres vivos. Hay dos grandes grupos. Las **inorgánicas** son el agua y las sales minerales. Las **orgánicas** son los glúcidos, los lípidos, las proteínas y los ácidos nucleicos, y todas están formadas por cadenas de átomos de carbono."
     },
     {
      "t": "imagen",
@@ -114,7 +114,7 @@
      "tipo": "grafico",
      "src": "img/clases/bio-4-01-mapa-conceptual.svg",
      "src_movil": "img/clases/bio-4-01-mapa-conceptual-movil.svg",
-     "alt": "Mapa conceptual. Los seres vivos están formados por bioelementos. Los bioelementos se combinan y forman biomoléculas. Las biomoléculas pueden ser inorgánicas (agua y sales minerales) u orgánicas, que tienen carbono (glúcidos, lípidos, proteínas y ácidos nucleicos).",
+     "alt": "Mapa conceptual. Los seres vivos están formados por bioelementos. Los bioelementos se combinan y forman biomoléculas. Las biomoléculas pueden ser inorgánicas (agua y sales minerales) u orgánicas, formadas por cadenas de carbono (glúcidos, lípidos, proteínas y ácidos nucleicos).",
      "epigrafe": "Esquema elaborado para esta clase.",
      "animacion": "svg"
     },
@@ -123,45 +123,52 @@
      "titulo": "Los seis grupos de biomoléculas",
      "columnas": [
       "",
+      "Tipo",
       "Se arma con",
-      "Función principal",
+      "Funciones principales",
       "Ejemplos"
      ],
      "filas": [
       [
        "Agua",
-       "Hidrógeno y oxígeno",
-       "Disolvente: en ella ocurren las reacciones y viajan las sustancias",
-       "Es lo que más hay dentro de las células"
+       "Inorgánica",
+       "Hidrógeno y oxígeno (H₂O)",
+       "Disuelve muchas sustancias: en ella ocurren las reacciones y viajan los nutrientes. Ayuda a regular la temperatura.",
+       "El agua de las células, el plasma de la sangre"
       ],
       [
        "Sales minerales",
-       "Minerales, como calcio, sodio y potasio",
-       "Forman huesos y ayudan a que nervios y músculos funcionen",
-       "El calcio de los huesos"
+       "Inorgánica",
+       "Iones: unos con carga positiva (calcio, sodio, potasio) y otros con carga negativa (cloruro, fosfato)",
+       "Forman huesos y dientes; regulan el agua y la acidez del medio interno; participan en el impulso nervioso y en la contracción de los músculos",
+       "El fosfato de calcio de los huesos, la sal de cocina"
       ],
       [
        "Glúcidos",
-       "Azúcares simples",
-       "Energía de uso inmediato",
-       "Glucosa, almidón de la papa, celulosa"
+       "Orgánica",
+       "Azúcares simples (monosacáridos)",
+       "Energía de uso inmediato; reserva (almidón en las plantas, glucógeno en los animales); sostén de las plantas (celulosa)",
+       "Glucosa, sacarosa, almidón, glucógeno, celulosa"
       ],
       [
        "Lípidos",
-       "Ácidos grasos y glicerol",
-       "Reserva de energía a largo plazo",
-       "Aceite de cocina, manteca, grasa de la carne"
+       "Orgánica",
+       "Sobre todo ácidos grasos y glicerol. No se disuelven en agua.",
+       "Reserva de energía a largo plazo; aislante térmico; forman las membranas de las células",
+       "Aceite, manteca, colesterol, fosfolípidos"
       ],
       [
        "Proteínas",
+       "Orgánica",
        "Aminoácidos",
-       "Estructura, enzimas y defensa",
-       "Colágeno, hemoglobina, anticuerpos"
+       "Estructura, enzimas (aceleran las reacciones), defensa y transporte",
+       "Colágeno, queratina, hemoglobina, anticuerpos, insulina"
       ],
       [
        "Ácidos nucleicos",
+       "Orgánica",
        "Nucleótidos",
-       "Guardan la información genética",
+       "Guardan y transmiten la información genética",
        "ADN y ARN"
       ]
      ]
@@ -182,7 +189,7 @@
     {
      "t": "texto",
      "titulo": "Qué hace cada grupo",
-     "texto": "El **agua** es el componente más abundante de las células. Como disuelve muchas sustancias, en ella ocurren las reacciones químicas y por ella viajan los materiales de un lugar a otro.\n\nLos **glúcidos** (también llamados hidratos de carbono) son el combustible que las células usan primero, y el más importante es la **glucosa**. Algunos son una reserva de corto plazo, como el almidón de las plantas y el glucógeno de los animales, y otros forman estructuras, como la celulosa de las paredes de las células vegetales. Los **lípidos** guardan energía para más adelante y forman las membranas de las células. No se disuelven en agua.\n\nLas **proteínas** dan estructura, transportan sustancias y defienden al organismo. Las que aceleran las reacciones químicas de la célula se llaman **enzimas**. Los **ácidos nucleicos** guardan la información para fabricar las proteínas: el **ADN** la conserva y el **ARN** participa en la fabricación."
+     "texto": "El **agua** es el componente más abundante de las células. Como disuelve muchas sustancias, en ella ocurren las reacciones químicas y por ella viajan los materiales de un lugar a otro.\n\nLos **glúcidos** (también llamados hidratos de carbono) son el combustible que las células usan primero, y el más importante es la **glucosa**. Algunos son una reserva de corto plazo, como el almidón de las plantas y el glucógeno de los animales, y otros forman estructuras, como la celulosa de las paredes de las células vegetales. Los **lípidos** guardan energía para más adelante y forman las membranas de las células. No se disuelven en agua.\n\nLas **proteínas** dan estructura, transportan sustancias y defienden al organismo. Las **enzimas**, que aceleran las reacciones químicas de la célula, son generalmente proteínas. Los **ácidos nucleicos** guardan la información para fabricar las proteínas: el **ADN** la conserva y el **ARN** participa en la fabricación."
     },
     {
      "t": "unir",
@@ -211,7 +218,7 @@
     {
      "t": "completar",
      "consigna": "Completá el texto con las palabras que corresponden.",
-     "texto": "Los bioelementos se combinan y forman [[biomoléculas]]. Las que tienen carbono se llaman [[orgánicas]]. Las proteínas están formadas por [[aminoácidos]], y las que aceleran las reacciones de la célula son las [[enzimas]]. El [[ADN]] guarda la información genética.",
+     "texto": "Los bioelementos se combinan y forman [[biomoléculas]]. Las que están formadas por cadenas de carbono se llaman [[orgánicas]]. Las proteínas están formadas por [[aminoácidos]]. Las moléculas que aceleran las reacciones de la célula, generalmente proteínas, son las [[enzimas]]. El [[ADN]] guarda la información genética.",
      "explicacion": "Así se relacionan los bioelementos, las biomoléculas y las proteínas.",
      "pista": "Todas las palabras están en los textos de esta parte."
     },
@@ -303,7 +310,7 @@
        "y": 82.81,
        "w": 41.0,
        "h": 10.62,
-       "respuesta": "Estructura, enzimas y defensa",
+       "respuesta": "Estructura, enzimas, defensa y transporte",
        "movil": {
         "x": 7.69,
         "y": 67.44,
@@ -376,7 +383,7 @@
      "tipo": "vf",
      "texto": "Las sales minerales son biomoléculas orgánicas.",
      "respuesta": false,
-     "explicacion": "Son inorgánicas, igual que el agua. Las orgánicas tienen carbono."
+     "explicacion": "Son inorgánicas, igual que el agua. Las orgánicas están formadas por cadenas de carbono."
     },
     {
      "tipo": "vf",
@@ -394,7 +401,7 @@
      "tipo": "vf",
      "texto": "Las enzimas son lípidos que aceleran las reacciones de la célula.",
      "respuesta": false,
-     "explicacion": "Las enzimas son proteínas."
+     "explicacion": "Las enzimas son, generalmente, proteínas."
     },
     {
      "tipo": "mc",
@@ -446,7 +453,7 @@
     },
     {
      "tipo": "mc",
-     "pregunta": "¿Cómo se llaman las proteínas que aceleran las reacciones químicas de la célula?",
+     "pregunta": "¿Cómo se llaman las moléculas, generalmente proteínas, que aceleran las reacciones químicas de la célula?",
      "opciones": [
       "Anticuerpos",
       "Nucleótidos",
@@ -480,7 +487,7 @@
     },
     {
      "palabra": "ENZIMA",
-     "pista": "Proteína que acelera las reacciones químicas de la célula."
+     "pista": "Molécula, generalmente una proteína, que acelera las reacciones químicas de las células."
     },
     {
      "palabra": "AMINOÁCIDO",
@@ -562,7 +569,7 @@
     {
      "t": "texto",
      "titulo": "La homeostasis",
-     "texto": "Aunque el ambiente cambie, el organismo mantiene estable su medio interno. A esa capacidad se la llama **homeostasis**. No significa que nada cambie: significa que, cuando algo se aleja de lo normal, el organismo lo detecta y responde para corregirlo. Cuando el valor vuelve a lo normal, la respuesta se frena. El esquema muestra los cuatro pasos, con el ejemplo de la temperatura."
+     "texto": "La **homeostasis** es la capacidad de un organismo para mantener estable su medio interno frente a los cambios del ambiente. Cuando una variable (como la temperatura o la glucosa) se aleja de sus valores adecuados, el cuerpo lo detecta y genera una respuesta para devolverla al equilibrio. El esquema muestra los cuatro pasos, con el ejemplo de la temperatura."
     },
     {
      "t": "verificar",
@@ -575,7 +582,7 @@
      ],
      "formato": "Escribí una sola palabra.",
      "explicacion": "La homeostasis es esa estabilidad: el organismo detecta los cambios y responde.",
-     "pista1": "Pensá en el nombre que recibe esta idea: el organismo detecta un cambio y responde para volver a sus valores normales.",
+     "pista1": "Pensá en el nombre que recibe esta idea: el organismo detecta un cambio y responde para volver a sus valores adecuados.",
      "relee": "Releé el texto La homeostasis."
     },
     {
@@ -591,11 +598,11 @@
     {
      "t": "ejemplo",
      "titulo": "Pensalo así: un aire acondicionado con termostato",
-     "texto": "Cuando la habitación se calienta de más, el aparato se enciende y la enfría. Cuando llega a la temperatura elegida, se apaga. Tu cuerpo hace algo parecido: una zona del cerebro registra la temperatura, y cuando se aleja del valor normal pone en marcha la respuesta."
+     "texto": "Cuando la habitación se calienta de más, el aparato se enciende y la enfría. Cuando llega a la temperatura elegida, se apaga. Tu cuerpo hace algo parecido: una zona del cerebro registra la temperatura, y cuando se aleja de su valor adecuado pone en marcha la respuesta."
     },
     {
      "t": "opcion",
-     "pregunta": "Una persona sube corriendo una escalera y su temperatura corporal aumenta un poco. ¿Qué respuesta ayuda a que vuelva a su valor normal?",
+     "pregunta": "Una persona sube corriendo una escalera y su temperatura corporal aumenta un poco. ¿Qué respuesta ayuda a que vuelva a su valor adecuado?",
      "opciones": [
       "Transpirar para enfriar el cuerpo",
       "Retener calor para conservar energía",
@@ -618,7 +625,7 @@
       "Algo cambia en el medio interno",
       "El organismo detecta el cambio",
       "El organismo responde al cambio",
-      "El valor vuelve a la normalidad"
+      "El valor vuelve al equilibrio"
      ],
      "explicacion": "Cambia algo, se detecta, se responde y se recupera el equilibrio. Si algo vuelve a cambiar, el ciclo empieza otra vez.",
      "pista": "Los cuatro pasos están numerados en el esquema circular."
@@ -626,7 +633,7 @@
     {
      "t": "dato",
      "titulo": "¿Por qué te da sed después de correr?",
-     "texto": "Al transpirar perdés agua. La sed es una señal de tu cuerpo: te empuja a tomar agua para recuperar la que se fue y que el medio interno vuelva a sus valores normales."
+     "texto": "Al transpirar perdés agua. La sed es una señal de tu cuerpo: te empuja a tomar agua para recuperar la que se fue y que el medio interno vuelva a sus valores adecuados."
     },
     {
      "t": "vf",
@@ -644,7 +651,7 @@
       {
        "texto": "La homeostasis significa que el medio interno nunca cambia.",
        "v": false,
-       "explicacion": "El medio interno cambia, pero el organismo detecta el cambio y responde para que vuelva a sus valores normales."
+       "explicacion": "El medio interno cambia, pero el organismo detecta el cambio y responde para que vuelva a sus valores adecuados."
       },
       {
        "texto": "Los seres vivos son sistemas cerrados porque no intercambian nada con el ambiente.",
@@ -698,7 +705,7 @@
      "tipo": "vf",
      "texto": "La homeostasis ocurre solo cuando hace calor.",
      "respuesta": false,
-     "explicacion": "Ocurre siempre que algo se aleja de lo normal, sea la temperatura, el agua o la glucosa."
+     "explicacion": "Ocurre siempre que algo se aleja de sus valores adecuados, sea la temperatura, el agua o la glucosa."
     },
     {
      "tipo": "vf",
@@ -741,7 +748,7 @@
      "pregunta": "¿Cuál es el primer paso del ciclo de la homeostasis?",
      "opciones": [
       "El organismo responde al cambio",
-      "El valor vuelve a la normalidad",
+      "El valor vuelve al equilibrio",
       "El organismo detecta el cambio",
       "Cambia algo en el medio interno"
      ],
@@ -817,12 +824,12 @@
      "pregunta": "Una persona pasa mucho tiempo al sol y transpira. ¿Qué ocurre con la homeostasis?",
      "opciones": [
       "El cuerpo responde para mantener su temperatura",
-      "El medio interno deja de tener valores normales",
+      "El medio interno deja de tener valores adecuados",
       "El cuerpo se vuelve un sistema cerrado",
       "La temperatura sube hasta cualquier valor"
      ],
      "correcta": 0,
-     "explicacion": "Al transpirar, el cuerpo responde a un cambio de temperatura para que vuelva a su valor normal."
+     "explicacion": "Al transpirar, el cuerpo responde a un cambio de temperatura para que vuelva a su valor adecuado."
     },
     {
      "tipo": "vf",
@@ -1361,7 +1368,7 @@
   },
   {
    "palabra": "Enzima",
-   "definicion": "Proteína que acelera las reacciones químicas de la célula."
+   "definicion": "Molécula, generalmente una proteína, que acelera las reacciones químicas de las células."
   },
   {
    "palabra": "Homeostasis",
@@ -1378,20 +1385,6 @@
   {
    "palabra": "Anabolismo",
    "definicion": "Reacciones que arman moléculas grandes a partir de otras más chicas y gastan energía."
-  }
- ],
- "errores_frecuentes": [
-  {
-   "error": "El agua y las sales minerales son biomoléculas orgánicas.",
-   "aclaracion": "Son inorgánicas. Las orgánicas tienen carbono: son los glúcidos, los lípidos, las proteínas y los ácidos nucleicos."
-  },
-  {
-   "error": "La homeostasis es que el medio interno no cambia nunca.",
-   "aclaracion": "El medio interno cambia, pero el organismo detecta el cambio y responde para volver a sus valores normales."
-  },
-  {
-   "error": "El catabolismo gasta energía y el anabolismo la libera.",
-   "aclaracion": "Es al revés: el catabolismo descompone y libera energía, y el anabolismo construye y la gasta."
   }
  ],
  "para_ir_mas_alla": {

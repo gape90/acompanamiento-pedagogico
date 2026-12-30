@@ -1,1011 +1,1525 @@
 {
- "id": "mat-4-01",
- "espacio": "matematica",
- "eje": "Números y operaciones",
- "titulo": "Números irracionales y aproximaciones",
- "intro": "Hay números que no se pueden escribir como fracción, como √2 o π. En esta clase vas a aprender a reconocerlos, a aproximarlos y a calcular cuánto te equivocás cuando los aproximás.",
- "objetivos": [
-  "Distinguir números racionales e irracionales y reconocer cuándo una raíz es exacta.",
-  "Aproximar un número irracional por truncamiento y por redondeo.",
-  "Calcular el error de una aproximación y acotar un número entre dos valores."
- ],
- "tp_aporte": "Para tu trabajo práctico ya tenés: la diferencia entre racionales e irracionales, cómo reconocer una raíz exacta, la diferencia entre truncar y redondear, y cómo calcular y acotar el error.",
- "capsulas": [
-  {
-   "id": "c1",
-   "titulo": "Racionales, irracionales y raíces",
-   "tiempo": "40 a 50 min",
-   "bloques": [
+  "id": "mat-4-01",
+  "espacio": "matematica",
+  "eje": "Números y operaciones",
+  "titulo": "Números irracionales y aproximaciones",
+  "intro": "Hay números que no se pueden escribir como fracción, como √2 o π. En esta clase vas a aprender a reconocerlos, a aproximarlos y a calcular cuánto te equivocás cuando los aproximás.",
+  "objetivos": [
+    "Distinguir números racionales e irracionales y reconocer cuándo una raíz es exacta.",
+    "Aproximar números y medidas por truncamiento y por redondeo, al entero, a los décimos, a los centésimos o a los milésimos.",
+    "Calcular el error de una aproximación y acotar un número entre dos valores."
+  ],
+  "tp_aporte": "Para tu trabajo práctico ya tenés: la diferencia entre racionales e irracionales, cómo reconocer una raíz exacta, la diferencia entre truncar y redondear, y cómo calcular y acotar el error.",
+  "capsulas": [
     {
-     "t": "texto",
-     "titulo": "Dos familias de números",
-     "texto": "Un número **racional** es el que se puede escribir como una fracción de dos números enteros, con denominador distinto de cero. Por ejemplo: 3/4, −5, 0,25 o 1/3.\n\nSi lo pasás a decimal, un racional tiene **decimales finitos**, como 0,25, o **periódicos**, como 1/3 = 0,333… En los periódicos, un grupo de cifras se repite para siempre."
-    },
-    {
-     "t": "destacado",
-     "texto": "Un número **irracional** no se puede escribir como fracción de enteros. Tiene **infinitos decimales que no repiten ningún período**. Ejemplos: √2, √3 y π."
-    },
-    {
-     "t": "comparar",
-     "titulo": "Racionales e irracionales, comparados",
-     "columnas": [
-      "",
-      "Racional",
-      "Irracional"
-     ],
-     "filas": [
-      [
-       "¿Se escribe como fracción?",
-       "Sí",
-       "No"
+      "id": "c1",
+      "titulo": "Racionales, irracionales y raíces",
+      "tiempo": "40 a 50 min",
+      "bloques": [
+        {
+          "t": "texto",
+          "titulo": "Dos familias de números",
+          "texto": "Un número **racional** es el que se puede escribir como una fracción de dos números enteros, con denominador distinto de cero. Por ejemplo: 3/4, −5, 0,25 o 1/3.\n\nSi lo pasás a decimal, un racional tiene **decimales finitos**, como 0,25, o **periódicos**, como 1/3 = 0,333… En los periódicos, un grupo de cifras se repite para siempre."
+        },
+        {
+          "t": "destacado",
+          "texto": "Un número **irracional** no se puede escribir como fracción de enteros. Tiene **infinitos decimales que no repiten ningún período**. Ejemplos: √2, √3 y π."
+        },
+        {
+          "t": "comparar",
+          "titulo": "Racionales e irracionales, comparados",
+          "columnas": [
+            "",
+            "Racional",
+            "Irracional"
+          ],
+          "filas": [
+            [
+              "¿Se escribe como fracción?",
+              "Sí",
+              "No"
+            ],
+            [
+              "Decimales",
+              "Finitos o periódicos",
+              "Infinitos y sin período"
+            ],
+            [
+              "Ejemplos",
+              "3/4; 0,25; 0,333…",
+              "√2; √3; π"
+            ]
+          ]
+        },
+        {
+          "t": "texto",
+          "titulo": "Raíces exactas y no exactas",
+          "texto": "La raíz cuadrada √a es el número positivo (o cero) que, elevado al cuadrado, da a: √49 = 7, aunque (−7)² también da 49. La **raíz enésima** extiende esa idea: ∛a busca un número que, elevado al cubo, dé a; ∜a, uno que elevado a la cuarta dé a. El número que está dentro de la raíz se llama **radicando**.\n\nSi el radicando es una **potencia perfecta**, la raíz es **exacta** y da un entero: √49 = 7 porque 7² = 49; ∛27 = 3 porque 3³ = 27. Si el radicando es un número natural que no es una potencia perfecta de ese índice, la raíz es **irracional**, como √50 o ∛10."
+        },
+        {
+          "t": "ejemplo",
+          "titulo": "Pensalo así",
+          "texto": "Imaginá que tenés 50 baldosas cuadradas iguales y querés armar con todas un cuadrado grande. Con 49 te sale justo un cuadrado de 7 por 7, pero con 50 sobra una. Y para un cuadrado de 8 por 8 no te alcanzan. Por eso √50 no es un número entero: está entre 7 y 8."
+        },
+        {
+          "t": "imagen",
+          "src": "img/clases/mat-4-01-cuadrados.svg",
+          "src_movil": "img/clases/mat-4-01-cuadrados-movil.svg",
+          "tipo": "grafico",
+          "animacion": "svg",
+          "alt": "Tres grupos de puntos. 49 puntos forman un cuadrado de 7 por 7. Con 50 puntos se arma el mismo cuadrado y sobra uno. 64 puntos forman un cuadrado de 8 por 8. Abajo dice que √49 = 7, que es menor que √50, y que √50 es menor que √64 = 8.",
+          "epigrafe": "El ejemplo de las baldosas, con puntos. Esquema elaborado para esta clase."
+        },
+        {
+          "t": "clasificar",
+          "consigna": "¿Cada número es racional o irracional?",
+          "categorias": [
+            "Racional",
+            "Irracional"
+          ],
+          "items": [
+            {
+              "texto": "√9",
+              "cat": "Racional"
+            },
+            {
+              "texto": "√2",
+              "cat": "Irracional"
+            },
+            {
+              "texto": "0,75",
+              "cat": "Racional"
+            },
+            {
+              "texto": "π",
+              "cat": "Irracional"
+            },
+            {
+              "texto": "0,121212…",
+              "cat": "Racional"
+            },
+            {
+              "texto": "√7",
+              "cat": "Irracional"
+            }
+          ],
+          "explicacion": "√9 = 3 es entero; 0,75 = 3/4 y 0,121212… es periódico, así que también son racionales. √2, √7 y π no se pueden escribir como fracción.",
+          "pista": "Antes de decidir, calculá las raíces que puedas: ¿cuánto da √9? Si no te acordás qué decimales tiene cada familia, mirá la tabla de arriba."
+        },
+        {
+          "t": "recta",
+          "modo": "ubicar",
+          "consigna": "¿Entre qué dos números enteros está cada raíz? Ubicala en ese tramo de la recta.",
+          "min": 0,
+          "max": 10,
+          "paso": 1,
+          "sub": 0.25,
+          "items": [
+            {
+              "texto": "√2",
+              "entre": [
+                1,
+                2
+              ]
+            },
+            {
+              "texto": "∛10",
+              "entre": [
+                2,
+                3
+              ]
+            },
+            {
+              "texto": "√20",
+              "entre": [
+                4,
+                5
+              ]
+            },
+            {
+              "texto": "√50",
+              "entre": [
+                7,
+                8
+              ]
+            }
+          ],
+          "explicacion": "√2 está entre 1 y 2 (1² = 1 y 2² = 4); ∛10, entre 2 y 3 (2³ = 8 y 3³ = 27); √20, entre 4 y 5 (4² = 16 y 5² = 25); √50, entre 7 y 8 (7² = 49 y 8² = 64).",
+          "pista1": "Hacé como con las baldosas: buscá los cuadrados perfectos más cercanos al radicando.",
+          "pista": "Elevá al cuadrado 1, 2, 3… hasta pasarte del radicando. Para ∛10, elevá al cubo."
+        },
+        {
+          "t": "unir",
+          "consigna": "Uní cada raíz con su valor.",
+          "pares": [
+            {
+              "a": "√144",
+              "b": "12"
+            },
+            {
+              "a": "∛8",
+              "b": "2"
+            },
+            {
+              "a": "∜81",
+              "b": "3"
+            },
+            {
+              "a": "∛125",
+              "b": "5"
+            }
+          ],
+          "explicacion": "12² = 144, 2³ = 8, 3⁴ = 81 y 5³ = 125: todas son raíces exactas.",
+          "pista": "Para comprobar una raíz, elevá el resultado: por ejemplo, 2 · 2 · 2 = 8."
+        },
+        {
+          "t": "vf",
+          "afirmaciones": [
+            {
+              "texto": "0,333… es irracional porque tiene infinitos decimales.",
+              "v": false,
+              "explicacion": "Es racional: el 3 se repite para siempre, así que es periódico (0,333… = 1/3).",
+              "pista": "Fijate si en sus decimales se repite un período."
+            },
+            {
+              "texto": "√49 es un número racional.",
+              "v": true,
+              "explicacion": "√49 = 7, que es entero."
+            },
+            {
+              "texto": "Si el radicando es un número natural que no es un cuadrado perfecto, su raíz cuadrada es irracional.",
+              "v": true,
+              "explicacion": "Es lo que pasa con √50: no es entera (7² = 49 y 8² = 64) y tampoco hay una fracción que al cuadrado dé 50."
+            },
+            {
+              "texto": "π se puede escribir como una fracción de enteros.",
+              "v": false,
+              "explicacion": "π es irracional: sus decimales son infinitos y no tienen período.",
+              "pista": "Buscá π en la tabla de arriba."
+            }
+          ]
+        },
+        {
+          "t": "verificar",
+          "etiqueta": "Desafío",
+          "consigna": "¿Cuál es el menor número natural mayor que 50 que tiene raíz cuadrada exacta?",
+          "respuesta": "64",
+          "explicacion": "Después de 49 = 7², el cuadrado perfecto que sigue es 64 = 8².",
+          "pista1": "Pensá en los cuadrados perfectos: 1, 4, 9, 16, 25…",
+          "pista": "Buscá el cuadrado perfecto que viene después de 49."
+        },
+        {
+          "t": "revelar",
+          "pregunta": "Con 50 baldosas sobra una para el cuadrado de 7 por 7. ¿Cuántas baldosas te faltarían para armar el cuadrado siguiente?",
+          "respuesta": "Te faltan **14**. El cuadrado siguiente es el de 8 por 8, que lleva 64 baldosas, y 64 − 50 = 14. Por eso √50 está más cerca de 7 que de 8: vale aproximadamente 7,07."
+        }
       ],
-      [
-       "Decimales",
-       "Finitos o periódicos",
-       "Infinitos y sin período"
+      "carpeta": {
+        "titulo": "Anotá en tu carpeta",
+        "instruccion": "Explicá la diferencia entre un número racional y uno irracional, y cómo te das cuenta de si una raíz es exacta. Incluí un ejemplo de cada caso.",
+        "guia": [
+          "En la tabla de esta parte aparecen 0,25, 0,333… y √2. ¿Qué tienen de distinto sus decimales y qué te dice eso sobre cada número?",
+          "En la actividad de unir, ∛8 = 2 y ∜81 = 3. ¿Cómo comprobás que esos resultados son correctos?",
+          "¿Por qué con 50 baldosas no se puede armar un cuadrado completo? ¿Qué te dice eso sobre √50?",
+          "Clasificá √9, 0,75, 0,121212… y π en racionales o irracionales, y explicá cómo te diste cuenta en cada caso."
+        ],
+        "ejercicios": [
+          {
+            "consigna": "Clasificá 0,75, √36, √12 y 2,4545… en racionales o irracionales.",
+            "resultado": "0,75 = 3/4: racional. √36 = 6: racional. √12: irracional, porque 12 no es un cuadrado perfecto. 2,4545… es periódico: racional."
+          },
+          {
+            "consigna": "Calculá ∛64 y ∜16.",
+            "resultado": "∛64 = 4, porque 4 · 4 · 4 = 64. ∜16 = 2, porque 2 · 2 · 2 · 2 = 16."
+          },
+          {
+            "consigna": "¿Entre qué dos números enteros consecutivos está √90?",
+            "resultado": "Entre 9 y 10, porque 9² = 81 y 10² = 100, y 90 está entre 81 y 100."
+          },
+          {
+            "consigna": "¿Cuál es el menor número natural que hay que sumarle a 30 para que tenga raíz cuadrada exacta?",
+            "resultado": "6, porque 30 + 6 = 36 y √36 = 6."
+          }
+        ]
+      },
+      "juegos": [
+        {
+          "tipo": "vf",
+          "texto": "El número 0,25 es racional.",
+          "respuesta": true,
+          "explicacion": "0,25 = 1/4."
+        },
+        {
+          "tipo": "vf",
+          "texto": "√2 se puede escribir como fracción de dos enteros.",
+          "respuesta": false,
+          "explicacion": "√2 es irracional: esa fracción no existe."
+        },
+        {
+          "tipo": "vf",
+          "texto": "Todo número con infinitos decimales es irracional.",
+          "respuesta": false,
+          "explicacion": "0,333… tiene infinitos decimales y es racional, porque es periódico."
+        },
+        {
+          "tipo": "vf",
+          "texto": "∛27 = 3.",
+          "respuesta": true,
+          "explicacion": "3 · 3 · 3 = 27."
+        },
+        {
+          "tipo": "vf",
+          "texto": "√16 es un número irracional.",
+          "respuesta": false,
+          "explicacion": "√16 = 4, que es entero."
+        },
+        {
+          "tipo": "vf",
+          "texto": "√50 está entre 7 y 8.",
+          "respuesta": true,
+          "explicacion": "7² = 49 y 8² = 64."
+        },
+        {
+          "tipo": "mc",
+          "pregunta": "¿Cuál de estos números es irracional?",
+          "opciones": [
+            "√25",
+            "0,5",
+            "√3",
+            "7/9"
+          ],
+          "correcta": 2,
+          "explicacion": "√25 = 5, 0,5 = 1/2 y 7/9 son racionales; √3 no es exacta."
+        },
+        {
+          "tipo": "mc",
+          "pregunta": "Un número racional escrito en decimal tiene decimales…",
+          "opciones": [
+            "finitos o periódicos",
+            "infinitos sin período",
+            "siempre de una cifra",
+            "siempre periódicos"
+          ],
+          "correcta": 0,
+          "explicacion": "Finitos, como 0,25, o periódicos, como 0,333…"
+        },
+        {
+          "tipo": "mc",
+          "pregunta": "0,666… es igual a…",
+          "opciones": [
+            "6/10",
+            "1/6",
+            "un irracional",
+            "2/3"
+          ],
+          "correcta": 3,
+          "explicacion": "Es periódico, con período 6: equivale a 2/3."
+        },
+        {
+          "tipo": "mc",
+          "pregunta": "¿Cuánto vale ∛64?",
+          "opciones": [
+            "8",
+            "4",
+            "16",
+            "32"
+          ],
+          "correcta": 1,
+          "explicacion": "4³ = 4 · 4 · 4 = 64."
+        },
+        {
+          "tipo": "mc",
+          "pregunta": "√20 está entre…",
+          "opciones": [
+            "3 y 4",
+            "5 y 6",
+            "9 y 10",
+            "4 y 5"
+          ],
+          "correcta": 3,
+          "explicacion": "4² = 16 y 5² = 25."
+        },
+        {
+          "tipo": "mc",
+          "pregunta": "¿Cuál de estas raíces es exacta?",
+          "opciones": [
+            "√15",
+            "√64",
+            "∛9",
+            "∜10"
+          ],
+          "correcta": 1,
+          "explicacion": "√64 = 8."
+        }
       ],
-      [
-       "Ejemplos",
-       "3/4; 0,25; 0,333…",
-       "√2; √3; π"
+      "palabras": [
+        {
+          "palabra": "IRRACIONAL",
+          "pista": "Número que no se puede escribir como fracción de enteros."
+        },
+        {
+          "palabra": "RACIONAL",
+          "pista": "Número que se puede escribir como fracción de dos enteros."
+        },
+        {
+          "palabra": "PERIÓDICO",
+          "pista": "Decimal en el que un grupo de cifras se repite, como 0,333…"
+        },
+        {
+          "palabra": "EXACTA",
+          "pista": "Raíz que da un número entero, como √49."
+        },
+        {
+          "palabra": "RADICANDO",
+          "pista": "Número que está dentro de la raíz."
+        }
+      ],
+      "autoevaluacion": [
+        {
+          "tipo": "mc",
+          "pregunta": "¿Por qué 0,121212… es un número racional?",
+          "opciones": [
+            "Tiene infinitas cifras decimales",
+            "Sus decimales repiten un período",
+            "Es un número menor que 1",
+            "No tiene parte entera"
+          ],
+          "correcta": 1,
+          "explicacion": "Tener infinitos decimales no alcanza para ser irracional: si se repite un período, el número es racional."
+        },
+        {
+          "tipo": "mc",
+          "pregunta": "¿Por qué √50 es irracional?",
+          "opciones": [
+            "50 es un número par",
+            "50 tiene dos cifras",
+            "50 no es un cuadrado perfecto",
+            "50 es divisible por 2 y por 5"
+          ],
+          "correcta": 2,
+          "explicacion": "50 es un número natural y no es un cuadrado perfecto: 7² = 49 y 8² = 64. Por eso √50 es irracional."
+        },
+        {
+          "tipo": "vf",
+          "texto": "∜81 = 3, porque 3 · 3 · 3 · 3 = 81.",
+          "respuesta": true,
+          "explicacion": "La raíz cuarta busca un número que, elevado a la cuarta, dé el radicando."
+        }
       ]
-     ]
     },
     {
-     "t": "texto",
-     "titulo": "Raíces exactas y no exactas",
-     "texto": "La raíz cuadrada √a busca un número que, elevado al cuadrado, dé a. La **raíz enésima** extiende esa idea: ∛a busca un número que, elevado al cubo, dé a; ∜a, uno que elevado a la cuarta dé a. El número que está dentro de la raíz se llama **radicando**.\n\nSi el radicando es una **potencia perfecta**, la raíz es **exacta** y da un entero: √49 = 7 porque 7² = 49; ∛27 = 3 porque 3³ = 27. Si no lo es, la raíz es **irracional**, como √50 o ∛10."
+      "id": "c2",
+      "titulo": "Truncar y redondear",
+      "tiempo": "30 a 40 min",
+      "bloques": [
+        {
+          "t": "texto",
+          "titulo": "¿Para qué aproximamos?",
+          "texto": "Un irracional tiene infinitos decimales, así que nunca podemos escribirlo completo. En la práctica usamos una **aproximación**: un número con la cantidad de decimales que alcanza para lo que necesitamos. Hay dos maneras de aproximar: **truncar** y **redondear**."
+        },
+        {
+          "t": "texto",
+          "titulo": "Al entero, a los décimos, a los centésimos, a los milésimos",
+          "texto": "Para decir hasta dónde aproximás, se nombra la última cifra que conservás. **Al entero** es sin decimales; **a los décimos**, con 1 decimal; **a los centésimos**, con 2, y **a los milésimos**, con 3. Aproximar π a los centésimos es lo mismo que aproximarlo a 2 decimales."
+        },
+        {
+          "t": "destacado",
+          "texto": "**Truncar** es cortar el número en la cifra que elegiste y descartar las que siguen, sin mirarlas.\n**Redondear** es mirar la cifra siguiente: si es 0, 1, 2, 3 o 4, la última cifra que conservás queda igual; si es 5, 6, 7, 8 o 9, sube 1."
+        },
+        {
+          "t": "comparar",
+          "titulo": "Un número, cuatro aproximaciones: 5,74386",
+          "columnas": [
+            "5,74386",
+            "Truncar",
+            "Redondear"
+          ],
+          "filas": [
+            [
+              "Al entero",
+              "5",
+              "**6**"
+            ],
+            [
+              "A los décimos",
+              "5,7",
+              "5,7"
+            ],
+            [
+              "A los centésimos",
+              "5,74",
+              "5,74"
+            ],
+            [
+              "A los milésimos",
+              "5,743",
+              "**5,744**"
+            ]
+          ]
+        },
+        {
+          "t": "texto",
+          "texto": "Al entero y a los milésimos, truncar y redondear dan distinto: la cifra siguiente es 7 en un caso y 8 en el otro, así que al redondear la última sube. A los décimos y a los centésimos coinciden, porque la cifra siguiente es 4 y 3."
+        },
+        {
+          "t": "ecuacion",
+          "titulo": "Valores de √2, π y √5 que vas a usar",
+          "formula": "√2 = 1,41421356…   π = 3,14159265…   √5 = 2,23606797…",
+          "texto": "Usá estos valores en las actividades de esta parte."
+        },
+        {
+          "t": "pasos",
+          "titulo": "Aproximá π a 3 decimales",
+          "pasos": [
+            {
+              "titulo": "Ubicá el tercer decimal",
+              "texto": "En π = 3,14159…, el tercer decimal es el **1** que está después de 3,14."
+            },
+            {
+              "titulo": "Para truncar, cortá ahí",
+              "texto": "Descartás todo lo que sigue: π truncado es **3,141**."
+            },
+            {
+              "titulo": "Para redondear, mirá la cifra siguiente",
+              "texto": "La cifra siguiente es 5. Como es 5 o más, el 1 sube a 2: π redondeado es **3,142**."
+            }
+          ]
+        },
+        {
+          "t": "imagen",
+          "src": "img/clases/mat-4-01-truncar-redondear.svg",
+          "src_movil": "img/clases/mat-4-01-truncar-redondear-movil.svg",
+          "tipo": "grafico",
+          "animacion": "svg",
+          "alt": "π escrito cifra por cifra: 3,14159265… Una línea corta el número después del tercer decimal y se marca la cifra siguiente, un 5. Debajo, truncar da 3,141 y redondear da 3,142.",
+          "epigrafe": "El paso a paso, en un dibujo. Esquema elaborado para esta clase."
+        },
+        {
+          "t": "completar",
+          "consigna": "Completá el texto con las palabras que corresponden.",
+          "texto": "Para truncar, [[cortás]] el número y descartás las cifras que siguen. Para redondear, mirás la cifra [[siguiente]]: si es [[5]] o más, la última cifra que conservás [[sube]].",
+          "distractores": [
+            "anterior",
+            "4",
+            "baja",
+            "sumás"
+          ],
+          "explicacion": "Esa es la diferencia entre los dos métodos.",
+          "pista": "Releé el recuadro del principio de esta parte."
+        },
+        {
+          "t": "verificar",
+          "consigna": "Redondeá √5 a los centésimos.",
+          "respuesta": "2.24",
+          "tolerancia": 1e-06,
+          "explicacion": "√5 = 2,236…: la cifra siguiente es 6, que es 5 o más, así que el 3 sube a 4.",
+          "pista1": "Aproximar a los centésimos es dejar 2 decimales. Si no te acordás de las cifras de √5, buscalas en el recuadro de valores.",
+          "pista": "Mirá la tercera cifra decimal de √5 y decidí si la anterior sube."
+        },
+        {
+          "t": "unir",
+          "consigna": "Uní cada aproximación de 9,58637 con su resultado.",
+          "pares": [
+            {
+              "a": "Truncado a los décimos",
+              "b": "9,5"
+            },
+            {
+              "a": "Redondeado a los décimos",
+              "b": "9,6"
+            },
+            {
+              "a": "Truncado a los centésimos",
+              "b": "9,58"
+            },
+            {
+              "a": "Redondeado a los centésimos",
+              "b": "9,59"
+            },
+            {
+              "a": "Redondeado al entero",
+              "b": "10"
+            }
+          ],
+          "explicacion": "A los décimos la cifra siguiente es 8 y a los centésimos es 6: al redondear, la última cifra sube. Al entero la cifra siguiente es 5, así que el 9 sube a 10.",
+          "pista": "En cada caso marcá dónde cortás y mirá la cifra siguiente, como en la tabla de 5,74386."
+        },
+        {
+          "t": "sim",
+          "sim": "aproximador",
+          "titulo": "Simulador: truncar y redondear",
+          "numeros": [
+            "raiz2",
+            "pi",
+            "raiz5"
+          ],
+          "consigna": "Con √2 elegido, mové el control de decimales. Buscá la menor cantidad de decimales con la que truncar y redondear dan resultados distintos.",
+          "objetivo": {
+            "cumple": {
+              "numero": "raiz2",
+              "decimales": 6
+            },
+            "cerca": {
+              "numero": "raiz2",
+              "distintos": true
+            },
+            "mensaje_cerca": "Acá ya dan distinto, pero hay una cantidad menor de decimales con la que también pasa. Probá con menos."
+          },
+          "explicacion": "Con 6 decimales, truncado da 1,414213 y redondeado, 1,414214, porque la cifra siguiente es 5. Con menos decimales, la cifra siguiente era menor que 5 y los dos métodos coincidían."
+        },
+        {
+          "t": "opcion",
+          "etiqueta": "🔍 Encontrá el error",
+          "pregunta": "Una de estas frases tiene un error. ¿Cuál es?",
+          "opciones": [
+            "Truncar √2 a 2 decimales da 1,41.",
+            "Redondear √5 a 1 decimal da 2,3.",
+            "Redondear π a 2 decimales da 3,14.",
+            "Truncar π a 3 decimales da 3,141."
+          ],
+          "correcta": 1,
+          "explicacion": "√5 = 2,236…: después del primer decimal viene un 3, que es menor que 5. Redondeado a 1 decimal queda 2,2.",
+          "pista": "Revisá cada frase con los valores del recuadro de arriba."
+        },
+        {
+          "t": "verificar",
+          "etiqueta": "Desafío",
+          "consigna": "√6 = 2,4494897… ¿Cuál es la menor cantidad de decimales con la que truncar y redondear √6 dan resultados distintos? Contá también la aproximación al entero.",
+          "respuesta": "2",
+          "formato": "Escribí solo la cantidad de decimales, con cifras.",
+          "explicacion": "Al entero, la cifra siguiente es 4 y los dos dan 2. Con 1 decimal, la cifra siguiente es 4 y los dos dan 2,4. Con 2 decimales, la cifra siguiente es 9: truncado da 2,44 y redondeado, 2,45.",
+          "pista1": "Probá primero al entero, después con 1 decimal y después con 2.",
+          "pista": "En cada caso, mirá la cifra que sigue a la última que conservás. Si es 5 o más, redondear y truncar dan distinto."
+        },
+        {
+          "t": "revelar",
+          "pregunta": "Si redondeás 2,96 a 1 decimal, ¿qué pasa con la parte entera?",
+          "respuesta": "Cambia. La cifra siguiente es 6, así que el 9 tendría que subir a 10: eso hace que también suba la parte entera, y el resultado es **3,0**. Al redondear, a veces cambian varias cifras."
+        }
+      ],
+      "carpeta": {
+        "titulo": "Anotá en tu carpeta",
+        "instruccion": "Explicá la diferencia entre truncar y redondear con la tabla de 5,74386 y con el ejemplo de π.",
+        "guia": [
+          "En la tabla de 5,74386, ¿por qué al entero truncar da 5 y redondear da 6?",
+          "Si te piden π \"a los centésimos\", ¿cuántos decimales escribís? ¿Cómo queda redondeado? (Para encontrar la respuesta, tenés que haber resuelto la actividad \"Encontrá el error\")",
+          "¿Por qué al redondear 2,96 a 1 decimal cambia también la parte entera? (Para encontrar la respuesta, tenés que haber hecho \"Pensalo antes de mirar\")",
+          "¿Por qué √5 redondeado a 1 decimal da 2,2 y no 2,3? (Para encontrar la respuesta, tenés que haber resuelto la actividad \"Encontrá el error\")"
+        ],
+        "ejercicios": [
+          {
+            "consigna": "Redondeá 8,4637 a los centésimos.",
+            "resultado": "8,46. La cifra siguiente es 3, así que el 6 queda igual."
+          },
+          {
+            "consigna": "Truncá 0,98765 a los milésimos.",
+            "resultado": "0,987. Al truncar se cortan las cifras que siguen, sin mirarlas."
+          },
+          {
+            "consigna": "Redondeá 12,9951 a los centésimos.",
+            "resultado": "13,00. La cifra siguiente es 5: el 9 de los centésimos sube, pasa a 10 y arrastra a las cifras de la izquierda."
+          },
+          {
+            "consigna": "Redondeá 3,4502 al entero.",
+            "resultado": "3. La cifra siguiente es 4 (el primer decimal), así que el 3 queda igual."
+          },
+          {
+            "consigna": "Truncá y redondeá 2,71828 al entero, a los décimos, a los centésimos y a los milésimos.",
+            "resultado": "Al entero: truncado 2, redondeado 3. A los décimos: 2,7 y 2,7. A los centésimos: 2,71 y 2,72. A los milésimos: 2,718 y 2,718."
+          },
+          {
+            "consigna": "Truncá y redondeá √5 = 2,23606797… a los centésimos.",
+            "resultado": "Truncado: 2,23. Redondeado: 2,24, porque la cifra siguiente es 6."
+          }
+        ]
+      },
+      "juegos": [
+        {
+          "tipo": "vf",
+          "texto": "Truncar √5 a 2 decimales da 2,23.",
+          "respuesta": true,
+          "explicacion": "√5 = 2,236…: se corta después del 3."
+        },
+        {
+          "tipo": "vf",
+          "texto": "Redondear π a 3 decimales da 3,141.",
+          "respuesta": false,
+          "explicacion": "Da 3,142: la cifra siguiente es 5, así que la última sube."
+        },
+        {
+          "tipo": "vf",
+          "texto": "Al redondear se mira la cifra que sigue a la última que se conserva.",
+          "respuesta": true,
+          "explicacion": "Si es 5 o más, la última cifra sube una unidad."
+        },
+        {
+          "tipo": "vf",
+          "texto": "Truncar y redondear siempre dan el mismo resultado.",
+          "respuesta": false,
+          "explicacion": "Pueden coincidir, pero no siempre: con π a 3 decimales dan distinto."
+        },
+        {
+          "tipo": "vf",
+          "texto": "Con suficientes decimales llegás al valor exacto de √2.",
+          "respuesta": false,
+          "explicacion": "Te acercás cada vez más, pero nunca llegás: √2 tiene infinitos decimales."
+        },
+        {
+          "tipo": "vf",
+          "texto": "Aproximar a los centésimos es dejar 2 decimales.",
+          "respuesta": true,
+          "explicacion": "Décimos es 1 decimal, centésimos 2 y milésimos 3."
+        },
+        {
+          "tipo": "mc",
+          "pregunta": "π = 3,14159265… redondeado a 2 decimales es…",
+          "opciones": [
+            "3,15",
+            "3,14",
+            "3,141",
+            "3,1"
+          ],
+          "correcta": 1,
+          "explicacion": "La cifra siguiente es 1: no sube."
+        },
+        {
+          "tipo": "mc",
+          "pregunta": "√5 = 2,236… redondeado a 1 decimal es…",
+          "opciones": [
+            "2,3",
+            "2,24",
+            "2,4",
+            "2,2"
+          ],
+          "correcta": 3,
+          "explicacion": "La cifra siguiente es 3: no sube."
+        },
+        {
+          "tipo": "mc",
+          "pregunta": "Truncar un número es…",
+          "opciones": [
+            "sumar 1 a la última cifra",
+            "cortar las cifras que siguen",
+            "elevarlo al cuadrado",
+            "pasarlo a una fracción equivalente"
+          ],
+          "correcta": 1,
+          "explicacion": "Se descartan las cifras que siguen, sin mirarlas."
+        },
+        {
+          "tipo": "mc",
+          "pregunta": "√3 = 1,7320508… redondeado a 3 decimales es…",
+          "opciones": [
+            "1,733",
+            "1,73",
+            "1,732",
+            "1,7321"
+          ],
+          "correcta": 2,
+          "explicacion": "La cifra siguiente es 0: no sube."
+        },
+        {
+          "tipo": "mc",
+          "pregunta": "2,96 redondeado a 1 decimal es…",
+          "opciones": [
+            "3,0",
+            "2,9",
+            "2,10",
+            "3,6"
+          ],
+          "correcta": 0,
+          "explicacion": "La cifra siguiente es 6: el 9 sube y cambia también la parte entera."
+        },
+        {
+          "tipo": "mc",
+          "pregunta": "Si la cifra siguiente es 5 o más, al redondear la última cifra…",
+          "opciones": [
+            "queda igual",
+            "se borra",
+            "sube 1",
+            "baja 1"
+          ],
+          "correcta": 2,
+          "explicacion": "Esa es la regla del redondeo."
+        }
+      ],
+      "palabras": [
+        {
+          "palabra": "TRUNCAR",
+          "pista": "Cortar el número y descartar las cifras que siguen."
+        },
+        {
+          "palabra": "REDONDEAR",
+          "pista": "Aproximar mirando la cifra siguiente: si es 5 o más, sube la última."
+        },
+        {
+          "palabra": "APROXIMACIÓN",
+          "pista": "Número cercano que usamos porque un irracional tiene infinitos decimales."
+        },
+        {
+          "palabra": "CINCO",
+          "pista": "Si la cifra siguiente es ___ o más, la última cifra sube al redondear."
+        },
+        {
+          "palabra": "CIFRA",
+          "pista": "Cada uno de los dígitos de un número."
+        },
+        {
+          "palabra": "CENTÉSIMOS",
+          "pista": "Aproximar a los ___ es dejar 2 decimales."
+        }
+      ],
+      "autoevaluacion": [
+        {
+          "tipo": "mc",
+          "pregunta": "√2 = 1,41421356… ¿Cómo queda al truncarlo y al redondearlo a 3 decimales?",
+          "opciones": [
+            "Truncado 1,414; redondeado 1,415",
+            "Truncado 1,414; redondeado 1,414",
+            "Truncado 1,415; redondeado 1,414",
+            "Truncado 1,41; redondeado 1,42"
+          ],
+          "correcta": 1,
+          "explicacion": "La cifra siguiente es 2, menor que 5: al redondear no sube, así que los dos métodos dan 1,414."
+        },
+        {
+          "tipo": "mc",
+          "pregunta": "¿Cuándo dan resultados distintos truncar y redondear?",
+          "opciones": [
+            "Siempre, con cualquier número",
+            "Nunca, dan el mismo resultado",
+            "Si el número que aproximás es negativo",
+            "Si la cifra siguiente es 5 o más"
+          ],
+          "correcta": 3,
+          "explicacion": "Si la cifra siguiente es 5 o más, al redondear la última sube y al truncar no. Si es menor que 5, dan lo mismo."
+        },
+        {
+          "tipo": "vf",
+          "texto": "Al truncar se mira la cifra siguiente para decidir si la última sube.",
+          "respuesta": false,
+          "explicacion": "Eso se hace al redondear. Truncar es cortar sin mirar."
+        }
+      ]
     },
     {
-     "t": "ejemplo",
-     "titulo": "Pensalo así",
-     "texto": "Imaginá que tenés 50 baldosas cuadradas iguales y querés armar con todas un cuadrado grande. Con 49 te sale justo un cuadrado de 7 por 7, pero con 50 sobra una. Y para un cuadrado de 8 por 8 no te alcanzan. Por eso √50 no es un número entero: está entre 7 y 8."
+      "id": "c2b",
+      "titulo": "Aproximar medidas",
+      "tiempo": "30 a 40 min",
+      "bloques": [
+        {
+          "t": "texto",
+          "titulo": "Las medidas también son aproximaciones",
+          "texto": "Cuando medís con una regla, una cinta o una balanza, el número que anotás es una aproximación: el instrumento muestra hasta cierta cifra y el resto se pierde. Si alguien dice que una puerta mide **80 cm** de ancho, la medida real puede ser un poco más o un poco menos. Cuánto depende de cómo se aproximó.\n\nRecordá que 1 cm = 10 mm: aproximar una medida en centímetros a los décimos es aproximarla al milímetro."
+        },
+        {
+          "t": "destacado",
+          "texto": "Una aproximación es **por defecto** si es menor que el número real, y **por exceso** si es mayor.\nTruncar un número positivo nunca da un valor mayor que el número: la aproximación es por defecto. Redondear puede dar por defecto o por exceso, según la cifra siguiente."
+        },
+        {
+          "t": "ejemplo",
+          "titulo": "Pensalo así: la puerta de 80 cm",
+          "texto": "Imaginá que el ancho de la puerta se midió al centímetro y se anotó 80 cm.\nSi se **truncó**, la medida real es 80 cm o más, pero menos de 81 cm. En milímetros enteros, de 800 mm a 809 mm.\nSi se **redondeó**, la medida real es 79,5 cm o más, pero menos de 80,5 cm. En milímetros enteros, de 795 mm a 804 mm."
+        },
+        {
+          "t": "imagen",
+          "src": "img/clases/mat-4-01-medida-puerta.svg",
+          "src_movil": "img/clases/mat-4-01-medida-puerta-movil.svg",
+          "tipo": "grafico",
+          "animacion": "svg",
+          "alt": "Una regla en centímetros con una línea punteada en 80, la medida anotada de la puerta. Una barra violeta marca lo que puede medir la puerta si se truncó: de 80 cm, incluido, a 81 cm, no incluido. Otra barra, verde, marca lo que puede medir si se redondeó: de 79,5 cm, incluido, a 80,5 cm, no incluido.",
+          "epigrafe": "El ejemplo de la puerta, sobre una regla. Esquema elaborado para esta clase."
+        },
+        {
+          "t": "clasificar",
+          "consigna": "¿Cada aproximación es por defecto o por exceso?",
+          "categorias": [
+            "Por defecto",
+            "Por exceso"
+          ],
+          "items": [
+            {
+              "texto": "π ≈ 3,14",
+              "cat": "Por defecto"
+            },
+            {
+              "texto": "π ≈ 3,142",
+              "cat": "Por exceso"
+            },
+            {
+              "texto": "√2 ≈ 1,41",
+              "cat": "Por defecto"
+            },
+            {
+              "texto": "√5 ≈ 2,24",
+              "cat": "Por exceso"
+            },
+            {
+              "texto": "9,58637 ≈ 10",
+              "cat": "Por exceso"
+            },
+            {
+              "texto": "5,74386 ≈ 5,743",
+              "cat": "Por defecto"
+            }
+          ],
+          "explicacion": "3,14; 1,41 y 5,743 quedaron más chicos que el número real: son por defecto. 3,142; 2,24 y 10 quedaron más grandes: son por exceso.",
+          "pista": "Compará cada aproximación con el número real: si quedó más chica, es por defecto. Los valores de π, √2 y √5 están en el recuadro de valores de la parte 2."
+        },
+        {
+          "t": "verificar",
+          "consigna": "Un cable se midió al centímetro y se anotó 52 cm, redondeando. ¿Cuál es la menor medida que puede tener, en milímetros enteros?",
+          "respuesta": "515",
+          "tolerancia": 1e-06,
+          "formato": "Escribí solo la cantidad de milímetros, con cifras.",
+          "explicacion": "Redondeando al centímetro dan 52 cm todas las medidas de 51,5 cm o más, pero menos de 52,5 cm. En milímetros enteros, de 515 mm a 524 mm.",
+          "pista1": "Buscá en el ejemplo de la puerta desde qué medida se redondea a 80 cm y hacé lo mismo con 52 cm.",
+          "pista": "Al redondear al centímetro, la medida real puede ser hasta medio centímetro menor que la anotada. Pasá ese valor a milímetros."
+        },
+        {
+          "t": "opcion",
+          "pregunta": "Si los 52 cm del cable salieron de truncar al centímetro, ¿entre qué medidas puede estar el cable?",
+          "opciones": [
+            "De 515 mm a 524 mm",
+            "De 510 mm a 519 mm",
+            "De 520 mm a 530 mm",
+            "De 520 mm a 529 mm"
+          ],
+          "correcta": 3,
+          "explicacion": "Truncando dan 52 cm todas las medidas de 52 cm o más, pero menos de 53 cm: de 520 mm a 529 mm. 530 mm son 53 cm, que truncado da 53.",
+          "pista": "Mirá la barra violeta del esquema de la puerta: truncar nunca da un valor mayor que la medida real."
+        },
+        {
+          "t": "vf",
+          "afirmaciones": [
+            {
+              "texto": "Truncar un número positivo nunca da un valor mayor que el número.",
+              "v": true,
+              "explicacion": "Al truncar solo se descartan cifras, así que el resultado queda igual o más chico: es una aproximación por defecto."
+            },
+            {
+              "texto": "Redondear siempre da una aproximación por exceso.",
+              "v": false,
+              "explicacion": "Depende de la cifra siguiente: √2 ≈ 1,41 es un redondeo por defecto.",
+              "pista": "Pensá en √2 redondeado a los centésimos y compará con su valor."
+            },
+            {
+              "texto": "Si 4,6 salió de redondear a los décimos, el número real podría ser 4,64.",
+              "v": true,
+              "explicacion": "4,64 redondeado a los décimos da 4,6, porque la cifra siguiente es 4."
+            },
+            {
+              "texto": "Si 4,6 salió de truncar a los décimos, el número real podría ser 4,58.",
+              "v": false,
+              "explicacion": "4,58 truncado a los décimos da 4,5. Al truncar, el número real tiene que ser 4,6 o más.",
+              "pista": "Truncá vos 4,58 a los décimos y compará."
+            }
+          ]
+        },
+        {
+          "t": "opcion",
+          "etiqueta": "Cuidado con el 9",
+          "pregunta": "Un rollo de cinta mide 3,8975 m. ¿Cuánto mide redondeado al centímetro, es decir, a los centésimos de metro?",
+          "opciones": [
+            "3,90 m",
+            "3,89 m",
+            "3,80 m",
+            "4,00 m"
+          ],
+          "correcta": 0,
+          "explicacion": "La cifra siguiente es 7, así que el 9 de los centésimos sube: pasa a 10, se escribe 0 y se suma 1 a los décimos. Queda 3,90 m. El 0 se escribe para mostrar que la medida está al centímetro.",
+          "pista": "Ubicá la cifra de los centésimos y mirá la siguiente. Si la que sube es un 9, también cambia la cifra de su izquierda."
+        },
+        {
+          "t": "revelar",
+          "pregunta": "Si un número redondeado a los décimos da 2,0, ¿puede ser menor que 2?",
+          "respuesta": "Sí. Todos los números de 1,95 o más, pero menores que 2,05, redondean a 2,0. Por ejemplo, 1,97 es menor que 2 y redondeado a los décimos da 2,0: en ese caso, la aproximación es por exceso."
+        }
+      ],
+      "carpeta": {
+        "titulo": "Anotá en tu carpeta",
+        "instruccion": "Explicá qué es una aproximación por defecto y una por exceso, y mostrá entre qué valores puede estar una medida que se truncó o se redondeó.",
+        "guia": [
+          "En la actividad de clasificar, π ≈ 3,14 es por defecto y π ≈ 3,142 es por exceso. ¿Cómo te das cuenta de cuál es cuál?",
+          "¿Por qué truncar un número positivo nunca da un valor mayor que el número? (Para encontrar la respuesta, tenés que haber resuelto el verdadero o falso)",
+          "Si el ancho de la puerta se anotó como 80 cm, ¿podría medir en realidad 80,7 cm? Respondé para el caso en que se truncó y para el caso en que se redondeó.",
+          "¿Por qué 3,8975 m redondeado al centímetro da 3,90 m y no 3,89 m? (Para encontrar la respuesta, tenés que haber resuelto la actividad \"Cuidado con el 9\")"
+        ],
+        "ejercicios": [
+          {
+            "consigna": "√3 = 1,7320508… ¿La aproximación 1,73 es por defecto o por exceso?",
+            "resultado": "Por defecto: 1,73 es menor que 1,7320508…"
+          },
+          {
+            "consigna": "Redondeá 0,6852 a los centésimos y decí si la aproximación es por defecto o por exceso.",
+            "resultado": "0,69. Es por exceso, porque 0,69 es mayor que 0,6852."
+          },
+          {
+            "consigna": "Un paquete se pesó redondeando a los décimos de kilo y dio 2,4 kg. ¿Entre qué valores está el peso real?",
+            "resultado": "De 2,35 kg (incluido) a 2,45 kg (no incluido)."
+          },
+          {
+            "consigna": "Una soga se midió truncando al metro y dio 15 m. ¿Entre qué valores está su largo real?",
+            "resultado": "De 15 m (incluido) a 16 m (no incluido)."
+          },
+          {
+            "consigna": "Una tabla se anotó como 64 cm, aproximada al centímetro. ¿Entre qué medidas, en milímetros enteros, puede estar si se truncó? ¿Y si se redondeó?",
+            "resultado": "Si se truncó, de 640 mm a 649 mm. Si se redondeó, de 635 mm a 644 mm."
+          },
+          {
+            "consigna": "Redondeá 6,8257 al entero, a los décimos, a los centésimos y a los milésimos, y decí en cada caso si la aproximación es por defecto o por exceso.",
+            "resultado": "Al entero: 7, por exceso. A los décimos: 6,8, por defecto. A los centésimos: 6,83, por exceso. A los milésimos: 6,826, por exceso."
+          }
+        ]
+      },
+      "juegos": [
+        {
+          "tipo": "vf",
+          "texto": "π ≈ 3,14 es una aproximación por defecto.",
+          "respuesta": true,
+          "explicacion": "3,14 es menor que π = 3,14159…"
+        },
+        {
+          "tipo": "vf",
+          "texto": "√5 ≈ 2,24 es una aproximación por defecto.",
+          "respuesta": false,
+          "explicacion": "2,24 es mayor que √5 = 2,236…: es por exceso."
+        },
+        {
+          "tipo": "vf",
+          "texto": "Truncar un número positivo nunca da un valor mayor que el número.",
+          "respuesta": true,
+          "explicacion": "Solo se descartan cifras: la aproximación es por defecto."
+        },
+        {
+          "tipo": "vf",
+          "texto": "Si una medida redondeada al centímetro da 80 cm, la medida real puede ser 80,7 cm.",
+          "respuesta": false,
+          "explicacion": "80,7 cm redondeado al centímetro da 81 cm."
+        },
+        {
+          "tipo": "vf",
+          "texto": "Si una medida truncada al centímetro da 80 cm, la medida real puede ser 80,7 cm.",
+          "respuesta": true,
+          "explicacion": "Truncando, todas las medidas de 80 cm a menos de 81 cm dan 80 cm."
+        },
+        {
+          "tipo": "vf",
+          "texto": "Aproximar al milímetro una medida en centímetros es dejar 1 decimal.",
+          "respuesta": true,
+          "explicacion": "1 mm es la décima parte del centímetro."
+        },
+        {
+          "tipo": "mc",
+          "pregunta": "Una puerta anotada como 80 cm, redondeando al centímetro, puede medir…",
+          "opciones": [
+            "79,4 cm",
+            "80,6 cm",
+            "79,8 cm",
+            "81 cm"
+          ],
+          "correcta": 2,
+          "explicacion": "79,8 cm redondeado al centímetro da 80 cm."
+        },
+        {
+          "tipo": "mc",
+          "pregunta": "Una tira anotada como 30 cm, truncando al centímetro, puede medir…",
+          "opciones": [
+            "30,8 cm",
+            "29,9 cm",
+            "31,2 cm",
+            "29,5 cm"
+          ],
+          "correcta": 0,
+          "explicacion": "30,8 cm truncado al centímetro da 30 cm."
+        },
+        {
+          "tipo": "mc",
+          "pregunta": "¿Cuál es una aproximación por exceso de √2 = 1,4142…?",
+          "opciones": [
+            "1,41",
+            "1,414",
+            "1,42",
+            "1,4"
+          ],
+          "correcta": 2,
+          "explicacion": "1,42 es mayor que √2; las otras son menores."
+        },
+        {
+          "tipo": "mc",
+          "pregunta": "1,996 redondeado a los centésimos es…",
+          "opciones": [
+            "1,99",
+            "2,00",
+            "1,90",
+            "2,10"
+          ],
+          "correcta": 1,
+          "explicacion": "La cifra siguiente es 6: el 9 sube y cambian también las cifras de la izquierda."
+        },
+        {
+          "tipo": "mc",
+          "pregunta": "Si truncás un número positivo, la aproximación es…",
+          "opciones": [
+            "por defecto",
+            "por exceso",
+            "siempre exacta",
+            "negativa"
+          ],
+          "correcta": 0,
+          "explicacion": "Truncar solo descarta cifras: nunca da un valor mayor."
+        },
+        {
+          "tipo": "mc",
+          "pregunta": "Si 7 es el resultado de redondear al entero, el número real puede ser…",
+          "opciones": [
+            "6,4",
+            "7,5",
+            "6,5",
+            "7,9"
+          ],
+          "correcta": 2,
+          "explicacion": "6,5 redondeado al entero da 7; 7,5 y 7,9 dan 8, y 6,4 da 6."
+        }
+      ],
+      "palabras": [
+        {
+          "palabra": "DEFECTO",
+          "pista": "Aproximación menor que el número real: por ___."
+        },
+        {
+          "palabra": "EXCESO",
+          "pista": "Aproximación mayor que el número real: por ___."
+        },
+        {
+          "palabra": "MEDIDA",
+          "pista": "Número que se obtiene con un instrumento y que siempre es una aproximación."
+        },
+        {
+          "palabra": "MILÍMETRO",
+          "pista": "Décima parte del centímetro."
+        },
+        {
+          "palabra": "DÉCIMOS",
+          "pista": "Aproximar a los ___ es dejar 1 decimal."
+        }
+      ],
+      "autoevaluacion": [
+        {
+          "tipo": "mc",
+          "pregunta": "Una varilla se anotó como 45 cm, redondeando al centímetro. ¿Cuánto puede medir?",
+          "opciones": [
+            "De 45 cm a menos de 46 cm",
+            "De 44,5 cm a menos de 45,5 cm",
+            "De 44 cm a menos de 45 cm",
+            "Exactamente 45 cm"
+          ],
+          "correcta": 1,
+          "explicacion": "Al redondear, la medida real puede estar hasta medio centímetro por debajo o por encima de 45 cm, sin llegar a 45,5 cm."
+        },
+        {
+          "tipo": "mc",
+          "pregunta": "¿Cuál de estas aproximaciones de π = 3,14159… es por exceso?",
+          "opciones": [
+            "3,1",
+            "3,14",
+            "3,141",
+            "3,142"
+          ],
+          "correcta": 3,
+          "explicacion": "3,142 es mayor que π; las otras son menores."
+        },
+        {
+          "tipo": "vf",
+          "texto": "Redondear siempre da una aproximación por exceso.",
+          "respuesta": false,
+          "explicacion": "Depende de la cifra siguiente: √2 ≈ 1,41 es por defecto."
+        }
+      ]
     },
     {
-     "t": "imagen",
-     "src": "img/clases/mat-4-01-cuadrados.svg",
-     "src_movil": "img/clases/mat-4-01-cuadrados-movil.svg",
-     "tipo": "grafico",
-     "animacion": "svg",
-     "alt": "Tres grupos de puntos. 49 puntos forman un cuadrado de 7 por 7. Con 50 puntos se arma el mismo cuadrado y sobra uno. 64 puntos forman un cuadrado de 8 por 8. Abajo dice que √49 = 7, que es menor que √50, y que √50 es menor que √64 = 8.",
-     "epigrafe": "El ejemplo de las baldosas, con puntos. Esquema elaborado para esta clase."
-    },
-    {
-     "t": "clasificar",
-     "consigna": "¿Cada número es racional o irracional?",
-     "categorias": [
-      "Racional",
-      "Irracional"
-     ],
-     "items": [
-      {
-       "texto": "√9",
-       "cat": "Racional"
+      "id": "c3",
+      "titulo": "Acotar el error",
+      "tiempo": "35 a 45 min",
+      "bloques": [
+        {
+          "t": "texto",
+          "titulo": "¿Cuánto me equivoco al aproximar?",
+          "texto": "Cuando usás una aproximación, te equivocás un poco. Esa diferencia se llama **error absoluto**: es la distancia entre el valor real y el valor aproximado. Y **acotar** un número es encontrar dos valores conocidos entre los que está."
+        },
+        {
+          "t": "ecuacion",
+          "titulo": "Error absoluto",
+          "formula": "error = | valor real − valor aproximado |",
+          "texto": "Las barras indican **valor absoluto**: así el error nunca es negativo."
+        },
+        {
+          "t": "ejemplo",
+          "titulo": "Ejemplo: aproximar π por 3,14",
+          "texto": "π = 3,14159265… y lo aproximamos por 3,14.\nError = | 3,14159265… − 3,14 | = 0,00159265…\nAdemás podemos acotar π: 3,14 < π < 3,15."
+        },
+        {
+          "t": "imagen",
+          "src": "img/clases/mat-4-01-zoom-pi.svg",
+          "src_movil": "img/clases/mat-4-01-zoom-pi-movil.svg",
+          "tipo": "grafico",
+          "animacion": "svg",
+          "alt": "Tres rectas numéricas, cada una es un acercamiento de la anterior: de 3 a 4, de 3,1 a 3,2 y de 3,14 a 3,15. En todas está marcado π. En la última, una barra muestra el error de aproximar π por 3,14.",
+          "epigrafe": "El ejemplo de π, con tres acercamientos a la recta. Esquema elaborado para esta clase."
+        },
+        {
+          "t": "destacado",
+          "texto": "Cuando **truncás**, el error es menor que una unidad del último decimal que dejás: truncando a 3 decimales, el error es menor que 0,001.\nCuando **redondeás**, el error no pasa de media unidad del último decimal: redondeando a 2 decimales, el error es como mucho 0,005, así que también es menor que 0,01.\nCuántos decimales usar depende de **cuánta precisión pide la situación**."
+        },
+        {
+          "t": "texto",
+          "titulo": "El error se escribe con ε",
+          "texto": "En muchos libros el error absoluto se escribe con la letra griega **ε** (épsilon). Cuando una consigna dice \"redondeá con ε < 0,01\", te pide aproximar de manera que el error sea menor que 0,01. Como al redondear el error no pasa de media unidad del último decimal, alcanza con redondear a los centésimos."
+        },
+        {
+          "t": "comparar",
+          "titulo": "Qué error pedís y hasta dónde redondeás",
+          "columnas": [
+            "Error pedido",
+            "Redondeás a los…",
+            "Con π = 3,14159…"
+          ],
+          "filas": [
+            [
+              "ε < 0,1",
+              "décimos",
+              "3,1"
+            ],
+            [
+              "ε < 0,01",
+              "centésimos",
+              "3,14"
+            ],
+            [
+              "ε < 0,001",
+              "milésimos",
+              "3,142"
+            ]
+          ]
+        },
+        {
+          "t": "verificar",
+          "consigna": "Calculá el error absoluto al aproximar √2 = 1,41421356… por 1,41. Escribilo con 4 decimales.",
+          "respuesta": "0.0042",
+          "explicacion": "| 1,41421356… − 1,41 | = 0,00421356…, que con 4 decimales es 0,0042.",
+          "pista1": "Usá la fórmula del error: restá el valor aproximado al valor real.",
+          "pista": "Hacé 1,41421356 − 1,41 y quedate con 4 decimales.",
+          "decimales": 4
+        },
+        {
+          "t": "unir",
+          "consigna": "Calculá mentalmente el error de cada aproximación y unila con su resultado.",
+          "pares": [
+            {
+              "a": "4,37 ≈ 4,4",
+              "b": "0,03"
+            },
+            {
+              "a": "0,926 ≈ 0,93",
+              "b": "0,004"
+            },
+            {
+              "a": "2,58 ≈ 3",
+              "b": "0,42"
+            },
+            {
+              "a": "0,0473 ≈ 0,047",
+              "b": "0,0003"
+            }
+          ],
+          "explicacion": "En cada caso restás el número menor al mayor: 4,4 − 4,37 = 0,03; 0,93 − 0,926 = 0,004; 3 − 2,58 = 0,42, y 0,0473 − 0,047 = 0,0003.",
+          "pista": "Usá la fórmula del recuadro de arriba: el error es la distancia entre los dos números, siempre positiva. Fijate en qué decimal empiezan a diferenciarse."
+        },
+        {
+          "t": "recta",
+          "modo": "acotar",
+          "consigna": "√2 = 1,41421356… Tocá en la recta las dos marcas, separadas por una milésima, entre las que está √2.",
+          "min": 1.41,
+          "max": 1.42,
+          "paso": 0.001,
+          "rotulos_cada": 10,
+          "valor": 1.41421356,
+          "nombre": "√2",
+          "explicacion": "√2 está entre 1,414 y 1,415. Si lo aproximás por 1,414, el error es menor que 0,001.",
+          "pista1": "Mirá las tres primeras cifras decimales de √2.",
+          "pista": "Buscá en la recta la marca que coincide con √2 truncado a 3 decimales."
+        },
+        {
+          "t": "ordenar",
+          "consigna": "Ordená estas aproximaciones de √2 desde la que tiene más error hasta la que tiene menos.",
+          "items": [
+            "1",
+            "1,4",
+            "1,41",
+            "1,414"
+          ],
+          "explicacion": "Cuantos más decimales correctos tiene la aproximación, más cerca está de √2 y menor es el error.",
+          "pista": "Calculá cuánto le falta a cada una para llegar a 1,41421356…"
+        },
+        {
+          "t": "opcion",
+          "pregunta": "La diagonal de un cuadrado de 1 m de lado mide √2 m. Querés medirla con un error menor que 1 mm, es decir, 0,001 m. Si truncás, ¿cuántos decimales en metros necesitás como mínimo?",
+          "opciones": [
+            "1 decimal",
+            "2 decimales",
+            "3 decimales",
+            "4 decimales"
+          ],
+          "correcta": 2,
+          "explicacion": "Al truncar a 3 decimales (1,414 m), el error es menor que 0,001 m, o sea, menor que 1 mm.",
+          "pista": "Releé el recuadro de esta parte: ¿a qué decimal corresponde 0,001?"
+        },
+        {
+          "t": "verificar",
+          "etiqueta": "Desafío",
+          "consigna": "Querés medir una tabla con un error menor que 1 cm. Si medís en metros y truncás, ¿cuántos decimales necesitás como mínimo?",
+          "respuesta": "2",
+          "formato": "Escribí solo la cantidad de decimales, con cifras.",
+          "explicacion": "1 cm = 0,01 m, que es la unidad del segundo decimal: truncando a 2 decimales, el error es menor que 0,01 m.",
+          "pista1": "Empezá por pasar 1 cm a metros.",
+          "pista": "1 cm es 0,01 m. ¿Qué lugar ocupa el 1 después de la coma?"
+        },
+        {
+          "t": "revelar",
+          "pregunta": "La calculadora muestra √2 = 1,414213562. ¿Ese número es √2?",
+          "respuesta": "No exactamente. Es una aproximación con los decimales que entran en la pantalla, porque √2 tiene infinitos decimales. Por eso conviene saber cuánto error estás aceptando cuando usás la calculadora."
+        }
+      ],
+      "carpeta": {
+        "titulo": "Anotá en tu carpeta",
+        "instruccion": "Explicá qué es el error absoluto, cómo se calcula y cómo elegís cuántos decimales usar según la precisión que pide una situación. Usá el ejemplo de √2 aproximado por 1,41.",
+        "guia": [
+          "Si aproximás π por 3,14, ¿cuánto te equivocás? Explicá cómo lo calculás y por qué el error nunca da negativo.",
+          "¿Por qué 1,414 tiene menos error que 1,41 como aproximación de √2? (Para encontrar la respuesta, tenés que haber resuelto la actividad de ordenar)",
+          "¿Entre qué dos números con 3 decimales está √2? Si lo aproximás por el menor, ¿qué error cometés como máximo? (Para encontrar la respuesta, tenés que haber resuelto la actividad de la recta)",
+          "¿A qué cifra redondeás si te piden ε < 0,01?"
+        ],
+        "ejercicios": [
+          {
+            "consigna": "Calculá el error absoluto de aproximar 5,83 por 5,8.",
+            "resultado": "ε = | 5,83 − 5,8 | = 0,03"
+          },
+          {
+            "consigna": "Calculá el error absoluto de aproximar 0,457 por 0,46.",
+            "resultado": "ε = | 0,457 − 0,46 | = 0,003"
+          },
+          {
+            "consigna": "Redondeá 2,47 con ε < 0,1 y calculá el error absoluto.",
+            "resultado": "Se redondea a los décimos: 2,47 ≈ 2,5. ε = | 2,47 − 2,5 | = 0,03, que es menor que 0,1."
+          },
+          {
+            "consigna": "Redondeá 2/3 con ε < 0,01 y calculá el error absoluto.",
+            "resultado": "2/3 = 0,6666… Se redondea a los centésimos: 0,67. ε = | 0,6666… − 0,67 | = 0,0033…, que es menor que 0,01."
+          },
+          {
+            "consigna": "Redondeá √3 = 1,7320508… con ε < 0,001 y calculá el error absoluto.",
+            "resultado": "Se redondea a los milésimos: 1,732. ε = | 1,7320508… − 1,732 | = 0,0000508…, que es menor que 0,001."
+          }
+        ]
       },
-      {
-       "texto": "√2",
-       "cat": "Irracional"
-      },
-      {
-       "texto": "0,75",
-       "cat": "Racional"
-      },
-      {
-       "texto": "π",
-       "cat": "Irracional"
-      },
-      {
-       "texto": "0,121212…",
-       "cat": "Racional"
-      },
-      {
-       "texto": "√7",
-       "cat": "Irracional"
-      }
-     ],
-     "explicacion": "√9 = 3 es entero; 0,75 = 3/4 y 0,121212… es periódico, así que también son racionales. √2, √7 y π no se pueden escribir como fracción.",
-     "pista": "Antes de decidir, calculá las raíces que puedas: ¿cuánto da √9? Si no te acordás qué decimales tiene cada familia, mirá la tabla de arriba."
-    },
-    {
-     "t": "recta",
-     "modo": "ubicar",
-     "consigna": "¿Entre qué dos números enteros está cada raíz? Ubicala en ese tramo de la recta.",
-     "min": 0,
-     "max": 10,
-     "paso": 1,
-     "sub": 0.25,
-     "items": [
-      {
-       "texto": "√2",
-       "entre": [
-        1,
-        2
-       ]
-      },
-      {
-       "texto": "∛10",
-       "entre": [
-        2,
-        3
-       ]
-      },
-      {
-       "texto": "√20",
-       "entre": [
-        4,
-        5
-       ]
-      },
-      {
-       "texto": "√50",
-       "entre": [
-        7,
-        8
-       ]
-      }
-     ],
-     "explicacion": "√2 está entre 1 y 2 (1² = 1 y 2² = 4); ∛10, entre 2 y 3 (2³ = 8 y 3³ = 27); √20, entre 4 y 5 (4² = 16 y 5² = 25); √50, entre 7 y 8 (7² = 49 y 8² = 64).",
-     "pista1": "Hacé como con las baldosas: buscá los cuadrados perfectos más cercanos al radicando.",
-     "pista": "Elevá al cuadrado 1, 2, 3… hasta pasarte del radicando. Para ∛10, elevá al cubo."
-    },
-    {
-     "t": "unir",
-     "consigna": "Uní cada raíz con su valor.",
-     "pares": [
-      {
-       "a": "√144",
-       "b": "12"
-      },
-      {
-       "a": "∛8",
-       "b": "2"
-      },
-      {
-       "a": "∜81",
-       "b": "3"
-      },
-      {
-       "a": "∛125",
-       "b": "5"
-      }
-     ],
-     "explicacion": "12² = 144, 2³ = 8, 3⁴ = 81 y 5³ = 125: todas son raíces exactas.",
-     "pista": "Para comprobar una raíz, elevá el resultado: por ejemplo, 2 · 2 · 2 = 8."
-    },
-    {
-     "t": "vf",
-     "afirmaciones": [
-      {
-       "texto": "0,333… es irracional porque tiene infinitos decimales.",
-       "v": false,
-       "explicacion": "Es racional: el 3 se repite para siempre, así que es periódico (0,333… = 1/3).",
-       "pista": "Fijate si en sus decimales se repite un período."
-      },
-      {
-       "texto": "√49 es un número racional.",
-       "v": true,
-       "explicacion": "√49 = 7, que es entero."
-      },
-      {
-       "texto": "Si el radicando no es un cuadrado perfecto, la raíz cuadrada es irracional.",
-       "v": true,
-       "explicacion": "Es lo que pasa con √50: ningún entero al cuadrado da 50."
-      },
-      {
-       "texto": "π se puede escribir como una fracción de enteros.",
-       "v": false,
-       "explicacion": "π es irracional: sus decimales son infinitos y no tienen período.",
-       "pista": "Buscá π en la tabla de arriba."
-      }
-     ]
-    },
-    {
-     "t": "verificar",
-     "etiqueta": "Desafío",
-     "consigna": "¿Cuál es el menor número natural mayor que 50 que tiene raíz cuadrada exacta?",
-     "respuesta": "64",
-     "explicacion": "Después de 49 = 7², el cuadrado perfecto que sigue es 64 = 8².",
-     "pista1": "Pensá en los cuadrados perfectos: 1, 4, 9, 16, 25…",
-     "pista": "Buscá el cuadrado perfecto que viene después de 49."
-    },
-    {
-     "t": "revelar",
-     "pregunta": "Con 50 baldosas sobra una para el cuadrado de 7 por 7. ¿Cuántas baldosas te faltarían para armar el cuadrado siguiente?",
-     "respuesta": "Te faltan **14**. El cuadrado siguiente es el de 8 por 8, que lleva 64 baldosas, y 64 − 50 = 14. Por eso √50 está más cerca de 7 que de 8: vale aproximadamente 7,07."
+      "juegos": [
+        {
+          "tipo": "vf",
+          "texto": "El error absoluto se calcula como | valor real − valor aproximado |.",
+          "respuesta": true,
+          "explicacion": "Es la distancia entre los dos valores."
+        },
+        {
+          "tipo": "vf",
+          "texto": "El error absoluto puede ser un número negativo.",
+          "respuesta": false,
+          "explicacion": "Se usa valor absoluto: siempre es mayor o igual que 0."
+        },
+        {
+          "tipo": "vf",
+          "texto": "Al truncar a 3 decimales, el error es menor que 0,001.",
+          "respuesta": true,
+          "explicacion": "Lo que se descarta es menos que una milésima."
+        },
+        {
+          "tipo": "vf",
+          "texto": "Vale que 3,14 < π < 3,15.",
+          "respuesta": true,
+          "explicacion": "π = 3,14159…"
+        },
+        {
+          "tipo": "vf",
+          "texto": "Siempre conviene usar muchos decimales, aunque la situación no lo pida.",
+          "respuesta": false,
+          "explicacion": "Los decimales se eligen según la precisión que pide la situación."
+        },
+        {
+          "tipo": "vf",
+          "texto": "Lo que muestra la calculadora para √2 es su valor exacto.",
+          "respuesta": false,
+          "explicacion": "Es una aproximación: √2 tiene infinitos decimales."
+        },
+        {
+          "tipo": "mc",
+          "pregunta": "Si aproximás √2 = 1,41421356… por 1,414, el error es de alrededor de…",
+          "opciones": [
+            "0,00002",
+            "0,2",
+            "0,0002",
+            "0,002"
+          ],
+          "correcta": 2,
+          "explicacion": "1,41421356 − 1,414 = 0,00021356…"
+        },
+        {
+          "tipo": "mc",
+          "pregunta": "Acotar un número es…",
+          "opciones": [
+            "encontrar dos valores entre los que está",
+            "redondearlo hasta el número entero más cercano",
+            "escribirlo como una fracción",
+            "elevarlo al cuadrado"
+          ],
+          "correcta": 0,
+          "explicacion": "Por ejemplo, 3,14 < π < 3,15."
+        },
+        {
+          "tipo": "mc",
+          "pregunta": "Para tener un error menor que 0,01 al truncar, usás…",
+          "opciones": [
+            "1 decimal",
+            "2 decimales",
+            "5 decimales",
+            "0 decimales"
+          ],
+          "correcta": 1,
+          "explicacion": "Al truncar a 2 decimales, el error es menor que 0,01."
+        },
+        {
+          "tipo": "mc",
+          "pregunta": "El error de aproximar π = 3,14159… por 3,14 es…",
+          "opciones": [
+            "0,159…",
+            "0,0159…",
+            "0,000159…",
+            "0,00159…"
+          ],
+          "correcta": 3,
+          "explicacion": "3,14159… − 3,14 = 0,00159…"
+        },
+        {
+          "tipo": "mc",
+          "pregunta": "En la calculadora ves √3 = 1,732050808. Ese número es…",
+          "opciones": [
+            "el valor exacto",
+            "una aproximación",
+            "una fracción exacta",
+            "un error de cálculo"
+          ],
+          "correcta": 1,
+          "explicacion": "√3 tiene infinitos decimales: la pantalla muestra solo algunos."
+        },
+        {
+          "tipo": "mc",
+          "pregunta": "¿Cuál de estas aproximaciones de √2 tiene menor error?",
+          "opciones": [
+            "1,41",
+            "1,4",
+            "1,4143",
+            "1,4142"
+          ],
+          "correcta": 3,
+          "explicacion": "Tiene más decimales correctos: está más cerca de √2 = 1,41421356… que las demás."
+        }
+      ],
+      "palabras": [
+        {
+          "palabra": "ERROR",
+          "pista": "Diferencia entre el valor real y el valor aproximado."
+        },
+        {
+          "palabra": "ABSOLUTO",
+          "pista": "Valor ___: hace que el error nunca sea negativo."
+        },
+        {
+          "palabra": "ACOTAR",
+          "pista": "Encontrar dos valores entre los que está un número."
+        },
+        {
+          "palabra": "PRECISIÓN",
+          "pista": "Elegís cuántos decimales usar según la ___ que pide la situación."
+        },
+        {
+          "palabra": "MILÉSIMA",
+          "pista": "Unidad del tercer decimal: 0,001."
+        }
+      ],
+      "autoevaluacion": [
+        {
+          "tipo": "mc",
+          "pregunta": "Aproximás π = 3,14159265… por 3,1416. ¿Cuál es, aproximadamente, el error absoluto?",
+          "opciones": [
+            "0,0016",
+            "0,0000073",
+            "0,073",
+            "0,0000016"
+          ],
+          "correcta": 1,
+          "explicacion": "| 3,14159265 − 3,1416 | = 0,0000073…: un error muy chico, porque usaste 4 decimales."
+        },
+        {
+          "tipo": "mc",
+          "pregunta": "Querés un error menor que 0,01 truncando. ¿Cuántos decimales necesitás como mínimo?",
+          "opciones": [
+            "1",
+            "3",
+            "Ninguno",
+            "2"
+          ],
+          "correcta": 3,
+          "explicacion": "Al truncar, el error es menor que una unidad del último decimal: con 2 decimales, es menor que 0,01."
+        },
+        {
+          "tipo": "vf",
+          "texto": "Acotar π es encontrar dos números entre los que está, como 3,14 < π < 3,15.",
+          "respuesta": true,
+          "explicacion": "Así sabés entre qué valores está, aunque no conozcas todos sus decimales."
+        }
+      ]
     }
-   ],
-   "carpeta": {
-    "titulo": "Anotá en tu carpeta",
-    "instruccion": "Explicá la diferencia entre un número racional y uno irracional, y cómo te das cuenta de si una raíz es exacta. Incluí un ejemplo de cada caso.",
-    "guia": [
-     "¿Cómo distinguís un racional de un irracional por sus decimales?",
-     "¿Cómo comprobás que ∛27 = 3?",
-     "¿Entre qué enteros está √50 y cómo te diste cuenta?",
-     "Clasificá √16, √20, 0,25 y 0,333… en racionales o irracionales."
-    ]
-   },
-   "juegos": [
+  ],
+  "vocabulario": [
     {
-     "tipo": "vf",
-     "texto": "El número 0,25 es racional.",
-     "respuesta": true,
-     "explicacion": "0,25 = 1/4."
+      "palabra": "Racional",
+      "definicion": "Número que se puede escribir como fracción de dos enteros. Sus decimales son finitos o periódicos."
     },
     {
-     "tipo": "vf",
-     "texto": "√2 se puede escribir como fracción de dos enteros.",
-     "respuesta": false,
-     "explicacion": "√2 es irracional: esa fracción no existe."
+      "palabra": "Irracional",
+      "definicion": "Número que no se puede escribir como fracción. Tiene infinitos decimales sin período."
     },
     {
-     "tipo": "vf",
-     "texto": "Todo número con infinitos decimales es irracional.",
-     "respuesta": false,
-     "explicacion": "0,333… tiene infinitos decimales y es racional, porque es periódico."
+      "palabra": "Raíz exacta",
+      "definicion": "Raíz que da un número entero, porque el radicando es una potencia perfecta. Por ejemplo, ∛27 = 3."
     },
     {
-     "tipo": "vf",
-     "texto": "∛27 = 3.",
-     "respuesta": true,
-     "explicacion": "3 · 3 · 3 = 27."
+      "palabra": "Truncar",
+      "definicion": "Cortar un número en cierto decimal y descartar las cifras que siguen."
     },
     {
-     "tipo": "vf",
-     "texto": "√16 es un número irracional.",
-     "respuesta": false,
-     "explicacion": "√16 = 4, que es entero."
+      "palabra": "Redondear",
+      "definicion": "Aproximar mirando la cifra siguiente: si es 5 o más, sube la última cifra."
     },
     {
-     "tipo": "vf",
-     "texto": "√50 está entre 7 y 8.",
-     "respuesta": true,
-     "explicacion": "7² = 49 y 8² = 64."
+      "palabra": "Error absoluto",
+      "definicion": "Distancia entre el valor real y el aproximado: | real − aproximado |."
     },
     {
-     "tipo": "mc",
-     "pregunta": "¿Cuál de estos números es irracional?",
-     "opciones": [
-      "√25",
-      "0,5",
-      "√3",
-      "7/9"
-     ],
-     "correcta": 2,
-     "explicacion": "√25 = 5, 0,5 = 1/2 y 7/9 son racionales; √3 no es exacta."
-    },
-    {
-     "tipo": "mc",
-     "pregunta": "Un número racional escrito en decimal tiene decimales…",
-     "opciones": [
-      "finitos o periódicos",
-      "infinitos sin período",
-      "siempre de una cifra",
-      "siempre periódicos"
-     ],
-     "correcta": 0,
-     "explicacion": "Finitos, como 0,25, o periódicos, como 0,333…"
-    },
-    {
-     "tipo": "mc",
-     "pregunta": "0,666… es igual a…",
-     "opciones": [
-      "6/10",
-      "1/6",
-      "un irracional",
-      "2/3"
-     ],
-     "correcta": 3,
-     "explicacion": "Es periódico, con período 6: equivale a 2/3."
-    },
-    {
-     "tipo": "mc",
-     "pregunta": "¿Cuánto vale ∛64?",
-     "opciones": [
-      "8",
-      "4",
-      "16",
-      "32"
-     ],
-     "correcta": 1,
-     "explicacion": "4³ = 4 · 4 · 4 = 64."
-    },
-    {
-     "tipo": "mc",
-     "pregunta": "√20 está entre…",
-     "opciones": [
-      "3 y 4",
-      "5 y 6",
-      "9 y 10",
-      "4 y 5"
-     ],
-     "correcta": 3,
-     "explicacion": "4² = 16 y 5² = 25."
-    },
-    {
-     "tipo": "mc",
-     "pregunta": "¿Cuál de estas raíces es exacta?",
-     "opciones": [
-      "√15",
-      "√64",
-      "∛9",
-      "∜10"
-     ],
-     "correcta": 1,
-     "explicacion": "√64 = 8."
+      "palabra": "Acotar",
+      "definicion": "Encontrar dos valores entre los que está un número."
     }
-   ],
-   "palabras": [
-    {
-     "palabra": "IRRACIONAL",
-     "pista": "Número que no se puede escribir como fracción de enteros."
-    },
-    {
-     "palabra": "RACIONAL",
-     "pista": "Número que se puede escribir como fracción de dos enteros."
-    },
-    {
-     "palabra": "PERIÓDICO",
-     "pista": "Decimal en el que un grupo de cifras se repite, como 0,333…"
-    },
-    {
-     "palabra": "EXACTA",
-     "pista": "Raíz que da un número entero, como √49."
-    },
-    {
-     "palabra": "RADICANDO",
-     "pista": "Número que está dentro de la raíz."
-    }
-   ],
-   "autoevaluacion": [
-    {
-     "tipo": "mc",
-     "pregunta": "¿Por qué 0,121212… es un número racional?",
-     "opciones": [
-      "Tiene infinitas cifras decimales",
-      "Sus decimales repiten un período",
-      "Es un número menor que 1",
-      "No tiene parte entera"
-     ],
-     "correcta": 1,
-     "explicacion": "Tener infinitos decimales no alcanza para ser irracional: si se repite un período, el número es racional."
-    },
-    {
-     "tipo": "mc",
-     "pregunta": "¿Por qué √50 es irracional?",
-     "opciones": [
-      "50 es un número par",
-      "50 tiene dos cifras",
-      "50 no es un cuadrado perfecto",
-      "50 es divisible por 2 y por 5"
-     ],
-     "correcta": 2,
-     "explicacion": "7² = 49 y 8² = 64: ningún entero al cuadrado da 50, así que la raíz no es exacta."
-    },
-    {
-     "tipo": "vf",
-     "texto": "∜81 = 3, porque 3 · 3 · 3 · 3 = 81.",
-     "respuesta": true,
-     "explicacion": "La raíz cuarta busca un número que, elevado a la cuarta, dé el radicando."
-    }
-   ]
-  },
-  {
-   "id": "c2",
-   "titulo": "Aproximar: truncar y redondear",
-   "tiempo": "35 a 45 min",
-   "bloques": [
-    {
-     "t": "texto",
-     "titulo": "¿Para qué aproximamos?",
-     "texto": "Un irracional tiene infinitos decimales, así que nunca podemos escribirlo completo. En la práctica usamos una **aproximación**: un número con la cantidad de decimales que alcanza para lo que necesitamos. Hay dos maneras de aproximar: **truncar** y **redondear**."
-    },
-    {
-     "t": "destacado",
-     "texto": "**Truncar** es cortar el número en un decimal y descartar las cifras que siguen, sin mirarlas.\n**Redondear** es mirar la cifra siguiente: si es 5 o más, la última cifra que conservás sube 1; si es menor que 5, queda igual."
-    },
-    {
-     "t": "ecuacion",
-     "titulo": "Valores de √2, π y √5 que vas a usar",
-     "formula": "√2 = 1,41421356…   π = 3,14159265…   √5 = 2,23606797…",
-     "texto": "Usá estos valores en las actividades de esta parte."
-    },
-    {
-     "t": "pasos",
-     "titulo": "Aproximá π a 3 decimales",
-     "pasos": [
-      {
-       "titulo": "Ubicá el tercer decimal",
-       "texto": "En π = 3,14159…, el tercer decimal es el **1** que está después de 3,14."
-      },
-      {
-       "titulo": "Para truncar, cortá ahí",
-       "texto": "Descartás todo lo que sigue: π truncado es **3,141**."
-      },
-      {
-       "titulo": "Para redondear, mirá la cifra siguiente",
-       "texto": "La cifra siguiente es 5. Como es 5 o más, el 1 sube a 2: π redondeado es **3,142**."
-      }
-     ]
-    },
-    {
-     "t": "imagen",
-     "src": "img/clases/mat-4-01-truncar-redondear.svg",
-     "src_movil": "img/clases/mat-4-01-truncar-redondear-movil.svg",
-     "tipo": "grafico",
-     "animacion": "svg",
-     "alt": "π escrito cifra por cifra: 3,14159265… Una línea corta el número después del tercer decimal y se marca la cifra siguiente, un 5. Debajo, truncar da 3,141 y redondear da 3,142.",
-     "epigrafe": "El paso a paso, en un dibujo. Esquema elaborado para esta clase."
-    },
-    {
-     "t": "completar",
-     "consigna": "Completá el texto con las palabras que corresponden.",
-     "texto": "Para truncar, [[cortás]] el número y descartás las cifras que siguen. Para redondear, mirás la cifra [[siguiente]]: si es [[5]] o más, la última cifra que conservás [[sube]].",
-     "distractores": [
-      "anterior",
-      "4",
-      "baja",
-      "sumás"
-     ],
-     "explicacion": "Esa es la diferencia entre los dos métodos.",
-     "pista": "Releé el recuadro del principio de esta parte."
-    },
-    {
-     "t": "verificar",
-     "consigna": "Redondeá √5 a 2 decimales.",
-     "respuesta": "2.24",
-     "tolerancia": 1e-06,
-     "explicacion": "√5 = 2,236…: la cifra siguiente es 6, que es 5 o más, así que el 3 sube a 4.",
-     "pista1": "Si no te acordás de las cifras de √5, buscalas en el recuadro de valores.",
-     "pista": "Mirá la tercera cifra decimal de √5 y decidí si la anterior sube."
-    },
-    {
-     "t": "sim",
-     "sim": "aproximador",
-     "titulo": "Simulador: truncar y redondear",
-     "numeros": [
-      "raiz2",
-      "pi",
-      "raiz5"
-     ],
-     "consigna": "Con √2 elegido, mové el control de decimales. Buscá la menor cantidad de decimales con la que truncar y redondear dan resultados distintos.",
-     "objetivo": {
-      "cumple": {
-       "numero": "raiz2",
-       "decimales": 6
-      },
-      "cerca": {
-       "numero": "raiz2",
-       "distintos": true
-      },
-      "mensaje_cerca": "Acá ya dan distinto, pero hay una cantidad menor de decimales con la que también pasa. Probá con menos."
-     },
-     "explicacion": "Con 6 decimales, truncado da 1,414213 y redondeado, 1,414214, porque la cifra siguiente es 5. Con menos decimales, la cifra siguiente era menor que 5 y los dos métodos coincidían."
-    },
-    {
-     "t": "opcion",
-     "etiqueta": "🔍 Encontrá el error",
-     "pregunta": "Una de estas frases tiene un error. ¿Cuál es?",
-     "opciones": [
-      "Truncar √2 a 2 decimales da 1,41.",
-      "Redondear √5 a 1 decimal da 2,3.",
-      "Redondear π a 2 decimales da 3,14.",
-      "Truncar π a 3 decimales da 3,141."
-     ],
-     "correcta": 1,
-     "explicacion": "√5 = 2,236…: después del primer decimal viene un 3, que es menor que 5. Redondeado a 1 decimal queda 2,2.",
-     "pista": "Revisá cada frase con los valores del recuadro de arriba."
-    },
-    {
-     "t": "verificar",
-     "etiqueta": "Desafío",
-     "consigna": "√7 = 2,6457513… ¿Cuál es la menor cantidad de decimales con la que truncar y redondear √7 dan resultados distintos?",
-     "respuesta": "2",
-     "formato": "Escribí solo la cantidad de decimales, con cifras.",
-     "explicacion": "Con 1 decimal, la cifra siguiente es 4 y los dos dan 2,6. Con 2 decimales, la cifra siguiente es 5: truncado da 2,64 y redondeado, 2,65.",
-     "pista1": "Hacé lo mismo que con el simulador, pero a mano: probá con 1 decimal y después con 2.",
-     "pista": "En cada caso, mirá la cifra que sigue a la última que conservás."
-    },
-    {
-     "t": "revelar",
-     "pregunta": "Si redondeás 2,96 a 1 decimal, ¿qué pasa con la parte entera?",
-     "respuesta": "Cambia. La cifra siguiente es 6, así que el 9 tendría que subir a 10: eso hace que también suba la parte entera, y el resultado es **3,0**. Al redondear, a veces cambian varias cifras."
-    }
-   ],
-   "carpeta": {
-    "titulo": "Anotá en tu carpeta",
-    "instruccion": "Explicá la diferencia entre truncar y redondear, y mostrala aproximando √5 a 2 decimales con cada método.",
-    "guia": [
-     "¿Por qué hay que aproximar los números irracionales?",
-     "¿Qué hacés con las cifras que siguen al truncar y qué regla usás para redondear?",
-     "Truncá y redondeá √5 a 2 decimales.",
-     "Truncá y redondeá 3,14159 a 3 decimales."
-    ]
-   },
-   "juegos": [
-    {
-     "tipo": "vf",
-     "texto": "Truncar √5 a 2 decimales da 2,23.",
-     "respuesta": true,
-     "explicacion": "√5 = 2,236…: se corta después del 3."
-    },
-    {
-     "tipo": "vf",
-     "texto": "Redondear π a 3 decimales da 3,141.",
-     "respuesta": false,
-     "explicacion": "Da 3,142: la cifra siguiente es 5, así que la última sube."
-    },
-    {
-     "tipo": "vf",
-     "texto": "Al redondear se mira la cifra que sigue a la última que se conserva.",
-     "respuesta": true,
-     "explicacion": "Si es 5 o más, la última cifra sube una unidad."
-    },
-    {
-     "tipo": "vf",
-     "texto": "Truncar y redondear siempre dan el mismo resultado.",
-     "respuesta": false,
-     "explicacion": "Pueden coincidir, pero no siempre: con π a 3 decimales dan distinto."
-    },
-    {
-     "tipo": "vf",
-     "texto": "Con suficientes decimales llegás al valor exacto de √2.",
-     "respuesta": false,
-     "explicacion": "Te acercás cada vez más, pero nunca llegás: √2 tiene infinitos decimales."
-    },
-    {
-     "tipo": "vf",
-     "texto": "√2 redondeado a 2 decimales es 1,41.",
-     "respuesta": true,
-     "explicacion": "√2 = 1,414…: la cifra siguiente es 4."
-    },
-    {
-     "tipo": "mc",
-     "pregunta": "π = 3,14159265… redondeado a 2 decimales es…",
-     "opciones": [
-      "3,15",
-      "3,14",
-      "3,141",
-      "3,1"
-     ],
-     "correcta": 1,
-     "explicacion": "La cifra siguiente es 1: no sube."
-    },
-    {
-     "tipo": "mc",
-     "pregunta": "√5 = 2,236… redondeado a 1 decimal es…",
-     "opciones": [
-      "2,3",
-      "2,24",
-      "2,4",
-      "2,2"
-     ],
-     "correcta": 3,
-     "explicacion": "La cifra siguiente es 3: no sube."
-    },
-    {
-     "tipo": "mc",
-     "pregunta": "Truncar un número es…",
-     "opciones": [
-      "sumar 1 a la última cifra",
-      "cortar las cifras que siguen",
-      "elevarlo al cuadrado",
-      "pasarlo a una fracción equivalente"
-     ],
-     "correcta": 1,
-     "explicacion": "Se descartan las cifras que siguen, sin mirarlas."
-    },
-    {
-     "tipo": "mc",
-     "pregunta": "√3 = 1,7320508… redondeado a 3 decimales es…",
-     "opciones": [
-      "1,733",
-      "1,73",
-      "1,732",
-      "1,7321"
-     ],
-     "correcta": 2,
-     "explicacion": "La cifra siguiente es 0: no sube."
-    },
-    {
-     "tipo": "mc",
-     "pregunta": "2,96 redondeado a 1 decimal es…",
-     "opciones": [
-      "3,0",
-      "2,9",
-      "2,10",
-      "3,6"
-     ],
-     "correcta": 0,
-     "explicacion": "La cifra siguiente es 6: el 9 sube y cambia también la parte entera."
-    },
-    {
-     "tipo": "mc",
-     "pregunta": "Si la cifra siguiente es 5 o más, al redondear la última cifra…",
-     "opciones": [
-      "queda igual",
-      "se borra",
-      "sube 1",
-      "baja 1"
-     ],
-     "correcta": 2,
-     "explicacion": "Esa es la regla del redondeo."
-    }
-   ],
-   "palabras": [
-    {
-     "palabra": "TRUNCAR",
-     "pista": "Cortar el número y descartar las cifras que siguen."
-    },
-    {
-     "palabra": "REDONDEAR",
-     "pista": "Aproximar mirando la cifra siguiente: si es 5 o más, sube la última."
-    },
-    {
-     "palabra": "APROXIMACIÓN",
-     "pista": "Número cercano que usamos porque un irracional tiene infinitos decimales."
-    },
-    {
-     "palabra": "CINCO",
-     "pista": "Si la cifra siguiente es ___ o más, la última cifra sube al redondear."
-    },
-    {
-     "palabra": "CIFRA",
-     "pista": "Cada uno de los dígitos de un número."
-    }
-   ],
-   "autoevaluacion": [
-    {
-     "tipo": "mc",
-     "pregunta": "√2 = 1,41421356… ¿Cómo queda al truncarlo y al redondearlo a 3 decimales?",
-     "opciones": [
-      "Truncado 1,414; redondeado 1,415",
-      "Truncado 1,414; redondeado 1,414",
-      "Truncado 1,415; redondeado 1,414",
-      "Truncado 1,41; redondeado 1,42"
-     ],
-     "correcta": 1,
-     "explicacion": "La cifra siguiente es 2, menor que 5: al redondear no sube, así que los dos métodos dan 1,414."
-    },
-    {
-     "tipo": "mc",
-     "pregunta": "¿Cuándo dan resultados distintos truncar y redondear?",
-     "opciones": [
-      "Siempre, con cualquier número",
-      "Nunca, dan el mismo resultado",
-      "Si el número que aproximás es negativo",
-      "Si la cifra siguiente es 5 o más"
-     ],
-     "correcta": 3,
-     "explicacion": "Si la cifra siguiente es 5 o más, al redondear la última sube y al truncar no. Si es menor que 5, dan lo mismo."
-    },
-    {
-     "tipo": "vf",
-     "texto": "Al truncar se mira la cifra siguiente para decidir si la última sube.",
-     "respuesta": false,
-     "explicacion": "Eso se hace al redondear. Truncar es cortar sin mirar."
-    }
-   ]
-  },
-  {
-   "id": "c3",
-   "titulo": "Acotar el error",
-   "tiempo": "35 a 45 min",
-   "bloques": [
-    {
-     "t": "texto",
-     "titulo": "¿Cuánto me equivoco al aproximar?",
-     "texto": "Cuando usás una aproximación, te equivocás un poco. Esa diferencia se llama **error absoluto**: es la distancia entre el valor real y el valor aproximado. Y **acotar** un número es encontrar dos valores conocidos entre los que está."
-    },
-    {
-     "t": "ecuacion",
-     "titulo": "Error absoluto",
-     "formula": "error = | valor real − valor aproximado |",
-     "texto": "Las barras indican **valor absoluto**: así el error nunca es negativo."
-    },
-    {
-     "t": "ejemplo",
-     "titulo": "Ejemplo: aproximar π por 3,14",
-     "texto": "π = 3,14159265… y lo aproximamos por 3,14.\nError = | 3,14159265… − 3,14 | = 0,00159265…\nAdemás podemos acotar π: 3,14 < π < 3,15."
-    },
-    {
-     "t": "imagen",
-     "src": "img/clases/mat-4-01-zoom-pi.svg",
-     "src_movil": "img/clases/mat-4-01-zoom-pi-movil.svg",
-     "tipo": "grafico",
-     "animacion": "svg",
-     "alt": "Tres rectas numéricas, cada una es un acercamiento de la anterior: de 3 a 4, de 3,1 a 3,2 y de 3,14 a 3,15. En todas está marcado π. En la última, una barra muestra el error de aproximar π por 3,14.",
-     "epigrafe": "El ejemplo de π, con tres acercamientos a la recta. Esquema elaborado para esta clase."
-    },
-    {
-     "t": "destacado",
-     "texto": "Cuando truncás, el error es menor que una unidad del último decimal que dejás. Si truncás a 3 decimales, el error es menor que 0,001. Cuántos decimales usar depende de **cuánta precisión pide la situación**."
-    },
-    {
-     "t": "verificar",
-     "consigna": "Calculá el error absoluto al aproximar √2 = 1,41421356… por 1,41. Escribilo con 4 decimales.",
-     "respuesta": "0.0042",
-     "tolerancia": 6e-05,
-     "explicacion": "| 1,41421356… − 1,41 | = 0,00421356…, que con 4 decimales es 0,0042.",
-     "pista1": "Usá la fórmula del error: restá el valor aproximado al valor real.",
-     "pista": "Hacé 1,41421356 − 1,41 y quedate con 4 decimales."
-    },
-    {
-     "t": "recta",
-     "modo": "acotar",
-     "consigna": "√2 = 1,41421356… Tocá en la recta las dos marcas, separadas por una milésima, entre las que está √2.",
-     "min": 1.41,
-     "max": 1.42,
-     "paso": 0.001,
-     "rotulos_cada": 10,
-     "valor": 1.41421356,
-     "nombre": "√2",
-     "explicacion": "√2 está entre 1,414 y 1,415. Si lo aproximás por 1,414, el error es menor que 0,001.",
-     "pista1": "Mirá las tres primeras cifras decimales de √2.",
-     "pista": "Buscá en la recta la marca que coincide con √2 truncado a 3 decimales."
-    },
-    {
-     "t": "ordenar",
-     "consigna": "Ordená estas aproximaciones de √2 desde la que tiene más error hasta la que tiene menos.",
-     "items": [
-      "1",
-      "1,4",
-      "1,41",
-      "1,414"
-     ],
-     "explicacion": "Cuantos más decimales correctos tiene la aproximación, más cerca está de √2 y menor es el error.",
-     "pista": "Calculá cuánto le falta a cada una para llegar a 1,41421356…"
-    },
-    {
-     "t": "opcion",
-     "pregunta": "La diagonal de un cuadrado de 1 m de lado mide √2 m. Querés medirla con un error menor que 1 mm, es decir, 0,001 m. Si truncás, ¿cuántos decimales en metros necesitás como mínimo?",
-     "opciones": [
-      "1 decimal",
-      "2 decimales",
-      "3 decimales",
-      "4 decimales"
-     ],
-     "correcta": 2,
-     "explicacion": "Al truncar a 3 decimales (1,414 m), el error es menor que 0,001 m, o sea, menor que 1 mm.",
-     "pista": "Releé el recuadro de esta parte: ¿a qué decimal corresponde 0,001?"
-    },
-    {
-     "t": "verificar",
-     "etiqueta": "Desafío",
-     "consigna": "Querés medir una tabla con un error menor que 1 cm. Si medís en metros y truncás, ¿cuántos decimales necesitás como mínimo?",
-     "respuesta": "2",
-     "formato": "Escribí solo la cantidad de decimales, con cifras.",
-     "explicacion": "1 cm = 0,01 m, que es la unidad del segundo decimal: truncando a 2 decimales, el error es menor que 0,01 m.",
-     "pista1": "Empezá por pasar 1 cm a metros.",
-     "pista": "1 cm es 0,01 m. ¿Qué lugar ocupa el 1 después de la coma?"
-    },
-    {
-     "t": "revelar",
-     "pregunta": "La calculadora muestra √2 = 1,414213562. ¿Ese número es √2?",
-     "respuesta": "No exactamente. Es una aproximación con los decimales que entran en la pantalla, porque √2 tiene infinitos decimales. Por eso conviene saber cuánto error estás aceptando cuando usás la calculadora."
-    }
-   ],
-   "carpeta": {
-    "titulo": "Anotá en tu carpeta",
-    "instruccion": "Explicá qué es el error absoluto, cómo se calcula y cómo elegís cuántos decimales usar según la precisión que pide una situación. Usá el ejemplo de √2 aproximado por 1,41.",
-    "guia": [
-     "¿Qué fórmula tiene el error absoluto y por qué lleva valor absoluto?",
-     "¿Cuánto da el error al aproximar √2 por 1,41?",
-     "Acotá π entre dos números con 2 decimales.",
-     "Si necesitás un error menor que 0,001, ¿cuántos decimales usás al truncar?"
-    ]
-   },
-   "juegos": [
-    {
-     "tipo": "vf",
-     "texto": "El error absoluto se calcula como | valor real − valor aproximado |.",
-     "respuesta": true,
-     "explicacion": "Es la distancia entre los dos valores."
-    },
-    {
-     "tipo": "vf",
-     "texto": "El error absoluto puede ser un número negativo.",
-     "respuesta": false,
-     "explicacion": "Se usa valor absoluto: siempre es mayor o igual que 0."
-    },
-    {
-     "tipo": "vf",
-     "texto": "Al truncar a 3 decimales, el error es menor que 0,001.",
-     "respuesta": true,
-     "explicacion": "Lo que se descarta es menos que una milésima."
-    },
-    {
-     "tipo": "vf",
-     "texto": "Vale que 3,14 < π < 3,15.",
-     "respuesta": true,
-     "explicacion": "π = 3,14159…"
-    },
-    {
-     "tipo": "vf",
-     "texto": "Siempre conviene usar muchos decimales, aunque la situación no lo pida.",
-     "respuesta": false,
-     "explicacion": "Los decimales se eligen según la precisión que pide la situación."
-    },
-    {
-     "tipo": "vf",
-     "texto": "Lo que muestra la calculadora para √2 es su valor exacto.",
-     "respuesta": false,
-     "explicacion": "Es una aproximación: √2 tiene infinitos decimales."
-    },
-    {
-     "tipo": "mc",
-     "pregunta": "Si aproximás √2 = 1,41421356… por 1,414, el error es de alrededor de…",
-     "opciones": [
-      "0,00002",
-      "0,2",
-      "0,0002",
-      "0,002"
-     ],
-     "correcta": 2,
-     "explicacion": "1,41421356 − 1,414 = 0,00021356…"
-    },
-    {
-     "tipo": "mc",
-     "pregunta": "Acotar un número es…",
-     "opciones": [
-      "encontrar dos valores entre los que está",
-      "redondearlo hasta el número entero más cercano",
-      "escribirlo como una fracción",
-      "elevarlo al cuadrado"
-     ],
-     "correcta": 0,
-     "explicacion": "Por ejemplo, 3,14 < π < 3,15."
-    },
-    {
-     "tipo": "mc",
-     "pregunta": "Para tener un error menor que 0,01 al truncar, usás…",
-     "opciones": [
-      "1 decimal",
-      "2 decimales",
-      "5 decimales",
-      "0 decimales"
-     ],
-     "correcta": 1,
-     "explicacion": "Al truncar a 2 decimales, el error es menor que 0,01."
-    },
-    {
-     "tipo": "mc",
-     "pregunta": "El error de aproximar π = 3,14159… por 3,14 es…",
-     "opciones": [
-      "0,159…",
-      "0,0159…",
-      "0,000159…",
-      "0,00159…"
-     ],
-     "correcta": 3,
-     "explicacion": "3,14159… − 3,14 = 0,00159…"
-    },
-    {
-     "tipo": "mc",
-     "pregunta": "En la calculadora ves √3 = 1,732050808. Ese número es…",
-     "opciones": [
-      "el valor exacto",
-      "una aproximación",
-      "una fracción exacta",
-      "un error de cálculo"
-     ],
-     "correcta": 1,
-     "explicacion": "√3 tiene infinitos decimales: la pantalla muestra solo algunos."
-    },
-    {
-     "tipo": "mc",
-     "pregunta": "¿Cuál de estas aproximaciones de √2 tiene menor error?",
-     "opciones": [
-      "1,41",
-      "1,4",
-      "1,4143",
-      "1,4142"
-     ],
-     "correcta": 3,
-     "explicacion": "Tiene más decimales correctos: está más cerca de √2 = 1,41421356… que las demás."
-    }
-   ],
-   "palabras": [
-    {
-     "palabra": "ERROR",
-     "pista": "Diferencia entre el valor real y el valor aproximado."
-    },
-    {
-     "palabra": "ABSOLUTO",
-     "pista": "Valor ___: hace que el error nunca sea negativo."
-    },
-    {
-     "palabra": "ACOTAR",
-     "pista": "Encontrar dos valores entre los que está un número."
-    },
-    {
-     "palabra": "PRECISIÓN",
-     "pista": "Elegís cuántos decimales usar según la ___ que pide la situación."
-    },
-    {
-     "palabra": "MILÉSIMA",
-     "pista": "Unidad del tercer decimal: 0,001."
-    }
-   ],
-   "autoevaluacion": [
-    {
-     "tipo": "mc",
-     "pregunta": "Aproximás π = 3,14159265… por 3,1416. ¿Cuál es, aproximadamente, el error absoluto?",
-     "opciones": [
-      "0,0016",
-      "0,0000073",
-      "0,073",
-      "0,0000016"
-     ],
-     "correcta": 1,
-     "explicacion": "| 3,14159265 − 3,1416 | = 0,0000073…: un error muy chico, porque usaste 4 decimales."
-    },
-    {
-     "tipo": "mc",
-     "pregunta": "Querés un error menor que 0,01 truncando. ¿Cuántos decimales necesitás como mínimo?",
-     "opciones": [
-      "1",
-      "3",
-      "Ninguno",
-      "2"
-     ],
-     "correcta": 3,
-     "explicacion": "Al truncar, el error es menor que una unidad del último decimal: con 2 decimales, es menor que 0,01."
-    },
-    {
-     "tipo": "vf",
-     "texto": "Acotar π es encontrar dos números entre los que está, como 3,14 < π < 3,15.",
-     "respuesta": true,
-     "explicacion": "Así sabés entre qué valores está, aunque no conozcas todos sus decimales."
-    }
-   ]
+  ],
+  "para_ir_mas_alla": {
+    "pregunta": "La diagonal de un cuadrado de 1 m de lado mide exactamente √2 m. ¿Se puede medir esa diagonal con una regla con total exactitud?",
+    "conexion": "Esto se conecta con la clase \"Números reales y número áureo\"."
   }
- ],
- "vocabulario": [
-  {
-   "palabra": "Racional",
-   "definicion": "Número que se puede escribir como fracción de dos enteros. Sus decimales son finitos o periódicos."
-  },
-  {
-   "palabra": "Irracional",
-   "definicion": "Número que no se puede escribir como fracción. Tiene infinitos decimales sin período."
-  },
-  {
-   "palabra": "Raíz exacta",
-   "definicion": "Raíz que da un número entero, porque el radicando es una potencia perfecta. Por ejemplo, ∛27 = 3."
-  },
-  {
-   "palabra": "Truncar",
-   "definicion": "Cortar un número en cierto decimal y descartar las cifras que siguen."
-  },
-  {
-   "palabra": "Redondear",
-   "definicion": "Aproximar mirando la cifra siguiente: si es 5 o más, sube la última cifra."
-  },
-  {
-   "palabra": "Error absoluto",
-   "definicion": "Distancia entre el valor real y el aproximado: | real − aproximado |."
-  },
-  {
-   "palabra": "Acotar",
-   "definicion": "Encontrar dos valores entre los que está un número."
-  }
- ],
- "errores_frecuentes": [
-  {
-   "error": "Si tiene infinitos decimales, es irracional.",
-   "aclaracion": "0,333… tiene infinitos decimales y es racional. El irracional, además, no repite ningún período."
-  },
-  {
-   "error": "Toda raíz es un número irracional.",
-   "aclaracion": "Si el radicando es una potencia perfecta, la raíz es exacta: √49 = 7 es racional."
-  },
-  {
-   "error": "La calculadora da el valor exacto de √2.",
-   "aclaracion": "Da una aproximación con los decimales que entran en la pantalla."
-  }
- ],
- "para_ir_mas_alla": {
-  "pregunta": "La diagonal de un cuadrado de 1 m de lado mide exactamente √2 m. ¿Se puede medir esa diagonal con una regla con total exactitud?",
-  "conexion": "Esto se conecta con la clase \"Números reales y número áureo\"."
- }
 }

@@ -65,7 +65,7 @@
           "animacion": "subir",
           "alt": "Fotografía del Monumento Nacional a la Bandera, en Rosario: una torre alta de piedra con estatuas en la base. En la vereda camina gente.",
           "epigrafe": "Monumento Nacional a la Bandera, en Rosario, a orillas del Paraná, donde Belgrano izó la bandera por primera vez en 1812.",
-          "fuente": "César Pérez (2020), CC BY-SA 4.0, vía Wikimedia Commons"
+          "fuente": "[Monumento Nacional a la Bandera, Rosario (2020)](https://commons.wikimedia.org/wiki/File:Monumento_Nacional_a_la_Bandera_en_Rosario_2020_by_Cesar_P%C3%A9rez.jpg). César Pérez (ElGuruCesar), fotografía. Wikimedia Commons. [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.es)."
         },
         {
           "t": "verificar",
@@ -91,7 +91,7 @@
           "escala": 9,
           "consigna": "En el escudo hay cinco puntos marcados. Leé cada pregunta y tocá el punto que corresponde. Si no te acordás, releé el texto de arriba.",
           "alt": "Escudo Nacional argentino: un óvalo celeste arriba y blanco abajo, con dos manos que se estrechan y sostienen una pica con un gorro rojo en la punta. Arriba, un sol con cara. Alrededor, ramas de laurel unidas abajo por una cinta celeste y blanca. Hay cinco puntos para tocar.",
-          "fuente": "Escudo Nacional (1813), dominio público. Dibujo vectorial: Dexxter, vía Wikimedia Commons. Recortado para esta clase.",
+          "fuente": "[Escudo Nacional Argentino](https://commons.wikimedia.org/wiki/File:Coat_of_arms_of_Argentina.svg). Gobierno argentino. Basado en el sello de la Asamblea General Constituyente de 1813. Dibujo vectorial de Dexxter sobre un trabajo anterior de Tonyjeff, con el Sol de Mayo de Barcex. Wikimedia Commons. [Dominio público según la ficha](https://commons.wikimedia.org/wiki/File:Coat_of_arms_of_Argentina.svg#Licensing). Encuadre ajustado para el aula.",
           "puntos": [
             {
               "id": "sol",
@@ -1201,20 +1201,6 @@
     {
       "palabra": "Opinión",
       "definicion": "Lo que alguien piensa o siente sobre un hecho."
-    }
-  ],
-  "errores_frecuentes": [
-    {
-      "error": "La escarapela es uno de los tres símbolos nacionales.",
-      "aclaracion": "Los símbolos nacionales son la bandera, el escudo y el himno. La escarapela forma parte de la identidad patria, pero no es estrictamente un símbolo nacional."
-    },
-    {
-      "error": "El Día de la Bandera recuerda el día en que se izó por primera vez.",
-      "aclaracion": "Recuerda la muerte de Manuel Belgrano, el 20 de junio de 1820. La bandera se izó por primera vez el 27 de febrero de 1812."
-    },
-    {
-      "error": "Si dos medios cuentan distinto un hecho, uno de los dos miente.",
-      "aclaracion": "Pueden contar el mismo hecho con distintas palabras, fotos y voces. Hay que comparar y quedarse con lo que se puede comprobar."
     }
   ],
   "para_ir_mas_alla": {

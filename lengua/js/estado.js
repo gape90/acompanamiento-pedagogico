@@ -115,7 +115,7 @@ export const norm = s => (s || '').toString().toLowerCase()
 export const esc = s => (s ?? '').toString().replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 // **negrita** y _cursiva_ mínimos, sobre texto ya escapado
 // **negrita** y _cursiva_
-export const md = s => esc(s).replace(/\*\*(.+?)\*\*/g, '<b>$1</b>').replace(/(^|[\s(]|&quot;)_(?!_)(.+?)_(?=[\s).,;:?!]|&quot;|$)/g, '$1<i>$2</i>')
+export const md = s => esc(s).replace(/\[([^\]]+)\]\((https?:\/\/[^)\s]+)\)/g, '<a href="$2" target="_blank" rel="noopener">$1</a>').replace(/\*\*(.+?)\*\*/g, '<b>$1</b>').replace(/(^|[\s(]|&quot;)_(?!_)(.+?)_(?=[\s).,;:?!]|&quot;|$)/g, '$1<i>$2</i>')
   .replace(/\n/g, '<br>');
 // Texto plano (sin marcas): para lugares donde no van botones, como las fichas para arrastrar
 export const plano = s => (s || '').toString().replace(/\*\*(.+?)\*\*/g, '$1');
@@ -129,7 +129,7 @@ export async function cargarJSON(ruta) {
 export function cabecera({ volver } = {}) {
   const v = volver ? `<a class="volver" href="${volver.href}">← ${esc(volver.texto)}</a>` : '';
   return `<header class="cabecera">
-    <div class="marca"><span class="titulo-app">Acompañamiento Pedagógico<small class="sub-app">Mesas de exámenes de febrero</small></span></div>
+    <div class="marca"><span class="titulo-app">Acompañamiento Pedagógico<small class="sub-app">Acompañamiento para las instancias de febrero</small></span></div>
     <div class="derecha">${v}</div>
   </header><nav class="barra-inicio" aria-label="Navegación general"><a class="a-inicio" href="../index.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11l9-7 9 7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><path d="M6 10v10h4v-6h4v6h4V10" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round"/></svg>Volver a Página de Inicio</a></nav>`;
 }
@@ -256,3 +256,10 @@ export function revisarEscritura(texto, ref) {
   return out;
 }
 
+
+// Título que el estudiante escribe arriba de cada actividad de "Tu carpeta"; el TP lo usa para decirle dónde buscarla
+export const tituloCarpeta = (clase, i) => `${clase.titulo} · Parte ${i + 1}: ${clase.capsulas[i].titulo}`;
+
+// Etiqueta para los contenidos que el diseño curricular incluye solo en una modalidad
+export const etiquetaModalidad = c => c?.modalidad === 'tecnica' ? '<span class="etq-modalidad tecnica">Solo escuelas técnicas</span>'
+  : c?.modalidad === 'orientada' ? '<span class="etq-modalidad orientada">Solo escuelas orientadas</span>' : '';

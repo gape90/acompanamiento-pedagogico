@@ -773,7 +773,7 @@
       [
        "Publicitario",
        "Convencer de comprar o de hacer algo",
-       "Eslogan, imágenes, frases breves, apelación a las emociones",
+       "Eslogan (frase breve y fácil de recordar), imágenes, apelación a las emociones",
        "Aviso, propaganda, spot"
       ],
       [
@@ -797,8 +797,8 @@
      "tipo": "foto",
      "animacion": "subir",
      "alt": "Página manuscrita antigua con el título \"Constitución de la Confederación Argentina\", un párrafo largo y artículos numerados.",
-     "epigrafe": "Primera página del manuscrito original de la Constitución Nacional de 1853. Se ven rasgos del discurso jurídico: la fórmula \"ordenamos, decretamos y establecemos\" y los artículos numerados. Está en el Museo del Bicentenario.",
-     "fuente": "Congreso General Constituyente, vía Wikimedia Commons (dominio público)."
+     "epigrafe": "Primera página del manuscrito original de la Constitución Nacional de 1853. Se ven rasgos del discurso jurídico: la fórmula \"ordenamos, decretamos y establecemos\" y los artículos numerados.",
+     "fuente": "[Constitución de la Confederación Argentina (1853), primera página](https://commons.wikimedia.org/wiki/File:Constituci%C3%B3n_Nacional_Argentina_1853_-_p%C3%A1gina_1.jpeg). Congreso General Constituyente. Museo del Bicentenario. Vía Wikimedia Commons. [Dominio público según Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Constituci%C3%B3n_Nacional_Argentina_1853_-_p%C3%A1gina_1.jpeg#Licensing)."
     },
     {
      "t": "ejemplo",
@@ -990,7 +990,7 @@
     },
     {
      "tipo": "mc",
-     "pregunta": "\"Artículo 3. Queda prohibido fumar en espacios cerrados.\" ¿Qué discurso es?",
+     "pregunta": "\"Artículo 3. Queda prohibido fumar en espacios cerrados\". ¿Qué discurso es?",
      "opciones": [
       "Jurídico",
       "Publicitario",
@@ -1115,22 +1115,9 @@
    "definicion": "Frase breve y fácil de recordar de una publicidad."
   }
  ],
- "errores_frecuentes": [
-  {
-   "error": "Pensar que un texto técnico puede tener opiniones como \"es buenísimo\".",
-   "aclaracion": "El texto técnico borra las marcas de subjetividad: dice datos."
-  },
-  {
-   "error": "Confundir la divulgación con el artículo científico.",
-   "aclaracion": "La divulgación es para el público general; el artículo, para especialistas."
-  },
-  {
-   "error": "Creer que analizar un discurso político es tomar partido.",
-   "aclaracion": "Analizar es entender cómo funciona, no opinar a favor o en contra."
-  }
- ],
  "para_ir_mas_alla": {
   "pregunta": "La próxima vez que veas una publicidad, hacete las cuatro preguntas: ¿quién habla?, ¿a quién?, ¿qué busca? y ¿con qué recursos?",
   "conexion": "Con el texto argumentativo: muchos de estos discursos argumentan. Y con los textos técnicos, que son parte del discurso técnico de tu especialidad."
- }
+ },
+ "modalidad": "tecnica"
 }

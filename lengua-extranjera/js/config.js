@@ -5,7 +5,7 @@ export const ESPACIO = 'lengua-extranjera';
 export const MATERIA = { nombre: 'Lengua Extranjera Inglés', anio: '4° año', prefijo: 'ing-', ejemplos: '"past simple" o "used to"' };
 
 export const AJUSTES = {
-  // Para mostrar la plataforma: el TP se abre sin terminar las clases. Para uso con estudiantes, poner en false.
+  // El TP y la autoevaluación general están siempre disponibles, aunque no se hayan terminado las clases. Va en true.
   TP_LIBRE: true,
   // Versión de GitHub para probar el material: se puede avanzar sin resolver las actividades. En las versiones para Moodle no existe.
   MODO_PRUEBA: true,

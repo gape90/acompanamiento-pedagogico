@@ -1,7 +1,7 @@
 // TUTORÍAS VIRTUALES · motor de cápsulas
 // Cada cápsula: enseña, hace practicar, pide hacer la actividad en la carpeta de papel (la corrige el docente)
 // y, al terminar, habilita los juegos de práctica. Nada se envía al docente.
-import { leer, guardar, capsula, capHecha, progresoClase, esc, md, norm, consignaHTML, plano, hayLMS } from './estado.js';
+import { leer, guardar, capsula, capHecha, progresoClase, esc, md, norm, consignaHTML, plano, hayLMS , tituloCarpeta } from './estado.js';
 import { AJUSTES, ETIQUETA_OBSERVAR } from './config.js';
 import { montarSim } from './simulaciones.js';
 import { juegosPara, abrirJuego } from './juegos.js';
@@ -10,6 +10,7 @@ import { bViaje } from './viaje.js';
 import { bTocar } from './tocar.js';
 import { bMarcar, bBrazo, bEtapas, bDilema, bHistorieta, bSimulador } from './actividades2.js';
 import { pantallaCompleta } from './pantalla.js';
+import { confirmarAvance } from './aviso.js';
 
 const parr = s => (s || '').split(/\n\n+/).map(p => `<p>${md(p)}</p>`).join('');
 const mezclar = a => { const b = [...a]; for (let i = b.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [b[i], b[j]] = [b[j], b[i]]; } return b; };
@@ -50,7 +51,8 @@ export function montarClase(root, clase) {
   const guardarE = () => guardar(e);
   // Avisa al asistente qué parte se ve en pantalla, para que solo ofrezca los temas de esa parte
   const contexto = parte => { document.body.dataset.capsula = `${clase.id}|${parte}`; document.dispatchEvent(new Event('capsula')); };
-  const disponible = i => i === 0 || AJUSTES.MODO_PRUEBA || capHecha(e, clase.id, clase.capsulas[i - 1].id);
+  // Todas las partes y el cierre quedan siempre disponibles, aunque no se hayan resuelto las actividades (pedido de Gabi, 24/11/2026)
+  const disponible = () => true;
 
   function pintar() {
     e = leer();
@@ -63,7 +65,7 @@ export function montarClase(root, clase) {
       <div class="tabs-caps" role="tablist">${clase.capsulas.map((c, i) => {
         const h = capHecha(e, clase.id, c.id), d = disponible(i);
         return `<button class="tab-cap ${i === actual ? 'activa' : ''} ${h ? 'hecha' : ''} ${d ? '' : 'bloq'}" data-i="${i}" ${d ? '' : 'disabled'} role="tab">${h ? '✓' : d ? (i + 1) : '🔒'} ${esc(c.titulo)}</button>`;
-      }).join('')}${(p.partesListas || AJUSTES.MODO_PRUEBA) ? `<button class="tab-cap ${actual === 'cierre' ? 'activa' : ''} ${p.autoev ? 'hecha' : ''}" data-i="cierre">${p.autoev ? '✓' : '🎓'} Cierre</button>` : ''}</div>
+      }).join('')}<button class="tab-cap ${actual === 'cierre' ? 'activa' : ''} ${p.autoev ? 'hecha' : ''}" data-i="cierre">${p.autoev ? '✓' : '🎓'} Cierre</button></div>
       <div id="cap"></div>`;
     root.querySelectorAll('.tab-cap').forEach(b => b.onclick = () => { actual = b.dataset.i === 'cierre' ? 'cierre' : +b.dataset.i; pintar(); window.scrollTo({ top: 0, behavior: 'smooth' }); });
     if (actual === 'cierre') cierre(root.querySelector('#cap')); else capsulaUI(root.querySelector('#cap'), actual);
@@ -96,49 +98,43 @@ export function montarClase(root, clase) {
     });
 
     const carpetaHost = host.querySelector('.carpeta-zona');
-    function actualizarCandado() {
-      const e2 = leer(); const c2 = capsula(e2, clase.id, cap.id);
-      const falta = interactivos.filter(k => !c2.bloques?.[k]).length;
-      carpetaUI(carpetaHost, cap, falta, () => { pintarFinales(); });
-    }
+    // "Tu carpeta" está siempre visible
+    function actualizarCandado() { carpetaUI(carpetaHost, cap, () => { pintarFinales(); }); }
+    const pendientes = () => { const c2 = capsula(leer(), clase.id, cap.id); return interactivos.filter(k => !c2.bloques?.[k]).length; };
     function pintarFinales() {
       const e2 = leer();
       const hecha = capHecha(e2, clase.id, cap.id);
-      const libre = hecha || AJUSTES.MODO_PRUEBA;
-      juegosUI(host.querySelector('.juegos-zona'), cap, i, libre);
+      juegosUI(host.querySelector('.juegos-zona'), cap, i, hecha);
       const nav = host.querySelector('.nav-zona');
-      if (libre) {
-        const ult = i === clase.capsulas.length - 1;
-        nav.innerHTML = `<div class="acciones no-print">${ult
-          ? `<button class="btn" id="sig">Ir al cierre de la clase →</button>`
-          : `<button class="btn" id="sig">Siguiente parte →</button>`}</div>`;
-        nav.querySelector('#sig').onclick = () => { actual = ult ? 'cierre' : i + 1; pintar(); window.scrollTo({ top: 0, behavior: 'smooth' }); };
+      const ult = i === clase.capsulas.length - 1;
+      // El botón para avanzar está siempre activo, se hayan hecho o no las actividades
+      nav.innerHTML = `<div class="acciones no-print">${ult
+        ? `<button class="btn" id="sig">Ir al cierre de la clase →</button>`
+        : `<button class="btn" id="sig">Siguiente parte →</button>`}</div>`;
+      nav.querySelector('#sig').onclick = async () => {
+        if (!(await confirmarAvance(pendientes()))) return;   // aviso propio si quedan actividades sin realizar
+        actual = ult ? 'cierre' : i + 1; pintar(); window.scrollTo({ top: 0, behavior: 'smooth' });
+      };
+      if (hecha) {
         const tabs = root.querySelectorAll('.tab-cap');
-        tabs.forEach((t, n) => { if (n === i && hecha) { t.classList.add('hecha'); t.textContent = '✓ ' + cap.titulo; } if (n === i + 1 && !ult) { t.disabled = false; t.classList.remove('bloq'); if (!capHecha(e2, clase.id, clase.capsulas[n].id)) t.textContent = (n + 1) + ' ' + clase.capsulas[n].titulo; } });
+        tabs.forEach((t, n) => { if (n === i) { t.classList.add('hecha'); t.textContent = '✓ ' + cap.titulo; } if (n === i + 1 && !ult) { t.disabled = false; t.classList.remove('bloq'); if (!capHecha(e2, clase.id, clase.capsulas[n].id)) t.textContent = (n + 1) + ' ' + clase.capsulas[n].titulo; } });
         const p = progresoClase(e2, clase); root.querySelector('.clase-cab .barra i').style.width = p.pct + '%';
-        if (ult && !root.querySelector('[data-i="cierre"]')) {
-          const b = document.createElement('button'); b.className = 'tab-cap'; b.dataset.i = 'cierre'; b.textContent = '🎓 Cierre';
-          b.onclick = () => { actual = 'cierre'; pintar(); }; root.querySelector('.tabs-caps').appendChild(b);
-        }
-      } else nav.innerHTML = '';
+      }
     }
     actualizarCandado(); pintarFinales();
   }
 
   /* ---------- carpeta ---------- */
   // La actividad de la carpeta se hace en la carpeta de papel y la corrige el docente: acá solo se muestra la consigna.
-  function carpetaUI(host, cap, falta, alCambiar) {
+  function carpetaUI(host, cap, alCambiar) {
     const cp = cap.carpeta; if (!cp) { host.innerHTML = ''; return; }
     e = leer(); const est = capsula(e, clase.id, cap.id);
-    if (falta > 0 && !AJUSTES.MODO_PRUEBA) {
-      host.innerHTML = `<div class="carpeta bloqueada"><p class="aviso-bloqueo"><span>🔒</span><span>Para desbloquear la última sección, "Tu carpeta", resolvé las actividades propuestas.<small>Te ${falta === 1 ? 'falta 1 actividad' : `faltan ${falta} actividades`}: están arriba, con fondo blanco. Las que ya resolviste quedan en verde.</small></span></p></div>`;
-      return;
-    }
     host.innerHTML = `<div class="carpeta">
       <h3>📒 Tu carpeta</h3>
-      <p class="carpeta-intro">Esta actividad la hacés en tu carpeta, con tus palabras. Tu profesor o profesora la va a corregir.</p>
+      <div class="destacado" style="margin:0 0 12px"><h4>✍️ Primero, el título</h4><p style="margin:0">Arriba de la hoja, escribí como título: <b>"${esc(tituloCarpeta(clase, clase.capsulas.indexOf(cap)))}"</b>. Así, cuando armes el trabajo práctico, vas a encontrar rápido esta actividad.</p></div>
       ${consignaHTML(cp.instruccion)}
       ${guiaHTML(cp)}
+      <p class="ayuda" style="margin:10px 0 0">Si alguna actividad de esta parte te costó, anotá la duda debajo de tu texto, para consultarla con tu profesor o profesora.</p>
       <div class="copiado" id="cop"><input type="checkbox" id="chk" ${est.copiado ? 'checked' : ''}><label for="chk">Ya lo escribí en mi carpeta</label></div></div>`;
     host.querySelector('#chk').onchange = ev => { e = leer(); capsula(e, clase.id, cap.id).copiado = ev.target.checked; guardarE(); alCambiar(); };
   }
@@ -147,9 +143,9 @@ export function montarClase(root, clase) {
   function juegosUI(host, cap, i, hecha) {
     const lista = juegosPara(cap, clase.id, i);
     if (!lista.length) { host.innerHTML = ''; return; }
-    host.innerHTML = `<div class="juegos-panel ${hecha ? '' : 'bloq'}"><h3>🎮 Practicá con juegos</h3>
-      <p class="ayuda" style="margin:0">${hecha ? 'Terminaste esta parte: jugá para fijar lo aprendido. No es obligatorio, pero ayuda mucho.' : 'Los juegos se habilitan cuando terminás esta parte: actividades resueltas y la casilla "Ya lo escribí en mi carpeta" marcada.'}</p>
-      <div class="juegos-grid">${lista.map(j => `<button class="juego-card" data-j="${j.id}" ${hecha ? '' : 'disabled'}><span class="ic">${hecha ? j.icono : '🔒'}</span>${j.nombre}<small>${j.desc}</small></button>`).join('')}</div></div>`;
+    host.innerHTML = `<div class="juegos-panel"><h3>🎮 Practicá con juegos</h3>
+      <p class="ayuda" style="margin:0">Cuando termines tu carpeta, repasá con los juegos lo aprendido en esta parte.</p>
+      <div class="juegos-grid">${lista.map(j => `<button class="juego-card" data-j="${j.id}"><span class="ic">${j.icono}</span>${j.nombre}<small>${j.desc}</small></button>`).join('')}</div></div>`;
     host.querySelectorAll('.juego-card').forEach(b => b.onclick = () => {
       abrirJuego(b.dataset.j, cap, {
         onFin: (t, p) => { e = leer(); const c = capsula(e, clase.id, cap.id); c.juegos ??= {}; c.juegos[t] = Math.max(c.juegos[t] || 0, p); guardarE(); },
@@ -163,12 +159,11 @@ export function montarClase(root, clase) {
     e = leer();
     host.innerHTML = `<div class="tarjeta"><div class="titulo-seccion"><div class="chip-icono">🎓</div><h2>Cierre de la clase</h2></div><div class="subrayado"></div>
       <p><b>¡Terminaste "${esc(clase.titulo)}"!</b> ${esc(clase.tp_aporte || '')}</p>
-      ${(clase.vocabulario || []).length ? `<h3>🔑 Mis palabras clave</h3><p class="ayuda">Copialas en tu carpeta, con su significado.</p><div class="tabla-wrap"><table class="tabla-comp"><tr><th>Palabra</th><th>Qué significa</th></tr>${clase.vocabulario.map(v => `<tr><td><b>${md(v.palabra)}</b></td><td>${md(v.definicion)}</td></tr>`).join('')}</table></div>` : ''}
-      ${(clase.errores_frecuentes || []).length ? `<h3 style="margin-top:20px">Errores frecuentes</h3>${clase.errores_frecuentes.map(x => `<div class="fb mal" style="margin-bottom:8px"><b>✗ ${md(x.error)}</b><br>✓ ${md(x.aclaracion)}</div>`).join('')}` : ''}
-      ${clase.para_ir_mas_alla ? `<div class="destacado" style="margin-top:20px"><h4>Para ir más allá</h4><p>${md(clase.para_ir_mas_alla.pregunta)}</p>${clase.para_ir_mas_alla.conexion ? `<p class="ayuda">${md(clase.para_ir_mas_alla.conexion)}</p>` : ''}</div>` : ''}
+      ${(clase.vocabulario || []).length ? `<h3>🔑 Mis palabras clave</h3><p class="ayuda">Copialas en tu carpeta, con su significado. Revisá también lo que escribiste en tu carpeta: si aparece otra palabra importante del tema, sumala a tu lista con su significado.</p><div class="tabla-wrap"><table class="tabla-comp"><tr><th>Palabra</th><th>Qué significa</th></tr>${clase.vocabulario.map(v => `<tr><td><b>${md(v.palabra)}</b></td><td>${md(v.definicion)}</td></tr>`).join('')}</table></div>` : ''}
+      ${clase.para_ir_mas_alla ? `<div class="destacado" style="margin-top:20px"><h4>Para ir más allá</h4><p>${md(clase.para_ir_mas_alla.pregunta)}</p>${clase.para_ir_mas_alla.conexion ? `<p class="ayuda">${md(clase.para_ir_mas_alla.conexion)}</p>` : ''}${clase.para_ir_mas_alla.buscar ? `<p style="margin:10px 0 0"><b>🔎 Optativo:</b> ${md(clase.para_ir_mas_alla.buscar)} Compará al menos dos fuentes distintas y anotá en tu carpeta qué cuenta cada una. No hace falta publicar ni comentar nada.</p>` : ''}</div>` : ''}
     </div>
     <div class="tarjeta"><h3>📒 Revisá tu carpeta</h3><p class="ayuda">Antes de seguir, fijate que en tu carpeta tengas:</p>
-      <ul class="lista-carpeta">${clase.capsulas.map(c => `<li><b>${esc(c.titulo)}</b>${c.carpeta?.instruccion ? ` <span class="consigna-carpeta">(${esc(c.carpeta.instruccion)})</span>` : ''}</li>`).join('')}
+      <ul class="lista-carpeta">${clase.capsulas.map((c, k) => `<li><b>${esc(tituloCarpeta(clase, k))}</b>${c.carpeta?.instruccion ? ` <span class="consigna-carpeta">(${esc(c.carpeta.instruccion)})</span>` : ''}</li>`).join('')}
         ${(clase.vocabulario || []).length ? '<li><b>Mis palabras clave</b> <span class="consigna-carpeta">(las palabras de esta clase, cada una con su significado)</span></li>' : ''}</ul></div>
     ${(clase.objetivos || []).length ? `<div class="tarjeta no-print"><h3>🎯 ¿Lograste los objetivos de esta clase?</h3><p class="ayuda">Marcá lo que ya podés hacer. Si algo todavía no te sale, volvé a esa parte de la clase.</p>
       <ul class="check-lista">${clase.objetivos.map((o, k) => `<li><input type="checkbox" id="obj${k}" ${e.clases[clase.id]?.objetivos?.[k] ? 'checked' : ''}><label for="obj${k}">${esc(o)}</label></li>`).join('')}</ul></div>` : ''}
@@ -176,7 +171,13 @@ export function montarClase(root, clase) {
     <div class="tarjeta no-print siguiente-paso"><h3>👉 ¿Y ahora?</h3>
       <p>Si ya terminaste <b>todas las clases que elegiste</b>, volvé a "Mi recorrido" y entrá a <b>"Mi trabajo práctico y la defensa"</b>: ahí armás el trabajo que vas a presentar y te preparás para defenderlo.</p>
       ${hayLMS() ? '<p>Para salir de la clase, tocá el botón <b>"Salir de la actividad"</b>, arriba a la derecha de la pantalla. Tu avance queda guardado.</p>' : ''}</div>
-    <div class="acciones no-print"><a class="btn" href="recorrido.html">Volver a mi recorrido →</a></div>`;
+    <div class="acciones no-print"><a class="btn" id="volver-rec" href="recorrido.html">Volver a mi recorrido →</a></div>`;
+    host.querySelector('#volver-rec').onclick = async ev => {
+      const falta = leer().clases[clase.id]?.autoev ? 0 : (clase.capsulas.some(c => (c.autoevaluacion || []).length) ? 1 : 0);
+      if (!falta) return;
+      ev.preventDefault();
+      if (await confirmarAvance(falta)) location.href = 'recorrido.html';
+    };
     host.querySelectorAll('[id^="obj"]').forEach((x, k) => x.onchange = () => { e = leer(); e.clases[clase.id] ??= { caps: {} }; (e.clases[clase.id].objetivos ??= {})[k] = x.checked; guardarE(); });
     const mejor = e.clases[clase.id]?.autoev;
     montarAutoevaluacion(host.querySelector('#autoev'), clase.capsulas.flatMap(c => (c.autoevaluacion || []).map(q => ({ ...q, parte: c.titulo }))),

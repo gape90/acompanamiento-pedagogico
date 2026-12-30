@@ -2,7 +2,7 @@
   "espacio": "lengua-extranjera",
   "estructura": "biografia",
   "titulo": "Mi trabajo práctico de Inglés: la biografía de {{nombre}}",
-  "intro": "Tu trabajo práctico es una biografía corta de {{nombre}}, escrita por vos en inglés y en tercera persona, con lo que te contó en las clases. Se arma párrafo por párrafo en tu carpeta: un párrafo por cada contenido que elegiste. Al final, explicás en castellano las reglas que usaste.",
+  "intro": "Tu trabajo práctico es una biografía corta de {{nombre}}, escrita por vos en inglés y en tercera persona, con lo que te contó en las clases. Lo armás en hojas aparte: primero la carátula y después un párrafo por cada contenido que elegiste. Cuando presentes, vas a entregar dos cosas: la biografía de {{nombre}} y, al final, el documento \"Mis reglas\", donde explicás en castellano las reglas de inglés que usaste.",
   "orden": [
     "e1",
     "e6",
@@ -14,232 +14,151 @@
     "e5"
   ],
   "plan": {
-    "instruccion": "Antes de escribir, armá en tu carpeta el plan de la biografía: el título, los datos de {{nombre}} y la lista de párrafos, en el orden en que van. Releé la parte 3 de cada clase que hiciste: en tu carpeta ya tenés un párrafo de esta historia por cada clase.",
+    "instruccion": "Armá la carátula de tu trabajo práctico. Es la primera página de la biografía de {{nombre}} y va en una hoja aparte, sin nada más. Lleva el título de la biografía, los datos principales de {{nombre}} y tus datos.",
     "guia": [
       "¿Qué título le vas a poner? (por ejemplo, The story of {{nombre}})",
-      "¿Qué datos de {{nombre}} conocés? Nombre, edad, ciudad, país, familia y amigos.",
-      "¿Qué párrafos va a tener y en qué orden?",
-      "¿Qué párrafos de tu carpeta tenés que corregir o completar?"
+      "¿Qué datos de {{nombre}} conocés? Nombre, edad, ciudad, país, familia y amigos."
     ],
-    "modelo": "Title: The story of {{nombre}}\nDatos: …… (edad, ciudad, país, personas de su historia)\nPárrafos: 1. …… 2. …… 3. ……"
+    "revisar": [
+      "Sumá tus datos: el nombre de la escuela; el espacio curricular (Lengua Extranjera Inglés); tu nombre y apellido, tu curso y tu división; el nombre de tu profesor o profesora; y el año.",
+      "Si tu escuela pide algún dato más, agregalo."
+    ],
+    "sin_nota": true,
+    "guia_titulo": "Preguntas que te ayudan a armar tu carátula:",
+    "caratula": true
   },
   "parrafos": {
     "e1": {
       "titulo": "Quién es y cómo es su día",
-      "instruccion": "Escribí en inglés el primer párrafo de la biografía: quién es {{nombre}}, dónde vive y cómo es un día de su semana. Usá el presente simple, con la -s de he o she, y al menos tres adverbios de frecuencia. Partí de lo que escribiste en la parte 3 de la clase de rutinas.",
+      "instruccion": "Escribí en inglés el primer párrafo de la biografía: quién es {{nombre}}, dónde vive y cómo es un día de su semana. Usá el presente simple, con la -s de he o she, y al menos tres adverbios de frecuencia.",
       "guia": [
         "¿Cuántos años tiene {{nombre}} y dónde vive?",
-        "¿Qué hace todos los días? ¿Y qué hace a veces o nunca?",
-        "¿Pusiste la -s en los verbos (gets up, goes, has)?",
-        "¿Los adverbios van antes del verbo (she always walks…)?"
+        "¿Qué hace todos los días? ¿Y qué hace a veces o nunca?"
       ],
-      "porPersonaje": {
-        "lucy": {
-          "modelo": "Lucy is sixteen and she lives in Bristol, in England. Every day, she …… at …… . She always …… and she usually …… . She never …… ."
-        },
-        "ben": {
-          "modelo": "Ben is sixteen and he lives in a town near Chicago, in the USA. Every day, he …… at …… . He always …… and he usually …… . He never …… ."
-        },
-        "mia": {
-          "modelo": "Mia is sixteen and she lives in Sydney, Australia. Every day, she …… at …… . She always …… and she usually …… . She never …… ."
-        },
-        "liam": {
-          "modelo": "Liam is sixteen and he lives in Dublin, Ireland. Every day, he …… at …… . He always …… and he usually …… . He never …… ."
-        }
-      }
+      "revisar": [
+        "Revisá si pusiste la -s en los verbos (gets up, goes, has).",
+        "Recordá que los adverbios van antes del verbo (she always walks…)."
+      ],
+      "ejemplo": "Nora is fifteen and she lives in Toronto, in Canada. Every day, she gets up at seven and she takes the bus to school. She always has breakfast with her dad and she usually walks her dog after school. She never goes to bed late on weekdays."
     },
     "e6": {
       "titulo": "El lugar donde vive",
-      "instruccion": "Escribí en inglés un párrafo que describa el lugar donde vive {{nombre}} y a alguna persona de su historia, comparando. Usá al menos dos comparativos, un superlativo y una oración con as … as. Partí de lo que escribiste en la parte 3 de la clase de comparativos.",
+      "instruccion": "Escribí en inglés un párrafo que describa el lugar donde vive {{nombre}} y a alguna persona de su historia, comparando. Usá al menos dos comparativos, un superlativo y una oración con as … as.",
       "guia": [
         "¿Con qué otro lugar se puede comparar su ciudad?",
-        "¿Qué es lo mejor o lo más lindo de ese lugar para {{nombre}}?",
-        "¿Cada comparativo tiene -er o more, y después than?",
-        "¿El superlativo tiene the adelante?"
+        "¿Qué es lo mejor o lo más lindo de ese lugar para {{nombre}}?"
       ],
-      "porPersonaje": {
-        "lucy": {
-          "modelo": "Lucy lives in Bristol. Bristol is smaller than London, but …… . For Lucy, the best place in the city is …… . Emma is …… than Lucy."
-        },
-        "ben": {
-          "modelo": "Ben lives near Chicago. His town is quieter than Chicago, but …… . For Ben, the most exciting day of the year is …… . His sister is …… than him."
-        },
-        "mia": {
-          "modelo": "Mia lives in Sydney. Sydney is bigger than her old town, and …… . For Mia, the most beautiful place in the city is …… . Her new school is …… than her old school."
-        },
-        "liam": {
-          "modelo": "Liam lives in Dublin. Dublin is bigger than his grandparents' town, and …… . For Liam, the best singer in his band is …… . Conor is …… than Liam."
-        }
-      }
+      "revisar": [
+        "Revisá si cada comparativo tiene -er o more, y después than.",
+        "Recordá que el superlativo va con the adelante (the best)."
+      ],
+      "ejemplo": "Nora lives in Toronto. Toronto is bigger than her grandparents' town, but it is noisier. For Nora, the best place in the city is the lake. Her brother is taller than Nora, but he isn't as fast as her."
     },
     "e2": {
       "titulo": "Su tiempo libre y sus planes",
-      "instruccion": "Escribí en inglés un párrafo sobre el tiempo libre de {{nombre}}: qué le encanta, qué le gusta y qué odia hacer, y qué planes tiene para estos días. Usá love, like o hate + -ing, y el presente continuo para los planes. Partí de lo que escribiste en la parte 3 de la clase de tiempo libre.",
+      "instruccion": "Escribí en inglés un párrafo sobre el tiempo libre de {{nombre}}: qué le encanta, qué le gusta y qué odia hacer, y qué planes tiene para estos días. Usá love, like o hate + -ing, y el presente continuo para los planes.",
       "guia": [
         "¿Qué le encanta hacer a {{nombre}}? ¿Qué no le gusta?",
-        "¿Después de love, like o hate usaste el verbo con -ing?",
-        "¿Qué está haciendo estos días o qué plan tiene para el fin de semana?",
-        "¿Usaste is + -ing para el plan?"
+        "¿Qué está haciendo estos días o qué plan tiene para el fin de semana?"
       ],
-      "porPersonaje": {
-        "lucy": {
-          "modelo": "In her free time, Lucy loves …… . She also likes …… , but she hates …… . This weekend, she is …… with …… ."
-        },
-        "ben": {
-          "modelo": "In his free time, Ben loves …… . He also likes …… , but he hates …… . This weekend, he is …… with …… ."
-        },
-        "mia": {
-          "modelo": "In her free time, Mia loves …… . She also likes …… , but she hates …… . This weekend, she is …… with …… ."
-        },
-        "liam": {
-          "modelo": "In his free time, Liam loves …… . He also likes …… , but he hates …… . This weekend, he is …… with …… ."
-        }
-      }
+      "revisar": [
+        "Revisá si después de love, like o hate pusiste el verbo con -ing.",
+        "Recordá que el plan va con is + -ing (she is visiting…)."
+      ],
+      "ejemplo": "In her free time, Nora loves skating. She also likes drawing, but she hates cleaning her room. This weekend, she is visiting her cousins with her mum."
     },
     "e7": {
       "titulo": "Cómo se comunica",
-      "instruccion": "Escribí en inglés un párrafo sobre cómo se comunica {{nombre}} con Joaquín: qué le cuenta, qué le pide y a qué lo invita. Usá el presente simple, con la -s de he o she. Partí de lo que escribiste en la parte 3 de la clase de mensajes y correos.",
+      "instruccion": "Escribí en inglés un párrafo sobre cómo se comunica {{nombre}} con Joaquín: qué le cuenta, qué le pide y a qué lo invita. Usá el presente simple, con la -s de he o she.",
       "guia": [
         "¿Cómo se comunica {{nombre}} con Joaquín (correos, mensajes, videollamadas)?",
         "¿Qué le contó en su correo?",
-        "¿Qué le pidió y a qué lo invitó?",
-        "¿Pusiste la -s en los verbos (writes, asks, invites)?"
+        "¿Qué le pidió y a qué lo invitó?"
       ],
-      "porPersonaje": {
-        "lucy": {
-          "modelo": "Lucy has an online friend in Argentina. His name is Joaquín. She writes …… to him. In her last email, she asked him to …… and she invited him to …… ."
-        },
-        "ben": {
-          "modelo": "Ben has an online friend in Argentina. His name is Joaquín. He writes …… to him. In his last email, he asked him to …… and he invited him to …… ."
-        },
-        "mia": {
-          "modelo": "Mia has an online friend in Argentina. His name is Joaquín. She writes …… to him. In her last email, she asked him to …… and she invited him to …… ."
-        },
-        "liam": {
-          "modelo": "Liam has an online friend in Argentina. His name is Joaquín. He writes …… to him. In his last email, he asked him to …… and he invited him to …… ."
-        }
-      }
+      "revisar": [
+        "Revisá si pusiste la -s en los verbos (writes, asks, invites)."
+      ],
+      "ejemplo": "Nora has an online friend in Spain. Her name is Lola. Nora sends her emails and voice messages every week. In her last email, she asked Lola to send some photos of her school, and she invited her to come to Toronto in the summer."
     },
     "e8": {
       "titulo": "Sus experiencias con la tecnología",
-      "instruccion": "Escribí en inglés un párrafo sobre las experiencias de {{nombre}} con la tecnología: qué hizo alguna vez y qué no hizo nunca. Usá has + participio y has never. Si contás cuándo pasó algo, cambiá al pasado simple. Partí de la encuesta de la clase del presente perfecto.",
+      "instruccion": "Escribí en inglés un párrafo sobre las experiencias de {{nombre}} con la tecnología: qué hizo alguna vez y qué no hizo nunca. Usá has + participio y has never. Si contás cuándo pasó algo, cambiá al pasado simple.",
       "guia": [
         "¿Qué cosas hizo alguna vez {{nombre}}? (has made, has sent, has recorded…)",
-        "¿Qué cosas no hizo nunca? (has never…)",
-        "¿Los participios irregulares están bien escritos?",
-        "Si dijiste cuándo pasó algo, ¿usaste el pasado simple?"
+        "¿Qué cosas no hizo nunca? (has never…)"
       ],
-      "porPersonaje": {
-        "lucy": {
-          "modelo": "Lucy has …… . She has also …… . But she has never …… ."
-        },
-        "ben": {
-          "modelo": "Ben has …… . He has also …… . But he has never …… ."
-        },
-        "mia": {
-          "modelo": "Mia has …… . She has also …… . But she has never …… ."
-        },
-        "liam": {
-          "modelo": "Liam has …… . He has also …… . But he has never …… ."
-        }
-      }
+      "revisar": [
+        "Revisá si los participios irregulares están bien escritos.",
+        "Recordá que, si decís cuándo pasó algo, va el pasado simple."
+      ],
+      "ejemplo": "Nora has made a video for her class. She has also sent photos of the lake to her cousins. But she has never recorded a podcast."
     },
     "e3": {
       "titulo": "Algo que le pasó",
-      "instruccion": "Escribí en inglés un párrafo sobre el hecho que {{nombre}} no se va a olvidar: cuándo pasó, qué pasó y cómo terminó. Usá el pasado simple y palabras para ordenar (first, then, finally). Partí de lo que escribiste en la parte 3 de la clase del pasado simple.",
+      "instruccion": "Escribí en inglés un párrafo sobre el hecho que {{nombre}} no se va a olvidar: cuándo pasó, qué pasó y cómo terminó. Usá el pasado simple y palabras para ordenar (first, then, finally).",
       "guia": [
         "¿Cuándo pasó? (last December, two years ago…)",
-        "¿Qué pasó primero, qué pasó después y cómo terminó?",
-        "¿Todos los verbos están en pasado? ¿Los irregulares están bien?",
-        "¿En las negativas usaste didn't y el verbo base?"
+        "¿Qué pasó primero, qué pasó después y cómo terminó?"
       ],
-      "porPersonaje": {
-        "lucy": {
-          "modelo": "Last December, Lucy acted in the school play for the first time. First, …… . Then, …… . Finally, …… ."
-        },
-        "ben": {
-          "modelo": "Last March, Ben's team played in the city final. First, …… . Then, …… . Finally, …… ."
-        },
-        "mia": {
-          "modelo": "Two years ago, Mia's family moved from a small town to Sydney. First, …… . Then, …… . Finally, …… ."
-        },
-        "liam": {
-          "modelo": "Last spring, Liam's band played at the school festival for the first time. First, …… . Then, …… . Finally, …… ."
-        }
-      }
+      "revisar": [
+        "Revisá si todos los verbos están en pasado y si los irregulares están bien escritos.",
+        "Recordá que en las negativas va didn't y el verbo base."
+      ],
+      "ejemplo": "Last winter, Nora played in a hockey final for the first time. First, she was very nervous. Then, she scored a goal in the second half. Finally, her team won the cup and they celebrated with pizza."
     },
     "e4": {
       "titulo": "Lo que estaba pasando aquel día",
-      "instruccion": "Escribí en inglés un párrafo que agregue detalles a ese mismo día: qué estaba pasando alrededor (el fondo, en pasado continuo) y qué pasó de repente (los hechos, en pasado simple). Usá when, while o suddenly. Partí de lo que escribiste en la parte 3 de la clase del pasado continuo.",
+      "instruccion": "Escribí en inglés un párrafo que agregue detalles a ese mismo día: qué estaba pasando alrededor (el fondo, en pasado continuo) y qué pasó de repente (los hechos, en pasado simple). Usá when, while o suddenly.",
       "guia": [
         "¿Qué tiempo hacía? ¿Qué estaban haciendo las personas?",
-        "¿Qué pasó de repente?",
-        "¿El fondo está en pasado continuo (was o were + -ing)?",
-        "¿Usaste when, while o suddenly?"
+        "¿Qué pasó de repente?"
       ],
-      "porPersonaje": {
-        "lucy": {
-          "modelo": "That night, Lucy was standing on the stage. While she was speaking, …… . Suddenly, …… ."
-        },
-        "ben": {
-          "modelo": "On the day of the final, it was snowing outside. The fans were …… . While …… , Ben …… ."
-        },
-        "mia": {
-          "modelo": "On the day Mia's family moved, it was raining. Her little brother was …… . When they arrived, …… ."
-        },
-        "liam": {
-          "modelo": "At the festival, Liam's band was playing their second song. Conor was …… . Suddenly, …… ."
-        }
-      }
+      "revisar": [
+        "Revisá si el fondo está en pasado continuo (was o were + -ing).",
+        "Recordá usar when, while o suddenly."
+      ],
+      "ejemplo": "That afternoon, it was snowing and the fans were singing. While Nora was skating to the goal, her coach was shouting her name. Suddenly, she fell, but she got up and scored."
     },
     "e5": {
       "titulo": "Antes y ahora",
-      "instruccion": "Escribí en inglés el último párrafo de la biografía: cómo era {{nombre}} antes y cómo es ahora. Usá used to y didn't use to para lo de antes, y el presente simple para lo de ahora, con but, so o nowadays. Partí de lo que escribiste en la parte 3 de la clase de used to.",
+      "instruccion": "Escribí en inglés el último párrafo de la biografía: cómo era {{nombre}} antes y cómo es ahora. Usá used to y didn't use to para lo de antes, y el presente simple para lo de ahora, con but, so o nowadays.",
       "guia": [
         "¿Qué hacía antes {{nombre}} que ya no hace?",
-        "¿Qué no hacía antes y ahora sí?",
-        "¿Escribiste didn't use to, sin la d?",
-        "¿Lo de ahora está en presente simple, con -s?"
+        "¿Qué no hacía antes y ahora sí?"
       ],
-      "porPersonaje": {
-        "lucy": {
-          "modelo": "When Lucy was younger, she was very shy. She didn't use to …… . But now she …… ."
-        },
-        "ben": {
-          "modelo": "When Ben was a kid, he used to play soccer every weekend. He didn't use to …… . Nowadays he …… ."
-        },
-        "mia": {
-          "modelo": "Mia used to live in a small town. She used to …… . Nowadays she …… ."
-        },
-        "liam": {
-          "modelo": "When Liam was a child, he used to play the piano. He didn't use to …… . Now he …… ."
-        }
-      }
+      "revisar": [
+        "Revisá si escribiste didn't use to, sin la d.",
+        "Recordá que lo de ahora va en presente simple, con -s."
+      ],
+      "ejemplo": "When Nora was younger, she was very quiet. She didn't use to talk in class and she used to read alone at break. But now she plays in a hockey team, so she has a lot of friends."
     }
   },
   "revision": {
-    "instruccion": "Revisá en tu carpeta la biografía completa antes de pasarla en limpio. Subrayá con un color cada verbo y fijate si está en el tiempo que corresponde. Corregí lo que haga falta.",
-    "guia": [
-      "¿Cada párrafo usa el tiempo verbal de su tema (presente simple, pasado simple, pasado continuo, used to, presente perfecto)?",
-      "¿En presente pusiste la -s con he y she, y en presente perfecto usaste has?",
-      "¿En las negativas del pasado usaste didn't y el verbo base?",
-      "¿Usaste palabras para unir y ordenar (and, but, so, first, then, finally)?",
-      "¿Cada oración empieza con mayúscula y termina con punto?",
-      "¿Los párrafos siguen el orden del plan y se entienden de principio a fin?"
-    ]
+    "instruccion": "Antes de pasar a \"Mis reglas\", controlá lo que ya escribiste en tu trabajo práctico: la carátula y todos los párrafos de la biografía. Usá esta lista y corregí lo que haga falta.",
+    "guia": [],
+    "revisar": [
+      "Revisá si la carátula tiene el título, los datos de {{nombre}} y tus datos, en una hoja aparte.",
+      "Revisá si están todos los párrafos, en el orden del menú.",
+      "Revisá si cada párrafo usa el tiempo verbal de su tema (presente simple, pasado simple, pasado continuo, used to, presente perfecto).",
+      "Revisá la -s con he y she en presente, y has en el presente perfecto.",
+      "Revisá si en las negativas del pasado pusiste didn't y el verbo base.",
+      "Revisá si cada oración empieza con mayúscula y termina con punto."
+    ],
+    "casilla": "Ya revisé mi trabajo práctico"
   },
   "version_final": {
-    "instruccion": "Pasá en limpio la biografía completa en una hoja nueva de tu carpeta: el título, los párrafos en orden y una oración final que cierre la historia. Esta es la versión que vas a leer en voz alta cuando presentes tu trabajo.",
+    "instruccion": "Tu biografía ya está escrita. Para terminarla, agregá al final una oración que cierre la historia y ordená las hojas: primero la carátula y después los párrafos, en el orden del menú. Esta es la versión que vas a leer en voz alta cuando presentes tu trabajo.",
     "guia": [
-      "¿Pusiste el título?",
-      "¿Están todos los párrafos, en el orden del plan?",
-      "¿Agregaste una oración final? Por ejemplo: [[{{nombre}} is a great friend.]]",
-      "¿Se entiende la letra y está prolija?"
+      "¿Con qué oración vas a cerrar la historia? Por ejemplo: [[{{nombre}} is a great friend.]]"
     ],
-    "modelo": "The story of {{nombre}}\n\n…… (párrafo 1)\n\n…… (párrafo 2)\n\n…… (oración final)"
+    "revisar": [
+      "Revisá si las hojas están en orden y numeradas."
+    ],
+    "casilla": "Ya terminé la versión final",
+    "sin_nota": true
   },
   "reglas": {
-    "instruccion": "Explicá en castellano, en tu carpeta, las reglas de los tiempos verbales que usaste en la biografía. Para cada uno, contá para qué se usa y cómo se forma, y copiá un ejemplo de tu propio texto. Esto es lo que vas a explicar después de leer tu biografía.",
+    "instruccion": "\"Mis reglas\" es la última parte de tu trabajo práctico y va en hojas aparte, después de la biografía. Ahí explicás en castellano las reglas de inglés que usaste: para cada tiempo verbal, contá para qué se usa y cómo se forma, y copiá un ejemplo de tu biografía. Cuando presentes, primero leés la biografía en inglés y después explicás estas reglas.",
     "por_contenido": {
       "e1": "Presente simple: ¿para qué se usa? ¿Qué le pasa al verbo con he y she? ¿Dónde van los adverbios de frecuencia?",
       "e2": "Gustos y presente continuo: ¿qué forma lleva el verbo después de love, like o hate? ¿Cómo se forma el presente continuo y para qué sirve?",
@@ -249,8 +168,7 @@
       "e6": "Comparativos y superlativos: ¿cuándo va -er y cuándo more? ¿Cómo se forma el superlativo? ¿Qué quiere decir as … as?",
       "e7": "Pedir e invitar: ¿cuándo se usa can, could y would you like? ¿Qué partes tiene un correo?",
       "e8": "Presente perfecto: ¿para qué se usa? ¿Cómo se forma? ¿Qué diferencia hay con el pasado simple?"
-    },
-    "modelo": "En mi biografía usé el …… para …… . Se forma con …… . Por ejemplo: …… ."
+    }
   },
   "practica": {
     "intro": "Cuando presentes, es probable que tu docente te pida **completar oraciones, cambiar un verbo de tiempo o leer en voz alta**. Estos ejercicios son de ese tipo. Resolvelos acá y practicá leer las oraciones en voz alta.",
@@ -272,7 +190,8 @@
           "formato": "Escribí solo el verbo en inglés.",
           "explicacion": "Es corto y termina en consonante + vocal + consonante: se duplica la p. Queda stopped.",
           "pista1": "Fijate en las tres últimas letras de stop.",
-          "pista": "Revisá la regla de los verbos cortos que duplican la última letra."
+          "pista": "Revisá la regla de los verbos cortos que duplican la última letra.",
+          "oracion": "stop, stopped"
         },
         {
           "t": "verificar",
@@ -284,7 +203,8 @@
           "formato": "Escribí solo el verbo en inglés.",
           "explicacion": "Go es irregular: went.",
           "pista1": "Go no sigue la regla de -ed.",
-          "pista": "Buscalo entre los verbos irregulares de la clase."
+          "pista": "Buscalo entre los verbos irregulares de la clase.",
+          "oracion": "Yesterday we went to the park."
         },
         {
           "t": "verificar",
@@ -296,7 +216,8 @@
           "formato": "Escribí solo el verbo en inglés.",
           "explicacion": "Después de didn't, el verbo va en forma base: win.",
           "pista1": "Después de didn't el verbo no va en pasado.",
-          "pista": "Pensá en la forma base de won."
+          "pista": "Pensá en la forma base de won.",
+          "oracion": "She didn't win the prize."
         },
         {
           "t": "opcion",
@@ -309,7 +230,8 @@
           ],
           "correcta": 0,
           "explicacion": "Did + persona + verbo base.",
-          "pista": "Después de did, el verbo va en forma base."
+          "pista": "Después de did, el verbo va en forma base.",
+          "oracion": "Did he invent the telephone?"
         }
       ],
       "e5": [
@@ -323,7 +245,8 @@
           "formato": "Escribí solo una palabra en inglés.",
           "explicacion": "Afirmativo: used to + verbo base.",
           "pista1": "Es una costumbre del pasado que ya no ocurre.",
-          "pista": "En el afirmativo la palabra lleva d al final."
+          "pista": "En el afirmativo la palabra lleva d al final.",
+          "oracion": "My grandfather used to work on a farm."
         },
         {
           "t": "verificar",
@@ -335,7 +258,8 @@
           "formato": "Escribí solo una palabra en inglés.",
           "explicacion": "Con did se escribe use to, sin d.",
           "pista1": "La pregunta empieza con did.",
-          "pista": "Con did, la palabra va sin la d final."
+          "pista": "Con did, la palabra va sin la d final.",
+          "oracion": "Did you use to play football?"
         },
         {
           "t": "verificar",
@@ -347,7 +271,8 @@
           "formato": "Escribí solo el verbo en inglés.",
           "explicacion": "Con it (my town), el presente de have es has.",
           "pista1": "My town es it.",
-          "pista": "Con he, she e it, have cambia de forma en presente."
+          "pista": "Con he, she e it, have cambia de forma en presente.",
+          "oracion": "Now my town has a big supermarket."
         },
         {
           "t": "opcion",
@@ -360,7 +285,8 @@
           ],
           "correcta": 0,
           "explicacion": "There used to be = antes había.",
-          "pista": "Revisá there used to be en la clase."
+          "pista": "Revisá there used to be en la clase.",
+          "oracion": "There used to be a cinema in my town."
         }
       ],
       "e1": [
@@ -374,7 +300,8 @@
           "formato": "Escribí solo el verbo en inglés.",
           "explicacion": "My brother es he, y watch termina en ch: watches.",
           "pista1": "My brother es he.",
-          "pista": "Termina en ch: lleva -es."
+          "pista": "Termina en ch: lleva -es.",
+          "oracion": "My brother watches cartoons every morning."
         },
         {
           "t": "verificar",
@@ -386,7 +313,8 @@
           "formato": "Escribí solo una palabra en inglés.",
           "explicacion": "Your sister es she: las preguntas empiezan con does.",
           "pista1": "Es una pregunta en presente simple.",
-          "pista": "Con she, la pregunta empieza con does."
+          "pista": "Con she, la pregunta empieza con does.",
+          "oracion": "Does your sister study English?"
         },
         {
           "t": "opcion",
@@ -399,7 +327,8 @@
           ],
           "correcta": 0,
           "explicacion": "Never va antes del verbo, sin don't, y eat lleva -s con she.",
-          "pista": "Never ya es negativo."
+          "pista": "Never ya es negativo.",
+          "oracion": "She never eats meat."
         }
       ],
       "e2": [
@@ -413,19 +342,22 @@
           "formato": "Escribí solo la palabra en inglés.",
           "explicacion": "Termina en e: se saca la e. Queda dancing.",
           "pista1": "Fijate en la última letra.",
-          "pista": "Si termina en e, la e se va."
+          "pista": "Si termina en e, la e se va.",
+          "oracion": "dance, dancing"
         },
         {
           "t": "verificar",
           "consigna": "Completá: I love ______ (play) the guitar.",
           "respuesta": "playing",
           "acepta": [
-            "playing"
+            "playing",
+            "to play"
           ],
           "formato": "Escribí solo el verbo en inglés.",
           "explicacion": "Después de love, el verbo va con -ing.",
           "pista1": "Después de love va -ing.",
-          "pista": "Play termina en vocal + y: solo se agrega -ing."
+          "pista": "Play termina en vocal + y: solo se agrega -ing.",
+          "oracion": "I love playing the guitar."
         },
         {
           "t": "opcion",
@@ -437,8 +369,9 @@
             "Sounds great, see you!"
           ],
           "correcta": 0,
-          "explicacion": "Sorry, I can't + un motivo en presente continuo.",
-          "pista": "Buscá la que dice que no puede."
+          "explicacion": "Sorry, I can't + un plan que ya tenés, en presente continuo.",
+          "pista": "Buscá la que dice que no puede.",
+          "oracion": "Sorry, I can't. I'm studying."
         }
       ],
       "e4": [
@@ -452,7 +385,8 @@
           "formato": "Escribí solo una palabra en inglés.",
           "explicacion": "My friends es they: were.",
           "pista1": "My friends son varias personas.",
-          "pista": "Con they va were."
+          "pista": "Con they va were.",
+          "oracion": "My friends were playing football."
         },
         {
           "t": "verificar",
@@ -464,7 +398,8 @@
           "formato": "Escribí solo el verbo en inglés.",
           "explicacion": "La acción corta va en pasado simple: rang.",
           "pista1": "La acción corta va en pasado simple.",
-          "pista": "Ring es irregular: su pasado es rang."
+          "pista": "Ring es irregular: su pasado es rang.",
+          "oracion": "I was reading when the phone rang."
         },
         {
           "t": "opcion",
@@ -477,7 +412,8 @@
           ],
           "correcta": 0,
           "explicacion": "While va con la acción larga, en pasado continuo.",
-          "pista": "While va con la acción larga."
+          "pista": "While va con la acción larga.",
+          "oracion": "While I was walking home, I saw a friend."
         }
       ],
       "e6": [
@@ -491,11 +427,12 @@
           "formato": "Escribí una palabra en inglés.",
           "explicacion": "Big es corto y termina en consonante + vocal + consonante: se duplica la g. Queda bigger.",
           "pista1": "Fijate en las tres últimas letras de big.",
-          "pista": "Revisá la regla de los adjetivos cortos que duplican la última letra."
+          "pista": "Revisá la regla de los adjetivos cortos que duplican la última letra.",
+          "oracion": "big, bigger"
         },
         {
           "t": "verificar",
-          "consigna": "Completá con el superlativo de good: It is ______ day of the year.",
+          "consigna": "Completá con el superlativo de good: It is ______ place in my town.",
           "respuesta": "the best",
           "acepta": [
             "the best"
@@ -503,7 +440,8 @@
           "formato": "Escribí dos palabras en inglés.",
           "explicacion": "Good es irregular: the best.",
           "pista1": "Good no sigue la regla de -est.",
-          "pista": "El superlativo lleva the adelante."
+          "pista": "El superlativo lleva the adelante.",
+          "oracion": "It is the best place in my town."
         },
         {
           "t": "opcion",
@@ -516,7 +454,8 @@
           ],
           "correcta": 0,
           "explicacion": "Busy termina en -y: busier, y después than.",
-          "pista": "Fijate en la y de busy y en la palabra que va después del comparativo."
+          "pista": "Fijate en la y de busy y en la palabra que va después del comparativo.",
+          "oracion": "Sydney is busier than my old town."
         }
       ],
       "e7": [
@@ -530,7 +469,8 @@
           "formato": "Escribí una palabra en inglés.",
           "explicacion": "Could you…? es la forma cortés de pedir.",
           "pista1": "Es la palabra para pedir con más cortesía que can.",
-          "pista": "Empieza con c y termina con d."
+          "pista": "Empieza con c y termina con d.",
+          "oracion": "Could you send me the photos, please?"
         },
         {
           "t": "verificar",
@@ -542,7 +482,8 @@
           "formato": "Escribí una palabra en inglés.",
           "explicacion": "Would you like to…? sirve para invitar.",
           "pista1": "Es la expresión para invitar u ofrecer.",
-          "pista": "Es el verbo gustar en inglés."
+          "pista": "Es el verbo gustar en inglés.",
+          "oracion": "Would you like to come?"
         },
         {
           "t": "opcion",
@@ -555,7 +496,8 @@
           ],
           "correcta": 0,
           "explicacion": "Dear + Ms + apellido es el saludo formal.",
-          "pista": "Pensá en un correo formal."
+          "pista": "Pensá en un correo formal.",
+          "oracion": "Dear Ms Green,"
         }
       ],
       "e8": [
@@ -569,7 +511,8 @@
           "formato": "Escribí una palabra en inglés.",
           "explicacion": "Send es irregular: sent.",
           "pista1": "Send no sigue la regla de -ed.",
-          "pista": "El participio de send es igual a su pasado."
+          "pista": "El participio de send es igual a su pasado.",
+          "oracion": "She has sent a voice message."
         },
         {
           "t": "verificar",
@@ -581,7 +524,8 @@
           "formato": "Escribí una palabra en inglés.",
           "explicacion": "My friends es they: have.",
           "pista1": "My friends son varias personas.",
-          "pista": "Con they va have."
+          "pista": "Con they va have.",
+          "oracion": "My friends have made a website."
         },
         {
           "t": "opcion",
@@ -594,7 +538,8 @@
           ],
           "correcta": 0,
           "explicacion": "Last summer dice cuándo: pasado simple.",
-          "pista": "Fijate si la oración dice cuándo pasó."
+          "pista": "Fijate si la oración dice cuándo pasó.",
+          "oracion": "I lost my phone last summer."
         }
       ]
     }

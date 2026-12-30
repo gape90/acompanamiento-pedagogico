@@ -287,7 +287,7 @@
   },
   {
    "palabra": "Primera Guerra Mundial",
-   "definicion": "1914-1918. Guerra en Europa entre dos grandes alianzas: de un lado Alemania, del otro Francia, el Reino Unido y Rusia (más tarde, Estados Unidos). Murieron millones de personas y cambió la economía mundial.",
+   "definicion": "1914-1918. Guerra en Europa entre dos grandes alianzas: de un lado Alemania y Austria-Hungría (con el Imperio otomano); del otro, Francia, el Reino Unido y Rusia (más tarde, Estados Unidos). Murieron millones de personas y cambió la economía mundial.",
    "formas": [
     "primera guerra",
     "primera guerra mundial",
@@ -1131,7 +1131,7 @@
   },
   {
    "palabra": "17 de octubre de 1945",
-   "definicion": "Perón había sido desplazado y detenido. Ese día miles de trabajadores marcharon a Plaza de Mayo para reclamar su libertad y lo consiguieron. Se considera el origen del peronismo.",
+   "definicion": "Perón había sido obligado a renunciar y después fue detenido. Ese día miles de trabajadores marcharon a Plaza de Mayo para reclamar su libertad y lo consiguieron. Se considera el origen del peronismo.",
    "formas": [
     "17 de octubre",
     "diecisiete de octubre",
@@ -1923,7 +1923,7 @@
   },
   {
    "palabra": "Día de la Memoria",
-   "definicion": "24 de marzo: Día Nacional de la Memoria por la Verdad y la Justicia, establecido por ley en 2002.",
+   "definicion": "24 de marzo: Día Nacional de la Memoria por la Verdad y la Justicia, establecido por ley en 2002. Es feriado nacional desde 2006.",
    "formas": [
     "dia de la memoria",
     "24 de marzo",
@@ -2025,7 +2025,7 @@
   },
   {
    "palabra": "Convertibilidad",
-   "definicion": "Ley de 1991 que estableció que un peso valía un dólar (\"el uno a uno\"). Terminó en 2002.",
+   "definicion": "Ley de 1991 que ató la moneda al dólar. Desde 1992, un peso valía un dólar (\"el uno a uno\"). Terminó en 2002.",
    "formas": [
     "convertibilidad",
     "uno a uno",
@@ -2244,7 +2244,7 @@
    "clase": "his-4-01",
    "capsula": "c1",
    "boton": "Qué cambió con la Ley Sáenz Peña",
-   "otra_manera": "El voto pasó a ser **secreto** (nadie ve qué elegís), **universal** (para todos los varones argentinos de 18 años o más) y **obligatorio**. Se armó un padrón de votantes basado en el padrón militar. Pero las mujeres y los extranjeros siguieron sin votar.",
+   "otra_manera": "El voto pasó a ser **secreto** (nadie ve qué elegís), **universal** (para los varones argentinos, nativos o naturalizados, de 18 años o más) y **obligatorio**. Se armó un padrón de votantes basado en el padrón militar. Pero las mujeres y los extranjeros sin ciudadanía siguieron sin votar.",
    "vida_real": "Hoy, cuando alguien vota en el cuarto oscuro y cierra el sobre, nadie se entera de qué eligió. Esa es la idea del voto secreto.",
    "claves": [
     "voto secreto",
@@ -2562,7 +2562,7 @@
     "uriburu",
     "yrigoyen"
    ],
-   "parte": "1930: golpe y Década Infame"
+   "parte": "El golpe de 1930 y la Década Infame"
   },
   {
    "id": "his-4-03-c2-24",
@@ -2578,7 +2578,7 @@
     "fraude",
     "corrupcion"
    ],
-   "parte": "1930: golpe y Década Infame"
+   "parte": "El golpe de 1930 y la Década Infame"
   },
   {
    "id": "his-4-03-c2-25",
@@ -2595,7 +2595,7 @@
     "roca runciman",
     "justo"
    ],
-   "parte": "1930: golpe y Década Infame"
+   "parte": "El golpe de 1930 y la Década Infame"
   },
   {
    "id": "his-4-03-c3-26",
@@ -2667,7 +2667,7 @@
    "clase": "his-4-04",
    "capsula": "c1",
    "boton": "Octubre de 1945 y las elecciones de 1946",
-   "otra_manera": "El 9 de octubre de 1945, presionado por sectores opositores, Perón fue obligado a renunciar y quedó detenido. El 17 de octubre, una multitud de trabajadores llegó a la Plaza de Mayo y reclamó su liberación. En 1946 ganó las elecciones del 24 de febrero y asumió la presidencia el 4 de junio.",
+   "otra_manera": "El 9 de octubre de 1945, presionado por sectores opositores, Perón fue obligado a renunciar. El 13 lo trasladaron detenido a la isla Martín García. El 17 de octubre, una multitud de trabajadores llegó a la Plaza de Mayo y reclamó su liberación. En 1946 ganó las elecciones del 24 de febrero y asumió la presidencia el 4 de junio.",
    "vida_real": null,
    "claves": [
     "17 de octubre",
@@ -2732,7 +2732,7 @@
    "clase": "his-4-04",
    "capsula": "c2",
    "boton": "Antes y durante el peronismo",
-   "otra_manera": "Antes de 1946 las mujeres no votaban, los derechos laborales eran limitados y muy desiguales, y el Estado estaba poco presente en lo social. Durante el primer peronismo se reconoció el voto femenino, se ampliaron los derechos laborales (aguinaldo, vacaciones pagas, indemnizaciones) y el Estado pasó a garantizar derechos y servicios.",
+   "otra_manera": "Antes de 1943 las mujeres no votaban en elecciones nacionales, los derechos laborales eran limitados y muy desiguales, y el Estado estaba poco presente en lo social. Entre 1943 y 1955 se reconoció el voto femenino, se ampliaron los derechos laborales (aguinaldo, vacaciones pagas, indemnizaciones) y el Estado pasó a garantizar derechos y servicios.",
    "vida_real": null,
    "claves": [
     "antes",
@@ -3043,7 +3043,7 @@
     "grandes productores",
     "a quien favorecia"
    ],
-   "parte": "1930-1943: un Estado a favor de los grandes productores"
+   "parte": "Un Estado a favor de los grandes productores (1930-1943)"
   },
   {
    "id": "his-4-05-c2-54",
@@ -3059,7 +3059,7 @@
     "roca runciman",
     "banco central"
    ],
-   "parte": "1930-1943: un Estado a favor de los grandes productores"
+   "parte": "Un Estado a favor de los grandes productores (1930-1943)"
   },
   {
    "id": "his-4-05-c2-55",
@@ -3075,7 +3075,7 @@
     "cgt",
     "sindicatos"
    ],
-   "parte": "1930-1943: un Estado a favor de los grandes productores"
+   "parte": "Un Estado a favor de los grandes productores (1930-1943)"
   },
   {
    "id": "his-4-05-c3-56",
@@ -3090,7 +3090,7 @@
     "estado peronista",
     "peron"
    ],
-   "parte": "1943-1955: un Estado que arbitra a favor de los trabajadores"
+   "parte": "Un Estado que arbitra a favor de los trabajadores (1943-1955)"
   },
   {
    "id": "his-4-05-c3-57",
@@ -3106,7 +3106,7 @@
     "control de precios",
     "estatuto del peon"
    ],
-   "parte": "1943-1955: un Estado que arbitra a favor de los trabajadores"
+   "parte": "Un Estado que arbitra a favor de los trabajadores (1943-1955)"
   },
   {
    "id": "his-4-05-c3-58",
@@ -3122,7 +3122,7 @@
     "cge",
     "union industrial"
    ],
-   "parte": "1943-1955: un Estado que arbitra a favor de los trabajadores"
+   "parte": "Un Estado que arbitra a favor de los trabajadores (1943-1955)"
   },
   {
    "id": "his-4-05-c3-59",
@@ -3138,7 +3138,7 @@
     "productividad",
     "congelamiento"
    ],
-   "parte": "1943-1955: un Estado que arbitra a favor de los trabajadores"
+   "parte": "Un Estado que arbitra a favor de los trabajadores (1943-1955)"
   },
   {
    "id": "his-4-07-c1-60",
@@ -3153,7 +3153,7 @@
     "peronismo",
     "1955"
    ],
-   "parte": "1955-1966: una democracia con restricciones"
+   "parte": "Una democracia con restricciones (1955-1966)"
   },
   {
    "id": "his-4-07-c1-61",
@@ -3170,7 +3170,7 @@
     "1962",
     "1966"
    ],
-   "parte": "1955-1966: una democracia con restricciones"
+   "parte": "Una democracia con restricciones (1955-1966)"
   },
   {
    "id": "his-4-07-c1-62",
@@ -3184,7 +3184,7 @@
     "sindicatos",
     "huelgas"
    ],
-   "parte": "1955-1966: una democracia con restricciones"
+   "parte": "Una democracia con restricciones (1955-1966)"
   },
   {
    "id": "his-4-07-c2-63",
@@ -3199,7 +3199,7 @@
     "bastones largos",
     "partidos"
    ],
-   "parte": "1966-1976: Onganía, protestas y violencia política"
+   "parte": "Onganía, protestas y violencia política (1966-1976)"
   },
   {
    "id": "his-4-07-c2-64",
@@ -3215,14 +3215,14 @@
     "obreros",
     "estudiantes"
    ],
-   "parte": "1966-1976: Onganía, protestas y violencia política"
+   "parte": "Onganía, protestas y violencia política (1966-1976)"
   },
   {
    "id": "his-4-07-c2-65",
    "clase": "his-4-07",
    "capsula": "c2",
    "boton": "De la vuelta de Perón a 1976",
-   "otra_manera": "En **1973** se levantó la proscripción y Perón fue elegido presidente por tercera vez. Murió en **1974** y asumió la vicepresidenta, María Estela Martínez de Perón. Creció la **violencia política**: actuaron organizaciones armadas (como Montoneros y el ERP) y grupos paraestatales como la **Triple A**. En 1975, el **Rodrigazo** agravó la crisis económica.",
+   "otra_manera": "En marzo de **1973** el peronismo volvió a ganar elecciones con Héctor Cámpora; en septiembre, Perón fue elegido presidente por tercera vez. Murió en **1974** y asumió la vicepresidenta, María Estela Martínez de Perón. Desde fines de los años 60 había crecido la **violencia política**: actuaban organizaciones armadas (como Montoneros y el ERP) y, desde 1973, grupos paraestatales como la **Triple A**. En 1975, el **Rodrigazo** agravó la crisis económica.",
    "vida_real": null,
    "claves": [
     "1973",
@@ -3232,14 +3232,14 @@
     "rodrigazo",
     "montoneros"
    ],
-   "parte": "1966-1976: Onganía, protestas y violencia política"
+   "parte": "Onganía, protestas y violencia política (1966-1976)"
   },
   {
    "id": "his-4-07-c3-66",
    "clase": "his-4-07",
    "capsula": "c3",
    "boton": "Qué es el terrorismo de Estado",
-   "otra_manera": "Es cuando el propio **Estado**, que debería proteger a las personas, usa sus fuerzas de manera **ilegal y clandestina** contra la población. Entre 1976 y 1983 hubo un **plan sistemático**: secuestros, centros clandestinos de detención, torturas, desapariciones y apropiación de bebés. Todo esto fue probado por la Justicia.",
+   "otra_manera": "Es la acción del propio **Estado** que, en lugar de proteger a las personas, usa sus fuerzas de manera **ilegal y clandestina** contra la población. Entre 1976 y 1983 hubo un **plan sistemático**: secuestros, centros clandestinos de detención, torturas, desapariciones y apropiación de bebés. Todo esto fue probado por la Justicia.",
    "vida_real": null,
    "claves": [
     "terrorismo de estado",
@@ -3247,14 +3247,14 @@
     "dictadura",
     "1976"
    ],
-   "parte": "1976-1983: la última dictadura y el terrorismo de Estado"
+   "parte": "La última dictadura y el terrorismo de Estado (1976-1983)"
   },
   {
    "id": "his-4-07-c3-67",
    "clase": "his-4-07",
    "capsula": "c3",
    "boton": "La dictadura de 1976",
-   "otra_manera": "El **24 de marzo de 1976** las Fuerzas Armadas tomaron el poder y gobernó una **Junta Militar**. Se cerró el Congreso, se prohibieron los partidos y la actividad sindical, y hubo **censura** en los medios, la educación y la cultura.",
+   "otra_manera": "El **24 de marzo de 1976** las Fuerzas Armadas tomaron el poder y gobernó una **Junta Militar**. Se disolvió el Congreso, se suspendió la actividad de los partidos y de los sindicatos, y hubo **censura** en los medios, la educación y la cultura.",
    "vida_real": null,
    "claves": [
     "24 de marzo",
@@ -3262,7 +3262,7 @@
     "censura",
     "golpe"
    ],
-   "parte": "1976-1983: la última dictadura y el terrorismo de Estado"
+   "parte": "La última dictadura y el terrorismo de Estado (1976-1983)"
   },
   {
    "id": "his-4-07-c3-68",
@@ -3280,7 +3280,7 @@
     "conadep",
     "juicio"
    ],
-   "parte": "1976-1983: la última dictadura y el terrorismo de Estado"
+   "parte": "La última dictadura y el terrorismo de Estado (1976-1983)"
   },
   {
    "id": "his-4-08-c1-69",
@@ -3302,7 +3302,7 @@
    "clase": "his-4-08",
    "capsula": "c1",
    "boton": "El Consenso de Washington",
-   "otra_manera": "En **1989**, economistas de organismos internacionales con sede en Washington resumieron recomendaciones para América Latina: **controlar el gasto** del Estado, **abrir** la economía, **privatizar** y **desregular**.",
+   "otra_manera": "En **1989**, el economista John Williamson resumió recomendaciones para América Latina que tenían el apoyo de organismos con sede en Washington: **controlar el gasto** del Estado, **abrir** la economía, **privatizar** y **desregular**.",
    "vida_real": null,
    "claves": [
     "consenso de washington",
@@ -3330,7 +3330,7 @@
    "clase": "his-4-08",
    "capsula": "c2",
    "boton": "Las primeras aplicaciones, en dictaduras",
-   "otra_manera": "Las primeras políticas neoliberales de América Latina se aplicaron durante **dictaduras**, sin Congreso, partidos ni sindicatos: en **Chile** desde 1973 (Pinochet) y en la **Argentina** desde 1976. Por eso el diseño curricular pide estudiarlas junto con el terrorismo de Estado.",
+   "otra_manera": "Las primeras políticas neoliberales de América Latina se aplicaron durante **dictaduras**, sin Congreso y con partidos y sindicatos sin poder actuar: en **Chile** desde 1973 (Pinochet) y en la **Argentina** desde 1976. Por eso se estudian junto con el terrorismo de Estado.",
    "vida_real": null,
    "claves": [
     "chile",
@@ -3360,7 +3360,7 @@
    "clase": "his-4-08",
    "capsula": "c3",
    "boton": "La convertibilidad",
-   "otra_manera": "En **1989** hubo **hiperinflación**: los precios cambiaban de un día para otro. En **1991**, la **convertibilidad** estableció por ley que un peso valía un dólar (\"el uno a uno\"), y la inflación bajó mucho. Duró hasta 2002.",
+   "otra_manera": "En **1989** hubo **hiperinflación**: los precios cambiaban de un día para otro. En **1991**, la ley de **convertibilidad** ató la moneda al dólar; desde 1992, un peso valía un dólar (\"el uno a uno\"). La inflación bajó mucho. Duró hasta 2002.",
    "vida_real": "Con hiperinflación, el precio de algo podía cambiar entre la mañana y la tarde; con la convertibilidad, los precios se quedaron quietos.",
    "claves": [
     "convertibilidad",
@@ -3415,7 +3415,7 @@
     "mexico",
     "asia"
    ],
-   "parte": "La crisis de 2001"
+   "parte": "Cómo fue la crisis de 2001"
   },
   {
    "id": "his-4-09-c1-78",
@@ -3431,7 +3431,7 @@
     "recesion",
     "devaluacion"
    ],
-   "parte": "La crisis de 2001"
+   "parte": "Cómo fue la crisis de 2001"
   },
   {
    "id": "his-4-09-c2-79",
@@ -3470,7 +3470,7 @@
    "clase": "his-4-09",
    "capsula": "c3",
    "boton": "Un nuevo rol del Estado",
-   "otra_manera": "Después de las crisis, el Estado **volvió a intervenir más**: con regulaciones, programas sociales (como la Asignación Universal por Hijo, 2009) y empresas que volvieron a manos del Estado (fondos de jubilación y Aerolíneas en 2008, la mayoría de YPF en 2012). Quienes apoyan estos cambios dicen que el Estado recuperó herramientas; quienes los critican, que aumentaron el gasto y la intervención. El debate sigue abierto.",
+   "otra_manera": "Después de las crisis, el Estado **volvió a intervenir más**: con regulaciones, programas sociales (como la Asignación Universal por Hijo, 2009) y empresas que volvieron a manos del Estado (fondos de jubilación y Aerolíneas en 2008, la mayoría de YPF en 2012). Quienes apoyan estos cambios dicen que el Estado volvió a tener herramientas; quienes los critican, que aumentaron el gasto y la intervención. El debate sigue abierto.",
    "vida_real": null,
    "claves": [
     "rol del estado",

@@ -134,16 +134,16 @@
   ]
  },
  "portada": {
-  "instruccion": "Escribí la introducción de tu trabajo: presentá los temas de Biología que incluye, en qué orden los vas a presentar y por qué te parece importante conocerlos.",
+  "instruccion": "Escribí la introducción de tu trabajo: presentá los temas de Biología que incluye y por qué te parece importante conocerlos.",
   "guia": [
-   "¿De qué temas trata tu trabajo y en qué orden los vas a presentar?",
+   "¿De qué temas trata tu trabajo?",
    "¿Qué tienen en común esos temas?",
    "¿Por qué sirve conocerlos para entender cómo funciona tu propio cuerpo?"
   ],
   "claves": [],
   "referencia": "Temas incluidos en orden, qué los une y por qué es importante conocerlos.",
   "minPalabras": 25,
-  "modelo": "Este trabajo práctico trata sobre {temas}. Primero voy a presentar ……; después, ……; y por último, ……. Elegí este orden porque …….\n\nLo que une a estos temas es ……. Conocerlos es importante para entender cómo funciona el cuerpo porque ……."
+  "modelo": "Este trabajo práctico trata sobre {temas}. Primero voy a presentar ……; después, ……; y por último, …….\n\nLo que une a estos temas es ……. Conocerlos es importante para entender cómo funciona el cuerpo porque ……."
  },
  "desarrollo": {
   "b1": {
@@ -161,18 +161,18 @@
    "modelo": "Los seres vivos están hechos de bioelementos. Los principales son ……. Con ellos se arman las biomoléculas: las inorgánicas, que son ……, y las orgánicas, que son ……. Por ejemplo, los glúcidos sirven para …… y las proteínas, para …….\n\nUn organismo es un sistema abierto porque …… Su medio interno es ……. La homeostasis es …… Por ejemplo, cuando ……, el cuerpo ……\n\nEl metabolismo se divide en catabolismo, que ……, y anabolismo, que ……. Un ejemplo de catabolismo es …… y uno de anabolismo es ……. La energía se guarda en ……"
   },
   "b2": {
-   "instruccion": "Explicá qué es la nutrición y cómo varía entre los seres vivos. Contá cómo se clasifican los nutrientes según su función y en qué se diferencian la alimentación y la nutrición, con ejemplos.",
+   "instruccion": "Explicá qué es la nutrición y cómo varía entre los seres vivos. Contá cómo se clasifican los nutrientes según su función y qué relación hay entre la alimentación y la nutrición, con ejemplos.",
    "guia": [
     "¿Qué es la nutrición y en qué se diferencian los autótrofos de los heterótrofos?",
     "¿Qué es la fotosíntesis y quiénes la hacen?",
     "¿Qué grupos de nutrientes hay según su función? Nombrá un alimento de cada uno.",
-    "¿Por qué la alimentación es voluntaria y la nutrición no?",
+    "¿Por qué la alimentación es voluntaria y los procesos internos de la nutrición no?",
     "¿Qué sistemas participan en la nutrición humana y qué hace cada uno?"
    ],
    "claves": [],
-   "referencia": "Nutrición: autótrofos (fotosíntesis) y heterótrofos (animales y hongos). Nutrientes energéticos (glúcidos y lípidos), estructurales (proteínas) y reguladores (vitaminas y minerales); el agua. Alimentación voluntaria y nutrición involuntaria, con los sistemas digestivo, circulatorio, respiratorio y excretor.",
+   "referencia": "Nutrición: autótrofos (fotosíntesis) y heterótrofos (animales y hongos). Nutrientes energéticos (glúcidos y lípidos), estructurales (proteínas) y reguladores (vitaminas y minerales); el agua. Alimentación voluntaria como parte de la nutrición; procesos internos involuntarios, con los sistemas digestivo, circulatorio, respiratorio y excretor.",
    "minPalabras": 60,
-   "modelo": "La nutrición es ……. Los seres vivos autótrofos, como ……, fabrican su materia orgánica por ……; los heterótrofos, como ……, la toman de …….\n\nLos nutrientes se clasifican según su función. Los energéticos son …… y sirven para ……. Los estructurales son …… y sirven para ……. Los reguladores son …… y sirven para …….\n\nLa alimentación es …… porque ……. La nutrición, en cambio, empieza cuando …… y en ella participan ……."
+   "modelo": "La nutrición es ……. Los seres vivos autótrofos, como ……, fabrican su materia orgánica por ……; los heterótrofos, como ……, la toman de …….\n\nLos nutrientes se clasifican según su función. Los energéticos son …… y sirven para ……. Los estructurales son …… y sirven para ……. Los reguladores son …… y sirven para …….\n\nLa alimentación es …… porque ……. Los procesos internos de la nutrición, en cambio, empiezan cuando …… y en ellos participan ……."
   },
   "b3": {
    "instruccion": "Explicá cómo están formados y cómo funcionan los sistemas digestivo y respiratorio. Contá qué pasa en la digestión, en la absorción y en el intercambio gaseoso, y nombrá un ejemplo de funcionamiento patológico de cada sistema.",
@@ -199,7 +199,7 @@
     "¿Cómo se relacionan los cuatro sistemas de la nutrición con la homeostasis?"
    ],
    "claves": [],
-   "referencia": "Corazón (aurículas, ventrículos, válvulas); arterias, venas y capilares; circulación menor y mayor (cerrada, doble y completa). Excreción: pulmones, piel y riñones; nefronas (filtrado y reabsorción); recorrido de la orina. Integración de los cuatro sistemas y homeostasis; una afección.",
+   "referencia": "Corazón (aurículas, ventrículos, válvulas); arterias, venas y capilares; circulación menor y mayor (cerrada, doble y completa). Excreción: pulmones, piel y riñones; nefronas (filtrado, reabsorción y secreción); recorrido de la orina. Integración de los cuatro sistemas y homeostasis; una afección.",
    "minPalabras": 60,
    "modelo": "El sistema circulatorio está formado por ……. En la circulación menor, la sangre ……, y en la mayor …….\n\nLa excreción …… . En los riñones, las nefronas …… y así se forma la orina, que …….\n\nLos cuatro sistemas de la nutrición trabajan juntos porque ……"
   },
@@ -228,7 +228,7 @@
     "¿Qué es un consumo problemático, qué son la tolerancia, la abstinencia y la dependencia, y dónde se puede pedir ayuda?"
    ],
    "claves": [],
-   "referencia": "SNC: encéfalo y médula; SNP: nervios y ganglios; autónomo simpático y parasimpático. Arco reflejo. Neurona: dendritas, cuerpo, axón, mielina. Sinapsis con neurotransmisores. Sistema de recompensa y dopamina; tolerancia, abstinencia, dependencia; Línea 141.",
+   "referencia": "SNC: encéfalo y médula; SNP: nervios y ganglios; autónomo simpático y parasimpático. Arco reflejo. Neurona: dendritas, cuerpo, axón, mielina. Sinapsis con neurotransmisores. Regeneración limitada del tejido nervioso. Sistema de recompensa y dopamina; tolerancia, abstinencia, dependencia; Línea 141.",
    "minPalabras": 60,
    "modelo": "El sistema nervioso central está formado por …… y el periférico, por …….\n\nEn un acto reflejo, el mensaje ……\n\nEn la sinapsis, ……\n\nUn consumo problemático es ……"
   },
@@ -243,7 +243,7 @@
     "¿Por qué el hipotálamo une los dos sistemas y qué tiene que ver con la metamorfosis de la rana?"
    ],
    "claves": [],
-   "referencia": "Glándulas endocrinas, hormonas, órganos blanco. Hipófisis, tiroides, suprarrenales, páncreas, gónadas. Insulina y glucagón; retroalimentación negativa; diabetes 1 y 2; bocio y Ley 17.259. Hipotálamo, hipófisis, tiroides; metamorfosis.",
+   "referencia": "Glándulas endocrinas, hormonas, órganos blanco. Hipófisis, tiroides, suprarrenales, páncreas, gónadas. Insulina y glucagón; retroalimentación negativa; diabetes 1 y 2; bocio y Ley 17.259. Hormonas proteicas, derivadas de aminoácidos y esteroideas. Hipotálamo, hipófisis, tiroides; metamorfosis. El sistema neuroendocrino en distintos animales.",
    "minPalabras": 60,
    "modelo": "Las hormonas son …… que viajan por …… hasta …….\n\nCuando la glucosa sube, ……\n\nEl hipotálamo une los dos sistemas porque ……"
   }
@@ -442,7 +442,7 @@
    "contenido": "b2",
    "nivel": "Media",
    "pregunta": "¿Por qué alimentación y nutrición no son lo mismo?",
-   "orientacion": "La alimentación es voluntaria: elegir, preparar y comer. La nutrición empieza cuando el alimento entra a la boca, y casi todo ocurre sin que lo decidas: digestión, transporte, uso en las células y eliminación de desechos."
+   "orientacion": "La alimentación (elegir, preparar y comer) es voluntaria y forma parte de la nutrición. Desde que el alimento entra a la boca, los procesos internos de la nutrición ocurren casi siempre sin que lo decidas: digestión, transporte, uso en las células y eliminación de desechos."
   },
   {
    "id": "q-b2-4",
@@ -498,7 +498,7 @@
    "contenido": "b4",
    "nivel": "Media",
    "pregunta": "¿Cómo se forma la orina?",
-   "orientacion": "En las nefronas: primero el filtrado (pasan agua, sales, glucosa y urea) y después la reabsorción (vuelven a la sangre la glucosa y gran parte del agua). Lo que queda es la orina."
+   "orientacion": "En las nefronas: primero el filtrado (pasan agua, sales, glucosa y urea) y después la reabsorción (vuelven a la sangre la glucosa y gran parte del agua). Además, algunos desechos pasan de la sangre a la nefrona: la secreción. Lo que queda es la orina."
   },
   {
    "id": "q-b4-4",
@@ -511,7 +511,7 @@
    "id": "q-b5-1",
    "contenido": "b5",
    "nivel": "Básica",
-   "pregunta": "¿Qué tipos de huesos hay según su forma? Dá un ejemplo de cada uno.",
+   "pregunta": "¿Qué tipos de huesos hay según su forma? Da un ejemplo de cada uno.",
    "orientacion": "Largos (fémur, húmero), cortos (los de la muñeca) y planos (cráneo, costillas, omóplato)."
   },
   {
@@ -554,7 +554,7 @@
    "contenido": "b6",
    "nivel": "Media",
    "pregunta": "¿Cómo pasa un mensaje de una neurona a otra?",
-   "orientacion": "En la sinapsis: llega el impulso, se liberan neurotransmisores, se unen a los receptores y nace un nuevo impulso."
+   "orientacion": "En la sinapsis: llega el impulso, se liberan neurotransmisores, se unen a los receptores y pueden favorecer o frenar un nuevo impulso en la neurona siguiente."
   },
   {
    "id": "q-b6-4",

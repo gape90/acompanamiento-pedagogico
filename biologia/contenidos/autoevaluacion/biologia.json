@@ -18,7 +18,7 @@
     "tipo": "vf",
     "texto": "La glucosa que fabrican las plantas por fotosíntesis puede terminar en la respiración celular de tus células.",
     "respuesta": true,
-    "explicacion": "Las plantas fabrican la glucosa, vos la comés, se digiere, viaja por la sangre y tus células la descomponen con oxígeno para obtener energía."
+    "explicacion": "Las plantas fabrican glucosa. Si está libre, como en las frutas, no necesita digerirse; si la planta la guardó como almidón, al digerirlo se libera glucosa. La glucosa se absorbe en el intestino delgado, viaja por la sangre y tus células la usan con oxígeno para obtener energía."
    },
    {
     "tipo": "mc",
@@ -68,7 +68,7 @@
     "tipo": "vf",
     "texto": "El dióxido de carbono que sale en la espiración se produce en los pulmones.",
     "respuesta": false,
-    "explicacion": "Se produce en la respiración celular de todas las células; la sangre lo lleva a los pulmones."
+    "explicacion": "Se produce en la respiración celular de los tejidos; la sangre lo lleva a los pulmones."
    },
    {
     "tipo": "mc",
@@ -104,7 +104,7 @@
   "b2|b3": [
    {
     "tipo": "mc",
-    "pregunta": "¿En qué sistema empieza la nutrición, después de la alimentación?",
+    "pregunta": "¿En qué sistema empiezan los procesos internos de la nutrición, después de la alimentación?",
     "opciones": [
      "En el sistema digestivo",
      "En el sistema respiratorio",
@@ -112,7 +112,7 @@
      "En la piel"
     ],
     "correcta": 0,
-    "explicacion": "La digestión es el primer paso de la nutrición."
+    "explicacion": "La digestión es el primero de los procesos internos de la nutrición."
    },
    {
     "tipo": "vf",
@@ -156,7 +156,7 @@
     "tipo": "mc",
     "pregunta": "¿De dónde viene el dióxido de carbono que la sangre lleva a los pulmones?",
     "opciones": [
-     "De la respiración celular en todas las células",
+     "De la respiración celular en los tejidos",
      "Del aire que entra por la nariz",
      "De la digestión en el estómago",
      "Lo fabrica el corazón"
@@ -189,7 +189,7 @@
     "pregunta": "¿Qué paso de la nutrición de la clase 2 hace el sistema excretor?",
     "opciones": [
      "Eliminar los desechos",
-     "Partir los nutrientes",
+     "Partir las moléculas de los alimentos",
      "Llevar los nutrientes por la sangre",
      "Elegir los alimentos"
     ],
@@ -232,7 +232,7 @@
     "tipo": "vf",
     "texto": "La materia fecal que forma el intestino grueso es un producto de la excreción.",
     "respuesta": false,
-    "explicacion": "Son restos de alimento que no entraron a las células: su salida es egestión."
+    "explicacion": "Está formada sobre todo por restos de alimento que no se absorbieron, bacterias y células del intestino: su salida es egestión."
    },
    {
     "tipo": "mc",
@@ -270,7 +270,7 @@
     "tipo": "vf",
     "texto": "El hueso tiene células vivas.",
     "respuesta": true,
-    "explicacion": "Se llaman osteocitos."
+    "explicacion": "Entre ellas, los osteocitos, los osteoblastos y los osteoclastos."
    }
   ],
   "b4|b5": [
@@ -394,13 +394,13 @@
     "tipo": "vf",
     "texto": "Las neuronas tienen núcleo.",
     "respuesta": true,
-    "explicacion": "El núcleo está en el cuerpo celular, como en las demás células del cuerpo."
+    "explicacion": "El núcleo está en el cuerpo celular."
    },
    {
     "tipo": "vf",
     "texto": "Las neuronas obtienen energía con la respiración celular.",
     "respuesta": true,
-    "explicacion": "Como todas las células, en las mitocondrias."
+    "explicacion": "En las mitocondrias, como la mayoría de las células."
    }
   ],
   "b6|b7": [
@@ -458,7 +458,7 @@
   "b1|b7": [
    {
     "tipo": "mc",
-    "pregunta": "Mantener la glucosa de la sangre en un nivel normal es un ejemplo de…",
+    "pregunta": "Mantener la glucosa de la sangre en sus valores adecuados es un ejemplo de…",
     "opciones": [
      "Homeostasis",
      "Metamorfosis",
@@ -530,7 +530,7 @@
     "tipo": "vf",
     "texto": "Las neuronas usan glucosa para obtener energía.",
     "respuesta": true,
-    "explicacion": "Como todas las células, la usan en la respiración celular."
+    "explicacion": "Como la mayoría de las células, la usan en la respiración celular."
    },
    {
     "tipo": "vf",

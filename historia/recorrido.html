@@ -56,7 +56,7 @@ if (clases.length >= 2) {
 }
 
 const secc = tpDe(e, e.espacio).secciones;
-const tpTotal = 8 + contenidos.length + 0;
+const tpTotal = 10 + contenidos.length;   // secciones del TP sin contar "Mi trabajo completo"
 const tpHechas = Object.entries(secc).filter(([k, s]) => k !== 'final' && (s.estado === 'ok' || s.estado === 'duda')).length;
 const tpEmpezado = Object.values(secc).some(s => s.texto || s.estado === 'ok');
 html += `<div class="paso-rec tp ${tpAbierto ? '' : 'bloqueado'}">
@@ -79,8 +79,7 @@ document.getElementById('cuerpo').innerHTML = `
   <div class="tarjeta lavanda organiza"><h3>📅 Organizá tus tiempos</h3>
     <p>Este recorrido te prepara para presentarte en las instancias de examen de febrero: vas a aprender los temas que te faltan, practicarlos y armar el trabajo práctico que vas a presentar y defender. Tenés tiempo desde diciembre, pero no lo dejes para último momento: <b>es muy importante que organices tus tiempos</b>.</p>
     <ul>
-      <li>Tenés <b>${clases.length} clase${clases.length > 1 ? 's' : ''}</b> con <b>${totalPartes} partes</b> en total. Cada parte lleva entre 30 y 45 minutos.</li>
-      <li>Si hacés <b>una parte por día, cinco días por semana</b>, terminás las clases en unas <b>${Math.max(1, Math.ceil(totalPartes / 5))} semana${Math.ceil(totalPartes / 5) > 1 ? 's' : ''}</b>.</li>
+      <li>Tenés <b>${clases.length} clase${clases.length > 1 ? 's' : ''}</b> con <b>${totalPartes} partes</b> en total. Cada parte lleva aproximadamente 30 minutos.</li>
       <li>Dejá las últimas semanas antes de febrero para el trabajo práctico y para prepararte para defenderlo.</li>
       <li>Trabajá en un lugar tranquilo, con tu carpeta a mano, y anotá tus dudas para las clases de consulta.</li>
     </ul></div>

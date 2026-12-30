@@ -3,6 +3,7 @@
 // y, al terminar, habilita los juegos de práctica. Nada se envía al docente.
 import { leer, guardar, capsula, capHecha, progresoClase, esc, md, norm, consignaHTML, plano, hayLMS } from './estado.js';
 import { AJUSTES, ESPACIO } from './config.js';
+import { confirmarAvance } from './aviso.js';
 import { montarSim } from './simulaciones.js';
 import { bRecta, bSimObjetivo } from './practicas.js';
 import { juegosPara, abrirJuego } from './juegos.js';
@@ -29,8 +30,10 @@ export const NOTA_DOCENTE = `<p class="nota-docente">✍️ Recordá copiar esta
 
 export function guiaHTML(cfg) {
   // En Matemática las preguntas se responden una por una (muchas son ejercicios); en las otras materias guían un texto
-  if (cfg.guia?.length && ESPACIO === 'matematica') return `<div class="guia"><b>Preguntas para responder en tu carpeta:</b><ol>${cfg.guia.map(q => `<li>${md(q)}</li>`).join('')}</ol>
-    <p class="guia-nota">Respondé cada pregunta en tu carpeta, en orden y con su número. En las que piden calcular o resolver, escribí todos los pasos, no solo el resultado.</p></div>`;
+  // guia_titulo y guia_nota permiten usar la lista para indicaciones que no son preguntas (por ejemplo, la carátula del TP)
+  if (cfg.guia?.length && ESPACIO === 'matematica') { const nota = cfg.guia_nota ?? 'Respondé cada pregunta en tu carpeta, en orden y con su número. En las que piden calcular o resolver, escribí todos los pasos, no solo el resultado.';
+    return `<div class="guia"><b>${esc(cfg.guia_titulo || 'Preguntas para responder en tu carpeta:')}</b><ol>${cfg.guia.map(q => `<li>${md(q)}</li>`).join('')}</ol>${nota ? `
+    <p class="guia-nota">${esc(nota)}</p>` : ''}</div>`; }
   if (cfg.guia?.length) return `<div class="guia"><b>Preguntas que te ayudan a armar tu texto:</b><ul>${cfg.guia.map(q => `<li>${md(q)}</li>`).join('')}</ul>
     <p class="guia-nota">Las preguntas son una guía: no las contestes una por una. Escribí un texto con oraciones completas, que se conecten entre sí y se entiendan de principio a fin.</p></div>`;
   if (cfg.modelo) return `<div class="guia"><b>Cómo podés organizarlo:</b><br>${md(cfg.modelo)}</div>`;
@@ -49,7 +52,11 @@ export function montarClase(root, clase) {
   const guardarE = () => guardar(e);
   // Avisa al asistente qué parte se ve en pantalla, para que solo ofrezca los temas de esa parte
   const contexto = parte => { document.body.dataset.capsula = `${clase.id}|${parte}`; document.dispatchEvent(new Event('capsula')); };
-  const disponible = i => i === 0 || AJUSTES.MODO_PRUEBA || capHecha(e, clase.id, clase.capsulas[i - 1].id);
+  // Nada queda bloqueado: las partes, la carpeta, los juegos y el cierre están siempre disponibles.
+  // Al avanzar con actividades sin resolver, aparece un aviso (confirmarAvance) y el estudiante decide.
+  const INTERACTIVOS = new Set(['recta', 'pasos', 'revelar', 'opcion', 'verificar', 'clasificar', 'ordenar', 'unir', 'completar', 'observar', 'esquema', 'vf']);
+  const esInteractivo = b => INTERACTIVOS.has(b.t) || (b.t === 'sim' && !!b.objetivo);
+  const faltanEn = (est, cap) => (cap.bloques || []).filter((b, k) => esInteractivo(b) && !est?.bloques?.[k]).length;
 
   function pintar() {
     e = leer();
@@ -60,9 +67,9 @@ export function montarClase(root, clase) {
         ${(clase.objetivos || []).length ? `<div class="objetivos"><b>Al terminar esta clase vas a poder:</b><ul>${clase.objetivos.map(o => `<li>${esc(o)}</li>`).join('')}</ul></div>` : ''}
         <div class="barra" style="background:rgba(255,255,255,.35);max-width:100%"><i style="width:${p.pct}%;background:#fff"></i></div></div>
       <div class="tabs-caps" role="tablist">${clase.capsulas.map((c, i) => {
-        const h = capHecha(e, clase.id, c.id), d = disponible(i);
-        return `<button class="tab-cap ${i === actual ? 'activa' : ''} ${h ? 'hecha' : ''} ${d ? '' : 'bloq'}" data-i="${i}" ${d ? '' : 'disabled'} role="tab">${h ? '✓' : d ? (i + 1) : '🔒'} ${esc(c.titulo)}</button>`;
-      }).join('')}${(p.partesListas || AJUSTES.MODO_PRUEBA) ? `<button class="tab-cap ${actual === 'cierre' ? 'activa' : ''} ${p.autoev ? 'hecha' : ''}" data-i="cierre">${p.autoev ? '✓' : '🎓'} Cierre</button>` : ''}</div>
+        const h = capHecha(e, clase.id, c.id);
+        return `<button class="tab-cap ${i === actual ? 'activa' : ''} ${h ? 'hecha' : ''}" data-i="${i}" role="tab">${h ? '✓' : (i + 1)} ${esc(c.titulo)}</button>`;
+      }).join('')}<button class="tab-cap ${actual === 'cierre' ? 'activa' : ''} ${p.autoev ? 'hecha' : ''}" data-i="cierre" role="tab">${p.autoev ? '✓' : '🎓'} Cierre</button></div>
       <div id="cap"></div>`;
     root.querySelectorAll('.tab-cap').forEach(b => b.onclick = () => { actual = b.dataset.i === 'cierre' ? 'cierre' : +b.dataset.i; pintar(); window.scrollTo({ top: 0, behavior: 'smooth' }); });
     if (actual === 'cierre') cierre(root.querySelector('#cap')); else capsulaUI(root.querySelector('#cap'), actual);
@@ -74,7 +81,7 @@ export function montarClase(root, clase) {
     contexto(cap.id);
     const est = capsula(e, clase.id, cap.id);
     host.innerHTML = `<div class="tarjeta">
-      <div class="capsula-titulo"><div class="chip-icono">${i + 1}</div><div><h2 style="margin:0">${esc(cap.titulo)}</h2><span class="tiempo">${esc(cap.tiempo || '')}</span></div></div>
+      <div class="capsula-titulo"><div class="chip-icono">${i + 1}</div><div><h2 style="margin:0">${esc(cap.titulo)}</h2></div></div>
       <div class="subrayado"></div>
       <div class="bloques"></div>
       <div class="carpeta-zona"></div></div>
@@ -97,64 +104,70 @@ export function montarClase(root, clase) {
     const carpetaHost = host.querySelector('.carpeta-zona');
     function actualizarCandado() {
       const e2 = leer(); const c2 = capsula(e2, clase.id, cap.id);
-      const falta = interactivos.filter(k => !c2.bloques?.[k]).length;
-      carpetaUI(carpetaHost, cap, falta, () => { pintarFinales(); });
+      carpetaUI(carpetaHost, cap, () => { pintarFinales(); }, i);
     }
     function pintarFinales() {
       const e2 = leer();
       const hecha = capHecha(e2, clase.id, cap.id);
-      const libre = hecha || AJUSTES.MODO_PRUEBA;
-      juegosUI(host.querySelector('.juegos-zona'), cap, i, libre);
+      juegosUI(host.querySelector('.juegos-zona'), cap, i);
       const nav = host.querySelector('.nav-zona');
-      if (libre) {
-        const ult = i === clase.capsulas.length - 1;
-        nav.innerHTML = `<div class="acciones no-print">${ult
-          ? `<button class="btn" id="sig">Ir al cierre de la clase →</button>`
-          : `<button class="btn" id="sig">Siguiente parte →</button>`}</div>`;
-        nav.querySelector('#sig').onclick = () => { actual = ult ? 'cierre' : i + 1; pintar(); window.scrollTo({ top: 0, behavior: 'smooth' }); };
-        const tabs = root.querySelectorAll('.tab-cap');
-        tabs.forEach((t, n) => { if (n === i && hecha) { t.classList.add('hecha'); t.textContent = '✓ ' + cap.titulo; } if (n === i + 1 && !ult) { t.disabled = false; t.classList.remove('bloq'); if (!capHecha(e2, clase.id, clase.capsulas[n].id)) t.textContent = (n + 1) + ' ' + clase.capsulas[n].titulo; } });
-        const p = progresoClase(e2, clase); root.querySelector('.clase-cab .barra i').style.width = p.pct + '%';
-        if (ult && !root.querySelector('[data-i="cierre"]')) {
-          const b = document.createElement('button'); b.className = 'tab-cap'; b.dataset.i = 'cierre'; b.textContent = '🎓 Cierre';
-          b.onclick = () => { actual = 'cierre'; pintar(); }; root.querySelector('.tabs-caps').appendChild(b);
-        }
-      } else nav.innerHTML = '';
+      const ult = i === clase.capsulas.length - 1;
+      nav.innerHTML = `<div class="acciones no-print">${ult
+        ? `<button class="btn" id="sig">Ir al cierre de la clase →</button>`
+        : `<button class="btn" id="sig">Siguiente parte →</button>`}</div>`;
+      nav.querySelector('#sig').onclick = async () => {
+        const c3 = capsula(leer(), clase.id, cap.id);
+        if (!(await confirmarAvance(interactivos.filter(k => !c3.bloques?.[k]).length))) return;
+        actual = ult ? 'cierre' : i + 1; pintar(); window.scrollTo({ top: 0, behavior: 'smooth' });
+      };
+      const t = root.querySelectorAll('.tab-cap')[i];
+      if (t) { t.classList.toggle('hecha', hecha); t.textContent = (hecha ? '✓ ' : (i + 1) + ' ') + cap.titulo; }
+      const p = progresoClase(e2, clase); root.querySelector('.clase-cab .barra i').style.width = p.pct + '%';
     }
     actualizarCandado(); pintarFinales();
   }
 
   /* ---------- carpeta ---------- */
   // La actividad de la carpeta se hace en la carpeta de papel y la corrige el docente: acá solo se muestra la consigna.
-  function carpetaUI(host, cap, falta, alCambiar) {
+  function carpetaUI(host, cap, alCambiar, i) {
     const cp = cap.carpeta; if (!cp) { host.innerHTML = ''; return; }
     e = leer(); const est = capsula(e, clase.id, cap.id);
-    if (falta > 0 && !AJUSTES.MODO_PRUEBA) {
-      host.innerHTML = `<div class="carpeta bloqueada"><p class="aviso-bloqueo"><span>🔒</span><span>Para desbloquear la última sección, "Tu carpeta", resolvé las actividades propuestas.<small>Te ${falta === 1 ? 'falta 1 actividad' : `faltan ${falta} actividades`}: están arriba, con fondo blanco. Las que ya resolviste quedan en verde.</small></span></p></div>`;
-      return;
-    }
+    // Matemática: en la parte 1 se pide el título de la clase; el trabajo práctico es la carpeta ordenada
+    const tituloClase = ESPACIO === 'matematica' && i === 0
+      ? `<div class="titulo-carpeta"><p><b>Antes de empezar:</b> escribí en tu carpeta el título de esta clase y destacalo, por ejemplo subrayándolo o con color. Debajo vas a ir resolviendo lo que pide cada parte, sin volver a poner el título.</p><p class="titulo-copiar">${esc(tituloDeClase(clase))}</p></div>` : '';
     host.innerHTML = `<div class="carpeta">
       <h3>📒 Tu carpeta</h3>
       <p class="carpeta-intro">Esta actividad la hacés en tu carpeta, con tus palabras. Tu profesor o profesora la va a corregir.</p>
+      ${tituloClase}
       ${consignaHTML(cp.instruccion)}
       ${guiaHTML(cp)}
+      ${(cp.ejercicios || []).length ? `<div class="ej-carpeta"><h4>✏️ Ejercicios para resolver en tu carpeta</h4>
+        <p class="ayuda">Resolvé cada ejercicio en tu carpeta, con todos los pasos. Cuando lo termines, tocá "Ver resultado" y cotejalo con el tuyo. Si no coinciden, buscá en qué paso está la diferencia.</p>
+        <ol>${cp.ejercicios.map((x, k) => `<li><p>${md(x.consigna)}</p><button class="btn chico suave" type="button" data-ej="${k}" aria-expanded="false">Ver resultado</button><div class="ej-res oculto">${md(x.resultado)}</div></li>`).join('')}</ol></div>` : ''}
       <div class="copiado" id="cop"><input type="checkbox" id="chk" ${est.copiado ? 'checked' : ''}><label for="chk">Ya lo escribí en mi carpeta</label></div></div>`;
+    host.querySelectorAll('[data-ej]').forEach(b => b.onclick = () => {
+      const r = b.nextElementSibling, ver = r.classList.toggle('oculto');
+      b.textContent = ver ? 'Ver resultado' : 'Ocultar resultado'; b.setAttribute('aria-expanded', String(!ver));
+    });
     host.querySelector('#chk').onchange = ev => { e = leer(); capsula(e, clase.id, cap.id).copiado = ev.target.checked; guardarE(); alCambiar(); };
   }
 
   /* ---------- juegos ---------- */
-  function juegosUI(host, cap, i, hecha) {
+  function juegosUI(host, cap, i) {
     const lista = juegosPara(cap, clase.id, i);
     if (!lista.length) { host.innerHTML = ''; return; }
-    host.innerHTML = `<div class="juegos-panel ${hecha ? '' : 'bloq'}"><h3>🎮 Practicá con juegos</h3>
-      <p class="ayuda" style="margin:0">${hecha ? 'Terminaste esta parte: jugá para fijar lo aprendido. No es obligatorio, pero ayuda mucho.' : 'Los juegos se habilitan cuando terminás esta parte: actividades resueltas y la casilla "Ya lo escribí en mi carpeta" marcada.'}</p>
-      <div class="juegos-grid">${lista.map(j => `<button class="juego-card" data-j="${j.id}" ${hecha ? '' : 'disabled'}><span class="ic">${hecha ? j.icono : '🔒'}</span>${j.nombre}<small>${j.desc}</small></button>`).join('')}</div></div>`;
+    host.innerHTML = `<div class="juegos-panel"><h3>🎮 Practicá con juegos</h3>
+      <p class="ayuda" style="margin:0">Jugá para fijar lo aprendido en esta parte. No es obligatorio, pero ayuda mucho.</p>
+      <div class="juegos-grid">${lista.map(j => `<button class="juego-card" data-j="${j.id}"><span class="ic">${j.icono}</span>${j.nombre}<small>${j.desc}</small></button>`).join('')}</div></div>`;
     host.querySelectorAll('.juego-card').forEach(b => b.onclick = () => {
       abrirJuego(b.dataset.j, cap, {
         onFin: (t, p) => { e = leer(); const c = capsula(e, clase.id, cap.id); c.juegos ??= {}; c.juegos[t] = Math.max(c.juegos[t] || 0, p); guardarE(); },
       });
     });
   }
+
+  const tieneAutoevC = () => clase.capsulas.some(c => (c.autoevaluacion || []).length);
+  const autoevHecha = e3 => !!e3.clases?.[clase.id]?.autoev;
 
   /* ---------- cierre de la clase ---------- */
   function cierre(host) {
@@ -163,7 +176,6 @@ export function montarClase(root, clase) {
     host.innerHTML = `<div class="tarjeta"><div class="titulo-seccion"><div class="chip-icono">🎓</div><h2>Cierre de la clase</h2></div><div class="subrayado"></div>
       <p><b>¡Terminaste "${esc(clase.titulo)}"!</b> ${esc(clase.tp_aporte || '')}</p>
       ${(clase.vocabulario || []).length ? `<h3>🔑 Mis palabras clave</h3><p class="ayuda">Copialas en tu carpeta, con su significado.</p><div class="tabla-wrap"><table class="tabla-comp"><tr><th>Palabra</th><th>Qué significa</th></tr>${clase.vocabulario.map(v => `<tr><td><b>${md(v.palabra)}</b></td><td>${md(v.definicion)}</td></tr>`).join('')}</table></div>` : ''}
-      ${(clase.errores_frecuentes || []).length ? `<h3 style="margin-top:20px">Errores frecuentes</h3>${clase.errores_frecuentes.map(x => `<div class="fb mal" style="margin-bottom:8px"><b>✗ ${md(x.error)}</b><br>✓ ${md(x.aclaracion)}</div>`).join('')}` : ''}
       ${clase.para_ir_mas_alla ? `<div class="destacado" style="margin-top:20px"><h4>Para ir más allá</h4><p>${md(clase.para_ir_mas_alla.pregunta)}</p>${clase.para_ir_mas_alla.conexion ? `<p class="ayuda">${md(clase.para_ir_mas_alla.conexion)}</p>` : ''}</div>` : ''}
     </div>
     <div class="tarjeta"><h3>📒 Revisá tu carpeta</h3><p class="ayuda">Antes de seguir, fijate que en tu carpeta tengas:</p>
@@ -175,7 +187,13 @@ export function montarClase(root, clase) {
     <div class="tarjeta no-print siguiente-paso"><h3>👉 ¿Y ahora?</h3>
       <p>Si ya terminaste <b>todas las clases que elegiste</b>, volvé a "Mi recorrido" y entrá a <b>"Mi trabajo práctico y la defensa"</b>: ahí armás el trabajo que vas a presentar y te preparás para defenderlo.</p>
       ${hayLMS() ? '<p>Para salir de la clase, tocá el botón <b>"Salir de la actividad"</b>, arriba a la derecha de la pantalla. Tu avance queda guardado.</p>' : ''}</div>
-    <div class="acciones no-print"><a class="btn" href="recorrido.html">Volver a mi recorrido →</a></div>`;
+    <div class="acciones no-print"><a class="btn" id="volver-rec" href="recorrido.html">Volver a mi recorrido →</a></div>`;
+    // si quedan actividades de las partes o la autoevaluación sin hacer, se avisa antes de salir
+    host.querySelector('#volver-rec').onclick = async ev => {
+      ev.preventDefault(); const e3 = leer();
+      const falta = clase.capsulas.reduce((n, c) => n + faltanEn(e3.clases?.[clase.id]?.caps?.[c.id], c), 0) + (tieneAutoevC() && !autoevHecha(e3) ? 1 : 0);
+      if (await confirmarAvance(falta)) location.href = 'recorrido.html';
+    };
     host.querySelectorAll('[id^="obj"]').forEach((x, k) => x.onchange = () => { e = leer(); e.clases[clase.id] ??= { caps: {} }; (e.clases[clase.id].objetivos ??= {})[k] = x.checked; guardarE(); });
     const mejor = e.clases[clase.id]?.autoev;
     montarAutoevaluacion(host.querySelector('#autoev'), clase.capsulas.flatMap(c => (c.autoevaluacion || []).map(q => ({ ...q, parte: c.titulo }))),
@@ -234,6 +252,12 @@ export function montarAutoevaluacion(host, preguntas, { titulo = 'Autoevaluació
   };
   pintar();
 }
+
+// Enlaces en los créditos: [texto](https://...) → enlace que abre en otra pestaña (solo https)
+const conEnlaces = h => h.replace(/\[([^\]]+)\]\((https:\/\/[^\s)]+)\)/g, '<a href="$2" target="_blank" rel="noopener noreferrer">$1</a>');
+
+// Título de la clase tal como se copia en la carpeta y se nombra en el trabajo práctico (sin número de clase)
+export const tituloDeClase = clase => clase.titulo;
 
 /* ---------- bloques ---------- */
 // devuelve true si el bloque es interactivo y cuenta para habilitar la carpeta
@@ -316,13 +340,34 @@ function numeroEn(v) {
   if (pal.length === 2 && NUM_PAL[pal[0]] >= 30 && NUM_PAL[pal[1]] < 10) return NUM_PAL[pal[0]] + NUM_PAL[pal[1]];
   return NaN;
 }
+// Una fracción escrita sola, como "3/5" o "−1/2": devuelve su valor
+function fraccion(t) {
+  const m = String(t).trim().replace(/[−–]/g, '-').match(/^(-?\d+(?:[.,]\d+)?)\s*\/\s*(\d+(?:[.,]\d+)?)$/);
+  if (!m) return NaN;
+  const den = Number(m[2].replace(',', '.'));
+  return den ? Number(m[1].replace(',', '.')) / den : NaN;
+}
+// Valor numérico de una respuesta: acepta fracciones ("4/5"), cadenas de igualdades ("3/5 = 0,6", se toma lo último)
+// y unidades ("6 cm"). Si la respuesta tiene raíces o potencias, no se toma como número.
+function valorEn(v) {
+  let t = String(v).trim().replace(/[−–]/g, '-');
+  const RAIZ = /[√∛∜⁰¹²³⁴⁵⁶⁷⁸⁹^]|ra[ií]z/i;
+  const miembros = t.split(/[=≈]/).map(x => x.trim().replace(/-\s+/, '-')).filter(Boolean);
+  t = [...miembros].reverse().find(x => !RAIZ.test(x));
+  if (t === undefined) return NaN;
+  const sinUnidad = t.replace(/\s*(cm|mm|m|km|kg|g|°|grados|personas|cuadrados|palitos|horas|\$)\.?\s*$/i, '').replace(/^\$\s*/, '').trim();
+  const f = fraccion(sinUnidad);
+  if (!isNaN(f)) return f;
+  if (/\d\s*\/\s*\d/.test(t)) return NaN;
+  return numeroEn(t.replace(/^x\s*=\s*/i, ''));
+}
 const compacto = s => norm(s).replace(/raiz\s*(cuadrada\s*)?(de\s*)?/g, '√').replace(/\s/g, '').replace(/[·*.]/g, '');
 function bVerificar(w, b, resuelto, marcar) {
   let fallos = 0;
   const esRadical = String(b.respuesta).includes('√');
   w.innerHTML = `<div class="interactivo ${resuelto ? 'resuelto' : ''}"><div class="etq">${esc(b.etiqueta || 'Resolvé')}</div><div class="consigna">${md(b.consigna)}</div>
     <p class="formato-resp">✏️ ${esc(formatoDe(b))}</p>
-    <div class="inline">${esRadical ? '<button class="btn chico suave" id="raiz" type="button" title="Escribir el símbolo de raíz">√</button>' : ''}<input type="text" id="r" placeholder="${esc(b.placeholder || 'Tu respuesta')}" autocomplete="off" ${resuelto ? 'disabled' : ''}><button class="btn chico" id="ok" ${resuelto ? 'disabled' : ''}>Comprobar</button></div><div class="fbz"></div></div>`;
+    <div class="inline">${esRadical ? '<button class="btn chico suave" id="raiz" type="button" title="Escribir el símbolo de raíz">√</button>' : ''}<input type="text" id="r" maxlength="30" placeholder="${esc(b.placeholder || 'Tu respuesta')}" autocomplete="off" ${resuelto ? 'disabled' : ''}><button class="btn chico" id="ok" ${resuelto ? 'disabled' : ''}>Comprobar</button></div><div class="fbz"></div></div>`;
   const fb = w.querySelector('.fbz'), inp = w.querySelector('#r');
   w.querySelector('#raiz')?.addEventListener('click', () => { const p = inp.selectionStart ?? inp.value.length; inp.value = inp.value.slice(0, p) + '√' + inp.value.slice(p); inp.focus(); inp.setSelectionRange(p + 1, p + 1); });
   if (resuelto) { inp.value = String(b.acepta?.[0] && isNaN(num(b.respuesta)) ? b.respuesta : b.respuesta).replace(/^(-?\d+)\.(\d+)$/, '$1,$2'); fb.innerHTML = `<div class="fb ok">${md(b.explicacion || '')}</div>`; w.querySelector('#raiz')?.setAttribute('disabled', ''); }
@@ -331,12 +376,19 @@ function bVerificar(w, b, resuelto, marcar) {
     const tol = b.tolerancia ?? 1e-6;
     const acepta = (b.acepta ?? [b.respuesta]).map(String);
     const ok = acepta.some(a => {
-      const na = num(a);
-      if (!isNaN(na) && !a.includes('√')) { const nv = numeroEn(v); return !isNaN(nv) && Math.abs(na - nv) <= tol; }
-      const cv = compacto(v), ca = compacto(a);
-      return cv === ca || (ca.length >= 4 && cv.includes(ca));
+      if (a.includes('√')) { const cv = compacto(v.split(/[=≈]/).pop()), ca = compacto(a); return cv === ca || (ca.length >= 4 && cv.includes(ca)); }
+      const na = num(a), fa = fraccion(a);
+      const objetivo = !isNaN(na) ? na : fa;
+      if (!isNaN(objetivo)) {
+        const nv = valorEn(v);
+        if (isNaN(nv)) return false;
+        if (Number.isInteger(b.decimales)) return Math.abs(nv - objetivo) < 0.5 * 10 ** -b.decimales - 1e-9;
+        return Math.abs(objetivo - nv) <= tol;
+      }
+      return compacto(v) === compacto(a);
     });
     if (ok) { inp.disabled = true; w.querySelector('#ok').disabled = true; w.querySelector('#raiz')?.setAttribute('disabled', ''); w.firstChild.classList.add('resuelto'); fb.innerHTML = `<div class="fb ok"><b>¡Correcto!</b> ${md(b.explicacion || '')}</div>`; marcar(); }
+    else if (!acepta.some(a => a.includes('√')) && v.split(/[=≈]/).every(x => /[√∛∜⁰¹²³⁴⁵⁶⁷⁸⁹^]|ra[ií]z/i.test(x))) { fb.innerHTML = `<div class="fb mal"><b>Seguí intentando.</b> Escribí el resultado con cifras, sin raíces ni potencias.</div>`; }
     else { fallos++; fb.innerHTML = `<div class="fb mal"><b>Seguí intentando.</b> ${fallos >= 2 && b.pista ? md(b.pista) : (b.pista1 ? md(b.pista1) : 'Volvé a leer el material y probá de nuevo.')}</div>`; }
   };
   w.querySelector('#ok').onclick = comprobar; inp.onkeydown = ev => { if (ev.key === 'Enter') comprobar(); };
@@ -501,8 +553,8 @@ function figuraHTML(f, { zoom = true } = {}) {
   const svg = /\.svg$/i.test(src);
   const media = svg ? `<div class="fig-svg" data-svg="${esc(src)}" role="img" aria-label="${esc(f.alt || '')}"></div>`
     : `<img src="${esc(src)}" alt="${esc(f.alt || '')}" loading="lazy">`;
-  const pie = [f.epigrafe ? md(f.epigrafe) : '', f.tipo === 'recreada' ? `<span class="fig-aviso-recreada">🎨 ${AVISO_RECREADA}</span>` : '', f.fuente ? `<span class="fig-fuente">Fuente: ${md(f.fuente)}</span>` : ''].filter(Boolean).join(' ');
-  return `${f.titulo ? `<h3>${esc(f.titulo)}</h3>` : ''}<figure class="fig fig-${esc(f.tipo || 'grafico')}" data-alt="${esc(f.alt || '')}">
+  const pie = [f.epigrafe ? md(f.epigrafe) : '', f.tipo === 'recreada' ? `<span class="fig-aviso-recreada">🎨 ${AVISO_RECREADA}</span>` : '', f.fuente ? `<span class="fig-fuente">Fuente: ${conEnlaces(md(f.fuente))}</span>` : ''].filter(Boolean).join(' ');
+  return `${f.titulo ? `<h3>${esc(f.titulo)}</h3>` : ''}<figure class="fig fig-${esc(f.tipo || 'grafico')}${f.orientacion === 'vertical' ? ' fig-vertical' : ''}" data-alt="${esc(f.alt || '')}">
     <div class="fig-media ${zoom ? 'zoomable' : ''} ${f.animacion ? (svg ? 'anim anim-svg' : `anim anim-${esc(f.animacion)}`) : ''}" ${zoom ? 'tabindex="0" title="Tocá para ver la imagen más grande"' : ''}>${media}${zoom ? '<span class="fig-lupa" aria-hidden="true">🔍</span>' : ''}</div>
     ${pie ? `<figcaption>${pie}</figcaption>` : ''}</figure>`;
 }

@@ -170,13 +170,13 @@
     "tipo": "mc",
     "pregunta": "¿Qué tienen en común el voto a los 16 y la consulta no vinculante?",
     "opciones": [
-     "En los dos el voto es optativo",
-     "En los dos el resultado obliga",
+     "En los dos, quien no vota no recibe sanción",
+     "En los dos el resultado obliga a todos",
      "Los dos son de la Ley Sáenz Peña",
      "Los dos los convoca la Legislatura"
     ],
     "correcta": 0,
-    "explicacion": "Votar es un derecho, no una obligación, en esos casos."
+    "explicacion": "En la consulta no vinculante el voto no es obligatorio, y a los 16 y 17 no hay sanción por no votar."
    },
    {
     "tipo": "vf",
@@ -257,10 +257,10 @@
      "Votar si figura en el padrón",
      "Sacar la licencia de ciclomotor",
      "Sacar la licencia de auto",
-     "Votar en forma obligatoria"
+     "Ser autoridad de mesa"
     ],
     "correcta": 0,
-    "explicacion": "El voto a los 16 es optativo; en Santa Fe la licencia se saca a los 18."
+    "explicacion": "A los 16 puede votar, y si no vota no recibe sanción. En Santa Fe, ninguna licencia se saca antes de los 18."
    },
    {
     "tipo": "mc",
@@ -276,9 +276,9 @@
    },
    {
     "tipo": "vf",
-    "texto": "A los 16 años el voto es optativo.",
+    "texto": "A los 16 años, quien no vota no recibe sanción.",
     "respuesta": true,
-    "explicacion": "Desde los 18 es obligatorio."
+    "explicacion": "La sanción rige desde los 18."
    }
   ],
   "ci3|ci5": [

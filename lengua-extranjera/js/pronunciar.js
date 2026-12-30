@@ -103,7 +103,7 @@ export function bDictado(w, b, resuelto, marcar) {
     const r = revelarDe(b.texto, intentos - 1);
     fb.innerHTML = r.completo
       ? `<div class="fb mal"><b>La frase es:</b> ${r.html} Escribila para seguir.</div>`
-      : `<div class="fb mal"><b>Seguí buscando.</b> ${cuenta} Empieza así: ${r.html}</div>`;
+      : `<div class="fb mal"><b>Seguí buscando.</b> ${cuenta} Empieza con ${r.html}.</div>`;
   };
   if (sinAudio && !resuelto) {
     fb.innerHTML = '<div class="fb aviso">Tu dispositivo no puede reproducir el audio de esta actividad. La marcamos como hecha: anotá en tu carpeta que no la pudiste escuchar y consultala con tu docente.</div>';

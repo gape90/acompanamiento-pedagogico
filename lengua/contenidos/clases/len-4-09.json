@@ -29,12 +29,12 @@
      "animacion": "recorrer",
      "alt": "Fotografía de un cerro con franjas de colores amarillo y rojo, delante de montañas verdes y con una ladera de tierra y arbustos abajo.",
      "epigrafe": "Quebrada de Humahuaca, entre Humahuaca y Maimará (Jujuy), en el Noroeste argentino.",
-     "fuente": "Foto: Bachelot Pierre J-P, CC BY-SA 3.0, vía Wikimedia Commons."
+     "fuente": "[Quebrada de Humahuaca](https://commons.wikimedia.org/wiki/File:Quebrada_de_Humahuaca_%28Argentine%29.JPG). Bachelot Pierre J-P. Vía Wikimedia Commons. [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/deed.es)."
     },
     {
      "t": "destacado",
      "titulo": "Rasgos del español de la Argentina",
-     "texto": "• **El voseo**: decimos \"vos tenés\", \"vos sabés\", en lugar de \"tú tienes\".\n• **Palabras propias**: algunas vienen de lenguas originarias o de las inmigraciones.\n• **La pronunciación**: en gran parte del país la \"ll\" y la \"y\" suenan igual, con un sonido parecido a \"sh\".\n• **Variedades internas**: no se habla igual en el Litoral, en el Noroeste, en Cuyo o en la Patagonia."
+     "texto": "• **El voseo**: decimos \"vos tenés\", \"vos sabés\", en lugar de \"tú tienes\".\n• **Palabras propias**: algunas vienen de lenguas originarias o de las inmigraciones.\n• **La pronunciación**: en gran parte del país la \"ll\" y la \"y\" suenan igual, con un sonido parecido a \"sh\" o a \"zh\", según la zona.\n• **Variedades internas**: no se habla igual en el Litoral, en el Noroeste, en Cuyo o en la Patagonia."
     },
     {
      "t": "comparar",
@@ -118,7 +118,7 @@
        "cat": "Otra variedad"
       }
      ],
-     "explicacion": "El voseo y palabras como \"che\" y \"gurí\" son propios del español de la Argentina; \"tú tienes\" y \"vosotros\" son de otras variedades."
+     "explicacion": "El voseo y palabras como \"che\" y \"gurí\" son rasgos del español de la Argentina (algunos se comparten con países vecinos, como Uruguay); \"tú tienes\" y \"vosotros\" son de otras variedades."
     },
     {
      "t": "unir",
@@ -182,7 +182,7 @@
     "instruccion": "Explicá qué es una variedad regional y qué rasgos tiene el español de la Argentina. Escribí al menos tres palabras o dichos de tu región o de tu familia, con su significado, y explicá qué es pasar la oralidad a la escritura.",
     "guia": [
      "¿Qué es una variedad regional? ¿Hay variedades mejores que otras?",
-     "¿Qué es el voseo? Dá un ejemplo.",
+     "¿Qué es el voseo? Da un ejemplo.",
      "¿Qué palabras regionales conocés y qué significan?",
      "¿Qué dicho o refrán se usa en tu familia o tu ciudad?",
      "¿Qué hace un escritor cuando pasa la oralidad a la escritura?"
@@ -259,7 +259,7 @@
       "\"Ellos quieren ir\""
      ],
      "correcta": 0,
-     "explicacion": "Es la forma propia de la Argentina."
+     "explicacion": "Es la forma que usamos en la Argentina (y en otros países, como Uruguay)."
     },
     {
      "tipo": "mc",
@@ -376,25 +376,25 @@
      "t": "comparar",
      "titulo": "El registro formal y el informal",
      "columnas": [
-      "",
-      "Formal",
-      "Informal"
+      "Criterio",
+      "Registro formal",
+      "Registro informal"
      ],
      "filas": [
       [
        "Cuándo se usa",
-       "Con personas que no conocemos o en situaciones oficiales",
-       "Con familia y amistades, en situaciones cotidianas"
+       "En situaciones institucionales o públicas, o cuando hay distancia o jerarquía entre quienes hablan (por ejemplo, con una autoridad)",
+       "En situaciones cotidianas y de confianza, entre personas cercanas (por ejemplo, con amistades o familiares)"
       ],
       [
-       "Palabras",
-       "Precisas y cuidadas",
-       "Cotidianas, a veces abreviadas"
+       "Palabras y expresiones",
+       "Palabras precisas, oraciones completas y ordenadas, y fórmulas de cortesía, como el trato de \"usted\"",
+       "Palabras cotidianas, expresiones coloquiales y trato de \"vos\". En chats y redes, también abreviaturas y emojis"
       ],
       [
        "Ejemplo",
-       "\"Buenos días. Le escribo para solicitarle…\"",
-       "\"Hola, ¿todo bien? Te quería pedir…\""
+       "\"Buenos días. Le escribo para solicitarle autorización para…\"",
+       "\"Hola, ¿todo bien? Te quería pedir si me dejás…\""
       ]
      ]
     },
@@ -599,7 +599,7 @@
       "Ninguno"
      ],
      "correcta": 0,
-     "explicacion": "No conocemos a quien lo lee y es una situación oficial."
+     "explicacion": "Es una situación oficial y hay distancia con quien lo lee."
     },
     {
      "tipo": "mc",
@@ -651,7 +651,7 @@
     },
     {
      "tipo": "mc",
-     "pregunta": "\"Saludo a usted atentamente.\" ¿Dónde se usaría?",
+     "pregunta": "\"Saludo a usted atentamente\". ¿Dónde se usaría?",
      "opciones": [
       "Al final de una nota formal",
       "En un chat con amigos del curso",
@@ -738,8 +738,8 @@
      "tipo": "foto",
      "animacion": "acercar-izq",
      "alt": "Fotografía de una computadora antigua en una vitrina: un monitor negro, un teclado, un mouse y un gabinete cúbico negro con un cartel escrito a mano.",
-     "epigrafe": "La computadora que Tim Berners-Lee usó como primer servidor de la web. El cartel dice: \"Esta máquina es un servidor. ¡NO LA APAGUEN!\". Hoy está en el Museo de Ciencias de Londres.",
-     "fuente": "Foto: Geni, CC BY-SA 4.0, vía Wikimedia Commons."
+     "epigrafe": "La computadora que Tim Berners-Lee usó como primer servidor de la web. El cartel dice: \"Esta máquina es un servidor. ¡NO LA APAGUEN!\".",
+     "fuente": "[NeXTcube first webserver, Museo de Ciencias de Londres (2015)](https://commons.wikimedia.org/wiki/File:NeXTcube_first_webserver.JPG). Geni. Vía Wikimedia Commons. [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.es)."
     },
     {
      "t": "destacado",
@@ -1066,22 +1066,9 @@
    "definicion": "Web en la que cualquier persona puede publicar, comentar y compartir."
   }
  ],
- "errores_frecuentes": [
-  {
-   "error": "Pensar que hablar con palabras de la región es hablar mal.",
-   "aclaracion": "Todas las variedades son correctas en su lugar."
-  },
-  {
-   "error": "Creer que el registro informal siempre está mal.",
-   "aclaracion": "Es adecuado en situaciones cotidianas; el problema es usarlo donde corresponde el formal."
-  },
-  {
-   "error": "Compartir una información sin verificar de dónde viene.",
-   "aclaracion": "Conviene revisar la fuente y compararla con otras confiables."
-  }
- ],
  "para_ir_mas_alla": {
   "pregunta": "Releé tus últimos tres mensajes: ¿qué registro usaste en cada uno? ¿Habrías cambiado algo según a quién se los mandaste?",
   "conexion": "Con la clase de tiempos verbales, puntuación y acentuación: los criterios de corrección son importantes en los textos formales. Y con la literatura latinoamericana, que hace hablar a sus personajes con la lengua de su región."
- }
+ },
+ "modalidad": "orientada"
 }

@@ -516,7 +516,7 @@ html.alto-auto,html.alto-auto body{overflow:visible;overscroll-behavior:auto;scr
 .fig-media.zoomable:focus-visible{outline:3px solid var(--sf-magenta);outline-offset:2px}
 .fig-lupa{position:absolute;right:10px;top:10px;background:rgba(255,255,255,.92);border-radius:99px;width:34px;height:34px;display:grid;place-items:center;font-size:1rem;line-height:1;box-shadow:var(--sombra-s)}
 .fig figcaption{font-size:.88rem;color:var(--tinta-suave);margin-top:8px;line-height:1.45}
-.fig-fuente{display:block;font-size:.8rem;opacity:.85;margin-top:2px}
+.fig-fuente{display:block;font-size:.675rem;opacity:.85;margin-top:2px}
 .fig-aviso-recreada{display:inline-block;background:var(--aviso-fondo);color:var(--aviso);font-weight:700;font-size:.78rem;border-radius:99px;padding:2px 10px;margin:4px 0 0}
 .fig-pendiente{line-height:1.45;display:flex;flex-direction:column;gap:4px;align-items:center;justify-content:center;text-align:center;min-height:180px;padding:20px;background:repeating-linear-gradient(135deg,#F7F4FD,#F7F4FD 12px,#EFEAFB 12px,#EFEAFB 24px);color:var(--tinta-suave);font-size:.9rem}
 .fig-pendiente b{color:var(--sf-violeta)}
@@ -1436,7 +1436,7 @@ html.vis-baja .modal.juego.jg-antes .ad-pie{min-height:30px;padding-bottom:6px}
 .modelo3d .m3d-reto-txt,.modelo3d .m3d-reto-txt p{margin:0;font-size:1.02rem;font-weight:700;line-height:1.4;color:#2b2250}
 .modelo3d .m3d-reto-ayuda{margin:6px 0 0;font-size:.82rem;color:#7a6a58}
 .modelo3d .m3d-desafio .fb{font-size:.9rem;line-height:1.45}
-.modelo3d .m3d-pie,.interactivo > .m3d-pie{margin:14px 0 0;font-size:.74rem;color:#8a84a6;line-height:1.4}
+.modelo3d .m3d-pie,.interactivo > .m3d-pie{margin:14px 0 0;font-size:.675rem;color:#8a84a6;line-height:1.4}
 @media (max-width:819px){
   .interactivo.pant.modelo3d .m3d-barra{position:absolute;left:8px;right:8px;bottom:8px;margin:0;flex-wrap:nowrap;overflow:visible}
   .interactivo.pant.modelo3d .m3d-barra .btn{padding:5px 10px;font-size:.74rem}
@@ -1690,6 +1690,23 @@ html.vis-baja .modal.juego.jg-antes .ad-pie{min-height:30px;padding-bottom:6px}
 @media (prefers-reduced-motion:reduce){.hi-retrato{transition:none}}
 .simulador .sm-resumen{margin:12px 0 0;padding:12px 14px;border-radius:12px;background:#fff;border:1px solid #E4DDF2;line-height:1.5}
 
+/* ===== Aviso para avanzar con actividades sin realizar (js/aviso.js) ===== */
+.aviso-avance .modal{max-width:460px;text-align:center}
+.aviso-avance h3{margin:0 0 8px;color:var(--sf-rojo, #C52F78)}
+.aviso-avance p{margin:0 0 16px}
+.aviso-avance .acciones{justify-content:center;flex-wrap:wrap;gap:10px}
+
+
+/* TP en el celular: el menú de partes va plegado y no queda fijo sobre el contenido */
+.tp-menu-abrir{display:none!important}
+@media(max-width:860px){
+  .tp-menu{position:static;padding:8px}
+  .tp-menu-abrir{display:flex!important;background:var(--lavanda)!important}
+  .tp-menu-abrir small{display:block;font-weight:600;color:var(--tinta-suave);font-size:.85rem;margin-top:2px}
+  .tp-menu .tp-menu-lista{display:none;margin-top:6px}
+  .tp-menu.abierto .tp-menu-lista{display:block}
+  .tp-menu.abierto .tp-menu-abrir .estado{transform:rotate(180deg)}
+}
 
 /* Sitio acompanamiento-pedagogico: botón a la página de inicio */
 .barra-inicio{background:#E4E4EA;padding:8px 22px;display:flex;justify-content:flex-start}

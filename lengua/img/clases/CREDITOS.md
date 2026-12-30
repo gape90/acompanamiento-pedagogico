@@ -13,7 +13,7 @@ Las ilustraciones y los esquemas (.svg) se hicieron para estas clases y no lleva
 - Licencia: CC BY-SA 2.0
 - Fuente original: Flickr: https://www.flickr.com/photos/24736216@N07/3530615423/
 - Epígrafe en pantalla: Teatro de Dioniso, en Atenas, al pie de la Acrópolis: allí se representaban las tragedias de Sófocles. Las ruinas que se ven hoy son de una reconstrucción romana posterior. Foto de 1967.
-- Fuente en pantalla: Foto: roger4336, CC BY-SA 2.0, vía Wikimedia Commons.
+- Fuente en pantalla: [Teatro de Dioniso en Atenas](https://commons.wikimedia.org/wiki/File:Athens_-_Theater_of_Dionysus_-_3530615423.jpg). roger4336. [Flickr](https://www.flickr.com/photos/24736216@N07/3530615423/). Vía Wikimedia Commons. [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/deed.es).
 
 ## len-4-01-quijote.jpg
 - Clase 1, parte 2 (para ambientar; movimiento: bajar)
@@ -25,19 +25,19 @@ Las ilustraciones y los esquemas (.svg) se hicieron para estas clases y no lleva
 - Licencia: Dominio público
 - Fuente original: —
 - Epígrafe en pantalla: Portada de la primera edición del Quijote, de Miguel de Cervantes (Madrid, 1605). Es una novela: pertenece al género narrativo.
-- Fuente en pantalla: Juan de la Cuesta (impresor), vía Wikimedia Commons (dominio público).
+- Fuente en pantalla: [Portada de la primera edición del Quijote (1605)](https://commons.wikimedia.org/wiki/File:Title_page_first_edition_Don_Quijote.jpg). Miguel de Cervantes (texto). Juan de la Cuesta (impresor). Vía Wikimedia Commons. [Dominio público según Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Title_page_first_edition_Don_Quijote.jpg#Licensing).
 
 ## len-4-02-epidauro.jpg
 - Clase 2, parte 1 (para ambientar; movimiento: alejar)
-- Archivo en Commons: [nombre del archivo según la ficha]
-- Enlace: https://commons.wikimedia.org/w/index.php?curid=2303943
-- Descripción: Teatro de Epidauro, Grecia
-- Fecha: [fecha según la ficha]
+- Archivo en Commons: File:07Epidaurus Theater07.jpg
+- Enlace: https://commons.wikimedia.org/wiki/File:07Epidaurus_Theater07.jpg
+- Descripción: Teatro de Epidauro, Grecia, visto desde lo alto de las gradas (reemplaza el 27/11 a una foto anterior cuya ficha no se pudo identificar)
+- Fecha: [a completar con la ficha]
 - Autor: Fingalo (obra propia)
 - Licencia: CC BY-SA 2.0 DE
 - Fuente original: —
 - Epígrafe en pantalla: Teatro de Epidauro (Grecia). Es posterior a Sófocles, pero tiene la forma de los teatros griegos: al aire libre, con gradas en semicírculo sobre la ladera de una colina. En el espacio circular de abajo actuaban el coro y los actores.
-- Fuente en pantalla: Foto: Fingalo, CC BY-SA 2.0 DE, vía Wikimedia Commons.
+- Fuente en pantalla: [Teatro de Epidauro](https://commons.wikimedia.org/wiki/File:07Epidaurus_Theater07.jpg). Fingalo. Vía Wikimedia Commons. [CC BY-SA 2.0 Alemania](https://creativecommons.org/licenses/by-sa/2.0/de/deed.es).
 
 ## len-4-02-sofocles.jpg
 - Clase 2, parte 2 (para ambientar; movimiento: subir)
@@ -49,7 +49,7 @@ Las ilustraciones y los esquemas (.svg) se hicieron para estas clases y no lleva
 - Licencia: GFDL y CC BY-SA 3.0 / 2.5 / 2.0 / 1.0 (se usa CC BY-SA 3.0)
 - Fuente original: —
 - Epígrafe en pantalla: Retrato de Sófocles, el autor de Antígona. Es una copia romana en mármol de un retrato griego hecho unos años después de su muerte.
-- Fuente en pantalla: Foto: Marcus Cyron, CC BY-SA 3.0, vía Wikimedia Commons.
+- Fuente en pantalla: [Busto de Sófocles, Antikensammlung de Berlín](https://commons.wikimedia.org/wiki/File:Bust_of_Sophocles_Antikensammlung_Berlin.jpg). Marcus Cyron (fotografía). Vía Wikimedia Commons. [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/deed.es).
 
 ## len-4-02-lytras.jpg
 - Clase 2, parte 3 (para ambientar; movimiento: recorrer)
@@ -61,7 +61,7 @@ Las ilustraciones y los esquemas (.svg) se hicieron para estas clases y no lleva
 - Licencia: Dominio público (reproducción fiel de una obra bidimensional)
 - Fuente original: —
 - Epígrafe en pantalla: Antígona ante el cuerpo de Polinices, óleo de Nikiforos Lytras (1865). Está en la Galería Nacional de Atenas.
-- Fuente en pantalla: Nikiforos Lytras, vía Wikimedia Commons (dominio público).
+- Fuente en pantalla: [Antígona ante el cuerpo de Polinices (1865)](https://commons.wikimedia.org/wiki/File:Lytras_nikiforos_antigone_polynices.jpeg). Nikiforos Lytras. Galería Nacional de Atenas. Vía Wikimedia Commons. [Dominio público según Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Lytras_nikiforos_antigone_polynices.jpeg#Licensing).
 
 ## len-4-03-papiro.jpg
 - Clase 3, parte 1 (para ambientar; movimiento: bajar)
@@ -73,7 +73,7 @@ Las ilustraciones y los esquemas (.svg) se hicieron para estas clases y no lleva
 - Licencia: Dominio público (reproducción fiel de una obra bidimensional)
 - Fuente original: https://archive.org/stream/oxyrhynchuspappt02grenuoft#page/n69/mode/2up
 - Epígrafe en pantalla: Papiro del siglo II después de Cristo, hallado en Oxirrinco (Egipto), con comentarios sobre el canto XXI de la Ilíada. Siglos después de nacer como relato oral, la Ilíada se copiaba y se estudiaba por escrito.
-- Fuente en pantalla: Papiro de Oxirrinco 221 (autor desconocido), vía Wikimedia Commons (dominio público).
+- Fuente en pantalla: [Papiro de Oxirrinco 221](https://commons.wikimedia.org/wiki/File:P._Oxy._221.jpg). Autor antiguo desconocido. Reproducción publicada por B. P. Grenfell y A. S. Hunt. Vía Wikimedia Commons. [Dominio público según Wikimedia Commons](https://commons.wikimedia.org/wiki/File:P._Oxy._221.jpg#Licensing).
 
 ## len-4-03-mosaico.jpg
 - Clase 3, parte 2 (para ambientar; movimiento: recorrer)
@@ -85,7 +85,7 @@ Las ilustraciones y los esquemas (.svg) se hicieron para estas clases y no lleva
 - Licencia: CC BY-SA 2.0
 - Fuente original: —
 - Epígrafe en pantalla: Ulises atado al mástil frente a las sirenas. Es un mosaico romano del siglo III, hallado en Dougga (Túnez), que hoy está en el Museo del Bardo. Muestra que la Odisea se siguió contando muchos siglos después de Homero. En la parte 3 vas a leer este episodio.
-- Fuente en pantalla: Foto: Dennis G. Jarvis, CC BY-SA 2.0, vía Wikimedia Commons.
+- Fuente en pantalla: [Mosaico de Ulises y las sirenas, Museo del Bardo](https://commons.wikimedia.org/wiki/File:Bardo_Mosaic_Ulysses.jpg). Dennis G. Jarvis (fotografía). Vía Wikimedia Commons. [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/deed.es).
 
 ## len-4-03-vasija.jpg
 - Clase 3, parte 3 (con preguntas; movimiento: acercar)
@@ -97,7 +97,7 @@ Las ilustraciones y los esquemas (.svg) se hicieron para estas clases y no lleva
 - Licencia: CC BY-SA 4.0
 - Fuente original: —
 - Epígrafe en pantalla: Odiseo y las sirenas en una vasija griega de figuras rojas, pintada hacia el año 480 antes de Cristo. Está en el Museo Británico (Londres).
-- Fuente en pantalla: Foto: ArchaiOptix, CC BY-SA 4.0, vía Wikimedia Commons.
+- Fuente en pantalla: [Odiseo y las sirenas, vasija del Pintor de las Sirenas](https://commons.wikimedia.org/wiki/File:Siren_Painter_ARV_289_1_Odysseus_and_the_Sirens_-_three_erotes_%2801%29.jpg). ArchaiOptix (fotografía). Vía Wikimedia Commons. [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.es). Imagen recortada para mostrar la vasija.
 
 ## len-4-04-revolucion.jpg
 - Clase 4, parte 1 (para ambientar; movimiento: alejar)
@@ -109,7 +109,7 @@ Las ilustraciones y los esquemas (.svg) se hicieron para estas clases y no lleva
 - Licencia: Sin restricciones conocidas (Library of Congress)
 - Fuente original: Library of Congress (Bain Collection)
 - Epígrafe en pantalla: Insurrectos y mujeres durante la Revolución mexicana, entre 1910 y 1915: la época que cuenta Los de abajo.
-- Fuente en pantalla: Bain News Service, Biblioteca del Congreso de los Estados Unidos, vía Wikimedia Commons (sin restricciones conocidas).
+- Fuente en pantalla: [Insurrectos & their women, Mexico](https://commons.wikimedia.org/wiki/File:Insurrectos_%26_their_women,_Mexico_%28LOC%29.jpg). Bain News Service (editor). George Grantham Bain Collection, Library of Congress, LC-DIG-ggbain-09400. Vía Wikimedia Commons. [Sin restricciones conocidas de publicación](https://www.loc.gov/pictures/item/2014689386/). Versión con encuadre modificado.
 
 ## len-4-04-quebrachos.jpg
 - Clase 4, parte 2 (para ambientar; movimiento: recorrer-izq)
@@ -121,7 +121,7 @@ Las ilustraciones y los esquemas (.svg) se hicieron para estas clases y no lleva
 - Licencia: CC BY-SA 3.0 (o GFDL)
 - Fuente original: —
 - Epígrafe en pantalla: Árboles del monte chaqueño. De izquierda a derecha: quebracho colorado santiagueño, quebracho blanco y quebracho colorado.
-- Fuente en pantalla: Foto: Juan Antonio Alberto (composición de Peer V), CC BY-SA 3.0, vía Wikimedia Commons.
+- Fuente en pantalla: [Tres variedades de quebracho](https://commons.wikimedia.org/wiki/File:Fromleft-QuebrachoColoradoSantiague%C3%B1o,QuebrachoBlanco,Quebracho_Colorado.jpg). Juan Antonio Alberto (fotografía original). Peer V (composición). Vía Wikimedia Commons. [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/deed.es).
 
 ## len-4-06-biblioteca.jpg
 - Clase 6, parte 2 (para ambientar; movimiento: subir)
@@ -133,7 +133,7 @@ Las ilustraciones y los esquemas (.svg) se hicieron para estas clases y no lleva
 - Licencia: CC BY-SA 4.0
 - Fuente original: —
 - Epígrafe en pantalla: Biblioteca Nacional Mariano Moreno, en Buenos Aires, vista desde la Plaza del Lector.
-- Fuente en pantalla: Foto: Gideoraielgave, CC BY-SA 4.0, vía Wikimedia Commons.
+- Fuente en pantalla: [Biblioteca Nacional Mariano Moreno desde la Plaza del Lector](https://commons.wikimedia.org/wiki/File:Biblioteca_Nacional_Mariano_Moreno_%28Argentina%29_-_Vista_Plaza_del_Lector.jpg). Gideoraielgave. Vía Wikimedia Commons. [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.es).
 
 ## len-4-07-popol-vuh.jpg
 - Clase 7, parte 1 (con preguntas; movimiento: bajar)
@@ -145,7 +145,7 @@ Las ilustraciones y los esquemas (.svg) se hicieron para estas clases y no lleva
 - Licencia: Dominio público
 - Fuente original: [según la ficha]
 - Epígrafe en pantalla: Primera página del manuscrito del Popol Vuh copiado a comienzos del siglo XVIII por el fraile Francisco Ximénez, en Guatemala. A la izquierda, el texto en lengua quiché; a la derecha, su traducción al español. Se conserva en la Biblioteca Newberry, de Chicago.
-- Fuente en pantalla: Francisco Ximénez (manuscrito), vía Wikimedia Commons (dominio público).
+- Fuente en pantalla: [Primera página del manuscrito del Popol Vuh](https://commons.wikimedia.org/wiki/File:Popol_vuh.jpg). Tradición maya k’iche’. Francisco Ximénez (copia y traducción). Newberry Library, Colección Ayer. Vía Wikimedia Commons. [Dominio público según Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Popol_vuh.jpg#Licensing).
 
 ## len-4-07-yerba.jpg
 - Clase 7, parte 2 (para ambientar; movimiento: subir)
@@ -157,7 +157,7 @@ Las ilustraciones y los esquemas (.svg) se hicieron para estas clases y no lleva
 - Licencia: CC0
 - Fuente original: —
 - Epígrafe en pantalla: Plantas de yerba mate en el Jardín Botánico de Buenos Aires. Es un árbol del monte de la región guaraní: sus hojas, secas y molidas, son la yerba del mate.
-- Fuente en pantalla: Foto: Mx. Granger, CC0 (dominio público), vía Wikimedia Commons.
+- Fuente en pantalla: [Yerba mate en el Jardín Botánico de Buenos Aires](https://commons.wikimedia.org/wiki/File:Ilex_paraguariensis_at_Buenos_Aires_Botanical_Garden.jpg). Mx. Granger. Vía Wikimedia Commons. [CC0 1.0 Universal](https://creativecommons.org/publicdomain/zero/1.0/deed.es).
 
 ## len-4-07-yerba-b.jpg
 - Clase 7, parte 2 (para ambientar; movimiento: recorrer-izq)
@@ -169,7 +169,7 @@ Las ilustraciones y los esquemas (.svg) se hicieron para estas clases y no lleva
 - Licencia: CC BY-SA 4.0
 - Fuente original: —
 - Epígrafe en pantalla: Una rama de yerba mate de cerca. Estas son las hojas que se secan y se muelen para hacer la yerba.
-- Fuente en pantalla: Foto: Andrés González, CC BY-SA 4.0, vía Wikimedia Commons.
+- Fuente en pantalla: [Ilex paraguariensis 21, rama de yerba mate](https://commons.wikimedia.org/wiki/File:Ilex_paraguariensis_21.jpg). Andrés González. Vía Wikimedia Commons. [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.es).
 
 ## len-4-07-mates.jpg
 - Clase 7, parte 3 (para ambientar; movimiento: acercar)
@@ -181,7 +181,7 @@ Las ilustraciones y los esquemas (.svg) se hicieron para estas clases y no lleva
 - Licencia: CC BY-SA 4.0
 - Fuente original: —
 - Epígrafe en pantalla: Mates de calabaza con bombilla en la vidriera de un negocio de Buenos Aires: una costumbre guaraní que hoy se comparte en todo el país.
-- Fuente en pantalla: Foto: Balou46, CC BY-SA 4.0, vía Wikimedia Commons (recortada).
+- Fuente en pantalla: [Mates y bombillas en una vidriera de Buenos Aires](https://commons.wikimedia.org/wiki/File:AR-BA-mate-bombilla-kalebasse.jpg). Balou46. Vía Wikimedia Commons. [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.es). Imagen recortada.
 
 ## len-4-08-nebrija.jpg
 - Clase 8, parte 1 (para ambientar; movimiento: acercar)
@@ -193,7 +193,7 @@ Las ilustraciones y los esquemas (.svg) se hicieron para estas clases y no lleva
 - Licencia: Dominio público
 - Fuente original: Biblioteca Nacional de España
 - Epígrafe en pantalla: Gramática castellana de Antonio de Nebrija, impresa en Salamanca en 1492: la primera gramática de la lengua castellana.
-- Fuente en pantalla: Biblioteca Nacional de España, vía Wikimedia Commons (dominio público).
+- Fuente en pantalla: [Gramática castellana (1492), página del prólogo](https://commons.wikimedia.org/wiki/File:Gramatica_castellana_Nebrija_1492.jpg). Antonio de Nebrija. Biblioteca Nacional de España, Inc/2142. Vía Wikimedia Commons. [Dominio público según Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Gramatica_castellana_Nebrija_1492.jpg#Licensing).
 
 ## len-4-09-humahuaca.jpg
 - Clase 9, parte 1 (para ambientar; movimiento: recorrer)
@@ -205,19 +205,19 @@ Las ilustraciones y los esquemas (.svg) se hicieron para estas clases y no lleva
 - Licencia: CC BY-SA 3.0 (también 2.5, 2.0 y 1.0)
 - Fuente original: —
 - Epígrafe en pantalla: Quebrada de Humahuaca, entre Humahuaca y Maimará (Jujuy), en el Noroeste argentino.
-- Fuente en pantalla: Foto: Bachelot Pierre J-P, CC BY-SA 3.0, vía Wikimedia Commons.
+- Fuente en pantalla: [Quebrada de Humahuaca](https://commons.wikimedia.org/wiki/File:Quebrada_de_Humahuaca_%28Argentine%29.JPG). Bachelot Pierre J-P. Vía Wikimedia Commons. [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/deed.es).
 
 ## len-4-09-servidor.jpg
 - Clase 9, parte 3 (para ambientar; movimiento: acercar-izq)
 - Archivo en Commons: File:First Web Server.jpg
 - Enlace: https://commons.wikimedia.org/wiki/File:First_Web_Server.jpg
-- Descripción: La computadora NeXTcube que usó Tim Berners-Lee como primer servidor web. El cartel dice "This machine is a server. DO NOT POWER IT DOWN!!". Expuesta en el Museo de Ciencias de Londres
+- Descripción: La computadora NeXTcube que usó Tim Berners-Lee como primer servidor web. El cartel dice «This machine is a server. DO NOT POWER IT DOWN!!». Expuesta en el Museo de Ciencias de Londres
 - Fecha: Enero de 2015 (foto)
 - Autor: Geni
 - Licencia: CC BY-SA 4.0 (también GFDL y versiones anteriores de CC BY-SA)
 - Fuente original: —
 - Epígrafe en pantalla: La computadora que Tim Berners-Lee usó como primer servidor de la web. El cartel dice: "Esta máquina es un servidor. ¡NO LA APAGUEN!". Hoy está en el Museo de Ciencias de Londres.
-- Fuente en pantalla: Foto: Geni, CC BY-SA 4.0, vía Wikimedia Commons.
+- Fuente en pantalla: [NeXTcube first webserver, Museo de Ciencias de Londres (2015)](https://commons.wikimedia.org/wiki/File:NeXTcube_first_webserver.JPG). Geni. Vía Wikimedia Commons. [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.es).
 
 ## len-4-10-multimetro.jpg
 - Clase 10, parte 1 (para ambientar; movimiento: bajar)
@@ -229,31 +229,31 @@ Las ilustraciones y los esquemas (.svg) se hicieron para estas clases y no lleva
 - Licencia: Dominio público (liberada por su autor)
 - Fuente original: —
 - Epígrafe en pantalla: Un multímetro digital real, midiendo una resistencia (la pantalla marca 4,74 kΩ). En el protocolo de esta parte se usa para medir la tensión de una pila.
-- Fuente en pantalla: Foto: Michael Häckel, vía Wikimedia Commons (dominio público).
+- Fuente en pantalla: [Multímetro digital](https://commons.wikimedia.org/wiki/File:Digitalmultimeter.jpg). Michael Häckel. Vía Wikimedia Commons. [Liberada al dominio público por el autor](https://commons.wikimedia.org/wiki/File:Digitalmultimeter.jpg#Licensing).
 
 ## len-4-11-constitucion.jpg
 - Clase 11, parte 3 (para ambientar; movimiento: subir)
 - Archivo en Commons: File:Constitución Nacional Argentina 1853 - página 1.jpeg
 - Enlace: https://commons.wikimedia.org/wiki/File:Constitución_Nacional_Argentina_1853_-_página_1.jpeg
-- Descripción: Manuscrito original de la Constitución Nacional Argentina (1853): primera página, con el título "Constitución de la Confederación Argentina", el preámbulo y los primeros artículos. Museo del Bicentenario
+- Descripción: Manuscrito original de la Constitución Nacional Argentina (1853): primera página, con el título «Constitución de la Confederación Argentina», el preámbulo y los primeros artículos. Museo del Bicentenario
 - Fecha: 1853
 - Autor: Congreso General Constituyente
 - Licencia: Dominio público
 - Fuente original: —
 - Epígrafe en pantalla: Primera página del manuscrito original de la Constitución Nacional de 1853. Se ven rasgos del discurso jurídico: la fórmula "ordenamos, decretamos y establecemos" y los artículos numerados. Está en el Museo del Bicentenario.
-- Fuente en pantalla: Congreso General Constituyente, vía Wikimedia Commons (dominio público).
+- Fuente en pantalla: [Constitución de la Confederación Argentina (1853), primera página](https://commons.wikimedia.org/wiki/File:Constituci%C3%B3n_Nacional_Argentina_1853_-_p%C3%A1gina_1.jpeg). Congreso General Constituyente. Museo del Bicentenario. Vía Wikimedia Commons. [Dominio público según Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Constituci%C3%B3n_Nacional_Argentina_1853_-_p%C3%A1gina_1.jpeg#Licensing).
 
 ## len-4-12-holmes.jpg
 - Clase 12, parte 2 (para ambientar; movimiento: alejar)
 - Archivo en Commons: File:Sherlock Holmes & Watson - The Greek Interpreter - Sidney Paget.jpg
 - Enlace: https://commons.wikimedia.org/wiki/File:Sherlock_Holmes_&_Watson_-_The_Greek_Interpreter_-_Sidney_Paget.jpg
-- Descripción: Ilustración de Sidney Paget para "The Greek Interpreter", publicada en The Strand Magazine en septiembre de 1893. Leyenda original: "Holmes pulled out his watch"
+- Descripción: Ilustración de Sidney Paget para «The Greek Interpreter», publicada en The Strand Magazine en septiembre de 1893. Leyenda original: «Holmes pulled out his watch»
 - Fecha: Septiembre de 1893
 - Autor: Sidney Paget (1860-1908)
 - Licencia: Dominio público
 - Fuente original: —
 - Epígrafe en pantalla: Sherlock Holmes (a la derecha, con la pipa) y el doctor Watson, en una ilustración de Sidney Paget para la revista The Strand Magazine (1893).
-- Fuente en pantalla: Sidney Paget, vía Wikimedia Commons (dominio público).
+- Fuente en pantalla: [Holmes pulled out his watch, ilustración para The Greek Interpreter (1893)](https://commons.wikimedia.org/wiki/File:Sherlock_Holmes_%26_Watson_-_The_Greek_Interpreter_-_Sidney_Paget.jpg). Sidney Paget. The Strand Magazine. Vía Wikimedia Commons. [Dominio público según Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Sherlock_Holmes_%26_Watson_-_The_Greek_Interpreter_-_Sidney_Paget.jpg#Licensing). La copia del aula tiene otro encuadre.
 
 ## len-4-12-laberinto.jpg
 - Clase 12, parte 3 (para ambientar; movimiento: recorrer-izq)
@@ -265,7 +265,7 @@ Las ilustraciones y los esquemas (.svg) se hicieron para estas clases y no lleva
 - Licencia: CC BY-SA 2.0
 - Fuente original: —
 - Epígrafe en pantalla: Laberinto de setos de Longleat (Inglaterra), diseñado en 1975.
-- Fuente en pantalla: Foto: Lewis Clarke, CC BY-SA 2.0, vía Wikimedia Commons.
+- Fuente en pantalla: [Longleat : Hedge Maze](https://commons.wikimedia.org/wiki/File:Longleat_,_Hedge_Maze_-_geograph.org.uk_-_1225441.jpg). Lewis Clarke. [Geograph](https://www.geograph.org.uk/photo/1225441). Vía Wikimedia Commons. [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/deed.es).
 
 ## Imágenes descartadas
 - File:Barranco del Río Dulce 01.jpg: la ficha dice que es el río Dulce de Guadalajara (España), no el de Santiago del Estero.

@@ -29,7 +29,7 @@
      "animacion": "bajar",
      "alt": "Fotografía de un multímetro digital negro con una perilla central, cables rojo y negro conectados y la pantalla encendida.",
      "epigrafe": "Un multímetro digital real, midiendo una resistencia (la pantalla marca 4,74 kΩ). En el protocolo de esta parte se usa para medir la tensión de una pila.",
-     "fuente": "Foto: Michael Häckel, vía Wikimedia Commons (dominio público)."
+     "fuente": "[Multímetro digital](https://commons.wikimedia.org/wiki/File:Digitalmultimeter.jpg). Michael Häckel. Vía Wikimedia Commons. [Liberada al dominio público por el autor](https://commons.wikimedia.org/wiki/File:Digitalmultimeter.jpg#Licensing)."
     },
     {
      "t": "destacado",
@@ -54,7 +54,7 @@
      "imagen": {
       "src": "img/clases/len-4-10-multimetro.svg",
       "tipo": "grafico",
-      "alt": "Un multímetro amarillo con pantalla que marca 1.52 V, una perilla con las posiciones OFF, tensión continua, tensión alterna, resistencia y corriente, y tres bornes: 10A, COM y VΩmA. El cable negro sale de COM y llega al polo negativo de una pila; el rojo sale de VΩmA y llega al polo positivo.",
+      "alt": "Un multímetro amarillo conectado a una pila con dos cables, uno negro y uno rojo. La pantalla marca 1.52 V. La perilla tiene varias posiciones y abajo hay tres bornes.",
       "epigrafe": "Un multímetro midiendo la tensión de una pila. Ilustración elaborada para esta clase."
      },
      "preguntas": [
@@ -553,7 +553,7 @@
     {
      "t": "revelar",
      "pregunta": "Pensá: ¿por qué decimos que la fundamentación de un proyecto es un texto argumentativo?",
-     "respuesta": "Porque busca **convencer** de que el proyecto es necesario. La tesis es \"hay que hacer este proyecto\", y los argumentos son el problema que resuelve, a quién beneficia y por qué es posible. Por eso sirven las estrategias que viste en la clase del texto argumentativo, como los datos."
+     "respuesta": "Porque busca **convencer** de que el proyecto es necesario. La tesis es \"hay que hacer este proyecto\", y los argumentos son el problema que resuelve, a quién beneficia y por qué es posible. Por eso sirven las estrategias para convencer, como dar datos concretos."
     }
    ],
    "carpeta": {
@@ -928,7 +928,7 @@
     {
      "t": "revelar",
      "pregunta": "Pensá: ¿por qué no conviene inventar datos en un currículum?",
-     "respuesta": "Porque en una entrevista te pueden preguntar por cualquiera de ellos, y si no es verdad se nota enseguida. Además, la confianza es la base de cualquier trabajo. Es mejor presentar con claridad lo que realmente sabés hacer, incluidas las prácticas de la escuela."
+     "respuesta": "Porque en una entrevista te pueden preguntar por cualquiera de ellos y, si no es verdad, se nota enseguida. Además, la confianza es la base de cualquier trabajo. Es mejor presentar con claridad lo que realmente sabés hacer, incluidas las prácticas de la escuela."
     }
    ],
    "carpeta": {
@@ -1142,22 +1142,9 @@
    "definicion": "Documento breve que presenta la formación y la experiencia de una persona."
   }
  ],
- "errores_frecuentes": [
-  {
-   "error": "Escribir con palabras vagas (\"un poco\", \"esa cosa\") en un texto técnico.",
-   "aclaracion": "Hay que usar datos, medidas y nombres precisos."
-  },
-  {
-   "error": "Poner en el informe solo los datos, sin conclusiones.",
-   "aclaracion": "Hay que explicar qué significan los resultados y qué conviene hacer."
-  },
-  {
-   "error": "Usar un saludo informal en una carta formal.",
-   "aclaracion": "Se usan fórmulas como \"De mi mayor consideración:\"."
-  }
- ],
  "para_ir_mas_alla": {
   "pregunta": "Buscá el manual de algún aparato de tu casa o del taller: ¿qué rasgos de texto técnico encontrás?",
   "conexion": "Con el texto argumentativo: la fundamentación de un proyecto también defiende una tesis con argumentos. Y con registros: la carta formal usa el registro formal."
- }
+ },
+ "modalidad": "tecnica"
 }

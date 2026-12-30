@@ -5,11 +5,11 @@
  "titulo": "Conflictos territoriales en Medio Oriente",
  "intro": "En Medio Oriente, dos pueblos reclaman el mismo territorio y varios Estados vivieron crisis que cambiaron quién controla cada lugar. Vas a ver cómo se fueron trazando las líneas entre israelíes y palestinos desde 1947 y qué pasó con la Primavera Árabe.",
  "objetivos": [
-  "Explicar qué son el Estado, el territorio y la frontera, y usarlos para presentar el conflicto entre israelíes y palestinos.",
+  "Explicar qué son el Estado, el territorio, el límite y la frontera, y usarlos para presentar el conflicto territorial de Medio Oriente.",
   "Describir cómo cambió el mapa de ese territorio entre 1947 y 1995 y qué reclama cada parte.",
   "Relacionar la inestabilidad política del mundo árabe con el control del territorio."
  ],
- "tp_aporte": "Para tu trabajo práctico ya tenés: los conceptos de Estado, territorio y frontera, las etapas del mapa entre 1947 y 1995, los reclamos de cada parte y la cadena de causas y consecuencias de la Primavera Árabe.",
+ "tp_aporte": "Para tu trabajo práctico ya tenés: los conceptos de Estado, territorio, límite y frontera, las etapas del mapa entre 1947 y 1995, los reclamos de cada parte y la cadena de causas y consecuencias de la Primavera Árabe.",
  "capsulas": [
   {
    "id": "c1",
@@ -24,11 +24,11 @@
     {
      "t": "texto",
      "titulo": "Estado, territorio y frontera",
-     "texto": "El **Estado** es el conjunto de instituciones que gobiernan, regulan y organizan una sociedad y el lugar donde vive. Ese lugar es su **territorio**: la porción de superficie terrestre (con su mar y su espacio aéreo) sobre la que el Estado ejerce su autoridad. El límite entre el territorio de un Estado y el de otro es la **frontera**.\n\nUna frontera no es una línea natural: la acuerdan o la imponen las sociedades, y por eso puede cambiar. Cuando dos grupos reclaman el mismo territorio, aparece un **conflicto territorial**."
+     "texto": "El **Estado** es el conjunto de instituciones que gobiernan, regulan y organizan una sociedad y el lugar donde vive. Ese lugar es su **territorio**: la porción de superficie terrestre (con su mar y su espacio aéreo) sobre la que el Estado ejerce su autoridad, es decir, su **soberanía**. La periferia o confín del territorio de un Estado está definida por los **límites internacionales**.\n\nLos **límites** son líneas imaginarias que se trazan para dividir territorios y delimitar el alcance de la soberanía de cada Estado. Pueden trazarse apoyados en elementos de la naturaleza (**límites geográficos**), como un río o una cadena montañosa, o sobre paralelos y meridianos (**límites geodésicos**). Por otro lado, la **frontera** es una franja o zona de transición social, económica y cultural a ambos lados de un límite. Es un espacio habitado y dinámico donde interactúan las poblaciones vecinas.\n\nLas delimitaciones territoriales de los Estados se han definido, a lo largo de la historia, de diversas maneras: luego de conflictos bélicos, a través de pactos y negociaciones, y están en redefinición constante. Cuando dos Estados reclaman el mismo territorio, aparece un **conflicto territorial**."
     },
     {
      "t": "texto",
-     "titulo": "Dónde queda Medio Oriente",
+     "titulo": "El conflicto territorial de Medio Oriente",
      "texto": "**Medio Oriente** es la región del suroeste de Asia que rodea el extremo este del mar Mediterráneo y llega hasta el golfo Pérsico. Suele incluir también a Egipto, en el noreste de África.\n\nEn la costa del Mediterráneo, entre Líbano, Siria, Jordania y Egipto, hay un territorio pequeño (apenas más grande que la provincia de Tucumán) que reclaman dos pueblos: el **israelí** y el **palestino**. Ahí está **Jerusalén**, una ciudad sagrada para tres religiones."
     },
     {
@@ -38,7 +38,7 @@
      "tipo": "foto",
      "alt": "Fotografía panorámica en blanco y negro: a la izquierda, la muralla de la Ciudad Vieja de Jerusalén y una gran cúpula; detrás, la ciudad con torres y techos; adelante, lomas con olivos y algunas casas de piedra.",
      "epigrafe": "Vista de la Ciudad Vieja de Jerusalén desde el monte Scopus, a mediados del siglo XX. A la izquierda se ve la Cúpula de la Roca.",
-     "fuente": "Foto: Willem van de Poll (Nationaal Archief), CC BY-SA 4.0, vía Wikimedia Commons.",
+     "fuente": "[Vista de la Ciudad Vieja de Jerusalén desde el monte Scopus](https://commons.wikimedia.org/wiki/File:Panorama,_steden,_Jordani%C3%AB,_Bestanddeelnr_254-6116a_Panorama_of_Jerusalem's_Old_City_and_Wadi_al-Joz_before_1937.png). Willem van de Poll, Nationaal Archief. [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).",
      "animacion": "acercar"
     },
     {
@@ -71,7 +71,7 @@
     {
      "t": "destacado",
      "titulo": "Para recordar",
-     "texto": "Un **Estado** gobierna un **territorio** delimitado por **fronteras**. En Medio Oriente, israelíes y palestinos reclaman el mismo territorio, que fue el **Mandato británico de Palestina** hasta 1948. **Jerusalén** es sagrada para el judaísmo, el cristianismo y el islam."
+     "texto": "Un **Estado** ejerce su **soberanía** sobre un **territorio**, que termina en los **límites** internacionales. La **frontera** es la franja de transición a ambos lados de un límite. En Medio Oriente, israelíes y palestinos reclaman el mismo territorio, que fue el **Mandato británico de Palestina** hasta 1948. **Jerusalén** es sagrada para el judaísmo, el cristianismo y el islam."
     },
     {
      "t": "unir",
@@ -96,14 +96,14 @@
     {
      "t": "completar",
      "consigna": "Completá el texto con las palabras que corresponden.",
-     "texto": "El [[Estado]] gobierna y organiza una sociedad. Ejerce su autoridad sobre un [[territorio]], que termina en la [[frontera]]. Cuando dos grupos reclaman el mismo lugar, hay un conflicto [[territorial]].",
+     "texto": "El [[Estado]] ejerce su soberanía sobre un [[territorio]], que termina en los [[límites]] internacionales. A ambos lados de un límite está la [[frontera]], una franja de transición. Cuando dos Estados reclaman el mismo territorio, hay un conflicto [[territorial]].",
+     "explicacion": "Estos conceptos sirven para cualquier país, no solo para Medio Oriente. El límite es la línea; la frontera es la franja de transición a ambos lados.",
+     "pista": "Releé el texto sobre Estado, territorio y frontera: ¿qué es la línea y qué es la franja?",
      "distractores": [
       "clima",
       "continente",
-      "natural"
-     ],
-     "explicacion": "Estos conceptos sirven para cualquier país, no solo para Medio Oriente.",
-     "pista": "Releé el texto sobre Estado, territorio y frontera."
+      "meridiano"
+     ]
     },
     {
      "t": "opcion",
@@ -120,12 +120,31 @@
      "pista": "Releé el texto sobre los dos movimientos: ¿qué buscaba cada uno?"
     },
     {
+     "t": "opcion",
+     "etiqueta": "Elegí la opción correcta",
+     "pregunta": "Un tramo del límite entre dos Estados sigue el curso de un río. ¿Qué tipo de límite es?",
+     "opciones": [
+      "Un límite geográfico",
+      "Un límite geodésico",
+      "Una frontera",
+      "Un conflicto territorial"
+     ],
+     "correcta": 0,
+     "explicacion": "Cuando el límite se apoya en un elemento de la naturaleza, como un río o una cadena montañosa, es un límite geográfico. Si se traza sobre paralelos y meridianos, es geodésico.",
+     "pista": "Releé qué elementos usan los límites geográficos y cuáles los geodésicos."
+    },
+    {
      "t": "vf",
      "afirmaciones": [
       {
-       "texto": "Las fronteras son líneas naturales que no cambian.",
+       "texto": "El límite y la frontera son exactamente lo mismo.",
        "v": false,
-       "explicacion": "Las acuerdan o las imponen las sociedades, y pueden cambiar."
+       "explicacion": "El límite es la línea imaginaria que separa el alcance de la soberanía de cada Estado; la frontera es la franja de transición a ambos lados de esa línea."
+      },
+      {
+       "texto": "Un límite puede apoyarse en un río o en una cadena montañosa.",
+       "v": true,
+       "explicacion": "Se llaman límites geográficos. Los geodésicos se trazan sobre paralelos y meridianos."
       },
       {
        "texto": "El Mandato británico de Palestina duró hasta 1948.",
@@ -152,22 +171,22 @@
    ],
    "carpeta": {
     "titulo": "Anotá en tu carpeta",
-    "instruccion": "Explicá qué son el Estado, el territorio y la frontera, y usá esos conceptos para presentar el conflicto entre israelíes y palestinos: dónde ocurre y por qué los dos pueblos reclaman la misma tierra.",
+    "instruccion": "Explicá qué son el Estado, el territorio, el límite y la frontera, y usá esos conceptos para presentar el conflicto territorial de Medio Oriente: dónde ocurre y por qué los dos pueblos reclaman la misma tierra.",
     "guia": [
      "¿Qué es un Estado y qué es su territorio?",
-     "¿Por qué decimos que una frontera puede cambiar?",
-     "¿Dónde queda Medio Oriente?",
+     "¿Qué diferencia hay entre un límite y una frontera?",
+     "¿Por qué decimos que las delimitaciones entre Estados pueden cambiar?",
+     "¿Dónde queda Medio Oriente y qué territorio reclaman dos pueblos?",
      "¿Qué fue el Mandato británico de Palestina y hasta cuándo duró?",
-     "¿Qué buscaban el sionismo y el nacionalismo palestino?",
-     "¿Por qué Jerusalén es importante para tres religiones?"
+     "¿Qué buscaban el sionismo y el nacionalismo palestino?"
     ]
    },
    "juegos": [
     {
      "tipo": "vf",
-     "texto": "Una frontera es el límite entre el territorio de un Estado y el de otro.",
+     "texto": "La frontera es una franja de transición a ambos lados de un límite.",
      "respuesta": true,
-     "explicacion": "Así se define la frontera."
+     "explicacion": "El límite es la línea; la frontera es la zona donde interactúan las poblaciones vecinas."
     },
     {
      "tipo": "vf",
@@ -195,9 +214,9 @@
     },
     {
      "tipo": "vf",
-     "texto": "El territorio de un Estado incluye también su mar y su espacio aéreo.",
+     "texto": "Los límites geodésicos se trazan sobre paralelos y meridianos.",
      "respuesta": true,
-     "explicacion": "No es solo la tierra firme."
+     "explicacion": "Los geográficos, en cambio, se apoyan en elementos de la naturaleza, como un río."
     },
     {
      "tipo": "mc",
@@ -205,11 +224,11 @@
      "opciones": [
       "La cantidad de habitantes",
       "El idioma oficial",
-      "La porción de superficie sobre la que ejerce su autoridad",
+      "La porción de superficie, con su mar y espacio aéreo, donde ejerce su soberanía",
       "Su forma de gobierno"
      ],
      "correcta": 2,
-     "explicacion": "Es la porción de superficie, con su mar y espacio aéreo, donde el Estado ejerce su autoridad."
+     "explicacion": "Es la porción de superficie terrestre sobre la que el Estado ejerce su autoridad, es decir, su soberanía."
     },
     {
      "tipo": "mc",
@@ -254,7 +273,7 @@
       "Cuando llueve poco",
       "Cuando un país cambia de presidente",
       "Cuando hay muchas ciudades",
-      "Cuando dos grupos reclaman el mismo territorio"
+      "Cuando dos Estados reclaman el mismo territorio"
      ],
      "correcta": 3,
      "explicacion": "Dos reclamos sobre el mismo lugar generan el conflicto."
@@ -279,7 +298,7 @@
     },
     {
      "palabra": "FRONTERA",
-     "pista": "Límite entre el territorio de un Estado y el de otro."
+     "pista": "Franja de transición a ambos lados de un límite."
     },
     {
      "palabra": "TERRITORIO",
@@ -301,15 +320,15 @@
    "autoevaluacion": [
     {
      "tipo": "mc",
-     "pregunta": "¿Por qué decimos que las fronteras pueden cambiar?",
+     "pregunta": "¿Qué diferencia hay entre un límite y una frontera?",
      "opciones": [
-      "Porque las mueven los ríos",
-      "Porque las acuerdan o las imponen las sociedades",
-      "Porque cambian con las estaciones",
-      "Porque las fija la naturaleza"
+      "El límite es una franja habitada y la frontera es una línea",
+      "El límite es una línea imaginaria y la frontera, una franja de transición a ambos lados",
+      "No hay ninguna diferencia",
+      "El límite lo fija la naturaleza y la frontera, la soberanía"
      ],
      "correcta": 1,
-     "explicacion": "Las fronteras son decisiones humanas, no líneas naturales."
+     "explicacion": "El límite divide la soberanía de cada Estado. La frontera es el espacio de transición social, económica y cultural que hay a ambos lados."
     },
     {
      "tipo": "mc",
@@ -345,14 +364,14 @@
     {
      "t": "texto",
      "titulo": "Líneas que cambiaron en pocas décadas",
-     "texto": "Desde 1947, el mapa de este territorio cambió varias veces. Para entender el conflicto conviene ver esos cambios en orden. Usá los botones de año del mapa: en cada etapa vas a ver qué pasó y qué línea se trazó. Tené en cuenta que varias de esas líneas **no son fronteras reconocidas**: son planes, armisticios o zonas de control."
+     "texto": "Desde 1947, el mapa de este territorio cambió varias veces. Para entender el conflicto conviene ver esos cambios en orden. Usá los botones de año del mapa: en cada etapa vas a ver qué pasó y qué línea se trazó. Tené en cuenta que varias de esas líneas **no son límites reconocidos**: son planes, armisticios o zonas de control."
     },
     {
      "t": "mapa_etapas",
      "titulo": "El territorio entre 1947 y 1995",
      "src": "img/clases/geo-4-01-mapa-etapas.svg",
      "alt": "Mapa del territorio entre el mar Mediterráneo, Líbano, Siria, Jordania y Egipto, con una etapa por año: 1947, 1949, 1967 y 1993-1995. En cada etapa cambian las zonas coloreadas.",
-     "epigrafe": "Esquema elaborado para esta clase, aproximado. Contornos: Natural Earth. Plan de 1947: mapa de la CIA (dominio público), vía Wikimedia Commons.",
+     "epigrafe": "Esquema aproximado.",
      "etapas": [
       {
        "anio": "1947",
@@ -382,7 +401,7 @@
        "capas": [
         "a49"
        ],
-       "texto": "El 14 de mayo de 1948 se proclamó el **Estado de Israel** y empezó una guerra con los países árabes vecinos. Los israelíes la llaman Guerra de Independencia. Los palestinos recuerdan esos hechos como la **Nakba** (\"catástrofe\"), porque unas 700.000 personas quedaron refugiadas, según la ONU.\n\nEn 1949 se firmaron armisticios. **Cisjordania** quedó bajo control de Jordania, la **Franja de Gaza** bajo control de Egipto y **Jerusalén** quedó dividida. Esas líneas de armisticio no son fronteras reconocidas.",
+       "texto": "El 14 de mayo de 1948 se proclamó el **Estado de Israel** y empezó una guerra con los países árabes vecinos. Los israelíes la llaman Guerra de Independencia. Los palestinos recuerdan esos hechos como la **Nakba** (\"catástrofe\"), porque unas 700.000 personas quedaron refugiadas, según la ONU.\n\nEn 1949 se firmaron armisticios. **Cisjordania** quedó bajo control de Jordania, la **Franja de Gaza** bajo control de Egipto y **Jerusalén** quedó dividida. Esas líneas de armisticio no son límites internacionales reconocidos.",
        "leyenda": [
         {
          "color": "#4B4FA3",
@@ -417,7 +436,7 @@
         "i67",
         "os"
        ],
-       "texto": "En 1993, Israel y la Organización para la Liberación de Palestina (OLP) se reconocieron mutuamente y acordaron negociar. Se creó la **Autoridad Palestina**, que pasó a administrar parte de Gaza y de Cisjordania. En 1995 Cisjordania se dividió en zonas A, B y C, con distinto grado de control palestino e israelí (en el mapa no se dibujan, porque están muy fragmentadas).\n\nQuedaron sin resolver los temas más difíciles: las fronteras definitivas, Jerusalén y los refugiados.",
+       "texto": "En 1993, Israel y la Organización para la Liberación de Palestina (OLP) se reconocieron mutuamente y acordaron negociar. Se creó la **Autoridad Palestina**, que pasó a administrar parte de Gaza y de Cisjordania. En 1995 Cisjordania se dividió en zonas A, B y C, con distinto grado de control palestino e israelí (en el mapa no se dibujan, porque están muy fragmentadas).\n\nQuedaron sin resolver los temas más difíciles: los límites definitivos, Jerusalén y los refugiados.",
        "leyenda": [
         {
          "color": "#1B1A4A",
@@ -426,7 +445,8 @@
         }
        ]
       }
-     ]
+     ],
+     "fuente": "El territorio entre 1947 y 1995. Esquema elaborado para el aula. Contornos de [Natural Earth](https://www.naturalearthdata.com/), [dominio público](https://www.naturalearthdata.com/about/terms-of-use/). Capa de 1947 basada en [UN Partition Plan For Palestine 1947](https://commons.wikimedia.org/wiki/File:UN_Partition_Plan_For_Palestine_1947.svg), U.S. Central Intelligence Agency, [dominio público en Estados Unidos](https://commons.wikimedia.org/wiki/File:UN_Partition_Plan_For_Palestine_1947.svg#Licensing). Georreferenciación y recorte para el aula."
     },
     {
      "t": "comparar",
@@ -439,12 +459,12 @@
      "filas": [
       [
        "Estado",
-       "Que Israel sea reconocido y pueda vivir en paz",
+       "Que Israel sea reconocido como Estado",
        "Un Estado palestino propio, en Cisjordania y Gaza"
       ],
       [
-       "Fronteras",
-       "Fronteras seguras y reconocidas, que garanticen su seguridad",
+       "Límites",
+       "Límites acordados que garanticen su seguridad",
        "Tomar como base las líneas de 1967"
       ],
       [
@@ -462,7 +482,7 @@
     {
      "t": "destacado",
      "titulo": "Para recordar",
-     "texto": "El plan de la ONU de **1947** no se aplicó. En **1948** se proclamó Israel y hubo guerra; en **1949** se trazaron líneas de armisticio. En **1967** Israel pasó a controlar Cisjordania, Gaza, el Golán y el Sinaí. Con los **Acuerdos de Oslo** (1993-1995) se creó la Autoridad Palestina, pero las fronteras definitivas, Jerusalén y los refugiados siguen sin resolverse. El conflicto sigue abierto y en los últimos años hubo nuevos enfrentamientos."
+     "texto": "El plan de la ONU de **1947** no se aplicó. En **1948** se proclamó Israel y hubo guerra; en **1949** se trazaron líneas de armisticio. En **1967** Israel pasó a controlar Cisjordania, Gaza, el Golán y el Sinaí. Con los **Acuerdos de Oslo** (1993-1995) se creó la Autoridad Palestina, pero los límites definitivos, Jerusalén y los refugiados siguen sin resolverse. El conflicto sigue abierto y en los últimos años hubo nuevos enfrentamientos."
     },
     {
      "t": "ordenar",
@@ -484,11 +504,11 @@
      "opciones": [
       "El plan de partición de 1947 no llegó a aplicarse.",
       "En 1949, Gaza quedó bajo control de Egipto.",
-      "Las líneas de armisticio de 1949 son fronteras reconocidas por todos.",
+      "Las líneas de armisticio de 1949 son límites reconocidos por todos.",
       "El Sinaí volvió a Egipto en 1982."
      ],
      "correcta": 2,
-     "explicacion": "Las líneas de armisticio no son fronteras reconocidas: marcan dónde terminó la guerra.",
+     "explicacion": "Las líneas de armisticio no son límites reconocidos: marcan dónde terminó la guerra.",
      "pista": "Releé la etapa de 1949 en el mapa."
     },
     {
@@ -530,8 +550,8 @@
     },
     {
      "t": "revelar",
-     "pregunta": "Pensá: si cada parte tiene sus razones, ¿qué tendría que pasar para que una frontera sea aceptada por las dos?",
-     "respuesta": "Una frontera es aceptada cuando las dos partes la negocian y la reconocen, y cuando otros Estados también la reconocen. Por eso los Acuerdos de Oslo dejaron las fronteras para una negociación posterior: sin acuerdo, las líneas siguen siendo zonas de control y no fronteras."
+     "pregunta": "Pensá: si cada parte tiene sus razones, ¿qué tendría que pasar para que un límite sea aceptado por las dos?",
+     "respuesta": "Un límite es aceptado cuando las dos partes lo negocian y lo reconocen, y cuando otros Estados también lo reconocen. Por eso los Acuerdos de Oslo dejaron los límites para una negociación posterior: sin acuerdo, las líneas siguen siendo zonas de control y no límites reconocidos."
     }
    ],
    "carpeta": {
@@ -579,7 +599,7 @@
     },
     {
      "tipo": "vf",
-     "texto": "Las líneas de armisticio de 1949 son fronteras reconocidas.",
+     "texto": "Las líneas de armisticio de 1949 son límites reconocidos.",
      "respuesta": false,
      "explicacion": "Son líneas de armisticio: marcan dónde terminó la guerra."
     },
@@ -635,13 +655,13 @@
      "tipo": "mc",
      "pregunta": "¿Cuál de estos temas quedó sin resolver después de Oslo?",
      "opciones": [
-      "Las fronteras definitivas",
+      "Los límites definitivos",
       "La existencia de la ONU",
       "El nombre del Mediterráneo",
       "El fin del Mandato británico"
      ],
      "correcta": 0,
-     "explicacion": "Fronteras, Jerusalén y refugiados quedaron pendientes."
+     "explicacion": "Los límites, Jerusalén y los refugiados quedaron pendientes."
     },
     {
      "tipo": "mc",
@@ -685,15 +705,15 @@
    "autoevaluacion": [
     {
      "tipo": "mc",
-     "pregunta": "¿Por qué en el mapa se habla de \"líneas\" y no de \"fronteras\" en 1949?",
+     "pregunta": "¿Por qué en el mapa se habla de \"líneas\" y no de \"límites internacionales\" en 1949?",
      "opciones": [
       "Porque eran planes que nunca se dibujaron",
-      "Porque eran líneas de armisticio, no fronteras reconocidas",
+      "Porque eran líneas de armisticio, no límites reconocidos",
       "Porque eran ríos",
       "Porque las dibujó la ONU"
      ],
      "correcta": 1,
-     "explicacion": "Marcan dónde terminó la guerra; no fueron reconocidas como fronteras."
+     "explicacion": "Marcan dónde terminó la guerra; no fueron reconocidas como límites internacionales."
     },
     {
      "tipo": "mc",
@@ -836,13 +856,13 @@
      "t": "completar",
      "consigna": "Completá el texto con las palabras que corresponden.",
      "texto": "La Primavera Árabe empezó en [[Túnez]] en diciembre de 2010. Muchas personas, sobre todo jóvenes, reclamaban [[trabajo]] y libertades. Las [[redes]] sociales ayudaron a difundir las protestas. En algunos países, el Estado perdió el control de parte de su [[territorio]].",
+     "explicacion": "Así se resume cómo empezó y qué consecuencias tuvo.",
+     "pista": "Releé el texto sobre la Primavera Árabe y la cadena de causas y consecuencias.",
      "distractores": [
       "Egipto",
       "alimentos",
       "fronteras"
-     ],
-     "explicacion": "Así se resume cómo empezó y qué consecuencias tuvo.",
-     "pista": "Releé el texto sobre la Primavera Árabe y la cadena de causas y consecuencias."
+     ]
     },
     {
      "t": "vf",
@@ -978,7 +998,7 @@
       "Gana territorio",
       "Pierde el control de partes de su territorio",
       "Cambia de continente",
-      "Deja de tener frontera exterior"
+      "Deja de tener límites internacionales"
      ],
      "correcta": 1,
      "explicacion": "Distintos grupos dominan distintas zonas."
@@ -1069,11 +1089,11 @@
   },
   {
    "palabra": "Territorio",
-   "definicion": "Porción de superficie, con su mar y espacio aéreo, sobre la que un Estado ejerce su autoridad."
+   "definicion": "Porción de superficie, con su mar y espacio aéreo, sobre la que un Estado ejerce su autoridad, es decir, su soberanía."
   },
   {
    "palabra": "Frontera",
-   "definicion": "Límite entre el territorio de un Estado y el de otro; la acuerdan o la imponen las sociedades."
+   "definicion": "Franja de transición social, económica y cultural a ambos lados de un límite. El límite es la línea imaginaria que divide el alcance de la soberanía de cada Estado."
   },
   {
    "palabra": "Partición",
@@ -1081,29 +1101,15 @@
   },
   {
    "palabra": "Armisticio",
-   "definicion": "Acuerdo para terminar los combates; sus líneas no son fronteras reconocidas."
+   "definicion": "Acuerdo para terminar los combates; sus líneas no son límites reconocidos."
   },
   {
    "palabra": "Refugiado",
-   "definicion": "Persona que tuvo que dejar su lugar de origen y no puede volver."
+   "definicion": "Persona que está fuera de su país y no puede volver sin correr peligro, porque teme ser perseguida o huye de la violencia o de un conflicto."
   },
   {
    "palabra": "Inestabilidad política",
    "definicion": "Situación en la que caen gobiernos, hay protestas masivas o guerras internas."
-  }
- ],
- "errores_frecuentes": [
-  {
-   "error": "La ONU dividió el territorio en 1947 y así quedó.",
-   "aclaracion": "El plan de partición de 1947 no llegó a aplicarse. Las líneas actuales vienen de los armisticios de 1949 y de la guerra de 1967."
-  },
-  {
-   "error": "Las líneas del mapa son fronteras reconocidas.",
-   "aclaracion": "Varias son líneas de armisticio o zonas de control. Las fronteras definitivas siguen sin acordarse."
-  },
-  {
-   "error": "La Primavera Árabe terminó igual en todos los países.",
-   "aclaracion": "En Túnez hubo una nueva Constitución; en Libia y Siria, enfrentamientos armados y territorios divididos."
   }
  ],
  "para_ir_mas_alla": {

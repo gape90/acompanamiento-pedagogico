@@ -29,16 +29,16 @@
      "Los dos los producen las sociedades",
      "Los dos los produce el movimiento de las placas",
      "El conflicto lo producen decisiones de las sociedades; el sismo, el movimiento de las placas",
-     "El conflicto lo produce la naturaleza y el sismo, las fronteras"
+     "El conflicto lo produce la naturaleza y el sismo, los límites"
     ],
     "correcta": 2,
-    "explicacion": "Las fronteras las acuerdan o imponen las sociedades. En cambio, nadie decide dónde chocan las placas."
+    "explicacion": "Las delimitaciones entre Estados se definen por conflictos, pactos y negociaciones. En cambio, nadie decide dónde chocan las placas."
    },
    {
     "tipo": "vf",
-    "texto": "Una frontera es una línea natural que nadie puede cambiar.",
+    "texto": "Los límites entre Estados son líneas naturales que nunca cambian.",
     "respuesta": false,
-    "explicacion": "Las fronteras las acuerdan o imponen las sociedades, y por eso pueden cambiar."
+    "explicacion": "Se definieron de distintas maneras a lo largo de la historia y están en redefinición constante."
    }
   ],
   "g1|g4": [
@@ -135,7 +135,7 @@
      "En la UE las fronteras no existen porque los países se unieron en un solo Estado",
      "Las dos están acordadas y reconocidas por todas las partes",
      "En Medio Oriente circulan libremente las mercancías y en la UE no",
-     "En la UE circulan libremente mercancías, personas y capitales; varias líneas de Medio Oriente no son fronteras reconocidas"
+     "En la UE circulan libremente mercancías, personas y capitales; varias líneas de Medio Oriente no son límites reconocidos"
     ],
     "correcta": 3,
     "explicacion": "El mercado común de la UE permite circular libremente. En Medio Oriente, varias líneas son armisticios, planes o zonas de control."
@@ -144,15 +144,15 @@
   "g1|g9": [
    {
     "tipo": "mc",
-    "pregunta": "¿Qué se apoya en una frontera y qué tiene alcance mundial?",
+    "pregunta": "¿Qué se apoya en los límites de un territorio y qué tiene alcance mundial?",
     "opciones": [
-     "La autoridad de un Estado se apoya en su frontera; una aplicación creada en un centro de innovación puede usarse en cualquier lugar",
-     "Las dos dependen de la frontera donde se crearon",
+     "La soberanía de un Estado llega hasta sus límites; una aplicación creada en un centro de innovación puede usarse en cualquier lugar",
+     "Las dos dependen del límite donde se crearon",
      "Las dos tienen alcance mundial",
-     "La frontera tiene alcance mundial y la aplicación depende del territorio"
+     "El límite tiene alcance mundial y la aplicación depende del territorio"
     ],
     "correcta": 0,
-    "explicacion": "El territorio de un Estado termina en su frontera. Lo que se crea en un centro de innovación puede usarse al día siguiente en cualquier lugar."
+    "explicacion": "El territorio de un Estado termina en sus límites internacionales. Lo que se crea en un centro de innovación puede usarse al día siguiente en cualquier lugar."
    },
    {
     "tipo": "vf",
@@ -850,7 +850,7 @@
    },
    {
     "tipo": "mc",
-    "pregunta": "¿En qué provincia está Vaca Muerta?",
+    "pregunta": "¿En qué provincia se encuentra principalmente Vaca Muerta?",
     "opciones": [
      "Chubut",
      "Neuquén",
@@ -858,7 +858,7 @@
      "Mendoza"
     ],
     "correcta": 1,
-    "explicacion": "Vaca Muerta es una formación de shale en Neuquén. La región pampeana, en cambio, se asocia con la agricultura extensiva."
+    "explicacion": "La mayor parte de Vaca Muerta está en Neuquén. La región pampeana, en cambio, se asocia con la agricultura extensiva."
    }
   ],
   "g5|g11": [

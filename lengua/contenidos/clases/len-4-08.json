@@ -3,11 +3,11 @@
  "espacio": "lengua",
  "eje": "Reflexión sobre el lenguaje",
  "titulo": "Tiempos verbales, puntuación y acentuación",
- "intro": "Escribir bien no es solo tener buenas ideas: también es usar los tiempos verbales adecuados, puntuar para que se entienda y poner los acentos donde van. En esta clase vas a repasar esas herramientas para tus propios textos.",
+ "intro": "Escribir bien no es solo tener buenas ideas: también es usar los tiempos verbales adecuados, puntuar para que se entienda y poner las tildes donde van. En esta clase vas a repasar esas herramientas para tus propios textos.",
  "objetivos": [
   "Usar los tiempos verbales del pasado según su función en una narración.",
   "Puntuar correctamente y reconocer cómo la puntuación cambia el sentido.",
-  "Aplicar las reglas generales de acentuación, el acento diacrítico y el hiato."
+  "Aplicar las reglas generales de acentuación, la tilde diacrítica y el hiato."
  ],
  "tp_aporte": "Para tu trabajo práctico ya tenés: los tiempos del pasado con su función, los usos de la coma y otros signos, y las reglas de acentuación con ejemplos.",
  "capsulas": [
@@ -29,7 +29,7 @@
      "animacion": "acercar",
      "alt": "Página de un libro antiguo impreso en letra gótica, con las primeras líneas en rojo y el resto en negro.",
      "epigrafe": "Gramática castellana de Antonio de Nebrija, impresa en Salamanca en 1492: la primera gramática de la lengua castellana.",
-     "fuente": "Biblioteca Nacional de España, vía Wikimedia Commons (dominio público)."
+     "fuente": "[Gramática castellana (1492), página del prólogo](https://commons.wikimedia.org/wiki/File:Gramatica_castellana_Nebrija_1492.jpg). Antonio de Nebrija. Biblioteca Nacional de España, Inc/2142. Vía Wikimedia Commons. [Dominio público según Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Gramatica_castellana_Nebrija_1492.jpg#Licensing)."
     },
     {
      "t": "comparar",
@@ -78,7 +78,7 @@
     {
      "t": "destacado",
      "titulo": "Cómo se forma el pluscuamperfecto",
-     "texto": "Se forma con el verbo **haber** en pretérito imperfecto (**había, habías, habíamos, habían**) más el **participio** del verbo (terminado en -ado o -ido): **había llegado**, **habían comido**, **habíamos salido**."
+     "texto": "Se forma con el **verbo auxiliar haber** conjugado en pretérito imperfecto (**había, habías, habíamos, habían**) más el **participio** del verbo. Se llama auxiliar porque ayuda a formar el tiempo; la acción la indica el participio: en \"había llegado\", la acción es llegar.\n\nLa mayoría de los participios terminan en -ado o -ido: **había llegado**, **habían comido**, **habíamos salido**. Algunos son irregulares: **había escrito**, **habían hecho**, **habíamos dicho**, **había visto**."
     },
     {
      "t": "clasificar",
@@ -287,7 +287,7 @@
     },
     {
      "palabra": "PARTICIPIO",
-     "pista": "Forma del verbo terminada en -ado o -ido."
+     "pista": "Forma del verbo que acompaña a haber: llegado, comido, escrito."
     },
     {
      "palabra": "PLUSCUAMPERFECTO",
@@ -360,7 +360,7 @@
     {
      "t": "destacado",
      "titulo": "Los usos principales de la coma",
-     "texto": "• **Separar elementos de una enumeración**: \"Compré pan, leche, huevos y yerba\".\n• **Aislar el vocativo** (a quien se le habla): \"Juan, vení\" / \"Gracias, profe\".\n• **Encerrar una aclaración**: \"Sófocles, autor griego, escribió Antígona\".\n• **Antes de conectores** como pero, sin embargo, aunque: \"Estudié, pero no me alcanzó el tiempo\"."
+     "texto": "• **Separar elementos de una enumeración**: \"Compré pan, leche, huevos y yerba\".\n• **Aislar el vocativo** (a quien se le habla): \"Juan, vení\" / \"Gracias, profe\".\n• **Encerrar una aclaración**: \"Sófocles, autor griego, escribió _Antígona_\".\n• **Antes de conectores** como pero o aunque: \"Estudié, pero no me alcanzó el tiempo\". (Con \"sin embargo\" entre dos oraciones va punto y coma: mirá la tabla de abajo.)"
     },
     {
      "t": "comparar",
@@ -383,7 +383,7 @@
       ],
       [
        "Punto y coma",
-       "Separar ideas relacionadas o antes de conectores largos",
+       "Separar ideas relacionadas; también va antes de conectores como sin embargo o por lo tanto, cuando unen dos oraciones",
        "Estudió mucho; sin embargo, no aprobó."
       ],
       [
@@ -414,15 +414,16 @@
     },
     {
      "t": "verificar",
-     "consigna": "¿Cuántas comas necesita esta oración? \"Para el campamento llevá carpa bolsa de dormir linterna y repelente\".",
-     "respuesta": "2",
-     "explicacion": "Van dos comas: \"carpa, bolsa de dormir, linterna y repelente\". Antes de la \"y\" final no va coma.",
-     "pista": "Contá los elementos de la enumeración; antes de \"y\" no va coma.",
+     "consigna": "¿Cuántas comas necesita esta oración? \"Noelia llevá carpa bolsa de dormir linterna y repelente\".",
+     "respuesta": "3",
+     "explicacion": "Van tres comas: \"Noelia, llevá carpa, bolsa de dormir, linterna y repelente\". Una separa el vocativo, porque se le habla a Noelia, y dos separan los elementos de la enumeración. Antes de la \"y\" final no va coma.",
+     "pista": "Buscá a quién se le habla: ese nombre se separa con coma. Después contá los elementos de la lista y acordate de que antes de la \"y\" no va coma.",
      "formato": "Escribí solo el número.",
      "acepta": [
-      "2",
-      "dos"
-     ]
+      "3",
+      "tres"
+     ],
+     "pista1": "Releé el recuadro de los usos de la coma. En esta oración hay más de un uso."
     },
     {
      "t": "unir",
@@ -506,10 +507,10 @@
      "tipo": "mc",
      "pregunta": "¿Qué es el vocativo?",
      "opciones": [
-      "Quien recibe el mensaje",
-      "Un tipo de verbo",
-      "El final de un párrafo",
-      "Una enumeración"
+      "La palabra que nombra a quien se le habla",
+      "Un tipo de verbo que indica una acción",
+      "El signo que cierra el final de un párrafo",
+      "Una lista de elementos separados por comas"
      ],
      "correcta": 0,
      "explicacion": "\"Profe, ¿puedo pasar?\"."
@@ -524,11 +525,11 @@
       "Nada"
      ],
      "correcta": 0,
-     "explicacion": "Antes de conectores largos se usa punto y coma (o punto)."
+     "explicacion": "Antes de sin embargo, cuando une dos oraciones, va punto y coma (o punto)."
     },
     {
      "tipo": "mc",
-     "pregunta": "¿Qué uso de la coma hay en \"Sófocles, autor griego, escribió Antígona\"?",
+     "pregunta": "¿Qué uso de la coma hay en \"Sófocles, autor griego, escribió _Antígona_\"?",
      "opciones": [
       "Aclaración",
       "Vocativo",
@@ -548,7 +549,7 @@
       "Dos puntos"
      ],
      "correcta": 0,
-     "explicacion": "El punto y seguido separa oraciones del mismo párrafo."
+     "explicacion": "El punto y aparte cierra un párrafo; el punto y seguido separa oraciones dentro del mismo párrafo."
     },
     {
      "tipo": "mc",
@@ -642,7 +643,7 @@
     {
      "t": "texto",
      "titulo": "La sílaba tónica",
-     "texto": "En toda palabra hay una sílaba que se pronuncia con más fuerza: la **sílaba tónica**. Por ejemplo: ca-**mión**, **ár**-bol, te-**lé**-fo-no.\n\nSegún dónde esté la sílaba tónica, las palabras se clasifican en **agudas**, **graves** y **esdrújulas**. Esa clasificación es la que dice si llevan acento o no."
+     "texto": "En la mayoría de las palabras hay una sílaba que se pronuncia con más fuerza: la **sílaba tónica**. Por ejemplo: ca-**mión**, **ár**-bol, te-**lé**-fo-no. (Algunas palabras cortas, como \"el\", \"de\" o \"mi\", no tienen sílaba tónica: son átonas.)\n\nEsa mayor fuerza de la voz es el **acento**. En algunas palabras, el acento se marca por escrito con una **tilde** (´) sobre la vocal de la sílaba tónica: camión, árbol, teléfono.\n\nSegún dónde esté la sílaba tónica, las palabras se clasifican en **agudas**, **graves**, **esdrújulas** y **sobresdrújulas**. Esa clasificación es la que dice si llevan tilde o no."
     },
     {
      "t": "comparar",
@@ -650,7 +651,7 @@
      "columnas": [
       "Tipo",
       "Sílaba tónica",
-      "¿Cuándo lleva acento?",
+      "¿Cuándo lleva tilde?",
       "Ejemplos"
      ],
      "filas": [
@@ -658,19 +659,25 @@
        "Aguda",
        "La última",
        "Si termina en n, s o vocal",
-       "camión, compás, café / reloj, papel (sin acento)"
+       "camión, compás, café / reloj, papel (sin tilde)"
       ],
       [
        "Grave (llana)",
-       "La anteúltima",
+       "La penúltima",
        "Si NO termina en n, s o vocal",
-       "árbol, lápiz, fácil / casa, examen (sin acento)"
+       "árbol, lápiz, fácil / casa, examen (sin tilde)"
       ],
       [
        "Esdrújula",
        "La antepenúltima",
        "Siempre",
        "teléfono, música, sílaba"
+      ],
+      [
+       "Sobresdrújula",
+       "Antes de la antepenúltima",
+       "Siempre",
+       "contándoselo, explicándomelo"
       ]
      ]
     },
@@ -691,7 +698,7 @@
        "y": 29.03,
        "w": 49.0,
        "h": 18.43,
-       "respuesta": "Lleva acento si termina en n, s o vocal",
+       "respuesta": "Lleva tilde si termina en n, s o vocal",
        "movil": {
         "x": 4.0,
         "y": 27.38,
@@ -704,7 +711,7 @@
        "y": 51.15,
        "w": 49.0,
        "h": 18.43,
-       "respuesta": "Lleva acento si NO termina en n, s o vocal",
+       "respuesta": "Lleva tilde si NO termina en n, s o vocal",
        "movil": {
         "x": 4.0,
         "y": 53.23,
@@ -717,7 +724,7 @@
        "y": 73.27,
        "w": 49.0,
        "h": 18.43,
-       "respuesta": "Lleva acento siempre",
+       "respuesta": "Lleva tilde siempre",
        "movil": {
         "x": 4.0,
         "y": 83.08,
@@ -727,26 +734,31 @@
       }
      ],
      "distractores": [
-      "Nunca lleva acento",
-      "Lleva acento si termina en consonante"
+      "Nunca lleva tilde",
+      "Lleva tilde si termina en consonante"
      ],
-     "explicacion": "Son las mismas reglas de la tabla. Con ellas sabés si una palabra lleva acento o no.",
-     "pista": "Volvé a mirar la columna que dice cuándo lleva acento cada tipo de palabra."
+     "explicacion": "Son las mismas reglas de la tabla. Con ellas sabés si una palabra lleva tilde o no.",
+     "pista": "Volvé a mirar la columna que dice cuándo lleva tilde cada tipo de palabra."
     },
     {
      "t": "destacado",
-     "titulo": "El acento diacrítico",
-     "texto": "Algunas palabras de una sílaba llevan acento para **diferenciarse** de otras que se escriben igual pero significan otra cosa:\n• **tú** (pronombre: \"tú sabés\") / **tu** (posesivo: \"tu casa\")\n• **él** (pronombre: \"él vino\") / **el** (artículo: \"el libro\")\n• **sí** (afirmación: \"sí, quiero\") / **si** (condición: \"si llueve, no voy\")\n• **más** (cantidad: \"quiero más\") / **mas** (= pero, poco usado)\n• **qué, cómo, dónde, cuándo** llevan acento cuando preguntan o exclaman: \"¿Qué hora es?\""
+     "titulo": "Las palabras de una sílaba",
+     "texto": "Las palabras de una sola sílaba no llevan tilde: **da**, **dio**, **fue**, **vio**, **fe**, **ti**. Solo la llevan algunas para diferenciarse de otras que se escriben igual: es la **tilde diacrítica**, que ves en el recuadro de abajo."
+    },
+    {
+     "t": "destacado",
+     "titulo": "La tilde diacrítica",
+     "texto": "Algunas palabras llevan tilde para **diferenciarse** de otras que se escriben igual pero significan otra cosa o cumplen otra función. Es la **tilde diacrítica**. La mayoría son de una sílaba:\n• **tú** (pronombre personal: \"tú lo dijiste\") / **tu** (adjetivo posesivo: \"tu casa\")\n• **mí** (pronombre personal: \"es para mí\") / **mi** (adjetivo posesivo: \"mi casa\")\n• **él** (pronombre personal: \"él vino\") / **el** (artículo: \"el libro\")\n• **sí** (adverbio de afirmación: \"sí, quiero\"; también pronombre: \"habla de sí mismo\"; y sustantivo: \"al final me dio el sí\") / **si** (conjunción: introduce una condición, \"si llueve, no voy\", o una duda, \"no sé si viene\"; también es una nota musical)\n• **más** (adverbio de cantidad: \"corré más rápido\") / **mas** (conjunción adversativa, igual que \"pero\"; hoy casi no se usa al hablar)\nTambién llevan tilde **qué**, **quién**, **cuál**, **cómo**, **dónde**, **cuándo** y **cuánto** cuando preguntan o exclaman, aunque tengan más de una sílaba: \"¿Qué hora es?\", \"No sé dónde está\"."
     },
     {
      "t": "dato",
      "titulo": "El hiato: cuando la regla general no alcanza",
-     "texto": "Cuando una vocal cerrada (**i**, **u**) tónica está junto a una vocal abierta (**a, e, o**), lleva acento **siempre**, aunque la regla general diga lo contrario: **día**, **país**, **baúl**, **río**, **había**. El acento marca que las dos vocales se pronuncian en sílabas distintas (dí-a)."
+     "texto": "Cuando una vocal cerrada (**i**, **u**) tónica está junto a una vocal abierta (**a, e, o**), lleva tilde **siempre**, aunque la regla general diga lo contrario: **día**, **país**, **baúl**, **río**, **había**. La tilde marca que las dos vocales se pronuncian en sílabas distintas (dí-a)."
     },
     {
      "t": "ejemplo",
      "titulo": "Palabras de la misma familia: parentescos léxicos",
-     "texto": "Algunas palabras de la misma familia no se parecen tanto como uno espera, porque vienen del latín: **hueso** / **óseo**; **huevo** / **óvalo**, **ovíparo**; **leche** / **lácteo**; **ojo** / **ocular**. Conocer estas familias ayuda a entender y a escribir mejor palabras nuevas."
+     "texto": "Algunas palabras de la misma familia no se parecen tanto como uno espera: las dos vienen del latín, pero una cambió mucho con el paso de los siglos y la otra se tomó más tarde casi igual: **hueso** / **óseo**; **huevo** / **óvalo**, **ovíparo**; **leche** / **lácteo**; **ojo** / **ocular**. Conocer estas familias ayuda a entender y a escribir mejor palabras nuevas."
     },
     {
      "t": "clasificar",
@@ -782,11 +794,11 @@
        "cat": "Esdrújula"
       }
      ],
-     "explicacion": "Fijate en la sílaba que suena más fuerte: la última (aguda), la anteúltima (grave) o la antepenúltima (esdrújula)."
+     "explicacion": "Fijate en la sílaba que suena más fuerte: la última (aguda), la penúltima (grave) o la antepenúltima (esdrújula)."
     },
     {
      "t": "opcion",
-     "pregunta": "¿Por qué \"examen\" no lleva acento?",
+     "pregunta": "¿Por qué \"examen\" no lleva tilde?",
      "opciones": [
       "Porque es grave y termina en n",
       "Porque es aguda y termina en n",
@@ -794,14 +806,14 @@
       "Porque es un monosílabo"
      ],
      "correcta": 0,
-     "explicacion": "e-**xa**-men es grave; las graves llevan acento solo si NO terminan en n, s o vocal.",
+     "explicacion": "e-**xa**-men es grave; las graves llevan tilde solo si NO terminan en n, s o vocal.",
      "pista": "Releé la fila de las graves en la tabla."
     },
     {
      "t": "verificar",
-     "consigna": "¿Cuántas de estas palabras deberían llevar acento? camion, arbol, telefono, reloj",
+     "consigna": "¿Cuántas de estas palabras deberían llevar tilde? camion, arbol, telefono, reloj",
      "respuesta": "3",
-     "explicacion": "Llevan acento camión (aguda en n), árbol (grave en l) y teléfono (esdrújula). Reloj es aguda terminada en j: no lleva.",
+     "explicacion": "Llevan tilde camión (aguda en n), árbol (grave en l) y teléfono (esdrújula). Reloj es aguda terminada en j: no lleva.",
      "pista": "Clasificá cada una y aplicá la regla.",
      "formato": "Escribí solo el número.",
      "acepta": [
@@ -812,50 +824,50 @@
    ],
    "carpeta": {
     "titulo": "Anotá en tu carpeta",
-    "instruccion": "Explicá las reglas de acentuación. Contá qué es la sílaba tónica, cómo se clasifican las palabras y cuándo lleva acento cada tipo, qué es el acento diacrítico y qué pasa con el hiato. Dá ejemplos propios de cada caso.",
+    "instruccion": "Explicá las reglas de acentuación. Contá qué es la sílaba tónica, cómo se clasifican las palabras y cuándo lleva tilde cada tipo, qué es la tilde diacrítica y qué pasa con el hiato. Da ejemplos propios de cada caso.",
     "guia": [
      "¿Qué es la sílaba tónica?",
-     "¿Cuándo llevan acento las agudas, las graves y las esdrújulas?",
-     "¿Qué es el acento diacrítico? Dá dos pares de ejemplos.",
-     "¿Qué es el hiato y por qué \"día\" lleva acento?"
+     "¿Cuándo llevan tilde las agudas, las graves y las esdrújulas?",
+     "¿Qué es la tilde diacrítica? Da dos pares de ejemplos.",
+     "¿Qué es el hiato y por qué \"día\" lleva tilde?"
     ]
    },
    "juegos": [
     {
      "tipo": "vf",
-     "texto": "Las palabras esdrújulas llevan acento siempre.",
+     "texto": "Las palabras esdrújulas llevan tilde siempre.",
      "respuesta": true,
      "explicacion": "Música, teléfono, sílaba."
     },
     {
      "tipo": "vf",
-     "texto": "\"Reloj\" lleva acento porque es aguda.",
+     "texto": "\"Reloj\" lleva tilde porque es aguda.",
      "respuesta": false,
      "explicacion": "Es aguda, pero termina en j: no lleva."
     },
     {
      "tipo": "vf",
-     "texto": "Las palabras graves llevan acento si NO terminan en n, s o vocal.",
+     "texto": "Las palabras graves llevan tilde si NO terminan en n, s o vocal.",
      "respuesta": true,
      "explicacion": "Árbol, lápiz, fácil."
     },
     {
      "tipo": "vf",
-     "texto": "\"Tú\" con acento es un pronombre; \"tu\" sin acento es posesivo.",
+     "texto": "\"Tú\" con tilde es un pronombre; \"tu\" sin tilde es posesivo.",
      "respuesta": true,
-     "explicacion": "\"Tú sabés\" / \"tu casa\"."
+     "explicacion": "\"Tú lo dijiste\" / \"tu casa\"."
     },
     {
      "tipo": "vf",
-     "texto": "\"Día\" lleva acento porque es esdrújula.",
+     "texto": "\"Día\" lleva tilde porque es esdrújula.",
      "respuesta": false,
-     "explicacion": "Lleva acento por el hiato: í tónica junto a a."
+     "explicacion": "Lleva tilde por el hiato: í tónica junto a a."
     },
     {
      "tipo": "vf",
      "texto": "\"Hueso\" y \"óseo\" son palabras de la misma familia.",
      "respuesta": true,
-     "explicacion": "Óseo viene del latín, como hueso."
+     "explicacion": "\"Hueso\" cambió con los siglos; \"óseo\" se tomó más tarde del latín, casi igual."
     },
     {
      "tipo": "mc",
@@ -879,11 +891,11 @@
       "árból"
      ],
      "correcta": 0,
-     "explicacion": "Es grave terminada en l: lleva acento en la a."
+     "explicacion": "Es grave terminada en l: lleva tilde en la a."
     },
     {
      "tipo": "mc",
-     "pregunta": "¿En qué oración \"si\" debe llevar acento?",
+     "pregunta": "¿En qué oración \"si\" debe llevar tilde?",
      "opciones": [
       "Le pregunté y me dijo que sí.",
       "Si llueve, no voy.",
@@ -891,19 +903,19 @@
       "Si querés, vamos."
      ],
      "correcta": 0,
-     "explicacion": "\"Sí\" de afirmación lleva acento; \"si\" de condición, no."
+     "explicacion": "\"Sí\" para afirmar lleva tilde. En las otras oraciones, \"si\" no afirma: va sin tilde."
     },
     {
      "tipo": "mc",
-     "pregunta": "¿Por qué \"país\" lleva acento?",
+     "pregunta": "¿Por qué \"país\" lleva tilde?",
      "opciones": [
       "Por el hiato",
       "Porque es esdrújula",
       "Porque es grave y termina en s",
-      "Porque lleva acento diacrítico"
+      "Porque lleva tilde diacrítica"
      ],
      "correcta": 0,
-     "explicacion": "El acento separa las vocales en dos sílabas: pa-ís."
+     "explicacion": "La tilde separa las vocales en dos sílabas: pa-ís."
     },
     {
      "tipo": "mc",
@@ -932,7 +944,7 @@
    ],
    "palabras": [
     {
-     "palabra": "ACENTO",
+     "palabra": "TILDE",
      "pista": "Marca que se escribe sobre la vocal de la sílaba tónica, como en \"camión\"."
     },
     {
@@ -941,11 +953,11 @@
     },
     {
      "palabra": "GRAVE",
-     "pista": "Palabra con la sílaba tónica en la anteúltima."
+     "pista": "Palabra con la sílaba tónica en la penúltima."
     },
     {
      "palabra": "ESDRÚJULA",
-     "pista": "Palabra que siempre lleva acento."
+     "pista": "Palabra con la sílaba tónica en la antepenúltima."
     },
     {
      "palabra": "HIATO",
@@ -953,13 +965,13 @@
     },
     {
      "palabra": "DIACRÍTICO",
-     "pista": "Acento que diferencia palabras como tú y tu."
+     "pista": "Tilde que diferencia palabras como tú y tu."
     }
    ],
    "autoevaluacion": [
     {
      "tipo": "mc",
-     "pregunta": "¿Por qué \"camión\" lleva acento y \"reloj\" no, si las dos son agudas?",
+     "pregunta": "¿Por qué \"camión\" lleva tilde y \"reloj\" no, si las dos son agudas?",
      "opciones": [
       "Porque camión termina en n",
       "Porque camión tiene más letras",
@@ -967,11 +979,11 @@
       "Porque camión es una palabra esdrújula"
      ],
      "correcta": 0,
-     "explicacion": "Las agudas llevan acento solo si terminan en n, s o vocal."
+     "explicacion": "Las agudas llevan tilde solo si terminan en n, s o vocal."
     },
     {
      "tipo": "mc",
-     "pregunta": "¿En qué oración falta un acento diacrítico?",
+     "pregunta": "¿En qué oración falta una tilde diacrítica?",
      "opciones": [
       "El vino ayer a casa.",
       "Tu cuaderno está en la mochila.",
@@ -979,11 +991,11 @@
       "El libro es nuevo."
      ],
      "correcta": 0,
-     "explicacion": "Ahí \"él\" es pronombre (quién vino): lleva acento."
+     "explicacion": "Ahí \"él\" es pronombre (quién vino): lleva tilde."
     },
     {
      "tipo": "vf",
-     "texto": "\"Qué\" lleva acento cuando pregunta: \"¿Qué hora es?\".",
+     "texto": "\"Qué\" lleva tilde cuando pregunta: \"¿Qué hora es?\".",
      "respuesta": true,
      "explicacion": "También cómo, dónde y cuándo cuando preguntan o exclaman."
     }
@@ -1008,30 +1020,17 @@
    "definicion": "Sílaba que se pronuncia con más fuerza."
   },
   {
-   "palabra": "Acento diacrítico",
-   "definicion": "Acento que diferencia palabras que se escriben igual (tú/tu)."
+   "palabra": "Tilde diacrítica",
+   "definicion": "Tilde que diferencia palabras que se escriben igual pero significan otra cosa o cumplen otra función (tú/tu, qué/que)."
   },
   {
    "palabra": "Hiato",
    "definicion": "Dos vocales juntas que se pronuncian en sílabas distintas (dí-a)."
   }
  ],
- "errores_frecuentes": [
-  {
-   "error": "Pensar que todas las agudas llevan acento.",
-   "aclaracion": "Solo las que terminan en n, s o vocal: camión sí, reloj no."
-  },
-  {
-   "error": "Poner coma antes de la \"y\" final de una enumeración.",
-   "aclaracion": "En una enumeración simple no va coma antes de \"y\"."
-  },
-  {
-   "error": "Usar el imperfecto para todas las acciones del relato.",
-   "aclaracion": "Las acciones que hacen avanzar la historia van en perfecto simple (salió, abrió)."
-  }
- ],
  "para_ir_mas_alla": {
-  "pregunta": "Releé un mensaje que hayas escrito hace poco: ¿cambiarías alguna coma o acento ahora?",
+  "pregunta": "Releé un mensaje que hayas escrito hace poco: ¿cambiarías alguna coma o tilde ahora?",
   "conexion": "Con el texto argumentativo: la puntuación y los conectores hacen que tus argumentos se entiendan."
- }
+ },
+ "modalidad": "orientada"
 }

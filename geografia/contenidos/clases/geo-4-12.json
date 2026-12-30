@@ -532,9 +532,9 @@
      "pregunta": "¿Qué discurso pronunció Martin Luther King en 1963?",
      "opciones": [
       "\"Tengo un sueño\"",
-      "\"Ni un paso atrás\"",
-      "\"Hay un plan\"",
-      "\"Volveremos\""
+      "\"Un paso a la vez\"",
+      "\"El camino es largo\"",
+      "\"Mañana será otro día\""
      ],
      "correcta": 0,
      "explicacion": "En Washington."
@@ -645,8 +645,9 @@
      "src": "img/clases/geo-4-12-reclamo-mundial.svg",
      "tipo": "grafico",
      "alt": "Esquema de cómo un reclamo se vuelve mundial, en cuatro pasos: un reclamo en un lugar; se difunde por redes sociales y medios; se suman otras ciudades y países; jornadas mundiales el mismo día en muchos lugares.",
-     "epigrafe": "Esquema elaborado para esta clase.",
-     "animacion": "aparecer"
+     "epigrafe": "De un reclamo local a un movimiento mundial.",
+     "animacion": "aparecer",
+     "fuente": "Esquema elaborado para el aula."
     },
     {
      "t": "texto",
@@ -971,20 +972,6 @@
   {
    "palabra": "Espacio público",
    "definicion": "Lugares de uso común, como plazas y calles."
-  }
- ],
- "errores_frecuentes": [
-  {
-   "error": "Un movimiento social es lo mismo que un partido político.",
-   "aclaracion": "El movimiento busca un cambio en la sociedad; el partido se presenta a elecciones para gobernar."
-  },
-  {
-   "error": "Los movimientos sociales mundiales aparecieron con internet.",
-   "aclaracion": "Ya existían antes, como el que reclamó el voto de las mujeres; las redes los hicieron más rápidos."
-  },
-  {
-   "error": "Un reclamo de un día alcanza para formar un movimiento social.",
-   "aclaracion": "Un movimiento se sostiene en el tiempo; el de los derechos civiles reclamó durante años."
   }
  ],
  "para_ir_mas_alla": {

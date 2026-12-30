@@ -23,27 +23,37 @@ try {
   const cat = await cargarJSON('contenidos/catalogo.json');
   const contenidos = (cat.contenidos[esp] || []).filter(c => e.seleccion.includes(c.id) && c.activo && c.clase);
   const integ = await cargarJSON(`contenidos/autoevaluacion/${esp}.json`).catch(() => ({ pares: {} }));
-  // Entre 10 y 20 preguntas: algunas de cada clase (una de cada parte, distintas cada vez)
-  // y, sobre todo, preguntas que relacionan los contenidos elegidos entre sí.
+  // Entre 10 y 25 preguntas según la cantidad de temas (1 tema: 10; 10 temas: 25).
+  // Las de relación son como máximo una por tema (hasta 10) y salen solo de pares que tienen relación real;
+  // lo que falta se completa con preguntas de cada tema, primero una de cada parte.
   const n = contenidos.length;
-  const porClase = n <= 3 ? 3 : 2;        // 2 clases: 6 · 3 clases: 9 · 4 clases: 8
-  const porPar = n === 2 ? 5 : n === 3 ? 3 : 2; // 2 clases: 5 · 3 clases: 9 · 4 clases: 12
-  const deClase = [], relacionan = [];
-  for (const c of contenidos) {
-    const clase = await cargarJSON(`contenidos/clases/${c.clase}.json`);
-    // primero una pregunta de cada parte, después el resto al azar
-    const porParte = clase.capsulas.map(k => mezclar(k.autoevaluacion || []));
-    const orden = [...porParte.map(x => x[0]), ...mezclar(porParte.flatMap(x => x.slice(1)))].filter(Boolean);
-    deClase.push(...orden.slice(0, porClase).map(q => ({ ...q, parte: c.titulo })));
-  }
+  const total = Math.round(10 + (n - 1) * 15 / 9);
+  const pares = [];
   for (let a = 0; a < n; a++) for (let b = a + 1; b < n; b++) {
     const par = integ.pares[`${contenidos[a].id}|${contenidos[b].id}`] || integ.pares[`${contenidos[b].id}|${contenidos[a].id}`] || [];
-    relacionan.push(...mezclar(par).slice(0, porPar).map(q => ({ ...q, parte: `Relaciona: ${contenidos[a].titulo} y ${contenidos[b].titulo}` })));
+    if (par.length) pares.push(mezclar(par).map(q => ({ ...q, parte: `Relaciona: ${contenidos[a].titulo} y ${contenidos[b].titulo}` })));
   }
-  let preguntas = [...deClase, ...relacionan];
-  if (preguntas.length > 20) preguntas = [...deClase, ...relacionan.slice(0, 20 - deClase.length)];
+  const relacionan = [];
+  const maxRel = n >= 2 ? Math.min(n, 10) : 0;
+  for (let ronda = 0; relacionan.length < maxRel && pares.some(p => p.length > ronda); ronda++)
+    for (const p of mezclar(pares)) { if (relacionan.length >= maxRel) break; if (p[ronda]) relacionan.push(p[ronda]); }
+  // preguntas de cada tema: una lista por clase, con una de cada parte al principio
+  const listas = [];
+  for (const c of contenidos) {
+    const clase = await cargarJSON(`contenidos/clases/${c.clase}.json`);
+    const porParte = clase.capsulas.map(k => mezclar(k.autoevaluacion || []));
+    // si con la autoevaluación de la clase no alcanza (por ejemplo, con un solo tema), se completa con preguntas de los juegos
+    const deJuegos = mezclar(clase.capsulas.flatMap(k => (k.juegos || []).filter(j => j.tipo === 'vf' || j.tipo === 'mc')));
+    listas.push([...porParte.map(x => x[0]), ...mezclar(porParte.flatMap(x => x.slice(1))), ...deJuegos].filter(Boolean).map(q => ({ ...q, parte: c.titulo })));
+  }
+  const deClase = [], cupo = total - relacionan.length;
+  for (let k = 0; deClase.length < cupo && listas.some(l => l.length > k); k++)
+    for (const l of listas) { if (deClase.length >= cupo) break; if (l[k]) deClase.push(l[k]); }
+  const orden = c => contenidos.findIndex(x => x.titulo === c.parte);
+  deClase.sort((x, y) => orden(x) - orden(y));   // agrupadas por tema, en el orden del recorrido
+  const preguntas = [...deClase, ...relacionan];
   document.getElementById('cuerpo').innerHTML = `<div class="clase-cab"><div class="eje-nombre">Repaso de todos tus temas</div><h1>Autoevaluación general</h1>
-    <p>Terminaste las clases. Ahora repasá todos los contenidos juntos: son ${preguntas.length} preguntas. Algunas son de cada tema y otras —las que dicen "Relaciona"— los conectan entre sí, como te pueden preguntar en febrero.</p></div>
+    <p>${n >= 2 ? `Repasá todos los contenidos juntos: son ${preguntas.length} preguntas. Algunas son de cada tema y otras, las que dicen "Relaciona", los conectan entre sí, como te pueden preguntar en febrero.` : `Repasá tu contenido con preguntas de todas sus partes: son ${preguntas.length} preguntas.`}</p></div>
     <div class="tarjeta" id="ae"></div>
     <div class="acciones"><a class="btn" href="recorrido.html">Volver a mi recorrido →</a></div>`;
   montarAutoevaluacion(document.getElementById('ae'), preguntas, {

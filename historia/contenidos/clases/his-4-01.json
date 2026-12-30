@@ -3,7 +3,7 @@
   "espacio": "historia",
   "eje": "Democracia ampliada y primera posguerra",
   "titulo": "Los gobiernos radicales (1916-1930)",
-  "intro": "Entre 1916 y 1930 más argentinos pudieron votar y llegó al gobierno un partido que representaba a los sectores medios. Vas a ver cómo cambió la política, qué conflictos hubo y cómo influyó el mundo de esos años.",
+  "intro": "Entre 1916 y 1930 votaron muchos más varones que antes y llegó al gobierno un partido que representaba a los sectores medios. Vas a ver cómo cambió la política, qué conflictos hubo y cómo influyó el mundo de esos años.",
   "tp_aporte": "Para tu trabajo práctico ya tenés: qué cambió con la Ley Sáenz Peña, quiénes llegaron al gobierno en 1916, qué hechos importantes marcaron los años radicales y cómo influyó la Primera Guerra Mundial.",
   "capsulas": [
     {
@@ -57,7 +57,7 @@
         {
           "t": "destacado",
           "titulo": "¿Qué estableció la Ley Sáenz Peña?",
-          "texto": "El voto pasó a ser **secreto**, **universal** (para todos los varones argentinos mayores de 18 años) y **obligatorio**. Se armó un padrón de votantes basado en el padrón militar."
+          "texto": "El voto pasó a ser **secreto**, **universal** (los ciudadanos varones, nativos o naturalizados, de 18 años o más) y **obligatorio**. Se armó un padrón de votantes basado en el padrón militar. Las mujeres y los extranjeros no votaban."
         },
         {
           "t": "comparar",
@@ -76,7 +76,7 @@
             [
               "Quién votaba",
               "Muy poca gente, con mucha manipulación",
-              "Todos los varones argentinos de 18 años o más"
+              "Los ciudadanos varones de 18 años o más"
             ],
             [
               "Obligación",
@@ -93,7 +93,7 @@
         {
           "t": "esquema",
           "_imagen": true,
-          "consigna": "Completá el esquema con lo que viste en la tabla \"Las elecciones antes y después de la Ley Sáenz Peña\": ubicá cada etiqueta en su casillero.",
+          "consigna": "Completá el esquema con lo que viste en la tabla de arriba: ubicá cada etiqueta en su casillero.",
           "imagen": {
             "src": "img/clases/his-4-01-voto-antes-despues.svg",
             "tipo": "grafico",
@@ -159,7 +159,7 @@
               "y": 62.81,
               "w": 40.0,
               "h": 10.94,
-              "respuesta": "Todos los varones argentinos de 18 años o más",
+              "respuesta": "Los ciudadanos varones de 18 años o más",
               "movil": {
                 "x": 6.0,
                 "y": 82.46,
@@ -190,7 +190,7 @@
         },
         {
           "t": "opcion",
-          "pregunta": "Mirá la tabla \"Las elecciones antes y después de la Ley Sáenz Peña\". ¿Qué NO cambió con la Ley Sáenz Peña?",
+          "pregunta": "Mirá la tabla de arriba. ¿Qué NO cambió con la Ley Sáenz Peña?",
           "opciones": [
             "Que las mujeres y los extranjeros quedaban afuera",
             "Que el voto se hiciera en voz alta, frente a todos",
@@ -198,7 +198,7 @@
             "Que la participación siguiera siendo muy baja"
           ],
           "correcta": 0,
-          "explicacion": "Antes y después de 1912, las mujeres y los extranjeros no podían votar. Lo que cambió fue cómo se votaba y cuántos varones votaban.",
+          "explicacion": "Antes y después de 1912, las mujeres y los extranjeros sin ciudadanía argentina no podían votar. Lo que cambió fue cómo se votaba y cuántos varones votaban.",
           "pista": "Buscá en la tabla la fila que dice lo mismo en las dos columnas."
         },
         {
@@ -275,7 +275,7 @@
             "p": "la UCR y la elección de 1916"
           }
         ],
-        "referencia": "Antes había un régimen conservador con fraude y voto público. La Ley Sáenz Peña (1912) estableció el voto secreto, universal para los varones argentinos mayores de 18 años y obligatorio. Mujeres y extranjeros siguieron sin votar. La UCR reclamaba elecciones limpias; en 1916 ganó Yrigoyen.",
+        "referencia": "Antes de 1912 gobernaba un grupo reducido, en lo que se conoce como orden conservador. El voto era cantado (se decía en voz alta) y había fraude. La Ley Sáenz Peña (1912) estableció el voto secreto, universal para los ciudadanos varones (nativos o naturalizados) de 18 años o más, y obligatorio. Las mujeres y los extranjeros siguieron sin votar. La UCR reclamaba elecciones limpias; en 1916 ganó Yrigoyen.",
         "minPalabras": 30
       },
       "juegos": [
@@ -295,7 +295,7 @@
           "tipo": "vf",
           "texto": "Con la Ley Sáenz Peña las mujeres empezaron a votar.",
           "respuesta": false,
-          "explicacion": "Las mujeres siguieron sin votar, igual que los extranjeros."
+          "explicacion": "Las mujeres siguieron sin votar, igual que los extranjeros sin ciudadanía argentina."
         },
         {
           "tipo": "vf",
@@ -319,7 +319,7 @@
           "tipo": "vf",
           "texto": "Con la nueva ley, los extranjeros que vivían en el país podían votar.",
           "respuesta": false,
-          "explicacion": "Los extranjeros quedaban afuera antes y después de la ley."
+          "explicacion": "Los extranjeros sin ciudadanía argentina quedaban afuera antes y después de la ley."
         },
         {
           "tipo": "mc",
@@ -361,13 +361,13 @@
           "tipo": "mc",
           "pregunta": "¿Quiénes podían votar con la ley de 1912?",
           "opciones": [
-            "Los varones argentinos de 18 años o más",
+            "Los ciudadanos varones, nativos o naturalizados, de 18 años o más",
             "Todas las personas mayores de 18 años",
             "Solo los propietarios de tierras y comercios",
             "Los varones y las mujeres argentinos"
           ],
           "correcta": 0,
-          "explicacion": "Mujeres y extranjeros quedaban afuera."
+          "explicacion": "Las mujeres y los extranjeros sin ciudadanía argentina quedaban afuera."
         },
         {
           "tipo": "mc",
@@ -438,12 +438,12 @@
           "pregunta": "¿Qué grupos siguieron sin poder votar después de 1912, igual que antes?",
           "opciones": [
             "Las mujeres y los extranjeros",
-            "Los varones argentinos de 18 años o más",
+            "Los ciudadanos varones, nativos o naturalizados, de 18 años o más",
             "Los sectores medios",
             "Los votantes de la UCR"
           ],
           "correcta": 0,
-          "explicacion": "La ley era para los varones argentinos mayores de 18 años: las mujeres y los extranjeros quedaban afuera antes y después de 1912, como muestra la tabla."
+          "explicacion": "La ley era para los ciudadanos varones, nativos o naturalizados, de 18 años o más: las mujeres y los extranjeros quedaban afuera antes y después de 1912, como muestra la tabla."
         },
         {
           "tipo": "vf",
@@ -470,8 +470,8 @@
           "src": "img/clases/his-4-01-asuncion-1916.jpg",
           "tipo": "foto",
           "alt": "Fotografía en blanco y negro: Hipólito Yrigoyen, con galera, rodeado de una multitud y de soldados el día de su asunción como presidente, en 1916.",
-          "epigrafe": "Asunción de Hipólito Yrigoyen como presidente, en 1916.",
-          "fuente": "Wikimedia Commons (dominio público).",
+          "epigrafe": "Asunción de Hipólito Yrigoyen como presidente, el 12 de octubre de 1916.",
+          "fuente": "[Asunción de Hipólito Yrigoyen, 12 de octubre de 1916](https://commons.wikimedia.org/wiki/File%3AYrigoyen_asume_en_1916.JPG). Autor sin identificar. Reproducida en \"Historia del Ferrocarril del Sud, 1861-1936\", de William Rögind (1937). [Dominio público en Argentina según la ficha](https://commons.wikimedia.org/wiki/File%3AYrigoyen_asume_en_1916.JPG#Licensing).",
           "animacion": "acercar"
         },
         {
@@ -572,15 +572,15 @@
             [
               "Dentro del partido",
               "Grupo de los \"personalistas\"",
-              "Grupo de los \"antipersonalistas\""
+              "Lo apoyaban los antipersonalistas, opositores a Yrigoyen dentro de la UCR"
             ]
           ]
         },
         {
           "t": "verificar",
-          "consigna": "¿Cuántos años gobernó en total Hipólito Yrigoyen, sumando sus dos presidencias?",
+          "consigna": "¿Aproximadamente cuántos años gobernó en total Hipólito Yrigoyen, sumando sus dos presidencias?",
           "respuesta": "8",
-          "explicacion": "De 1916 a 1922 son 6 años y de 1928 a 1930 son 2: en total, 8 años.",
+          "explicacion": "De 1916 a 1922 son 6 años y de 1928 a 1930, casi 2: en total, casi 8 años. El segundo gobierno no terminó su mandato: lo interrumpió el golpe de septiembre de 1930.",
           "pista": "Buscá en el primer texto los años de cada gobierno de Yrigoyen, calculá cuánto duró cada uno y sumalos."
         },
         {
@@ -725,7 +725,7 @@
         },
         {
           "tipo": "vf",
-          "texto": "A los seguidores de Alvear dentro de la UCR se los llamaba \"antipersonalistas\".",
+          "texto": "Los radicales que se oponían a Yrigoyen y apoyaban a Alvear se llamaban \"antipersonalistas\".",
           "respuesta": true,
           "explicacion": "Los de Yrigoyen eran los \"personalistas\"."
         },
@@ -879,7 +879,7 @@
           "tipo": "foto",
           "alt": "Fotografía coloreada del puerto de Buenos Aires hacia 1915: barcos, grúas, elevadores de granos, un tren de carga y carros tirados por caballos cargados con bolsas.",
           "epigrafe": "El puerto de Buenos Aires hacia 1915 (fotografía de la época, coloreada a mano). Desde ahí salían los granos y la carne que la Argentina vendía a Europa.",
-          "fuente": "Oregon State University Archives, vía Wikimedia Commons (dominio público).",
+          "fuente": "[Puerto de Buenos Aires, hacia 1915](https://commons.wikimedia.org/wiki/File%3ABuenos_Aires_1915.jpg). Colección Oregon State University Archives. Fotografía histórica coloreada a mano. [Dominio público en Argentina según la ficha](https://commons.wikimedia.org/wiki/File%3ABuenos_Aires_1915.jpg#Licensing).",
           "animacion": "recorrer"
         },
         {
@@ -894,12 +894,12 @@
             [
               "Importaciones",
               "Faltan productos industriales de Europa",
-              "Se normalizan de a poco"
+              "Se normalizan de a poco; Estados Unidos vende cada vez más (máquinas, autos)"
             ],
             [
               "Exportaciones",
               "Alteradas por la falta de barcos y el comercio de guerra",
-              "Se recuperan; Estados Unidos se vuelve un socio comercial más importante"
+              "Se recuperan; Gran Bretaña sigue siendo el principal comprador"
             ],
             [
               "Industria local",
@@ -945,7 +945,7 @@
         },
         {
           "t": "verificar",
-          "consigna": "Buscá en la tabla de arriba la fila \"Exportaciones\". ¿Qué país se volvió más importante para el comercio argentino después de la guerra?",
+          "consigna": "Buscá en la tabla de arriba la fila de las importaciones. ¿Qué país empezó a vender cada vez más a la Argentina después de la guerra?",
           "respuesta": "Estados Unidos",
           "acepta": [
             "estados unidos",
@@ -956,14 +956,14 @@
             "usa",
             "los estados unidos"
           ],
-          "explicacion": "Después de la guerra las exportaciones se recuperaron y Estados Unidos se volvió un socio comercial más importante para la Argentina.",
-          "pista": "Mirá la fila \"Exportaciones\", en la columna \"Después de la guerra\".",
+          "explicacion": "Después de la guerra, Estados Unidos empezó a vender cada vez más a la Argentina (máquinas, autos). Gran Bretaña siguió siendo el principal comprador.",
+          "pista": "Mirá la fila \"Importaciones\", en la columna \"Después de la guerra\".",
           "formato": "Escribí solo el nombre del país."
         },
         {
           "t": "completar",
           "consigna": "Completá el texto con las palabras que corresponden.",
-          "texto": "Durante la Primera Guerra Mundial la Argentina fue [[neutral]]. Igual la guerra la afectó: faltaron productos [[industriales]] de Europa y se estimuló producir algunas cosas en el país. Después de la guerra, [[Estados Unidos]] se volvió un socio comercial más importante.",
+          "texto": "Durante la Primera Guerra Mundial la Argentina fue [[neutral]]. Igual la guerra la afectó: faltaron productos [[industriales]] de Europa y se estimuló producir algunas cosas en el país. Después de la guerra, [[Estados Unidos]] empezó a vender cada vez más a la Argentina.",
           "distractores": [
             "aliada",
             "agrícolas",
@@ -1042,7 +1042,7 @@
             "p": "por qué es vulnerable un país agroexportador"
           }
         ],
-        "referencia": "La Argentina fue neutral, pero vendía carnes y granos a Europa y compraba productos industriales: con la guerra se desordenó el comercio, faltaron importaciones y se estimuló producir algunas cosas en el país. Después, Estados Unidos se volvió un socio comercial más importante. En 1917 triunfó la Revolución Rusa, que preocupó a los conservadores.",
+        "referencia": "La Argentina fue neutral, pero vendía carnes y granos a Europa y compraba productos industriales: con la guerra se desordenó el comercio, faltaron importaciones y se estimuló producir algunas cosas en el país. Después, Estados Unidos empezó a vender cada vez más a la Argentina, aunque Gran Bretaña siguió siendo el principal comprador. En 1917 triunfó la Revolución Rusa, que preocupó a los conservadores.",
         "minPalabras": 35
       },
       "juegos": [
@@ -1066,7 +1066,7 @@
         },
         {
           "tipo": "vf",
-          "texto": "Después de la guerra, Estados Unidos se volvió un socio comercial más importante para la Argentina.",
+          "texto": "Después de la guerra, Estados Unidos empezó a vender cada vez más productos industriales a la Argentina.",
           "respuesta": true,
           "explicacion": "Lo muestra la tabla \"Cómo cambió la economía argentina con la Primera Guerra\"."
         },
@@ -1242,20 +1242,6 @@
     {
       "palabra": "Neutralidad",
       "definicion": "No tomar partido ni participar en una guerra."
-    }
-  ],
-  "errores_frecuentes": [
-    {
-      "error": "Con la Ley Sáenz Peña votaba toda la población.",
-      "aclaracion": "Votaban solo los varones argentinos mayores de 18. Las mujeres y los extranjeros quedaban afuera."
-    },
-    {
-      "error": "Yrigoyen gobernó una sola vez.",
-      "aclaracion": "Gobernó de 1916 a 1922 y de 1928 a 1930."
-    },
-    {
-      "error": "La Argentina peleó en la Primera Guerra Mundial.",
-      "aclaracion": "Fue neutral, aunque la guerra afectó su economía."
     }
   ],
   "para_ir_mas_alla": {

@@ -426,12 +426,7 @@
         {
           "t": "completar",
           "consigna": "Completá el chat con las palabras que faltan.",
-          "texto": "A: [[Would]] you like to watch a film on Friday? B: I'd love to! [[Can]] I bring my sister? A: [[Sure]]! And [[could]] you bring some popcorn, please?",
-          "distractores": [
-            "Do",
-            "Does",
-            "Never"
-          ],
+          "texto": "A: [[Would]] you like to watch a film on Friday? B: I'd love to! Can I bring my sister? A: [[Sure]]! And [[could]] you bring some popcorn, please?",
           "explicacion": "Would you like… invita; Can I… pide permiso; Sure acepta; could you… pide con cortesía.",
           "pista": "Mirá el texto del comienzo de esta parte: ahí está para qué sirve cada expresión."
         },
@@ -973,7 +968,7 @@
             "lucy": {
               "texto": "Thanks for your message!",
               "traduccion": "(¡Gracias por tu mensaje!)",
-              "explicacion": "Thanks empieza con la lengua entre los dientes: \"zanks\", muy suave."
+              "explicacion": "Thanks empieza con la lengua entre los dientes, soplando suave. No es una s, ni una t, ni una f: es un sonido que no usamos en el castellano de la Argentina (se parece a la z de España)."
             },
             "ben": {
               "texto": "Write back soon!",
@@ -1053,7 +1048,8 @@
               "¿Agregaste un detalle que inventaste vos?"
             ]
           }
-        }
+        },
+        "titulo_hoja": "Biografía de {{nombre}}: cómo se comunica"
       },
       "juegos": [
         {
@@ -1253,20 +1249,6 @@
     {
       "palabra": "[[netiquette]]",
       "definicion": "Normas para comunicarse en línea."
-    }
-  ],
-  "errores_frecuentes": [
-    {
-      "error": "Could you sends me the file?",
-      "aclaracion": "Después de could va el verbo base: Could you send me the file?"
-    },
-    {
-      "error": "Dear Ms Brown, I'm writing… Love, Ana",
-      "aclaracion": "En un correo formal no van contracciones ni Love: I am writing… Best regards, Ana."
-    },
-    {
-      "error": "Do you like to come to my party?",
-      "aclaracion": "Para invitar se usa would: Would you like to come to my party?"
     }
   ]
 }

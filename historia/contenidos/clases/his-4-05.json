@@ -3,7 +3,7 @@
   "espacio": "historia",
   "eje": "Crisis, Estado e industrialización",
   "titulo": "Disputas por la distribución de la riqueza (1930-1955)",
-  "intro": "Entre 1930 y 1955, empresarios y trabajadores se disputaron cómo repartir la riqueza que producía el país. Vas a ver quiénes eran, qué querían, y cómo el Estado intervino de formas muy distintas: primero a favor de los grandes productores y después a favor de los trabajadores.",
+  "intro": "Entre 1930 y 1955, empresarios y trabajadores se disputaron cómo repartir la riqueza que producía el país. Vas a ver quiénes eran, qué querían y cómo el Estado intervino de formas muy distintas: primero a favor de los grandes productores y después a favor de los trabajadores.",
   "tp_aporte": "Para tu trabajo práctico ya tenés: qué es la distribución de la riqueza, quiénes la disputaban, y cómo cambiaron los mecanismos de intervención del Estado entre la Década Infame y el peronismo. Te sirve para unir las clases 3 y 4.",
   "objetivos": [
     "Explicar qué es la distribución de la riqueza y quiénes la disputaban entre 1930 y 1955.",
@@ -122,9 +122,9 @@
         },
         {
           "t": "verificar",
-          "consigna": "Buscá en el texto en qué año se fundó la Sociedad Rural Argentina y en qué año se formó la CGT. ¿Cuántos años antes que los trabajadores se organizaron los terratenientes?",
+          "consigna": "¿Cuántos años antes que la CGT se fundó la Sociedad Rural?",
           "respuesta": "64",
-          "explicacion": "La Sociedad Rural es de 1866 y la CGT de 1930: los terratenientes se organizaron **64 años antes**.",
+          "explicacion": "La Sociedad Rural es de 1866 y la CGT de 1930: **64 años** de diferencia. Antes de la CGT ya había sindicatos y federaciones obreras; la CGT los reunió en 1930.",
           "pista": "Restá el año de la Sociedad Rural al año de la CGT.",
           "pista1": "Los dos años están en el texto \"Quiénes se disputaban la riqueza\"."
         },
@@ -151,8 +151,8 @@
         },
         {
           "t": "revelar",
-          "pregunta": "Pensá: ¿por qué crees que los terratenientes se organizaron mucho antes que los trabajadores?",
-          "respuesta": "Porque eran el grupo más poderoso desde el siglo XIX, cuando la economía se basaba en el campo. Los obreros industriales crecieron después, con las fábricas, y les costó más organizarse porque eran perseguidos y tenían menos recursos. Organizarse da fuerza para disputar la riqueza."
+          "pregunta": "Pensá: ¿por qué creés que a los trabajadores les costó más que a los terratenientes reunirse en una sola organización nacional?",
+          "respuesta": "Porque los terratenientes eran el grupo más poderoso desde el siglo XIX, cuando la economía se basaba en el campo. Los trabajadores tenían sindicatos y federaciones desde principios del siglo XX, pero estaban divididos, eran perseguidos y tenían menos recursos: recién en 1930 las principales centrales se unieron en la CGT. Organizarse da fuerza para disputar la riqueza."
         }
       ],
       "carpeta": {
@@ -385,7 +385,7 @@
     },
     {
       "id": "c2",
-      "titulo": "1930-1943: un Estado a favor de los grandes productores",
+      "titulo": "Un Estado a favor de los grandes productores (1930-1943)",
       "tiempo": "30 a 40 min",
       "recordas": "¿Qué recordás de la Década Infame y de cómo intervino el Estado en la economía después de la crisis de 1929?",
       "bloques": [
@@ -393,16 +393,6 @@
           "t": "texto",
           "titulo": "El Estado interviene… ¿a favor de quién?",
           "texto": "Después de la crisis de 1929, los gobiernos conservadores de la **Década Infame** empezaron a intervenir en la economía. Pero lo hicieron sobre todo para **proteger a los grandes productores**: los ganaderos, los exportadores y las empresas, muchas de ellas extranjeras.\n\nLos trabajadores, en cambio, tenían **salarios bajos**, jornadas largas y pocos derechos. Cuando hacían huelga, muchas veces eran **reprimidos**."
-        },
-        {
-          "t": "imagen",
-          "_imagen": true,
-          "src": "img/clases/his-4-05-trabajadores-villa.jpg",
-          "tipo": "foto",
-          "animacion": "acercar-izq",
-          "alt": "Fotografía en blanco y negro: una larga fila de trabajadores con latas y recipientes en la mano, junto a vagones de tren, en una de las primeras villas de emergencia de Buenos Aires.",
-          "epigrafe": "Trabajadores en una de las primeras villas de emergencia de la ciudad de Buenos Aires.",
-          "fuente": "Autor no especificado, vía Wikimedia Commons (dominio público)."
         },
         {
           "t": "pasos",
@@ -530,7 +520,7 @@
         {
           "t": "revelar",
           "pregunta": "Pensá: si la industria crecía y había más obreros, ¿por qué los salarios casi no mejoraban?",
-          "respuesta": "Porque el Estado de esos años no ponía reglas a favor de los trabajadores: no obligaba a los empresarios a negociar ni a subir los salarios, y muchas huelgas eran reprimidas. Los empresarios se quedaban con la mayor parte de lo que se ganaba con la industria. La riqueza crecía, pero se repartía de manera muy desigual."
+          "respuesta": "Porque el Estado de esos años no ponía reglas a favor de los trabajadores: no obligaba a negociar salarios y muchas huelgas eran reprimidas. Así, aunque la industria crecía, los salarios casi no mejoraban."
         }
       ],
       "carpeta": {
@@ -760,14 +750,14 @@
     },
     {
       "id": "c3",
-      "titulo": "1943-1955: un Estado que arbitra a favor de los trabajadores",
+      "titulo": "Un Estado que arbitra a favor de los trabajadores (1943-1955)",
       "tiempo": "40 a 50 min",
       "recordas": "¿Qué recordás de lo que hizo Perón desde la Secretaría de Trabajo y de los derechos que se ampliaron con el peronismo?",
       "bloques": [
         {
           "t": "texto",
           "titulo": "Cambian las reglas del reparto",
-          "texto": "Desde 1943, con Perón en la **Secretaría de Trabajo y Previsión** y después como presidente, el Estado cambió de lado en la disputa. Pasó a actuar como **árbitro** entre empresarios y trabajadores, pero **inclinando la balanza a favor de los trabajadores**.\n\nEl objetivo era **redistribuir el ingreso**: que una parte mayor de la riqueza llegara a los salarios."
+          "texto": "Desde 1943, con Perón en la **Secretaría de Trabajo y Previsión** y después como presidente, el Estado cambió su forma de intervenir en la disputa. Pasó a actuar como **árbitro** entre empresarios y trabajadores, pero **inclinando la balanza a favor de los trabajadores**.\n\nEl objetivo era **redistribuir el ingreso**: que una parte mayor de la riqueza llegara a los salarios."
         },
         {
           "t": "pasos",
@@ -827,7 +817,7 @@
             [
               "Sindicatos",
               "Poco reconocidos; huelgas reprimidas",
-              "Reconocidos y muy fuertes, aliados del gobierno"
+              "Reconocidos y muy fuertes, cercanos al gobierno, que a su vez buscó controlarlos"
             ]
           ]
         },
@@ -884,7 +874,7 @@
         {
           "t": "texto",
           "titulo": "Cuando el reparto se complica",
-          "texto": "Hacia 1949 empezaron los problemas económicos: bajaron los precios de lo que el país exportaba y hubo sequías. Con menos riqueza para repartir, la disputa volvió a crecer. En **1952** el gobierno lanzó un plan que **congeló los salarios** por dos años y pidió ahorrar. En **1955** organizó el **Congreso de la Productividad**, donde pidió a los trabajadores producir más. Los empresarios reclamaban menos poder para los sindicatos."
+          "texto": "Hacia 1949 empezaron los problemas económicos. Bajaron los precios de lo que el país exportaba y hubo sequías; quienes critican la política económica de esos años señalan, además, que los precios bajos que pagaba el IAPI desalentaron la producción del campo. Con menos riqueza para repartir, la disputa volvió a crecer. En **1952** el gobierno lanzó un plan que **congeló los salarios** por dos años y pidió ahorrar. En **1955** organizó el **Congreso de la Productividad**, donde pidió a los trabajadores producir más. Los empresarios reclamaban menos poder para los sindicatos."
         },
         {
           "t": "opcion",
@@ -1213,20 +1203,6 @@
     {
       "palabra": "Redistribución del ingreso",
       "definicion": "Cambiar el reparto de la riqueza para que una parte mayor llegue a los trabajadores."
-    }
-  ],
-  "errores_frecuentes": [
-    {
-      "error": "El Estado empezó a intervenir en la economía recién con Perón.",
-      "aclaracion": "Ya intervenía desde 1930, pero a favor de los grandes productores. Con el peronismo cambió a quién favorecía."
-    },
-    {
-      "error": "Todos los empresarios estaban en contra del peronismo.",
-      "aclaracion": "Los grandes terratenientes y al principio la UIA se opusieron, pero muchos industriales pequeños y medianos lo apoyaron (CGE)."
-    },
-    {
-      "error": "El reparto de la riqueza es natural y no se puede cambiar.",
-      "aclaracion": "Depende de la fuerza de cada grupo y de las reglas que pone el Estado."
     }
   ],
   "para_ir_mas_alla": {

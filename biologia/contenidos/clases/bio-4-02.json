@@ -9,7 +9,7 @@
   "Clasificar los nutrientes según su función y reconocer en qué alimentos están.",
   "Diferenciar alimentación de nutrición y describir qué son los trastornos de la conducta alimentaria y dónde pedir ayuda."
  ],
- "tp_aporte": "Para tu trabajo práctico ya tenés: qué es la nutrición y cómo varía entre los seres vivos, cómo se clasifican los nutrientes según su función y en qué se diferencian la alimentación y la nutrición.",
+ "tp_aporte": "Para tu trabajo práctico ya tenés: qué es la nutrición y cómo varía entre los seres vivos, cómo se clasifican los nutrientes según su función y qué relación hay entre la alimentación y la nutrición.",
  "capsulas": [
   {
    "id": "c1",
@@ -40,7 +40,7 @@
     {
      "t": "texto",
      "titulo": "Autótrofos: fabrican su propio alimento",
-     "texto": "Los **autótrofos** fabrican su propia materia orgánica a partir de materia inorgánica. La mayoría usa la energía de la luz del sol para armar glucosa con agua y dióxido de carbono del aire. Ese proceso se llama **fotosíntesis**, y además libera oxígeno. Con esa glucosa y con las sales minerales que toman del suelo, después arman el resto de sus moléculas. El dióxido de carbono tiene carbono, pero es una molécula muy simple que no fabrican los seres vivos para armar su cuerpo: por eso se la cuenta como inorgánica.\n\nSon autótrofos las plantas, las algas y algunas bacterias. El árbol del comienzo no saca su madera del suelo: la arma con el dióxido de carbono del aire y el agua, usando la energía de la luz."
+     "texto": "Los **autótrofos** fabrican su propia materia orgánica a partir de materia inorgánica. La mayoría usa la energía de la luz del sol para armar glucosa con agua y dióxido de carbono del aire. Ese proceso se llama **fotosíntesis**, y además libera oxígeno. Con esa glucosa y con las sales minerales que toman del suelo, después arman el resto de sus moléculas. El dióxido de carbono tiene carbono, pero por convención se lo cuenta como inorgánico, igual que otras sustancias muy simples con carbono.\n\nSon autótrofos las plantas, las algas y algunas bacterias. El árbol del comienzo no saca su madera del suelo: la arma con el dióxido de carbono del aire y el agua, usando la energía de la luz."
     },
     {
      "t": "opcion",
@@ -562,7 +562,7 @@
        "b": "Vitaminas"
       }
      ],
-     "explicacion": "Todos estos alimentos tienen varios nutrientes. El aceite aporta sobre todo lípidos; el huevo, proteínas; los fideos, glúcidos. La naranja se destaca por su vitamina C, aunque la tenga en muy poca cantidad.",
+     "explicacion": "Todos estos alimentos tienen varios nutrientes. El aceite aporta sobre todo lípidos; el huevo, proteínas; los fideos, glúcidos. La naranja se destaca por su vitamina C.",
      "pista": "Buscá cada alimento en la última columna de la tabla de los nutrientes."
     },
     {
@@ -764,14 +764,14 @@
     {
      "t": "texto",
      "titulo": "Alimentación y nutrición no son lo mismo",
-     "texto": "La **alimentación** es todo lo que hacés para conseguir, elegir, preparar y comer los alimentos. Es **voluntaria**: vos decidís. Depende de tus gustos, de las costumbres de tu familia, de lo que se consigue en tu zona, del dinero disponible y también de la información que tenés. Por eso se puede aprender y cambiar. En las personas, conseguir el alimento es la alimentación; lo que sigue es el resto de la nutrición.\n\nLa **nutrición** empieza cuando el alimento entra a la boca. A partir de ahí, casi todo ocurre sin que lo decidas: nadie decide digerir ni hacer que la glucosa llegue a una célula. En la nutrición humana trabajan juntos cuatro sistemas. El **digestivo** parte los nutrientes de los alimentos en unidades tan chicas que pueden pasar a la sangre. El **circulatorio** los lleva por la sangre a todas las células. El **respiratorio** aporta el oxígeno que las células usan para obtener energía. Y el **excretor** elimina los desechos."
+     "texto": "La **alimentación** es todo lo que hacés para conseguir, elegir, preparar y comer los alimentos. Es **voluntaria**: vos decidís. Depende de tus gustos, de las costumbres de tu familia, de lo que se consigue en tu zona, del dinero disponible y también de la información que tenés. Por eso se puede aprender y cambiar. La alimentación forma parte de la nutrición: es la parte que depende de vos.\n\nDesde que el alimento entra a la boca empiezan los **procesos internos de la nutrición**, y casi todos ocurren sin que lo decidas: nadie decide digerir ni hacer que la glucosa llegue a una célula. En la nutrición humana trabajan juntos cuatro sistemas. El **digestivo** parte las moléculas grandes de los alimentos en otras tan chicas que pueden pasar a la sangre. El **circulatorio** los lleva por la sangre a todas las células. El **respiratorio** aporta el oxígeno que las células usan para obtener energía. Y el **excretor** elimina los desechos."
     },
     {
      "t": "clasificar",
-     "consigna": "¿Cada situación es parte de la alimentación o de la nutrición? Si no te acordás, releé el texto de arriba.",
+     "consigna": "¿Cada situación es parte de la alimentación o de los procesos internos de la nutrición? Si no te acordás, releé el texto de arriba.",
      "categorias": [
       "Alimentación",
-      "Nutrición"
+      "Procesos internos de la nutrición"
      ],
      "items": [
       {
@@ -788,18 +788,18 @@
       },
       {
        "texto": "El intestino digiere un alimento",
-       "cat": "Nutrición"
+       "cat": "Procesos internos de la nutrición"
       },
       {
        "texto": "La glucosa viaja por la sangre",
-       "cat": "Nutrición"
+       "cat": "Procesos internos de la nutrición"
       },
       {
        "texto": "Los riñones eliminan desechos",
-       "cat": "Nutrición"
+       "cat": "Procesos internos de la nutrición"
       }
      ],
-     "explicacion": "Elegir, cocinar y leer un envase son decisiones: alimentación. Digerir, transportar y eliminar ocurren solos dentro del cuerpo: nutrición.",
+     "explicacion": "Elegir, cocinar y leer un envase son decisiones: alimentación. Digerir, transportar y eliminar ocurren solos dentro del cuerpo: son procesos internos de la nutrición. Las dos cosas forman la nutrición.",
      "pista": "Preguntate si en esa situación alguien decide algo o si el cuerpo lo hace solo."
     },
     {
@@ -809,11 +809,11 @@
       "Elegir y preparar el alimento",
       "Llevarlo a la boca",
       "El sistema digestivo lo parte en nutrientes",
-      "Los nutrientes pasan a la sangre y viajan",
+      "La mayoría de los nutrientes pasan a la sangre y viajan",
       "Las células los usan con oxígeno para obtener energía",
       "El sistema excretor elimina los desechos"
      ],
-     "explicacion": "Los dos primeros pasos son alimentación; desde la digestión en adelante, es nutrición.",
+     "explicacion": "Los dos primeros pasos son alimentación; desde la digestión en adelante son los procesos internos de la nutrición. Todos juntos forman la nutrición.",
      "pista": "Releé el segundo párrafo del texto: los sistemas aparecen en el orden en que actúan."
     },
     {
@@ -830,14 +830,14 @@
     {
      "t": "dato",
      "titulo": "Los octógonos de los envases",
-     "texto": "Desde la Ley 27.642, sancionada en 2021, muchos alimentos envasados llevan en el frente octógonos negros que avisan cuando un producto tiene exceso de azúcares, grasas, sodio o calorías. Leer el envase antes de comprar es parte de la alimentación: es una decisión que podés tomar."
+     "texto": "Desde la Ley 27.642, sancionada en 2021, muchos alimentos envasados llevan en el frente octógonos negros que avisan cuando un producto tiene exceso de azúcares, sodio, grasas totales, grasas saturadas o calorías. Leer el envase antes de comprar es parte de la alimentación: es una decisión que podés tomar."
     },
     {
      "t": "imagen",
      "src": "img/clases/bio-4-02-octogonos.webp",
      "tipo": "ilustracion",
      "animacion": "recorrer",
-     "alt": "Ilustración de un paquete de galletitas sin marca con dos octógonos negros: \"Exceso en azúcares\" y \"Exceso en grasas\".",
+     "alt": "Ilustración de un paquete de galletitas sin marca con dos octógonos negros: \"Exceso en azúcares\" y \"Exceso en grasas totales\".",
      "epigrafe": "Ilustración elaborada para esta clase.",
      "_imagen": true
     },
@@ -894,14 +894,14 @@
     {
      "t": "revelar",
      "pregunta": "Pensá: dos personas comen exactamente el mismo almuerzo. ¿Qué puede haber sido distinto en su alimentación y en su nutrición?",
-     "respuesta": "La comida fue la misma, pero la alimentación incluye más que eso: por qué la eligieron, cómo la prepararon, con quién comieron. Y la nutrición depende de cada cuerpo: cómo digiere, qué necesita cada uno según su edad y su actividad, y cómo funcionan sus sistemas."
+     "respuesta": "La comida fue la misma, pero la alimentación incluye más que eso: por qué la eligieron, cómo la prepararon, con quién comieron. Y los procesos internos de la nutrición dependen de cada cuerpo: cómo digiere, qué necesita cada uno según su edad y su actividad, y cómo funcionan sus sistemas."
     }
    ],
    "carpeta": {
     "titulo": "Anotá en tu carpeta",
-    "instruccion": "Explicá la diferencia entre alimentación y nutrición usando como ejemplo una comida cualquiera, desde que se elige hasta que el cuerpo elimina los desechos. Después contá qué son los trastornos de la conducta alimentaria y qué conviene hacer si alguien necesita ayuda.",
+    "instruccion": "Explicá qué relación hay entre la alimentación y la nutrición usando como ejemplo una comida cualquiera, desde que se elige hasta que el cuerpo elimina los desechos. Después contá qué son los trastornos de la conducta alimentaria y qué conviene hacer si alguien necesita ayuda.",
     "guia": [
-     "¿Por qué la alimentación es voluntaria y la nutrición no?",
+     "¿Por qué la alimentación es voluntaria y los procesos internos de la nutrición no?",
      "¿De qué depende lo que come una persona?",
      "¿Qué hace cada uno de los cuatro sistemas que participan en la nutrición?",
      "¿Qué son los trastornos de la conducta alimentaria y qué factores influyen?",
@@ -917,9 +917,9 @@
     },
     {
      "tipo": "vf",
-     "texto": "La nutrición empieza cuando elegís qué comer.",
+     "texto": "Todo lo que pasa en la nutrición depende de lo que decidís.",
      "respuesta": false,
-     "explicacion": "Empieza cuando el alimento entra a la boca."
+     "explicacion": "Desde que el alimento entra a la boca, casi todo ocurre sin que lo decidas."
     },
     {
      "tipo": "vf",
@@ -935,7 +935,7 @@
     },
     {
      "tipo": "vf",
-     "texto": "El sistema respiratorio parte los nutrientes de los alimentos en unidades más chicas.",
+     "texto": "El sistema respiratorio parte las moléculas grandes de los alimentos en otras más chicas.",
      "respuesta": false,
      "explicacion": "Eso lo hace el digestivo. El respiratorio aporta el oxígeno."
     },
@@ -947,7 +947,7 @@
     },
     {
      "tipo": "mc",
-     "pregunta": "¿Qué sistema parte los nutrientes de los alimentos en unidades más chicas?",
+     "pregunta": "¿Qué sistema parte las moléculas grandes de los alimentos en otras más chicas?",
      "opciones": [
       "El digestivo",
       "El respiratorio",
@@ -955,7 +955,7 @@
       "El circulatorio"
      ],
      "correcta": 0,
-     "explicacion": "La digestión es el primer paso de la nutrición."
+     "explicacion": "La digestión es el primero de los procesos internos de la nutrición."
     },
     {
      "tipo": "mc",
@@ -971,7 +971,7 @@
     },
     {
      "tipo": "mc",
-     "pregunta": "¿Cuál de estas situaciones es parte de la nutrición?",
+     "pregunta": "¿Cuál de estas situaciones es uno de los procesos internos de la nutrición?",
      "opciones": [
       "Elegir una fruta en la verdulería del barrio",
       "Cocinar un guiso",
@@ -1029,7 +1029,7 @@
     },
     {
      "palabra": "DIGESTIVO",
-     "pista": "Sistema que parte los nutrientes de los alimentos en unidades más chicas."
+     "pista": "Sistema que parte las moléculas grandes de los alimentos en otras más chicas."
     },
     {
      "palabra": "CIRCULATORIO",
@@ -1055,7 +1055,7 @@
       "Porque es igual para todas las personas"
      ],
      "correcta": 0,
-     "explicacion": "La nutrición ocurre sola; la alimentación depende de lo que cada persona elige y sabe."
+     "explicacion": "Los procesos internos de la nutrición ocurren solos; la alimentación depende de lo que cada persona elige y sabe."
     },
     {
      "tipo": "vf",
@@ -1101,25 +1101,11 @@
   },
   {
    "palabra": "Alimentación",
-   "definicion": "Conjunto de acciones voluntarias para conseguir, elegir, preparar y comer los alimentos."
+   "definicion": "Conjunto de acciones voluntarias para conseguir, elegir, preparar y comer los alimentos. Forma parte de la nutrición."
   },
   {
    "palabra": "Trastorno de la conducta alimentaria",
    "definicion": "Problema de salud en el que se altera la relación de una persona con la comida y con su cuerpo. Se trata con equipos de salud."
-  }
- ],
- "errores_frecuentes": [
-  {
-   "error": "Alimentación y nutrición son lo mismo.",
-   "aclaracion": "La alimentación es voluntaria: elegir, preparar y comer. La nutrición empieza cuando el alimento entra a la boca, y casi todo ocurre sin que lo decidas."
-  },
-  {
-   "error": "Los hongos son plantas y fabrican su alimento.",
-   "aclaracion": "Los hongos son heterótrofos: digieren el alimento afuera y lo absorben. No hacen fotosíntesis."
-  },
-  {
-   "error": "Las vitaminas dan energía.",
-   "aclaracion": "Las vitaminas son reguladoras. La energía viene sobre todo de los glúcidos y los lípidos."
   }
  ],
  "para_ir_mas_alla": {

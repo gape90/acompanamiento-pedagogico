@@ -4,6 +4,7 @@ Las clases de Inglés no llevan fotografías de archivo. Por decisión de Gabi s
 
 Las imágenes que quedan son esquemas (.svg) hechos para estas clases, sin créditos de terceros:
 - ing-4-01-frecuencia.svg y su versión para celular
+- ing-4-01-rutinas.svg y su versión para celular (dibujos de rutinas diarias, pedido de la docente, 30/11)
 - ing-4-02-gustos.svg y su versión para celular
 - ing-4-04-larga-corta.svg y su versión para celular
 

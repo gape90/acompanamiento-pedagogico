@@ -4,7 +4,7 @@ export const ESPACIO = 'matematica';
 export const NOMBRE_ESPACIO = 'Matemática';
 
 export const AJUSTES = {
-  // Para mostrar la plataforma: el TP se abre sin terminar las clases. Para uso con estudiantes, poner en false.
+  // Nada queda bloqueado: el TP y la autoevaluación general están siempre disponibles en el recorrido.
   TP_LIBRE: true,
   // Versión de GitHub para probar el material: se puede avanzar sin resolver las actividades. En las versiones para Moodle no existe.
   MODO_PRUEBA: true,

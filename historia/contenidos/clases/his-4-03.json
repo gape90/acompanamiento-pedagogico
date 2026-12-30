@@ -22,8 +22,8 @@
           "src": "img/clases/his-4-03-wall-street-1929.jpg",
           "tipo": "foto",
           "alt": "Fotografía de 1929: una multitud en la calle Wall Street, frente al edificio de la Bolsa de Nueva York, con policías que ordenan el paso.",
-          "epigrafe": "Nueva York, octubre de 1929: mucha gente se reunió frente a la Bolsa cuando se produjo el derrumbe.",
-          "fuente": "Wikimedia Commons (dominio público).",
+          "epigrafe": "Nueva York, 24 de octubre de 1929: una multitud se reunió frente a la Bolsa durante el derrumbe.",
+          "fuente": "[Multitud frente a la Bolsa de Nueva York, 24 de octubre de 1929](https://commons.wikimedia.org/wiki/File:Crowds_gathering_outside_New_York_Stock_Exchange.jpg). Associated Press. [Dominio público en los Estados Unidos según la ficha](https://commons.wikimedia.org/wiki/File:Crowds_gathering_outside_New_York_Stock_Exchange.jpg#Licensing).",
           "animacion": "alejar"
         },
         {
@@ -85,7 +85,7 @@
         },
         {
           "t": "opcion",
-          "pregunta": "¿Por qué la caída del comercio mundial le pegó tan fuerte a la Argentina?",
+          "pregunta": "¿Por qué la caída del comercio mundial afectó tanto a la Argentina?",
           "opciones": [
             "Porque dependía de exportar productos del campo",
             "Porque no tenía campos para producir alimentos",
@@ -196,7 +196,7 @@
           "tipo": "vf",
           "texto": "La Argentina vivía de exportar carnes y granos y de importar productos industriales.",
           "respuesta": true,
-          "explicacion": "Por eso la crisis le pegó tan fuerte."
+          "explicacion": "Por eso la crisis la afectó tanto."
         },
         {
           "tipo": "vf",
@@ -347,7 +347,7 @@
     },
     {
       "id": "c2",
-      "titulo": "1930: golpe y Década Infame",
+      "titulo": "El golpe de 1930 y la Década Infame",
       "tiempo": "30 a 40 min",
       "bloques": [
         {
@@ -394,7 +394,8 @@
           "animacion": "bajar",
           "alt": "Fotografía de 1936: el Obelisco de Buenos Aires en construcción, rodeado de andamios, con tranvías y autos de la época en la avenida.",
           "epigrafe": "Buenos Aires, 1936: el Obelisco en construcción.",
-          "fuente": "Archivo General de la Nación (autor sin identificar), vía Wikimedia Commons (dominio público)."
+          "fuente": "[Obelisco de Buenos Aires en construcción, 1936](https://commons.wikimedia.org/wiki/File%3AObelisco_de_Buenos_Aires_en_construcci%C3%B3n.JPG). Autor sin identificar. Archivo General de la Nación. Reproducida en \"La fotografía en la Historia Argentina\", tomo II, p. 268. [Dominio público en Argentina según la ficha](https://commons.wikimedia.org/wiki/File%3AObelisco_de_Buenos_Aires_en_construcci%C3%B3n.JPG#Licensing).",
+          "formato": "vertical"
         },
         {
           "t": "destacado",
@@ -443,9 +444,9 @@
         },
         {
           "t": "verificar",
-          "consigna": "Aunque se la llama \"década\", ¿cuántos años duró en realidad la Década Infame?",
+          "consigna": "Aunque se la llama \"década\", ¿cuántos años duró, aproximadamente, la Década Infame?",
           "respuesta": "13",
-          "explicacion": "Fue de 1930 a 1943: 13 años, desde el golpe de Uriburu hasta el golpe de 1943.",
+          "explicacion": "Fue de 1930 a 1943: casi 13 años, desde el golpe de Uriburu (septiembre de 1930) hasta el golpe de junio de 1943.",
           "pista": "Buscá el año de inicio y el de fin en la línea de tiempo y restá."
         },
         {
@@ -781,7 +782,7 @@
         {
           "t": "esquema",
           "_imagen": true,
-          "consigna": "Completá el esquema con lo que viste en la tabla \"Dos modelos económicos: agroexportador e industrial\": ubicá cada etiqueta en su casillero.",
+          "consigna": "Completá el esquema con lo que viste en la tabla de arriba: ubicá cada etiqueta en su casillero.",
           "imagen": {
             "src": "img/clases/his-4-03-dos-modelos.svg",
             "src_movil": "img/clases/his-4-03-dos-modelos-movil.svg",
@@ -1237,10 +1238,6 @@
     {
       "error": "La ISI terminó con el modelo agroexportador.",
       "aclaracion": "Convivieron: el campo siguió siendo clave, pero creció la industria."
-    },
-    {
-      "error": "La Argentina entró a la Segunda Guerra en 1939.",
-      "aclaracion": "Se mantuvo neutral hasta marzo de 1945."
     }
   ],
   "para_ir_mas_alla": {

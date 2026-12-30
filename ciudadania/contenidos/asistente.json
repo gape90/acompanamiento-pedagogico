@@ -166,7 +166,7 @@
   },
   {
    "palabra": "Voto optativo",
-   "definicion": "Voto que cada persona decide si emite. Así es a los 16 y 17 años.",
+   "definicion": "Así se llama al voto a los 16 y 17 años: votar también es un deber, pero quien no vota no recibe sanción.",
    "formas": [
     "optativo",
     "opcional"
@@ -331,7 +331,7 @@
   },
   {
    "palabra": "Vinculante",
-   "definicion": "Que obliga. En una consulta vinculante, si gana el sí, el proyecto es ley.",
+   "definicion": "Que obliga. En una consulta vinculante, si vota al menos el 35 % del padrón y gana el sí, el proyecto es ley.",
    "formas": [
     "vinculantes",
     "no vinculante"
@@ -347,7 +347,7 @@
   },
   {
    "palabra": "Revocatoria del mandato",
-   "definicion": "Pedido para que un funcionario elegido deje el cargo por grave incumplimiento.",
+   "definicion": "Pedido para que un funcionario electivo de la provincia deje el cargo por grave incumplimiento.",
    "formas": [
     "revocatoria",
     "revocar"
@@ -424,7 +424,7 @@
   },
   {
    "palabra": "Licencia de conducir",
-   "definicion": "Permiso para manejar. En Santa Fe se saca desde los 18 años (Ley provincial 13.133).",
+   "definicion": "Permiso para manejar. En Santa Fe, ninguna se saca antes de los 18 años; para camiones o colectivos, 21 (Ley provincial 13.133).",
    "formas": [
     "licencia",
     "carnet",
@@ -548,7 +548,7 @@
    "clase": "ciu-4-02",
    "capsula": "c1",
    "boton": "La Ley Sáenz Peña",
-   "otra_manera": "En 1912 la Ley Sáenz Peña hizo que el voto fuera secreto y obligatorio. Pero votaban solo los varones argentinos nativos mayores de 18 años.",
+   "otra_manera": "En 1912 la Ley Sáenz Peña hizo que el voto fuera secreto y obligatorio. Pero votaban solo los varones argentinos, nativos o naturalizados, desde los 18 años.",
    "vida_real": "Se decía voto \"universal\", pero en cada casa votaba solo una parte de la familia: las mujeres quedaban afuera.",
    "claves": [
     "saenz pena",
@@ -607,8 +607,8 @@
    "clase": "ciu-4-02",
    "capsula": "c3",
    "boton": "El voto a los 16 y 17 años",
-   "otra_manera": "Las personas argentinas nativas o por opción pueden votar desde los 16 años si figuran en el padrón. A los 16 y 17 el voto es optativo: si no votan, no hay sanción. Desde los 18 es obligatorio.",
-   "vida_real": "Dos amigas de 17 años: una va a votar y la otra no. Ninguna de las dos hizo nada indebido, porque a esa edad cada una elige.",
+   "otra_manera": "Las personas argentinas nativas o por opción pueden votar desde los 16 años si figuran en el padrón. A los 16 y 17 votar también es un deber, pero si no votan no hay sanción: por eso se lo llama voto optativo. Desde los 18, no votar sin justificación tiene sanción.",
+   "vida_real": "Dos amigas de 17 años: una va a votar y la otra no. La que no fue no recibe ninguna sanción, porque a esa edad no la hay.",
    "claves": [
     "optativo",
     "16 años",
@@ -738,7 +738,7 @@
    "clase": "ciu-4-04",
    "capsula": "c1",
    "boton": "Iniciativa y consulta popular",
-   "otra_manera": "Con la iniciativa popular, la ciudadanía junta firmas y presenta un proyecto de ley en Diputados. Con la consulta popular, se le pregunta a la ciudadanía: si es vinculante y gana el sí, el proyecto es ley; si no es vinculante, votar es optativo y el resultado no obliga.",
+   "otra_manera": "Con la iniciativa popular, la ciudadanía junta firmas y presenta un proyecto de ley en Diputados. Con la consulta popular, se le pregunta a la ciudadanía: si es vinculante, vota al menos el 35 % del padrón y gana el sí, el proyecto es ley; si no es vinculante, votar es optativo y el resultado no obliga.",
    "vida_real": "La iniciativa es la ciudadanía que propone; la consulta es el Estado que pregunta.",
    "claves": [
     "iniciativa",
@@ -765,7 +765,7 @@
    "clase": "ciu-4-04",
    "capsula": "c2",
    "boton": "Revocatoria y audiencia pública",
-   "otra_manera": "La revocatoria pide que un funcionario elegido deje el cargo por grave incumplimiento, y se inicia con al menos el 25 % del padrón. La audiencia pública es una reunión abierta para que la comunidad opine antes de una decisión.",
+   "otra_manera": "La revocatoria pide que un funcionario electivo de la provincia deje el cargo por grave incumplimiento, y se inicia con al menos el 25 % del padrón. La audiencia pública es una reunión abierta para que la comunidad opine antes de una decisión.",
    "vida_real": "Antes de aprobar una ley sobre ambiente, la Legislatura tiene que escuchar a la comunidad en una audiencia pública.",
    "claves": [
     "revocatoria",
@@ -837,8 +837,8 @@
    "clase": "ciu-4-05",
    "capsula": "c2",
    "boton": "La ley nacional y la de Santa Fe",
-   "otra_manera": "La Ley Nacional de Tránsito es la 24.449. Cada provincia adhiere y puede fijar reglas propias. Santa Fe adhiere con la Ley 13.133, que fija 18 años para cualquier licencia, aunque la ley nacional permite desde los 16 y 17.",
-   "vida_real": "En Santa Fe, la licencia se saca a los 18, la misma edad desde la que el voto es obligatorio.",
+   "otra_manera": "La Ley Nacional de Tránsito es la 24.449. Cada provincia adhiere y puede fijar reglas propias. Santa Fe adhiere con la Ley 13.133, que fija los 18 años como edad mínima para la licencia (21 para camiones o colectivos), aunque la ley nacional permite desde los 16 y 17.",
+   "vida_real": "En Santa Fe, la licencia de auto se saca a los 18, la misma edad desde la que el voto es obligatorio.",
    "claves": [
     "licencia",
     "edad",

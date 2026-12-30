@@ -24,7 +24,7 @@
     {
      "t": "imagen",
      "_imagen": true,
-     "src": "img/clases/len-4-03-aedo.svg",
+     "src": "img/clases/len-4-03-aedo.webp",
      "tipo": "grafico",
      "alt": "Ilustración: un aedo de pie, con una lira, recita frente a cuatro personas sentadas que lo escuchan, entre dos columnas griegas.",
      "epigrafe": "Un aedo recita de memoria: así circulaba la épica en la antigua Grecia. Ilustración elaborada para esta clase."
@@ -32,7 +32,7 @@
     {
      "t": "destacado",
      "titulo": "Un relato fundacional",
-     "texto": "Se dice que la épica es un **relato fundacional** porque cuenta historias que un pueblo considera parte de su origen y de su identidad. A través de sus héroes, muestra los **valores** que esa sociedad admiraba: la valentía, el honor, la astucia, la lealtad.\n\nLos griegos aprendían con los poemas de **Homero** qué era ser un héroe, cómo había que tratar a los dioses y cómo debía comportarse una persona de su comunidad."
+     "texto": "Se dice que la épica es un **relato fundacional** porque cuenta historias que un pueblo considera parte de su origen y de su identidad. A través de sus héroes, muestra los **valores** que esa sociedad admiraba: la valentía, el honor, la astucia, la lealtad. No cuenta hechos comprobados por la historia: es fundacional porque un pueblo se reconoce en esos relatos.\n\nLos griegos aprendían con los poemas de **Homero** qué era ser un héroe, cómo había que tratar a los dioses y cómo debía comportarse una persona de su comunidad."
     },
     {
      "t": "imagen",
@@ -42,7 +42,7 @@
      "animacion": "bajar",
      "alt": "Fotografía de un papiro antiguo, angosto y con agujeros, cubierto de renglones escritos a mano en letras griegas.",
      "epigrafe": "Papiro del siglo II después de Cristo, hallado en Oxirrinco (Egipto), con comentarios sobre el canto XXI de la Ilíada. Siglos después de nacer como relato oral, la Ilíada se copiaba y se estudiaba por escrito.",
-     "fuente": "Papiro de Oxirrinco 221 (autor desconocido), vía Wikimedia Commons (dominio público)."
+     "fuente": "[Papiro de Oxirrinco 221](https://commons.wikimedia.org/wiki/File:P._Oxy._221.jpg). Autor antiguo desconocido. Reproducción publicada por B. P. Grenfell y A. S. Hunt. Vía Wikimedia Commons. [Dominio público según Wikimedia Commons](https://commons.wikimedia.org/wiki/File:P._Oxy._221.jpg#Licensing)."
     },
     {
      "t": "comparar",
@@ -62,7 +62,7 @@
       ],
       [
        "Narrador",
-       "Cuenta en tercera persona, con tono solemne"
+       "En general, un narrador omnisciente en tercera persona, con tono solemne. En la _Odisea_, Odiseo cuenta él mismo una parte de su viaje, en primera persona."
       ],
       [
        "Verso y oralidad",
@@ -70,7 +70,7 @@
       ],
       [
        "Epítetos",
-       "Frases que acompañan siempre a un nombre: \"Aquiles, el de los pies ligeros\""
+       "Frases que destacan una cualidad de un personaje y se repiten muchas veces junto a su nombre: \"Aquiles, el de los pies ligeros\". Ayudaban a los aedos a recitar de memoria."
       ]
      ]
     },
@@ -104,10 +104,10 @@
      "t": "opcion",
      "pregunta": "¿Por qué se dice que la épica es un relato fundacional?",
      "opciones": [
-      "Porque cuenta el origen de un pueblo",
-      "Porque se escribió el día en que se fundó una ciudad",
+      "Porque muestra la identidad y los valores de un pueblo",
+      "Porque cuenta hechos históricos comprobados",
       "Porque siempre termina bien para el héroe",
-      "Porque la escribieron los mismos dioses"
+      "Porque se escribió para representarse en un teatro"
      ],
      "correcta": 0,
      "explicacion": "A través de sus héroes, la épica muestra lo que una sociedad admiraba.",
@@ -130,7 +130,7 @@
     {
      "t": "completar",
      "consigna": "Completá el texto con las palabras que corresponden.",
-     "texto": "La épica cuenta las [[hazañas]] de un héroe, muchas veces con la intervención de los [[dioses]]. Nació como un relato [[oral]]: los aedos la recitaban de memoria. Es un relato [[fundacional]] porque muestra el origen y los valores de un pueblo.",
+     "texto": "La épica cuenta las [[hazañas]] de un héroe, muchas veces con la intervención de los [[dioses]]. Nació como un relato [[oral]]: los aedos la recitaban de memoria. Es un relato [[fundacional]] porque muestra la identidad y los valores de un pueblo.",
      "distractores": [
       "derrotas",
       "escrito",
@@ -172,7 +172,7 @@
     },
     {
      "tipo": "vf",
-     "texto": "Un epíteto es una frase que acompaña siempre a un nombre.",
+     "texto": "Un epíteto es una frase que destaca una cualidad de un personaje y se repite junto a su nombre.",
      "respuesta": true,
      "explicacion": "Por ejemplo: \"Aquiles, el de los pies ligeros\"."
     },
@@ -196,7 +196,7 @@
     },
     {
      "tipo": "mc",
-     "pregunta": "¿Quién es el autor de la Ilíada y la Odisea, según la tradición?",
+     "pregunta": "¿Quién es el autor de la _Ilíada_ y la _Odisea_, según la tradición?",
      "opciones": [
       "Homero",
       "Sófocles",
@@ -204,7 +204,7 @@
       "Dioniso"
      ],
      "correcta": 0,
-     "explicacion": "Sófocles escribió tragedias, como Antígona."
+     "explicacion": "Sófocles escribió tragedias, como _Antígona_."
     },
     {
      "tipo": "mc",
@@ -223,7 +223,7 @@
      "pregunta": "¿Qué valores muestra la épica?",
      "opciones": [
       "Valentía, honor, astucia y lealtad",
-      "Pereza, egoísmo y miedo",
+      "La comodidad y la vida tranquila",
       "La riqueza por encima de cualquier valor",
       "La obediencia ciega al rey"
      ],
@@ -232,7 +232,7 @@
     },
     {
      "tipo": "mc",
-     "pregunta": "¿En qué persona cuenta el narrador de la épica?",
+     "pregunta": "En general, ¿en qué persona cuenta el narrador de la épica?",
      "opciones": [
       "En tercera persona",
       "En primera persona",
@@ -240,7 +240,7 @@
       "En segunda persona"
      ],
      "correcta": 0,
-     "explicacion": "Con un tono solemne."
+     "explicacion": "Es un narrador omnisciente, con tono solemne. En la _Odisea_, Odiseo cuenta en primera persona una parte de su viaje."
     },
     {
      "tipo": "mc",
@@ -264,7 +264,7 @@
       "Un dato"
      ],
      "correcta": 0,
-     "explicacion": "Acompaña siempre al nombre del héroe."
+     "explicacion": "Destaca una cualidad del héroe y se repite muchas veces junto a su nombre."
     }
    ],
    "palabras": [
@@ -286,7 +286,7 @@
     },
     {
      "palabra": "EPÍTETO",
-     "pista": "Frase que acompaña siempre a un nombre."
+     "pista": "Frase que destaca una cualidad de un personaje: \"el de los pies ligeros\"."
     },
     {
      "palabra": "HAZAÑA",
@@ -334,12 +334,12 @@
     {
      "t": "texto",
      "titulo": "La Ilíada: la guerra de Troya",
-     "texto": "La **Ilíada** cuenta una parte de la **guerra de Troya**, en la que los griegos sitiaron durante años esa ciudad. No cuenta toda la guerra: se concentra en unos pocos días del último año y en un tema, **la cólera de Aquiles**, el más fuerte de los guerreros griegos.\n\nAquiles se enoja con el jefe de los griegos y deja de combatir. Cuando el troyano **Héctor** mata a su amigo Patroclo, Aquiles vuelve a la lucha y mata a Héctor. La obra termina con el rey de Troya, **Príamo**, que le pide a Aquiles el cuerpo de su hijo para darle sepultura."
+     "texto": "La _**Ilíada**_ cuenta una parte de la **guerra de Troya**, en la que los griegos sitiaron durante años esa ciudad. No cuenta toda la guerra: se concentra en unos pocos días del último año y en un tema, **la cólera de Aquiles**, el más fuerte de los guerreros griegos.\n\nAquiles se enoja con el jefe de los griegos y deja de combatir. Cuando el troyano **Héctor** mata a su amigo Patroclo, Aquiles vuelve a la lucha y mata a Héctor. La obra termina con el rey de Troya, **Príamo**, que le pide a Aquiles el cuerpo de su hijo para darle sepultura."
     },
     {
      "t": "texto",
      "titulo": "La Odisea: el regreso a casa",
-     "texto": "La **Odisea** cuenta el regreso de **Odiseo** (también llamado **Ulises**) a su isla, **Ítaca**, después de la guerra de Troya. El viaje dura **diez años**, porque el dios del mar, Poseidón, le pone obstáculos.\n\nMientras tanto, en Ítaca, su esposa **Penélope** y su hijo **Telémaco** lo esperan, rodeados de pretendientes que quieren casarse con ella y quedarse con el reino. Al final, Odiseo llega disfrazado de mendigo, vence a los pretendientes y recupera su hogar."
+     "texto": "La _**Odisea**_ cuenta el regreso de **Odiseo** (también llamado **Ulises**) a su isla, **Ítaca**, después de la guerra de Troya. El viaje dura **diez años**, porque el dios del mar, Poseidón, le pone obstáculos.\n\nMientras tanto, en Ítaca, su esposa **Penélope** y su hijo **Telémaco** lo esperan, rodeados de pretendientes que quieren casarse con ella y quedarse con el reino. Al final, Odiseo llega disfrazado de mendigo, vence a los pretendientes y recupera su hogar."
     },
     {
      "t": "imagen",
@@ -349,7 +349,7 @@
      "animacion": "recorrer",
      "alt": "Fotografía de un mosaico romano alargado: en el centro, un barco con la vela desplegada y un hombre de barba atado al mástil, rodeado de marineros con escudos. A la derecha, sobre las rocas, tres sirenas con alas y patas de ave tocan instrumentos. A la izquierda, otro barco más chico con un pescador.",
      "epigrafe": "Ulises atado al mástil frente a las sirenas. Es un mosaico romano del siglo III, hallado en Dougga (Túnez), que hoy está en el Museo del Bardo. Muestra que la Odisea se siguió contando muchos siglos después de Homero. En la parte 3 vas a leer este episodio.",
-     "fuente": "Foto: Dennis G. Jarvis, CC BY-SA 2.0, vía Wikimedia Commons."
+     "fuente": "[Mosaico de Ulises y las sirenas, Museo del Bardo](https://commons.wikimedia.org/wiki/File:Bardo_Mosaic_Ulysses.jpg). Dennis G. Jarvis (fotografía). Vía Wikimedia Commons. [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/deed.es)."
     },
     {
      "t": "comparar",
@@ -385,7 +385,7 @@
     {
      "t": "dato",
      "titulo": "Una historia que empieza por la mitad",
-     "texto": "La Odisea no empieza por el principio del viaje: arranca cuando Odiseo lleva años lejos de casa, y lo anterior se cuenta después, cuando él mismo lo relata. Empezar una historia por la mitad se llama comenzar **in medias res**, una expresión en latín."
+     "texto": "La _Odisea_ no empieza por el principio del viaje: arranca cuando Odiseo lleva años lejos de casa, y lo anterior se cuenta después, cuando él mismo lo relata. Empezar una historia por la mitad se llama comenzar **in medias res**, una expresión en latín."
     },
     {
      "t": "ordenar",
@@ -473,7 +473,7 @@
    "juegos": [
     {
      "tipo": "vf",
-     "texto": "La Ilíada cuenta toda la guerra de Troya, desde el principio.",
+     "texto": "La _Ilíada_ cuenta toda la guerra de Troya, desde el principio.",
      "respuesta": false,
      "explicacion": "Se concentra en unos pocos días del último año y en la cólera de Aquiles."
     },
@@ -497,19 +497,19 @@
     },
     {
      "tipo": "vf",
-     "texto": "La Odisea empieza in medias res, por la mitad de la historia.",
+     "texto": "La _Odisea_ empieza in medias res, por la mitad de la historia.",
      "respuesta": true,
      "explicacion": "Lo anterior se cuenta después."
     },
     {
      "tipo": "vf",
-     "texto": "Aquiles mata a Héctor en la Ilíada.",
+     "texto": "Aquiles mata a Héctor en la _Ilíada_.",
      "respuesta": true,
      "explicacion": "Después de que Héctor mata a su amigo Patroclo."
     },
     {
      "tipo": "mc",
-     "pregunta": "¿Quién es el héroe de la Odisea?",
+     "pregunta": "¿Quién es el héroe de la _Odisea_?",
      "opciones": [
       "Odiseo",
       "Aquiles",
@@ -537,7 +537,7 @@
      "opciones": [
       "Disfrazado de mendigo",
       "Con un gran ejército",
-      "Volando",
+      "Junto a Penélope, que lo fue a buscar",
       "En el caballo de Troya"
      ],
      "correcta": 0,
@@ -688,7 +688,7 @@
       "animacion": "acercar",
       "alt": "Fotografía de una vasija griega negra con figuras anaranjadas: un barco con remeros y un hombre atado al mástil. Sobre una roca hay una sirena con cuerpo de pájaro y cabeza de mujer, y otra cae de cabeza hacia el barco.",
       "epigrafe": "Odiseo y las sirenas en una vasija griega de figuras rojas, pintada hacia el año 480 antes de Cristo. Está en el Museo Británico (Londres).",
-      "fuente": "Foto: ArchaiOptix, CC BY-SA 4.0, vía Wikimedia Commons."
+      "fuente": "[Odiseo y las sirenas, vasija del Pintor de las Sirenas](https://commons.wikimedia.org/wiki/File:Siren_Painter_ARV_289_1_Odysseus_and_the_Sirens_-_three_erotes_%2801%29.jpg). ArchaiOptix (fotografía). Vía Wikimedia Commons. [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.es). Imagen recortada para mostrar la vasija."
      },
      "preguntas": [
       {
@@ -815,7 +815,7 @@
     "instruccion": "Analizá al héroe del relato épico que leíste y su viaje. Hacelo con el relato épico que trabajaste con tu docente. Si no te indicaron ninguno, usá la Odisea, el ejemplo de esta clase. Explicá qué tipo de héroe es, qué valores muestra y cómo se ven en su recorrido la partida, las pruebas y el regreso.",
     "guia": [
      "¿Qué tiene de extraordinario el héroe?",
-     "¿Se destaca por la fuerza, por la astucia o por otro valor? Dá un ejemplo.",
+     "¿Se destaca por la fuerza, por la astucia o por otro valor? Da un ejemplo.",
      "¿Cuál es su partida?",
      "¿Qué pruebas enfrenta?",
      "¿Cómo es su regreso? ¿Cambió algo en él?",
@@ -1007,7 +1007,7 @@
   },
   {
    "palabra": "Epíteto",
-   "definicion": "Frase que acompaña siempre a un nombre: \"Aquiles, el de los pies ligeros\"."
+   "definicion": "Frase que destaca una cualidad de un personaje y se repite muchas veces junto a su nombre: \"Aquiles, el de los pies ligeros\"."
   },
   {
    "palabra": "Héroe épico",
@@ -1020,20 +1020,6 @@
   {
    "palabra": "In medias res",
    "definicion": "Empezar a contar una historia por la mitad."
-  }
- ],
- "errores_frecuentes": [
-  {
-   "error": "Pensar que la Ilíada cuenta toda la guerra de Troya.",
-   "aclaracion": "Se concentra en unos pocos días del último año y en la cólera de Aquiles."
-  },
-  {
-   "error": "Confundir la épica con la tragedia porque las dos son griegas.",
-   "aclaracion": "La épica es narrativa (un narrador cuenta); la tragedia es dramática (se representa)."
-  },
-  {
-   "error": "Creer que un héroe solo puede ser fuerte.",
-   "aclaracion": "Odiseo es un héroe por su astucia."
   }
  ],
  "para_ir_mas_alla": {

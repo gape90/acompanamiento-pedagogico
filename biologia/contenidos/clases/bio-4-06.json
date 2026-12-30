@@ -41,7 +41,7 @@
      "src": "img/clases/bio-4-06-nervioso.svg",
      "tipo": "grafico",
      "alt": "Ilustración de una persona de frente con su sistema nervioso. En color crema, el sistema nervioso central: el encéfalo, dentro de la cabeza, y la médula espinal, que baja por la espalda. En celeste, el sistema nervioso periférico: los nervios que salen de la médula y llegan a los brazos, el tronco y las piernas. Un punto luminoso recorre un acto reflejo: sube por un nervio desde la mano hasta la médula y vuelve hacia el brazo.",
-     "epigrafe": "Ilustración: Medium69 y Jmarchn, CC BY-SA 4.0, vía Wikimedia Commons. Adaptada para esta clase.",
+     "epigrafe": "[Sistema nervioso](https://commons.wikimedia.org/wiki/File:Nervous_system_diagram-es.svg). Ilustración: Medium69 y Jmarchn, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.es), vía Wikimedia Commons. Se quitaron los rótulos originales y se agregaron otros para esta clase; esta versión adaptada se comparte con la misma licencia.",
      "src_movil": "img/clases/bio-4-06-nervioso-movil.svg",
      "animacion": "svg",
      "_imagen": true
@@ -377,7 +377,7 @@
     {
      "t": "texto",
      "titulo": "El tejido nervioso",
-     "texto": "El sistema nervioso está formado por **tejido nervioso**, que tiene dos tipos de células:\n\nLas **neuronas**, que reciben y transmiten mensajes.\n\nLas **células de la glía**, que en el encéfalo son tan numerosas como las neuronas. No transmiten mensajes: las sostienen, las alimentan, las protegen y forman la vaina de mielina.\n\nCuando se forma el embrión, el tejido nervioso se origina en su capa más externa, el **ectodermo**. De esa misma capa sale también la capa externa de la piel."
+     "texto": "El sistema nervioso está formado por **tejido nervioso**, que tiene dos tipos de células:\n\nLas **neuronas**, que reciben y transmiten mensajes.\n\nLas **células de la glía**, que en el encéfalo son tan numerosas como las neuronas. No transmiten impulsos nerviosos, pero sostienen, alimentan y protegen a las neuronas, algunas forman la vaina de mielina y todas participan en la comunicación entre ellas.\n\nCuando se forma el embrión, el tejido nervioso se origina en su capa más externa, el **ectodermo**. De esa misma capa sale también la capa externa de la piel."
     },
     {
      "t": "imagen",
@@ -385,7 +385,7 @@
      "src": "img/clases/bio-4-06-neurona.svg",
      "tipo": "grafico",
      "alt": "Ilustración de una neurona. A la izquierda, el cuerpo celular, con el núcleo y los organelos, rodeado de dendritas muy ramificadas. Del cuerpo sale un axón largo, cubierto por tramos de vaina de mielina, que termina en varias ramitas: los terminales del axón. Un punto luminoso recorre el axón desde el cuerpo celular hasta los terminales. Detrás, en gris, se ven otras neuronas.",
-     "epigrafe": "Ilustración: Mariana Ruiz Villarreal (LadyofHats), dominio público, vía Wikimedia Commons. Adaptada para esta clase.",
+     "epigrafe": "[Neurona](https://commons.wikimedia.org/wiki/File:Complete_neuron_cell_diagram_es.svg). Ilustración: Mariana Ruiz Villarreal (LadyofHats), dominio público, vía Wikimedia Commons. Adaptada para esta clase.",
      "src_movil": "img/clases/bio-4-06-neurona-movil.svg",
      "animacion": "svg",
      "_imagen": true
@@ -416,7 +416,7 @@
        "b": "Aísla el axón y acelera el mensaje"
       }
      ],
-     "explicacion": "El mensaje entra por las dendritas, pasa por el cuerpo celular y sale por el axón, que en muchas neuronas está cubierto de mielina.",
+     "explicacion": "Las dendritas reciben las señales, y el impulso nervioso se propaga por el axón, que en muchas neuronas está cubierto de mielina.",
      "pista": "Releé el texto Las partes de una neurona y mirá el dibujo."
     },
     {
@@ -440,20 +440,44 @@
     },
     {
      "t": "texto",
+     "titulo": "¿Se regenera el tejido nervioso?",
+     "texto": "Durante mucho tiempo se pensó que el tejido nervioso no podía regenerarse. Hoy se sabe que esa incapacidad es **aparente**, es decir, no total. Las neuronas maduras no se dividen, y por eso una lesión en el encéfalo o en la médula espinal suele dejar secuelas.\n\nEn cambio, los **nervios** del sistema periférico pueden repararse en parte: si el cuerpo celular de la neurona queda sano, el axón cortado puede volver a crecer, guiado por células de la glía."
+    },
+    {
+     "t": "verificar",
+     "etiqueta": "Completá el dato",
+     "consigna": "¿En qué parte del sistema nervioso un axón cortado puede volver a crecer?",
+     "respuesta": "periférico",
+     "acepta": [
+      "periferico",
+      "el periferico",
+      "sistema nervioso periferico",
+      "el sistema nervioso periferico",
+      "snp",
+      "en el periferico",
+      "en el sistema nervioso periferico"
+     ],
+     "formato": "Escribí una o dos palabras.",
+     "explicacion": "En el sistema nervioso periférico, si el cuerpo celular queda sano, el axón cortado puede volver a crecer.",
+     "pista1": "Releé qué pasa con los nervios después de una lesión. ¿A qué parte del sistema nervioso pertenecen los nervios?",
+     "relee": "Releé el texto ¿Se regenera el tejido nervioso?"
+    },
+    {
+     "t": "texto",
      "titulo": "El impulso nervioso",
-     "texto": "El mensaje que recorre una neurona se llama **impulso nervioso**. Es una señal eléctrica que viaja siempre en el mismo sentido: entra por las dendritas, pasa por el cuerpo celular y sale por el axón.\n\nEn los axones con **mielina**, el impulso salta de un espacio sin mielina al siguiente y avanza mucho más rápido: puede superar los 100 metros por segundo. Por eso sentís el pisotón casi al instante."
+     "texto": "El mensaje que recorre una neurona se llama **impulso nervioso**. Es una señal eléctrica. Las dendritas reciben señales de otras células. Si se genera un impulso nervioso, este se propaga por el axón hasta sus terminales.\n\nEn los axones con **mielina**, el impulso salta de un espacio sin mielina al siguiente y avanza mucho más rápido: puede superar los 100 metros por segundo. Por eso sentís el pisotón casi al instante."
     },
     {
      "t": "texto",
      "titulo": "La sinapsis",
-     "texto": "Las neuronas no se tocan. Entre el final de un axón y la célula siguiente queda un espacio muy pequeño. A esa zona de comunicación se la llama **sinapsis**. Como la señal eléctrica no puede saltar ese espacio, el mensaje pasa con ayuda de unas sustancias químicas: los **neurotransmisores**. Seguí el paso a paso."
+     "texto": "La zona de comunicación entre una neurona y la célula siguiente se llama **sinapsis**. La mayoría de las sinapsis son químicas, como la del esquema: las neuronas no llegan a tocarse y entre el final del axón y la célula siguiente queda un espacio muy pequeño. Como la señal eléctrica no puede saltar ese espacio, el mensaje pasa con ayuda de unas sustancias químicas: los **neurotransmisores**. También hay sinapsis eléctricas, menos frecuentes, en las que las células están unidas. Seguí el paso a paso."
     },
     {
      "t": "etapas",
      "svg": "img/clases/bio-4-06-sinapsis.svg",
      "consigna": "Avanzá con el botón Siguiente y mirá qué cambia en el dibujo en cada paso.",
      "alt": "Dibujo de una sinapsis. Arriba, el final del axón de la neurona que envía el mensaje, con vesículas llenas de neurotransmisores. Abajo, la neurona que recibe, con receptores en su superficie. Entre las dos queda un espacio muy pequeño, el espacio sináptico.",
-     "fuente": "Ilustración: Thomas Splettstoesser (www.scistyle.com), CC BY-SA 4.0, vía Wikimedia Commons. Adaptada para esta clase.",
+     "fuente": "[Sinapsis](https://commons.wikimedia.org/wiki/File:SynapseSchematic_unlabeled.svg). Ilustración: Thomas Splettstoesser ([www.scistyle.com](https://www.scistyle.com)), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.es), vía Wikimedia Commons. Se agregaron rótulos en castellano y animación; esta versión adaptada se comparte con la misma licencia.",
      "etapas": [
       {
        "titulo": "Llega el impulso",
@@ -468,16 +492,16 @@
        "texto": "Los neurotransmisores cruzan el espacio y se unen a los **receptores** de la neurona que recibe, como una llave que entra en su cerradura."
       },
       {
-       "titulo": "Nace un nuevo impulso",
-       "texto": "Esa unión genera un nuevo impulso eléctrico en la neurona que recibe, y el mensaje sigue su camino. Después, los neurotransmisores se retiran del espacio y la sinapsis queda lista para el próximo mensaje."
+       "titulo": "La neurona siguiente responde",
+       "texto": "Esa unión puede favorecer o frenar que la neurona que recibe genere un nuevo impulso. Cuando lo favorece, el mensaje sigue su camino. Después, los neurotransmisores se retiran del espacio y la sinapsis queda lista para el próximo mensaje."
       }
      ]
     },
     {
      "t": "completar",
      "consigna": "Completá el texto con las palabras que corresponden.",
-     "texto": "El impulso nervioso es una señal [[eléctrica]] que recorre la neurona. Cuando llega al final del axón, se liberan [[neurotransmisores]] en el espacio sináptico. Estas sustancias se unen a los [[receptores]] de la neurona siguiente, que genera un nuevo impulso. A esa zona de comunicación se la llama [[sinapsis]].",
-     "explicacion": "El mensaje es eléctrico dentro de la neurona y químico en la sinapsis.",
+     "texto": "El impulso nervioso es una señal [[eléctrica]] que recorre la neurona. Cuando llega al final del axón, se liberan [[neurotransmisores]] en el espacio sináptico. Estas sustancias se unen a los [[receptores]] de la neurona siguiente, y pueden favorecer o frenar que genere un nuevo impulso. A esa zona de comunicación se la llama [[sinapsis]].",
+     "explicacion": "El mensaje es eléctrico dentro de la neurona y químico en la sinapsis química, la más frecuente.",
      "pista": "Si no te acordás, volvé a recorrer el paso a paso de la sinapsis."
     },
     {
@@ -490,7 +514,7 @@
      "consigna": "Leé cada afirmación y marcá si es verdadera o falsa.",
      "afirmaciones": [
       {
-       "texto": "En la sinapsis, las dos neuronas se tocan.",
+       "texto": "En una sinapsis química, las dos neuronas se tocan.",
        "v": false,
        "explicacion": "Queda un espacio muy pequeño entre ellas: el espacio sináptico."
       },
@@ -502,7 +526,7 @@
       {
        "texto": "Las células de la glía transmiten los impulsos nerviosos.",
        "v": false,
-       "explicacion": "Sostienen, alimentan y protegen a las neuronas, y forman la mielina."
+       "explicacion": "Sostienen, alimentan y protegen a las neuronas, y algunas forman la mielina."
       },
       {
        "texto": "El tejido nervioso se origina en el ectodermo del embrión.",
@@ -514,7 +538,7 @@
     {
      "t": "destacado",
      "titulo": "Para recordar",
-     "texto": "El tejido nervioso tiene **neuronas** y **células de la glía**, y se origina en el **ectodermo**. La neurona tiene **dendritas**, **cuerpo celular** y **axón**, muchas veces cubierto de **mielina**. Según su tarea, las neuronas son **sensitivas**, **motoras** o **de asociación**. El **impulso nervioso** es una señal eléctrica; en la **sinapsis** el mensaje pasa con **neurotransmisores**, que se unen a los **receptores** de la neurona siguiente."
+     "texto": "El tejido nervioso tiene **neuronas** y **células de la glía**, y se origina en el **ectodermo**. La neurona tiene **dendritas**, **cuerpo celular** y **axón**, muchas veces cubierto de **mielina**. Según su tarea, las neuronas son **sensitivas**, **motoras** o **de asociación**. El **impulso nervioso** es una señal eléctrica; en la **sinapsis química** el mensaje pasa con **neurotransmisores**, que se unen a los **receptores** de la neurona siguiente."
     },
     {
      "t": "revelar",
@@ -566,13 +590,13 @@
     },
     {
      "tipo": "vf",
-     "texto": "Las células de la glía forman la vaina de mielina.",
+     "texto": "Algunas células de la glía forman la vaina de mielina.",
      "respuesta": true,
      "explicacion": "Además sostienen, alimentan y protegen a las neuronas."
     },
     {
      "tipo": "mc",
-     "pregunta": "¿Por dónde sale el impulso nervioso de la neurona?",
+     "pregunta": "¿Por dónde se propaga el impulso nervioso hasta los terminales?",
      "opciones": [
       "Por el axón",
       "Por las dendritas",
@@ -580,7 +604,7 @@
       "Por la glía"
      ],
      "correcta": 0,
-     "explicacion": "Entra por las dendritas y sale por el axón."
+     "explicacion": "Las dendritas reciben señales; el impulso se propaga por el axón."
     },
     {
      "tipo": "mc",
@@ -592,7 +616,7 @@
       "Dendrita"
      ],
      "correcta": 0,
-     "explicacion": "Las neuronas no se tocan: queda un espacio."
+     "explicacion": "En la sinapsis química, entre las dos células queda un espacio muy pequeño."
     },
     {
      "tipo": "mc",
@@ -686,7 +710,7 @@
      "tipo": "vf",
      "texto": "El impulso nervioso viaja dentro de la neurona como una señal eléctrica.",
      "respuesta": true,
-     "explicacion": "En la sinapsis, en cambio, el mensaje es químico."
+     "explicacion": "En la sinapsis química, en cambio, el mensaje lo llevan los neurotransmisores."
     },
     {
      "tipo": "mc",
@@ -1024,7 +1048,7 @@
   },
   {
    "palabra": "Sinapsis",
-   "definicion": "Zona de comunicación entre dos neuronas, donde el mensaje pasa con neurotransmisores."
+   "definicion": "Zona de comunicación entre dos neuronas. En la mayoría, la química, el mensaje pasa con neurotransmisores."
   },
   {
    "palabra": "Neurotransmisor",
@@ -1033,20 +1057,6 @@
   {
    "palabra": "Consumo problemático",
    "definicion": "Consumo, con o sin sustancias, que afecta la salud física o psíquica o las relaciones de una persona."
-  }
- ],
- "errores_frecuentes": [
-  {
-   "error": "Todas las respuestas del cuerpo las decide el cerebro.",
-   "aclaracion": "En los actos reflejos, la respuesta no espera la decisión del cerebro; en muchos, como al apartar la mano de algo caliente, sale de la médula espinal."
-  },
-  {
-   "error": "Las neuronas están pegadas unas a otras.",
-   "aclaracion": "Entre ellas queda un espacio muy pequeño; el mensaje lo cruza con neurotransmisores."
-  },
-  {
-   "error": "Solo las drogas ilegales generan consumos problemáticos.",
-   "aclaracion": "También pueden generarlos sustancias legales, como el alcohol y el tabaco, y conductas como las apuestas."
   }
  ],
  "para_ir_mas_alla": {

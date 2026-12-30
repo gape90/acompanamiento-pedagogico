@@ -1,14 +1,13 @@
 {
   "version": "ingles-1",
-  "fuente": "Escuela orientada: Diseño Curricular de Educación Secundaria Orientada, Res. 2630/14, Anexo III, Lengua y Cultura Extranjera, 4.º año (áreas de experiencia). El diseño no fija los recursos gramaticales: los eligió el equipo para cada área. Escuela técnica: Lengua Extranjera (Inglés), 4.º año de la Modalidad Técnico Profesional.",
+  "fuente": "Diseño Curricular de Educación Secundaria Orientada, Res. 2630/14, Anexo III, Lengua y Cultura Extranjera, 4.º año (áreas de experiencia). El diseño no fija los recursos gramaticales: los eligió el equipo para cada área.",
   "espacios": [
     {
       "id": "lengua-extranjera",
       "nombre": "Lengua Extranjera Inglés",
       "habilitado": true,
       "modalidades": [
-        "orientada",
-        "tecnica"
+        "orientada"
       ]
     }
   ],
@@ -48,8 +47,7 @@
           "Verbos regulares en pasado: escritura y pronunciación de -ed",
           "Verbos irregulares, was y were, negaciones y preguntas",
           "Biografías de inventores e inventoras"
-        ],
-        "en_construccion": true
+        ]
       },
       {
         "id": "e4",
@@ -61,8 +59,7 @@
           "Pasado continuo: was y were + -ing",
           "Pasado continuo y pasado simple juntos: when y while",
           "Relatos de hechos y descubrimientos"
-        ],
-        "en_construccion": true
+        ]
       },
       {
         "id": "e5",
@@ -75,8 +72,7 @@
           "Comparar el pasado y el presente",
           "La comunicación antes y ahora",
           "Escribir sobre los cambios en la vida cotidiana"
-        ],
-        "en_construccion": true
+        ]
       },
       {
         "id": "e6",
@@ -88,8 +84,7 @@
           "Comparativos: -er, more y than",
           "Superlativos: the -est, the most; as … as",
           "Describir lugares y personas comparando"
-        ],
-        "en_construccion": true
+        ]
       },
       {
         "id": "e7",
@@ -101,8 +96,7 @@
           "El correo formal y el informal",
           "Pedir, ofrecer e invitar: can, could, would you like",
           "Normas para comunicarse en línea"
-        ],
-        "en_construccion": true
+        ]
       },
       {
         "id": "e8",
@@ -114,8 +108,7 @@
           "Presente perfecto: have y has + participio",
           "Ever, never, already y yet",
           "Una encuesta sobre el uso de la tecnología"
-        ],
-        "en_construccion": true
+        ]
       }
     ]
   }

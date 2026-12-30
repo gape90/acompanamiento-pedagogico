@@ -59,7 +59,7 @@
      "tipo": "foto",
      "alt": "Un gran edificio de oficinas de vidrio y metal, con forma curva, frente a una plaza con bancos de madera; a la izquierda flamean banderas azules.",
      "epigrafe": "El edificio Berlaymont, sede de la Comisión Europea, en Bruselas (Bélgica), en 2019.",
-     "fuente": "Foto: Daniel from Glasgow, CC BY 2.0, vía Wikimedia Commons. Imagen reducida.",
+     "fuente": "[Berlaymont building, Brussels](https://commons.wikimedia.org/wiki/File:Berlaymont_building,_Brussels_%2848105146212%29.jpg). Daniel from Glasgow. [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/).",
      "animacion": "recorrer"
     },
     {
@@ -374,7 +374,7 @@
      "tipo": "foto",
      "alt": "Interior de una fábrica: carrocerías de autos pequeños y redondeados cuelgan de una línea de montaje y bajan hasta los chasis, mientras algunos trabajadores las ajustan.",
      "epigrafe": "La línea de montaje de Volkswagen en Wolfsburgo (Alemania), en 1960, pocos años después del Tratado de Roma. La industria automotriz sigue siendo una de las especialidades alemanas.",
-     "fuente": "Foto: Roger Wollstadt, CC BY-SA 2.0, vía Wikimedia Commons.",
+     "fuente": "[Volkswagen Assembly Line in Wolfsburg (1960)](https://commons.wikimedia.org/wiki/File:Volkswagen_Assembly_Line_in_Wolfsburg_%281960%29.jpg). Roger Wollstadt. [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/).",
      "animacion": "acercar"
     },
     {
@@ -384,7 +384,7 @@
      "tipo": "foto",
      "alt": "Un invernadero de vidrio muy largo junto a un canal donde flotan barcas; el vidrio se refleja en el agua.",
      "epigrafe": "Invernaderos en Poeldijk (Países Bajos), en 2021. En un país chico, con poca tierra, la producción bajo vidrio permite cultivar todo el año.",
-     "fuente": "Foto: Michielverbeek, CC BY-SA 4.0, vía Wikimedia Commons. Imagen reducida.",
+     "fuente": "[Invernaderos de Poeldijk](https://commons.wikimedia.org/wiki/File:Poeldijk,_kassen_aan_de_Wateringseweg_IMG_0900_2021-09-05_16.41.jpg). Michielverbeek. [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).",
      "animacion": "alejar"
     },
     {
@@ -1012,20 +1012,6 @@
   {
    "palabra": "Política Agrícola Común",
    "definicion": "Apoyo económico de la UE a los productores rurales, desde 1962."
-  }
- ],
- "errores_frecuentes": [
-  {
-   "error": "Todos los países de la UE usan el euro.",
-   "aclaracion": "Lo usan 21 de los 27 miembros."
-  },
-  {
-   "error": "La especialización beneficia por igual a todas las regiones.",
-   "aclaracion": "Hay regiones que ganan y regiones que pierden; por eso existen los desequilibrios regionales."
-  },
-  {
-   "error": "Las políticas europeas no tienen nada que ver con la Argentina.",
-   "aclaracion": "La PAC influye en el mercado mundial de alimentos, donde también vende la Argentina."
   }
  ],
  "para_ir_mas_alla": {

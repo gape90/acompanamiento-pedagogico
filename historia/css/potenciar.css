@@ -1305,6 +1305,25 @@ html.vis-baja .modal.juego.jg-antes .ad-pie{min-height:30px;padding-bottom:6px}
   .modal-fondo .modal.juego.jg-antes .modal-cab h3,.modal-fondo .modal.juego.jg-basket .modal-cab h3,.modal-fondo .modal.juego.jg-error .modal-cab h3,.modal-fondo .modal.juego.jg-autos .modal-cab h3{font-size:.96rem}
 }
 
+/* ===== Aviso para avanzar con actividades sin realizar (js/aviso.js) ===== */
+.aviso-avance .modal{max-width:460px;text-align:center}
+.aviso-avance h3{margin:0 0 8px;color:var(--sf-rojo, #C52F78)}
+.aviso-avance p{margin:0 0 16px}
+.aviso-avance .acciones{justify-content:center;flex-wrap:wrap;gap:10px}
+
+/* Fotos verticales (por ejemplo, el Obelisco en construcción): más angostas y centradas */
+.fig-vertical{max-width:380px;margin-left:auto;margin-right:auto}
+
+/* TP en el celular: el menú de partes va plegado y no queda fijo sobre el contenido */
+.tp-menu-abrir{display:none!important}
+@media(max-width:860px){
+  .tp-menu{position:static;padding:8px}
+  .tp-menu-abrir{display:flex!important;background:var(--lavanda)!important}
+  .tp-menu-abrir small{display:block;font-weight:600;color:var(--tinta-suave);font-size:.85rem;margin-top:2px}
+  .tp-menu .tp-menu-lista{display:none;margin-top:6px}
+  .tp-menu.abierto .tp-menu-lista{display:block}
+  .tp-menu.abierto .tp-menu-abrir .estado{transform:rotate(180deg)}
+}
 
 /* Sitio acompanamiento-pedagogico: botón a la página de inicio */
 .barra-inicio{background:#E4E4EA;padding:8px 22px;display:flex;justify-content:flex-start}

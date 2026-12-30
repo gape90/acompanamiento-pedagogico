@@ -27,7 +27,7 @@
           "tipo": "ilustracion",
           "src": "img/clases/ciu-4-01-plaza.webp",
           "animacion": "acercar",
-          "alt": "Ilustración de noche en una plaza de pueblo. Bajo un farol apagado, cinco vecinos y vecinas de distintas edades conversan preocupados: un hombre, una señora mayor, un adolescente con mochila, una mujer y un hombre con anteojos que explica algo con las manos.",
+          "alt": "Ilustración de noche en una plaza de pueblo. Bajo un farol roto, con la caja de cables abierta, cinco vecinos y vecinas de distintas edades conversan preocupados: un hombre, una señora mayor, un adolescente con mochila, una mujer y un hombre con anteojos que explica algo con las manos.",
           "epigrafe": "Ilustración elaborada para esta clase."
         },
         {
@@ -459,7 +459,7 @@
           "animacion": "acercar",
           "alt": "Retrato en blanco y negro de un hombre de barba, con traje oscuro y cuello blanco, que mira de frente.",
           "epigrafe": "Max Weber, sociólogo alemán, en 1918.",
-          "fuente": "Ernst Gottmann (1918), dominio público, vía Wikimedia Commons. Recortada para esta clase"
+          "fuente": "[Max Weber (1918)](https://commons.wikimedia.org/wiki/File:Max_Weber,_1918.jpg). Ernst Gottmann. Wikimedia Commons. [Dominio público según la ficha](https://commons.wikimedia.org/wiki/File:Max_Weber,_1918.jpg#Licensing). Retrato recortado para el aula."
         },
         {
           "t": "imagen",
@@ -794,7 +794,7 @@
           "animacion": "recorrer",
           "alt": "Fotografía del edificio del Congreso de la Nación, con una gran cúpula verde, columnas y estatuas. En la vereda camina gente y por la calle pasan autos.",
           "epigrafe": "Palacio del Congreso de la Nación, en la Ciudad de Buenos Aires. Ahí funciona el Poder Legislativo.",
-          "fuente": "Felipe Restrepo Acosta (2019), CC BY-SA 4.0, vía Wikimedia Commons"
+          "fuente": "[Palacio del Congreso de la Nación Argentina, Buenos Aires (2019)](https://commons.wikimedia.org/wiki/File:2019_Buenos_Aires_-_Palacio_del_Congreso_de_la_Nación_Argentina.jpg). Felipe Restrepo Acosta. Wikimedia Commons. [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.es)."
         },
         {
           "t": "comparar",
@@ -1259,21 +1259,8 @@
       "definicion": "Organizaciones que las personas forman fuera del Estado, como clubes, cooperadoras y centros de estudiantes."
     }
   ],
-  "errores_frecuentes": [
-    {
-      "error": "La política es solo cosa de gobiernos y partidos.",
-      "aclaracion": "También hay participación política en un centro de estudiantes, una cooperadora o una reunión de vecinos y vecinas."
-    },
-    {
-      "error": "Un poder legítimo es el que logra que todos obedezcan por miedo.",
-      "aclaracion": "Es el que las personas reconocen como válido y aceptan."
-    },
-    {
-      "error": "El poder solo existe en el Estado.",
-      "aclaracion": "También se ejerce en la sociedad civil y en espacios cercanos como la familia, la escuela y el trabajo."
-    }
-  ],
   "para_ir_mas_alla": {
+    "buscar": "Buscá en noticias, un podcast o un video un ejemplo actual de una decisión pública: quién la tomó, quiénes participaron y qué intereses estaban en juego.",
     "pregunta": "Pensá en una decisión que se tomó en tu escuela y que afectó a todo tu curso. ¿Quiénes participaron? ¿En qué razón se apoyaba quien decidió?",
     "conexion": "Con la clase 2: ahí vas a ver cómo se eligen representantes y qué lugar tienen el voto y los derechos políticos de los jóvenes."
   },

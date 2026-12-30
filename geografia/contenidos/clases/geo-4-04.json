@@ -38,7 +38,7 @@
      "tipo": "foto",
      "alt": "Imagen satelital: arriba, tierras color arena y ocre, casi sin vegetación; abajo, tierras cada vez más verdes, atravesadas por ríos que serpentean.",
      "epigrafe": "Imagen satelital del oeste de África (Senegal, Gambia y Guinea-Bisáu), en 2019. Arriba, el borde seco del Sahel; abajo, tierras con más vegetación. Las manchas claras alrededor de los pueblos son suelo desnudo.",
-     "fuente": "Contiene datos modificados de Copernicus Sentinel 2019. ESA, CC BY-SA 3.0 IGO, vía Wikimedia Commons. Imagen reducida.",
+     "fuente": "[Desert greenery](https://commons.wikimedia.org/wiki/File:Desert_greenery_ESA19443666.tiff). Contains modified Copernicus Sentinel data (2019), processed by ESA. [CC BY-SA 3.0 IGO](https://creativecommons.org/licenses/by-sa/3.0/igo/).",
      "animacion": "bajar"
     },
     {
@@ -334,8 +334,9 @@
      "src": "img/clases/geo-4-04-ciclo.svg",
      "tipo": "grafico",
      "alt": "Esquema circular con seis pasos unidos por flechas que vuelven al comienzo: se tala y se pastorea más de lo que la tierra repone; queda menos vegetación; el suelo queda desnudo; el viento y la lluvia se llevan el suelo; el suelo pierde fertilidad; se produce menos y se presiona más la tierra.",
-     "epigrafe": "El ciclo de la desertización. Esquema elaborado para esta clase.",
-     "animacion": "aparecer"
+     "epigrafe": "El ciclo de la desertización.",
+     "animacion": "aparecer",
+     "fuente": "Esquema elaborado para el aula."
     },
     {
      "t": "ejemplo",
@@ -349,7 +350,7 @@
      "tipo": "foto",
      "alt": "Un baobab enorme en un campo seco y rojizo; un hombre trepado en sus ramas corta hojas y abajo pastan vacas blancas.",
      "epigrafe": "Un pastor sube a un baobab para cortar hojas y alimentar a su ganado, en Senegal, en 2016. Aunque la zona perdió muchos árboles, los baobabs suelen quedar en pie porque dan alimento a los animales antes de las lluvias.",
-     "fuente": "Foto: NoahElhardt, CC BY-SA 4.0, vía Wikimedia Commons. Imagen reducida.",
+     "fuente": "[Pastor en un baobab, Senegal](https://commons.wikimedia.org/wiki/File:Baobabcowherd.jpg). NoahElhardt. [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).",
      "animacion": "acercar"
     },
     {
@@ -638,7 +639,7 @@
      "tipo": "foto",
      "alt": "Imagen satelital: una gran mancha verde con ríos y lagunas en medio de tierras secas de color arena.",
      "epigrafe": "El delta interior del Níger (Mali) visto por el satélite Terra en noviembre de 2007, al terminar la temporada de lluvias: una zona verde y húmeda en medio del Sahel.",
-     "fuente": "Jeff Schmaltz, MODIS Land Rapid Response Team, NASA, vía Wikimedia Commons (dominio público).",
+     "fuente": "[Delta interior del Níger](https://commons.wikimedia.org/wiki/File:Inland_Niger_Delta_2007.jpg). Jeff Schmaltz, MODIS Land Rapid Response Team, NASA GSFC. [Dominio público en Estados Unidos según la ficha](https://commons.wikimedia.org/wiki/File:Inland_Niger_Delta_2007.jpg#Licensing).",
      "animacion": "alejar"
     },
     {
@@ -992,20 +993,6 @@
   {
    "palabra": "Gran Muralla Verde",
    "definicion": "Proyecto africano que planta una franja de vegetación de Senegal a Yibuti para recuperar tierras."
-  }
- ],
- "errores_frecuentes": [
-  {
-   "error": "La desertización es lo mismo que un desierto.",
-   "aclaracion": "El desierto es un paisaje natural; la desertización es un proceso de degradación de tierras que antes producían."
-  },
-  {
-   "error": "La desertización la provoca solo la falta de lluvia.",
-   "aclaracion": "Tiene causas naturales (sequías) y humanas (sobrepastoreo, tala, cultivo sin descanso)."
-  },
-  {
-   "error": "La Gran Muralla Verde es una pared.",
-   "aclaracion": "Es una franja de árboles y vegetación para recuperar tierras degradadas."
   }
  ],
  "para_ir_mas_alla": {

@@ -37,8 +37,9 @@
      "src": "img/clases/geo-4-03-subduccion.svg",
      "tipo": "grafico",
      "alt": "Corte de la Tierra frente a la costa de Chile. Bajo el océano Pacífico, una placa avanza hacia el continente y se hunde por debajo de la placa Sudamericana. Sobre el borde se levanta la cordillera de los Andes, con un volcán por el que sube magma. Una estrella marca la zona donde se producen los sismos.",
-     "epigrafe": "Esquema elaborado para esta clase. No está a escala.",
-     "animacion": "aparecer"
+     "epigrafe": "Subducción de placas. No está a escala.",
+     "animacion": "aparecer",
+     "fuente": "Esquema elaborado para el aula."
     },
     {
      "t": "ejemplo",
@@ -401,7 +402,7 @@
      "tipo": "foto",
      "alt": "Fotografía en blanco y negro de una calle de San Juan después del terremoto: paredes derrumbadas, escombros sobre la vereda, cables caídos y un auto detenido entre los restos.",
      "epigrafe": "Una calle de la ciudad de San Juan después del terremoto de 1944.",
-     "fuente": "Autor sin identificar, publicada en Historia Argentina, de Diego Abad de Santillán (TEA, 1971), vía Wikimedia Commons (dominio público).",
+     "fuente": "[Una calle de San Juan después del terremoto de 1944](https://commons.wikimedia.org/wiki/File:Terremoto_San_Juan_001.jpg). Autor sin identificar. Versión del aula en escala de grises. Publicada en _Historia Argentina_, de Diego Abad de Santillán, TEA, Buenos Aires, 1971. [Dominio público en Argentina según la ficha](https://commons.wikimedia.org/wiki/File:Terremoto_San_Juan_001.jpg#Licensing).",
      "animacion": "recorrer"
     },
     {
@@ -999,20 +1000,6 @@
   {
    "palabra": "Sismorresistente",
    "definicion": "Construido para soportar los movimientos de un sismo."
-  }
- ],
- "errores_frecuentes": [
-  {
-   "error": "Un sismo más fuerte siempre causa más víctimas.",
-   "aclaracion": "Depende de la vulnerabilidad. El sismo de San Juan de 1944 fue mucho menor que el de Valdivia de 1960, pero causó más víctimas."
-  },
-  {
-   "error": "La vulnerabilidad es un hecho natural.",
-   "aclaracion": "Depende de decisiones de la sociedad: dónde y cómo se construye, qué información hay y qué recursos existen."
-  },
-  {
-   "error": "Con la prevención se evitan los sismos.",
-   "aclaracion": "Los sismos no se pueden evitar. La prevención reduce la vulnerabilidad y, por lo tanto, el daño."
   }
  ],
  "para_ir_mas_alla": {

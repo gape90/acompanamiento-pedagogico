@@ -99,7 +99,7 @@
           "pregunta": "Esta frase es inventada: \"I used to play with toy cars, but now I drive a real one.\" ¿Quién la diría?",
           "opciones": [
             "Una persona adulta que hoy maneja",
-            "Un nene de cinco años que juega",
+            "Un chico de cinco años que juega",
             "Alguien que nunca tuvo juguetes",
             "Una persona que hoy juega con autitos"
           ],
@@ -129,11 +129,6 @@
           "t": "completar",
           "consigna": "Completá lo que cuenta una estudiante sobre su infancia.",
           "texto": "When I was a child, I [[used]] to watch cartoons every afternoon. I [[didn't]] use to like vegetables. And you? Did you [[use]] to have a pet?",
-          "distractores": [
-            "uses",
-            "don't",
-            "using"
-          ],
           "explicacion": "Afirmativo: used to. Negativo: didn't use to. Pregunta: Did you use to…?",
           "pista": "Fijate si cada oración es afirmativa, negativa o pregunta, y volvé al paso a paso."
         },
@@ -367,7 +362,7 @@
             ],
             [
               "[[People used to call from public phones.]]",
-              "[[Now everybody has a mobile phone.]]"
+              "[[Now most people have a mobile phone.]]"
             ],
             [
               "[[People used to print their photos.]]",
@@ -379,7 +374,7 @@
             ],
             [
               "[[Families used to watch TV together.]]",
-              "[[Now each person watches videos on a different screen.]]"
+              "[[Now many people watch videos on their own screens.]]"
             ]
           ]
         },
@@ -437,7 +432,7 @@
               "explicacion": "She didn't use to have a phone at home."
             },
             {
-              "texto": "En [[Now everybody has a mobile phone.]] el verbo está en presente simple.",
+              "texto": "En [[Now most people have a mobile phone.]] el verbo está en presente simple.",
               "v": true,
               "explicacion": "Has es el presente de have con everybody."
             },
@@ -467,7 +462,7 @@
           "t": "dictado",
           "texto": "Now they send messages.",
           "traduccion": "(Ahora mandan mensajes.)",
-          "explicacion": "Presente simple para hablar de ahora."
+          "explicacion": "Presente simple para contar cómo son las cosas hoy."
         },
         {
           "t": "verificar",
@@ -507,7 +502,7 @@
       "juegos": [
         {
           "tipo": "vf",
-          "texto": "Para hablar de ahora se usa el presente simple.",
+          "texto": "Para contar cómo son las cosas hoy se usa el presente simple.",
           "respuesta": true,
           "explicacion": "Now they send messages."
         },
@@ -667,7 +662,7 @@
         },
         {
           "tipo": "vf",
-          "texto": "\"Now everybody has a mobile phone\" está en presente simple.",
+          "texto": "\"Now most people have a mobile phone\" está en presente simple.",
           "respuesta": true,
           "explicacion": "Has es el presente de have con everybody."
         }
@@ -795,11 +790,6 @@
           "t": "completar",
           "consigna": "Completá lo que cuenta un estudiante sobre su barrio.",
           "texto": "There [[used]] to be a big park near my house. Now there [[is]] a parking lot. There [[are]] many new shops too, [[but]] there isn't a place to play football.",
-          "distractores": [
-            "use",
-            "were",
-            "so"
-          ],
           "explicacion": "There used to be para antes; there is con una cosa y there are con varias para ahora; but une dos ideas que se oponen.",
           "pista": "Releé el primer texto de esta parte: ¿cuándo va is y cuándo va are?"
         },
@@ -1030,7 +1020,8 @@
               "¿Agregaste un detalle que inventaste vos?"
             ]
           }
-        }
+        },
+        "titulo_hoja": "Biografía de {{nombre}}: antes y ahora"
       },
       "juegos": [
         {
@@ -1065,9 +1056,9 @@
         },
         {
           "tipo": "vf",
-          "texto": "Quiet quiere decir \"ruidoso\".",
+          "texto": "Nowadays quiere decir \"en el pasado\".",
           "respuesta": false,
-          "explicacion": "Quiet es tranquilo; ruidoso es noisy."
+          "explicacion": "Nowadays es hoy en día; en el pasado se dice in the past."
         },
         {
           "tipo": "mc",
@@ -1083,15 +1074,15 @@
         },
         {
           "tipo": "mc",
-          "pregunta": "¿Qué quiere decir \"My town used to be very quiet\"?",
+          "pregunta": "¿Qué quiere decir \"We didn't use to have a TV\"?",
           "opciones": [
-            "Mi ciudad era muy tranquila",
-            "Mi ciudad es muy ruidosa",
-            "Mi ciudad será tranquila",
-            "Mi ciudad va a ser muy tranquila"
+            "Antes no teníamos televisión",
+            "Ahora no tenemos televisión",
+            "Nunca vamos a tener televisión",
+            "Antes teníamos dos televisores"
           ],
           "correcta": 0,
-          "explicacion": "Es una situación del pasado que cambió."
+          "explicacion": "Didn't use to: algo que antes no pasaba."
         },
         {
           "tipo": "mc",
@@ -1152,12 +1143,12 @@
           "pista": "Granja, en inglés."
         },
         {
-          "palabra": "QUIET",
-          "pista": "Tranquilo, en inglés."
+          "palabra": "RADIO",
+          "pista": "En la carta de la abuela: la escuchaban porque no tenían TV."
         },
         {
-          "palabra": "NOISY",
-          "pista": "Ruidoso, en inglés."
+          "palabra": "BREAD",
+          "pista": "Pan, en inglés: la abuela lo hacía en su casa."
         },
         {
           "palabra": "COUNTRY",
@@ -1230,20 +1221,6 @@
     {
       "palabra": "[[so]]",
       "definicion": "Así que: presenta una consecuencia."
-    }
-  ],
-  "errores_frecuentes": [
-    {
-      "error": "Did you used to play football?",
-      "aclaracion": "Con did se escribe use to, sin d: Did you use to play football?"
-    },
-    {
-      "error": "She used to likes vegetables.",
-      "aclaracion": "Después de used to va el verbo base: She used to like vegetables."
-    },
-    {
-      "error": "Now my grandmother send messages.",
-      "aclaracion": "Con she, el presente simple lleva -s: Now my grandmother sends messages."
     }
   ],
   "personaje_intro": {

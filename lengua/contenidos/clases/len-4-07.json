@@ -19,7 +19,7 @@
     {
      "t": "texto",
      "titulo": "¿Qué es un mito?",
-     "texto": "Un **mito** es un relato tradicional, muy antiguo, que un pueblo consideraba **sagrado**. Explica cómo se originaron el mundo, los seres humanos, los animales o los fenómenos de la naturaleza. Sus protagonistas son **dioses** y seres sobrenaturales, y transcurre en un tiempo anterior al nuestro, el tiempo de los orígenes.\n\nLos mitos se transmitían **de boca en boca**, de generación en generación, mucho antes de escribirse."
+     "texto": "Un **mito** es un relato tradicional, muy antiguo, que un pueblo consideraba **sagrado**. Explica cómo se originaron el mundo, los seres humanos, los animales o los fenómenos de la naturaleza. Sus protagonistas son **dioses** y seres sobrenaturales. Transcurre en un **espacio sagrado**, como el Olimpo de los dioses griegos, y en un tiempo anterior al nuestro: el **tiempo de los orígenes**.\n\nLos mitos se transmitían **de boca en boca**, de generación en generación, mucho antes de escribirse."
     },
     {
      "t": "destacado",
@@ -29,12 +29,12 @@
     {
      "t": "ejemplo",
      "titulo": "La cosmogonía griega",
-     "texto": "Según el poeta griego **Hesíodo**, al principio solo existía el **Caos**, un vacío sin forma. De él surgió **Gea**, la Tierra, que dio origen a **Urano**, el Cielo. De ellos nacieron los **titanes**. Uno de ellos, **Cronos**, se comía a sus hijos para que ninguno le quitara el poder. Su esposa, Rea, escondió al último, **Zeus**, que al crecer venció a Cronos y se convirtió en el rey de los dioses del Olimpo."
+     "texto": "Según el poeta griego **Hesíodo**, al principio solo existía el **Caos**, un vacío sin forma. Después surgió **Gea**, la Tierra, que dio origen a **Urano**, el Cielo. De ellos nacieron los **titanes**. Uno de ellos, **Cronos**, se comía a sus hijos para que ninguno le quitara el poder. Su esposa, Rea, escondió al último, **Zeus**, que al crecer venció a Cronos y se convirtió en el rey de los dioses del Olimpo."
     },
     {
      "t": "ejemplo",
      "titulo": "La cosmogonía maya: el Popol Vuh",
-     "texto": "El **Popol Vuh** es el libro sagrado de los mayas quichés, de Guatemala. Cuenta que los dioses quisieron crear seres que los recordaran y los honraran. Primero los hicieron de **barro**, pero se deshacían con el agua. Después los hicieron de **madera**, pero no tenían alma ni memoria, y se olvidaron de sus creadores. Al final los hicieron de **maíz**, y así nacieron los primeros seres humanos: **los hombres de maíz**."
+     "texto": "El _**Popol Vuh**_ es el libro sagrado de los mayas quichés, de Guatemala. Cuenta que los dioses quisieron crear seres que los recordaran y los honraran. Primero crearon a los animales, pero no podían hablar para honrarlos. Entonces intentaron hacer seres humanos: primero de **barro**, pero se deshacían con el agua. Después los hicieron de **madera**, pero no tenían alma ni memoria, y se olvidaron de sus creadores. Al final los hicieron de **maíz**, y así nacieron los primeros seres humanos: **los hombres de maíz**."
     },
     {
      "t": "esquema",
@@ -132,7 +132,7 @@
       "animacion": "bajar",
       "alt": "Fotografía de una página antigua escrita a mano en dos columnas. Arriba, a la derecha, se lee: \"Este es el principio de las antiguas historias aquí en el Quiché\".",
       "epigrafe": "Primera página del manuscrito del Popol Vuh copiado a comienzos del siglo XVIII por el fraile Francisco Ximénez, en Guatemala. A la izquierda, el texto en lengua quiché; a la derecha, su traducción al español. Se conserva en la Biblioteca Newberry, de Chicago.",
-      "fuente": "Francisco Ximénez (manuscrito), vía Wikimedia Commons (dominio público)."
+      "fuente": "[Primera página del manuscrito del Popol Vuh](https://commons.wikimedia.org/wiki/File:Popol_vuh.jpg). Tradición maya k’iche’. Francisco Ximénez (copia y traducción). Newberry Library, Colección Ayer. Vía Wikimedia Commons. [Dominio público según Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Popol_vuh.jpg#Licensing)."
      },
      "preguntas": [
       {
@@ -260,7 +260,7 @@
     },
     {
      "tipo": "vf",
-     "texto": "En el Popol Vuh, los seres de madera recordaban siempre a sus creadores.",
+     "texto": "En el _Popol Vuh_, los seres de madera recordaban siempre a sus creadores.",
      "respuesta": false,
      "explicacion": "No tenían alma ni memoria, y se olvidaron de ellos."
     },
@@ -278,7 +278,7 @@
     },
     {
      "tipo": "mc",
-     "pregunta": "¿De qué pueblo es el Popol Vuh?",
+     "pregunta": "¿De qué pueblo es el _Popol Vuh_?",
      "opciones": [
       "De los mayas quichés",
       "De los griegos",
@@ -416,7 +416,7 @@
     {
      "t": "texto",
      "titulo": "¿Qué es una leyenda?",
-     "texto": "Una **leyenda** también es un relato tradicional que se transmite de boca en boca, pero se diferencia del mito: transcurre en un **lugar reconocible** (un río, un monte, un pueblo) y sus protagonistas suelen ser **personas**, que viven algo extraordinario o sobrenatural.\n\nLas leyendas explican el origen de una planta, de un animal, de un nombre o de una costumbre de un lugar, y muchas veces dejan una **enseñanza**."
+     "texto": "Una **leyenda** también es un relato tradicional que se transmite de boca en boca, pero se diferencia del mito: transcurre en un **lugar reconocible** (un río, un monte, un pueblo) y en un **tiempo histórico**, el de los seres humanos, aunque casi nunca tiene fecha precisa. Sus protagonistas suelen ser **personas**, que viven algo extraordinario o sobrenatural.\n\nLas leyendas explican el origen de una planta, de un animal, de un nombre o de una costumbre de un lugar, y muchas veces dejan una **enseñanza**."
     },
     {
      "t": "comparar",
@@ -434,8 +434,8 @@
       ],
       [
        "Dónde y cuándo",
-       "En el tiempo de los orígenes",
-       "En un lugar reconocible"
+       "En un espacio sagrado y en el tiempo de los orígenes",
+       "En un lugar reconocible y en un tiempo histórico, aunque sin fecha precisa"
       ],
       [
        "Qué explica",
@@ -452,7 +452,7 @@
     {
      "t": "ejemplo",
      "titulo": "Una leyenda guaraní: la yerba mate",
-     "texto": "Cuenta la leyenda que **Yasí**, la Luna, quería conocer la tierra. Una noche bajó con su amiga **Araí**, la nube, transformadas en dos jóvenes. En el monte, un **yaguareté** las atacó, y un anciano que vivía allí las salvó con su flecha. Para agradecerle, Yasí hizo nacer junto a su casa una planta nueva: la **yerba mate**, para que su gente tuviera compañía y fuerza. Desde entonces, el mate se comparte como señal de amistad."
+     "texto": "Cuenta la leyenda que **Yasí**, la Luna, quería conocer la Tierra. Una noche bajó con su amiga **Araí**, la nube, transformadas en dos jóvenes. En el monte, un **yaguareté** las atacó, y un anciano que vivía allí las salvó con su flecha. Para agradecerle, Yasí hizo nacer junto a su casa una planta nueva: la **yerba mate**, para que su gente tuviera compañía y fuerza. Desde entonces, el mate se comparte como señal de amistad.\n\nEn esta leyenda aparecen seres sobrenaturales, la Luna y la nube, pero el que las salva y recibe el regalo es una persona, el anciano del monte, y lo que se explica es el origen de algo de un lugar reconocible: la yerba mate del monte guaraní."
     },
     {
      "t": "imagen",
@@ -462,7 +462,7 @@
      "animacion": "subir",
      "alt": "Fotografía de varios árboles jóvenes de yerba mate, de troncos finos y muchas hojas verdes, plantados sobre tierra rojiza.",
      "epigrafe": "Plantas de yerba mate en el Jardín Botánico de Buenos Aires. Es un árbol del monte de la región guaraní: sus hojas, secas y molidas, son la yerba del mate.",
-     "fuente": "Foto: Mx. Granger, CC0 (dominio público), vía Wikimedia Commons."
+     "fuente": "[Yerba mate en el Jardín Botánico de Buenos Aires](https://commons.wikimedia.org/wiki/File:Ilex_paraguariensis_at_Buenos_Aires_Botanical_Garden.jpg). Mx. Granger. Vía Wikimedia Commons. [CC0 1.0 Universal](https://creativecommons.org/publicdomain/zero/1.0/deed.es)."
     },
     {
      "t": "imagen",
@@ -472,7 +472,7 @@
      "animacion": "recorrer-izq",
      "alt": "Fotografía de cerca de una rama de yerba mate: hojas verdes, duras y brillantes, de borde dentado, y pequeños brotes de flores.",
      "epigrafe": "Una rama de yerba mate de cerca. Estas son las hojas que se secan y se muelen para hacer la yerba.",
-     "fuente": "Foto: Andrés González, CC BY-SA 4.0, vía Wikimedia Commons."
+     "fuente": "[Ilex paraguariensis 21, rama de yerba mate](https://commons.wikimedia.org/wiki/File:Ilex_paraguariensis_21.jpg). Andrés González. Vía Wikimedia Commons. [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.es)."
     },
     {
      "t": "destacado",
@@ -518,7 +518,7 @@
      "t": "ordenar",
      "consigna": "Ordená los hechos de la leyenda de la yerba mate.",
      "items": [
-      "Yasí quiere conocer la tierra",
+      "Yasí quiere conocer la Tierra",
       "Baja con Araí transformadas en jóvenes",
       "Un yaguareté las ataca en el monte",
       "Un anciano las salva",
@@ -529,11 +529,11 @@
     },
     {
      "t": "opcion",
-     "pregunta": "\"Te salvé del yaguareté; no hace falta que me des nada.\" ¿Quién lo diría en la leyenda?",
+     "pregunta": "\"Te salvé del yaguareté; no hace falta que me des nada\". ¿Quién lo diría en la leyenda?",
      "opciones": [
       "El anciano del monte",
       "Yasí, la Luna",
-      "Araí, la Nube",
+      "Araí, la nube",
       "El yaguareté"
      ],
      "correcta": 0,
@@ -545,7 +545,7 @@
      "t": "verificar",
      "consigna": "En la leyenda guaraní, ¿cómo se llama la Luna?",
      "respuesta": "Yasí",
-     "explicacion": "Baja a la tierra con su amiga Araí, la nube.",
+     "explicacion": "Baja a la Tierra con su amiga Araí, la nube.",
      "pista": "Está al principio de la leyenda.",
      "formato": "Escribí solo el nombre.",
      "acepta": [
@@ -592,7 +592,7 @@
      "tipo": "vf",
      "texto": "Araí es la nube, amiga de Yasí.",
      "respuesta": true,
-     "explicacion": "Bajan juntas a la tierra."
+     "explicacion": "Bajan juntas a la Tierra."
     },
     {
      "tipo": "vf",
@@ -628,7 +628,7 @@
       "Romana"
      ],
      "correcta": 0,
-     "explicacion": "De la región del noreste argentino, Paraguay y el sur de Brasil."
+     "explicacion": "Es una leyenda del pueblo guaraní, como dice el título del recuadro."
     },
     {
      "tipo": "mc",
@@ -751,7 +751,7 @@
     {
      "t": "destacado",
      "titulo": "La transculturación en la lengua",
-     "texto": "El español que hablamos en la Argentina tiene muchas palabras que vienen de **lenguas originarias**. Por ejemplo, del **quechua**: **choclo**, **mate**, **cancha**, **pampa**; del **guaraní**: **ananá**, **yaguareté**, **tapera**, **ñandú**. Las usamos todos los días sin pensar que vienen de otras culturas."
+     "texto": "El español que hablamos en la Argentina tiene muchas palabras que vienen de **lenguas originarias**. Por ejemplo, del **quechua**: **choclo**, **mate**, **cancha**, **pampa**; del **guaraní**: **ananá**, **yaguareté**, **tapera**, **ñandú**. Las usamos todos los días sin pensar que vienen de otras culturas. (La palabra \"mate\" viene del quechua, donde nombraba a la calabaza; la costumbre de tomar la yerba es guaraní: otro ejemplo de transculturación.)"
     },
     {
      "t": "dato",
@@ -792,7 +792,7 @@
      "animacion": "acercar",
      "alt": "Fotografía de tres mates de calabaza con bombillas de metal, sobre una bandeja plateada.",
      "epigrafe": "Mates de calabaza con bombilla en la vidriera de un negocio de Buenos Aires: una costumbre guaraní que hoy se comparte en todo el país.",
-     "fuente": "Foto: Balou46, CC BY-SA 4.0, vía Wikimedia Commons (recortada)."
+     "fuente": "[Mates y bombillas en una vidriera de Buenos Aires](https://commons.wikimedia.org/wiki/File:AR-BA-mate-bombilla-kalebasse.jpg). Balou46. Vía Wikimedia Commons. [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.es). Imagen recortada."
     },
     {
      "t": "unir",
@@ -866,7 +866,7 @@
    ],
    "carpeta": {
     "titulo": "Anotá en tu carpeta",
-    "instruccion": "Explicá qué es la transculturación y dá ejemplos en la lengua, en las costumbres y en la literatura. Contá por qué Roa Bastos es un ejemplo de transculturación y agregá un ejemplo de tu vida diaria.",
+    "instruccion": "Explicá qué es la transculturación y da ejemplos en la lengua, en las costumbres y en la literatura. Contá por qué Roa Bastos es un ejemplo de transculturación y agregá un ejemplo de tu vida diaria.",
     "guia": [
      "¿Qué pasa cuando dos culturas se encuentran?",
      "¿Qué palabras de lenguas originarias usamos en el español?",
@@ -979,7 +979,7 @@
       "El mate que se comparte",
       "Un río de la provincia de Misiones",
       "Una montaña del norte",
-      "Un número de teléfono"
+      "Las palabras del quechua que usamos"
      ],
      "correcta": 0,
      "explicacion": "Una costumbre guaraní que se extendió."
@@ -1071,22 +1071,9 @@
    "definicion": "Lengua de los pueblos que vivían en América antes de la llegada de los europeos."
   }
  ],
- "errores_frecuentes": [
-  {
-   "error": "Usar \"mito\" y \"leyenda\" como si fueran lo mismo.",
-   "aclaracion": "El mito explica los orígenes con dioses; la leyenda, algo de un lugar con personas."
-  },
-  {
-   "error": "Pensar que la transculturación es que una cultura reemplace a otra.",
-   "aclaracion": "Las dos se transforman y surge algo nuevo."
-  },
-  {
-   "error": "Creer que los mitos son \"mentiras\".",
-   "aclaracion": "Son relatos sagrados que muestran cómo un pueblo entendía el mundo."
-  }
- ],
  "para_ir_mas_alla": {
   "pregunta": "¿Conocés alguna leyenda de tu región o de tu familia? ¿Qué origen explica?",
   "conexion": "Con la clase de la épica: los dioses griegos de la cosmogonía son los mismos que intervienen en las aventuras de Odiseo."
- }
+ },
+ "modalidad": "orientada"
 }

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 300" role="img" aria-label="Un segmento dividido en dos partes: una más larga, a, y otra más corta, b. Debajo, el segmento entero, a + b. Más abajo, la igualdad (a + b) / a = a / b = φ." font-family="'Plus Jakarta Sans', system-ui, sans-serif">
+<g class="a-ap" style="--d:0.00s"><text x="500" y="40" text-anchor="middle" font-size="24" font-weight="700" fill="#4A4870">Un segmento dividido en proporción áurea</text></g>
+<line x1="80" y1="130" x2="574.4" y2="130" stroke="#4B4FA3" stroke-width="10" stroke-linecap="round" class="a-trazo" style="--d:0.30s;--l:494"/>
+<line x1="574.4" y1="130" x2="880" y2="130" stroke="#1F9D6B" stroke-width="10" stroke-linecap="round" class="a-trazo" style="--d:0.90s;--l:306"/>
+<g class="a-ap" style="--d:1.40s"><circle cx="80" cy="130" r="8" fill="#1B1A4A"/><circle cx="574.4" cy="130" r="8" fill="#1B1A4A"/><circle cx="880" cy="130" r="8" fill="#1B1A4A"/>
+<text x="327.2" y="104" text-anchor="middle" font-size="28" font-weight="800" fill="#4B4FA3">a (parte larga)</text><text x="727.2" y="104" text-anchor="middle" font-size="28" font-weight="800" fill="#1F9D6B">b (parte corta)</text></g>
+<g class="a-ap" style="--d:1.90s"><path d="M80 170 V186 H880 V170" fill="none" stroke="#B83A7A" stroke-width="3"/><text x="480" y="222" text-anchor="middle" font-size="28" font-weight="800" fill="#B83A7A">a + b (segmento entero)</text></g>
+<g class="a-ap" style="--d:2.40s"><rect x="250" y="244" width="500" height="44" rx="12" fill="#E6E7F6"/><text x="500" y="274" text-anchor="middle" font-size="24" font-weight="800" fill="#1B1A4A">(a + b) / a = a / b = φ ≈ 1,618</text></g>
+</svg>

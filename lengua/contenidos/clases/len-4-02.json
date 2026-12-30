@@ -19,7 +19,7 @@
     {
      "t": "texto",
      "titulo": "El teatro en la antigua Grecia",
-     "texto": "El teatro como lo conocemos nació en **Atenas**, en el siglo V antes de Cristo. Las obras se representaban en grandes **festivales en honor al dios Dioniso**, en teatros **al aire libre**: el público se sentaba en gradas construidas sobre la ladera de una colina, y entraban miles de personas.\n\nLos actores eran todos varones y usaban **máscaras** que mostraban qué personaje era cada uno; así, un mismo actor podía hacer varios papeles. Junto a ellos estaba el **coro**: un grupo que cantaba y comentaba lo que pasaba, como si fuera la voz de la comunidad."
+     "texto": "El teatro como lo conocemos nació en **Atenas**, a fines del siglo VI antes de Cristo, y vivió su gran época en el siglo V, cuando escribieron Esquilo, Sófocles y Eurípides. Las obras se representaban en grandes **festivales en honor al dios Dioniso**, en teatros **al aire libre**: el público se sentaba en gradas construidas sobre la ladera de una colina, y entraban miles de personas.\n\nLos actores eran todos varones y usaban **máscaras** que mostraban qué personaje era cada uno; así, un mismo actor podía hacer varios papeles. Junto a ellos estaba el **coro**: un grupo que cantaba y comentaba lo que pasaba, como si fuera la voz de la comunidad."
     },
     {
      "t": "imagen",
@@ -28,7 +28,7 @@
      "tipo": "foto",
      "alt": "Fotografía tomada desde lo alto de las gradas del teatro de Epidauro: filas de asientos de piedra en semicírculo, sobre la ladera de una colina, rodean un espacio circular de tierra. Alrededor hay árboles y montañas.",
      "epigrafe": "Teatro de Epidauro (Grecia). Es posterior a Sófocles, pero tiene la forma de los teatros griegos: al aire libre, con gradas en semicírculo sobre la ladera de una colina. En el espacio circular de abajo actuaban el coro y los actores.",
-     "fuente": "Foto: Fingalo, CC BY-SA 2.0 DE, vía Wikimedia Commons.",
+     "fuente": "[Teatro de Epidauro](https://commons.wikimedia.org/wiki/File:07Epidaurus_Theater07.jpg). Fingalo. Vía Wikimedia Commons. [CC BY-SA 2.0 Alemania](https://creativecommons.org/licenses/by-sa/2.0/de/deed.es).",
      "animacion": "alejar"
     },
     {
@@ -48,7 +48,7 @@
       [
        "Personajes",
        "Héroes, reyes, nobles",
-       "Gente común"
+       "Gente común y figuras conocidas de la ciudad, de las que se burla"
       ],
       [
        "Final",
@@ -182,7 +182,7 @@
    "juegos": [
     {
      "tipo": "vf",
-     "texto": "La tragedia nació en Atenas, en el siglo V antes de Cristo.",
+     "texto": "La gran época de la tragedia fue el siglo V antes de Cristo, en Atenas.",
      "respuesta": true,
      "explicacion": "Se representaba en festivales en honor a Dioniso."
     },
@@ -254,7 +254,7 @@
     },
     {
      "tipo": "mc",
-     "pregunta": "¿Quién escribió Antígona?",
+     "pregunta": "¿Quién escribió _Antígona_?",
      "opciones": [
       "Sófocles",
       "Aristóteles",
@@ -356,7 +356,7 @@
     {
      "t": "dato",
      "titulo": "Tu obra",
-     "texto": "En esta parte vas a conocer **Antígona** como ejemplo de tragedia. Si con tu docente leyeron **otra tragedia**, en tu carpeta vas a hacer el mismo trabajo con esa obra."
+     "texto": "En esta parte vas a conocer _Antígona_ como ejemplo de tragedia. Si con tu docente leyeron **otra tragedia**, en tu carpeta vas a hacer el mismo trabajo con esa obra."
     },
     {
      "t": "texto",
@@ -381,7 +381,7 @@
      "animacion": "subir",
      "alt": "Fotografía de una cabeza de mármol de un hombre con barba y pelo ondulado, apoyada sobre una base.",
      "epigrafe": "Retrato de Sófocles, el autor de Antígona. Es una copia romana en mármol de un retrato griego hecho unos años después de su muerte.",
-     "fuente": "Foto: Marcus Cyron, CC BY-SA 3.0, vía Wikimedia Commons."
+     "fuente": "[Busto de Sófocles, Antikensammlung de Berlín](https://commons.wikimedia.org/wiki/File:Bust_of_Sophocles_Antikensammlung_Berlin.jpg). Marcus Cyron (fotografía). Vía Wikimedia Commons. [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/deed.es)."
     },
     {
      "t": "comparar",
@@ -533,7 +533,7 @@
     },
     {
      "t": "opcion",
-     "pregunta": "\"Te quiero ayudar, hermana, pero tengo miedo de desobedecer al rey.\" ¿Quién lo diría?",
+     "pregunta": "\"Te quiero ayudar, hermana, pero tengo miedo de desobedecer al rey\". ¿Quién lo diría?",
      "opciones": [
       "Ismene",
       "Antígona",
@@ -684,7 +684,7 @@
     },
     {
      "tipo": "mc",
-     "pregunta": "¿Quién es el autor de Antígona?",
+     "pregunta": "¿Quién es el autor de _Antígona_?",
      "opciones": [
       "Sófocles",
       "Edipo",
@@ -774,7 +774,7 @@
     {
      "t": "texto",
      "titulo": "Dos leyes enfrentadas",
-     "texto": "El centro de _Antígona_ es un **conflicto entre dos leyes**. Creonte defiende la **ley del Estado**: el rey debe castigar al traidor para que la ciudad tenga orden. Antígona defiende la **ley de los dioses** y de la **conciencia**: todos los muertos merecen sepultura, y es su deber con su hermano.\n\nLo trágico es que **los dos tienen sus razones** y ninguno cede. Por eso el conflicto no tiene una salida fácil."
+     "texto": "El centro de _Antígona_ es un **conflicto entre dos leyes**. Creonte defiende la **ley del Estado**: el rey debe castigar al traidor para que la ciudad tenga orden. Antígona defiende la **ley de los dioses** y de la **conciencia**: todos los muertos merecen sepultura, y es su deber con su hermano.\n\nLo trágico es que **los dos tienen sus razones** y ninguno cede a tiempo: Antígona no abandona su decisión, y Creonte cambia de idea cuando ya es tarde. Por eso el conflicto no tiene una salida fácil."
     },
     {
      "t": "imagen",
@@ -818,7 +818,7 @@
      "animacion": "recorrer",
      "alt": "Pintura: una mujer de pie, con la cabeza cubierta, mira el cuerpo de un joven muerto tendido en el suelo, sobre un terreno rocoso y bajo un cielo oscuro.",
      "epigrafe": "Antígona ante el cuerpo de Polinices, óleo de Nikiforos Lytras (1865). Está en la Galería Nacional de Atenas.",
-     "fuente": "Nikiforos Lytras, vía Wikimedia Commons (dominio público)."
+     "fuente": "[Antígona ante el cuerpo de Polinices (1865)](https://commons.wikimedia.org/wiki/File:Lytras_nikiforos_antigone_polynices.jpeg). Nikiforos Lytras. Galería Nacional de Atenas. Vía Wikimedia Commons. [Dominio público según Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Lytras_nikiforos_antigone_polynices.jpeg#Licensing)."
     },
     {
      "t": "destacado",
@@ -937,7 +937,7 @@
    "juegos": [
     {
      "tipo": "vf",
-     "texto": "En Antígona se enfrentan la ley del Estado y la ley de los dioses.",
+     "texto": "En _Antígona_ se enfrentan la ley del Estado y la ley de los dioses.",
      "respuesta": true,
      "explicacion": "Creonte defiende una; Antígona, la otra."
     },
@@ -1003,9 +1003,9 @@
     },
     {
      "tipo": "mc",
-     "pregunta": "¿Por qué el conflicto de Antígona no tiene una salida fácil?",
+     "pregunta": "¿Por qué el conflicto de _Antígona_ no tiene una salida fácil?",
      "opciones": [
-      "Porque los dos tienen razones y no ceden",
+      "Porque los dos tienen razones y no ceden a tiempo",
       "Porque nadie sabe quién es el rey de Tebas",
       "Porque Antígona no tiene ningún hermano",
       "Porque la obra queda sin un final"
@@ -1021,15 +1021,15 @@
     },
     {
      "tipo": "mc",
-     "pregunta": "¿Qué personaje muestra hybris en Antígona?",
+     "pregunta": "¿Qué palabra nombra el momento en que Creonte reconoce su error?",
      "opciones": [
-      "Creonte",
-      "Ismene",
-      "Tiresias",
-      "Hemón"
+      "Anagnórisis",
+      "Hybris",
+      "Catarsis",
+      "Coro"
      ],
      "correcta": 0,
-     "explicacion": "Creonte no escucha a nadie: es la desmesura de quien se cree por encima de todo."
+     "explicacion": "Creonte la vive al final, cuando ya es tarde."
     },
     {
      "tipo": "mc",
@@ -1081,7 +1081,7 @@
       "Porque ninguno de los dos habla en la obra"
      ],
      "correcta": 0,
-     "explicacion": "Las dos posturas tienen fundamento; el problema es que ninguno cede."
+     "explicacion": "Las dos posturas tienen fundamento; el problema es que ninguno cede a tiempo."
     },
     {
      "tipo": "mc",
@@ -1099,7 +1099,7 @@
      "tipo": "vf",
      "texto": "En Antígona, los dos personajes enfrentados tienen sus razones.",
      "respuesta": true,
-     "explicacion": "Por eso es un conflicto trágico: Antígona defiende la ley de los dioses y la familia; Creonte, la ley del Estado. Ninguno cede."
+     "explicacion": "Por eso es un conflicto trágico: Antígona defiende la ley de los dioses y la familia; Creonte, la ley del Estado. Ninguno cede a tiempo."
     }
    ]
   }
@@ -1128,20 +1128,6 @@
   {
    "palabra": "Conflicto trágico",
    "definicion": "Enfrentamiento entre dos fuerzas o leyes que no tiene una salida fácil."
-  }
- ],
- "errores_frecuentes": [
-  {
-   "error": "Antígona es una comedia porque es teatro.",
-   "aclaracion": "Es una tragedia: conflicto grave, héroe trágico y final desgraciado."
-  },
-  {
-   "error": "Creonte es simplemente el malo de la obra.",
-   "aclaracion": "Creonte también tiene razones: defiende el orden de la ciudad. Lo trágico es que ninguno cede."
-  },
-  {
-   "error": "Ismene ayuda a Antígona.",
-   "aclaracion": "Ismene tiene miedo y no se anima; Antígona actúa sola."
   }
  ],
  "para_ir_mas_alla": {

@@ -78,13 +78,14 @@ function aureo(host, cfg) {
     <label>Cantidad de términos: <b class="nv"></b><br><input type="range" min="3" max="20" value="6" class="n" style="width:100%"></label>
     <div class="tabla-wrap"><table class="tb"></table></div>
     <div class="num-grande z"></div>
-    <canvas width="640" height="200"></canvas></div>`;
+    <p class="ayuda" style="margin:8px 0 4px">El rectángulo de abajo tiene un largo igual al último cociente multiplicado por su ancho. El cociente se muestra truncado a 4 decimales.</p>
+    <canvas width="640" height="200" aria-hidden="true"></canvas></div>`;
   const q = s => host.querySelector(s), c = q('canvas').getContext('2d');
   const FI = (1 + Math.sqrt(5)) / 2;
   const act = () => {
     const n = +q('.n').value; q('.nv').textContent = n;
     const f = [1, 1]; while (f.length < n) f.push(f[f.length - 1] + f[f.length - 2]);
-    const filas = f.slice(1).map((v, i) => `<tr><td>${v}</td><td>/</td><td>${f[i]}</td><td>=</td><td>${coma((v / f[i]).toFixed(6))}</td></tr>`);
+    const filas = f.slice(1).map((v, i) => `<tr><td>${v}</td><td>/</td><td>${f[i]}</td><td>=</td><td>${coma((v / f[i]).toFixed(innerWidth < 380 ? 4 : innerWidth < 420 ? 5 : 6))}</td></tr>`);
     q('.tb').innerHTML = filas.slice(-6).join('');
     const ult = f[n - 1] / f[n - 2];
     cfg.alCambiar?.({ n, cociente: ult });
@@ -94,7 +95,7 @@ function aureo(host, cfg) {
     const h = 150, w = Math.min(600, h * ult);
     const g = c.createLinearGradient(0, 0, 640, 0); g.addColorStop(0, '#F0731E'); g.addColorStop(1, '#B83A7A');
     c.fillStyle = g; c.fillRect(20, 25, w, h);
-    c.fillStyle = '#fff'; c.font = 'bold 16px sans-serif'; c.fillText(`${coma(ult.toFixed(4))} : 1`, 30, 25 + h / 2);
+    c.fillStyle = '#fff'; c.font = 'bold 16px sans-serif'; c.fillText(`Largo = ${coma((Math.floor(ult * 1e4) / 1e4).toFixed(4))} × ancho`, 30, 25 + h / 2);
   };
   q('.n').oninput = act; act();
 }
@@ -201,7 +202,7 @@ function graficador(host, cfg) {
     if (fam === 'exponencial') extra = `<circle cx="${X(0)}" cy="${Y(1)}" r="6" fill="${C.mag}"/>`;
     if (fam === 'logaritmo') extra = `<circle cx="${X(1)}" cy="${Y(0)}" r="6" fill="${C.mag}"/>`;
     // punto que la consigna pide alcanzar (cfg.punto = [x, y]), marcado como objetivo
-    const meta = cfg.punto ? `<circle cx="${X(cfg.punto[0])}" cy="${Y(cfg.punto[1])}" r="10" fill="none" stroke="${C.ok}" stroke-width="3" stroke-dasharray="4 3"/><text x="${X(cfg.punto[0]) + 14}" y="${Y(cfg.punto[1]) - 10}" font-size="14" font-weight="700" fill="${C.ok}">(${coma(String(cfg.punto[0]))}, ${coma(String(cfg.punto[1]))})</text>` : '';
+    const meta = cfg.punto ? `<circle cx="${X(cfg.punto[0])}" cy="${Y(cfg.punto[1])}" r="10" fill="none" stroke="${C.ok}" stroke-width="3" stroke-dasharray="4 3"/><text x="${X(cfg.punto[0]) + 14}" y="${Y(cfg.punto[1]) - 10}" font-size="14" font-weight="700" fill="${C.ok}">(${coma(String(cfg.punto[0]))}${cfg.punto.some(v => !Number.isInteger(v)) ? ';' : ','} ${coma(String(cfg.punto[1]))})</text>` : '';
     q('.sim-svg').innerHTML = `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Gráfico de la función">${ejes(W, H, X, Y, xr, yr)}${extra}${meta}${curva(F.f(v), X, Y, xr, yr, C.azul)}</svg>`;
     cfg.alCambiar?.({ familia: fam, ...v, par: v.n !== undefined ? v.n % 2 === 0 : undefined, negativo: v.a < 0 });
   };

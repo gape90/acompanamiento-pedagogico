@@ -3,7 +3,7 @@
   "palabras": [
     {
       "palabra": "Pasado simple",
-      "definicion": "Tiempo verbal que cuenta acciones terminadas en el pasado. En inglés se llama Past simple y el verbo es igual para todas las personas: I worked, she worked.",
+      "definicion": "Tiempo verbal que cuenta acciones terminadas en el pasado. En inglés se llama Past simple y casi todos los verbos son iguales para todas las personas: I worked, she worked. La excepción es be: was y were.",
       "formas": [
         "past simple",
         "pasado",
@@ -173,7 +173,7 @@
     },
     {
       "palabra": "Ballpoint pen",
-      "definicion": "Birome o lapicera. La patentó Ladislao Biro en la Argentina, en 1943.",
+      "definicion": "Birome o lapicera. Ladislao Biro la patentó en 1938 y después la fabricó en la Argentina.",
       "formas": [
         "ballpoint pen",
         "birome",
@@ -182,7 +182,7 @@
     },
     {
       "palabra": "Biografía",
-      "definicion": "Texto que cuenta la vida de una persona en orden, desde que nació. En inglés se escribe en pasado simple.",
+      "definicion": "Texto que cuenta la vida de una persona, casi siempre en orden desde que nació. Los hechos terminados van en pasado simple.",
       "formas": [
         "biography",
         "biografias"
@@ -249,7 +249,7 @@
     },
     {
       "palabra": "Presente simple",
-      "definicion": "Tiempo verbal que se usa para hablar de ahora. Con he, she e it el verbo lleva -s o -es: she sends, he watches.",
+      "definicion": "Tiempo verbal de las rutinas y de lo que es verdad hoy: I walk to school every day. Con he, she e it el verbo lleva -s o -es: she sends, he watches.",
       "formas": [
         "present simple",
         "presente"
@@ -673,7 +673,7 @@
     },
     {
       "palabra": "School bus",
-      "definicion": "Colectivo escolar.",
+      "definicion": "Autobús escolar.",
       "formas": []
     },
     {
@@ -698,7 +698,7 @@
     },
     {
       "palabra": "Don't mind",
-      "definicion": "Me da igual: I don't mind doing homework.",
+      "definicion": "No me molesta: I don't mind doing homework.",
       "formas": []
     },
     {
@@ -770,7 +770,7 @@
     },
     {
       "palabra": "Sounds great",
-      "definicion": "¡Buenísimo! Sirve para aceptar.",
+      "definicion": "¡Genial! Sirve para aceptar.",
       "formas": []
     },
     {
@@ -816,7 +816,7 @@
     },
     {
       "palabra": "When",
-      "definicion": "Cuando. Va casi siempre con la acción corta, en pasado simple.",
+      "definicion": "Cuando. Para contar una interrupción, va con la acción corta, en pasado simple.",
       "formas": []
     },
     {
@@ -1037,7 +1037,7 @@
     },
     {
       "palabra": "Ever",
-      "definicion": "Alguna vez. Va en preguntas: Have you ever…?",
+      "definicion": "Alguna vez. Va sobre todo en preguntas: Have you ever…?",
       "formas": []
     },
     {
@@ -1130,7 +1130,7 @@
       "clase": "ing-4-03",
       "capsula": "c1",
       "boton": "Cómo se escribe -ed",
-      "otra_manera": "Casi siempre se agrega -ed. Hay tres casos especiales: si termina en e, solo -d ([[lived]]); si termina en consonante + y, -ied ([[studied]]); y si es corto con consonante + vocal + consonante, se duplica la última letra ([[stopped]]).",
+      "otra_manera": "Casi siempre se agrega -ed. Hay tres casos especiales: si termina en e, solo -d ([[lived]]); si termina en consonante + y, -ied ([[studied]]); y si tiene una sílaba y termina en consonante + vocal + consonante, se duplica la última letra ([[stopped]]).",
       "vida_real": "Es como una receta con una regla general y tres excepciones que conviene anotar en la carpeta.",
       "claves": [
         "ed",
@@ -1204,7 +1204,7 @@
       "clase": "ing-4-03",
       "capsula": "c3",
       "boton": "Cómo se arma una biografía",
-      "otra_manera": "Se cuenta la vida en orden: dónde y cuándo nació, qué estudió o en qué trabajó, qué logró y, si corresponde, cómo terminó su vida. Todo en pasado simple.",
+      "otra_manera": "Casi siempre se cuenta la vida en orden: dónde y cuándo nació, qué estudió o en qué trabajó, qué logró y, si corresponde, cómo terminó su vida. Todo en pasado simple.",
       "vida_real": "Es como la línea de tiempo de la clase, pero escrita en oraciones.",
       "claves": [
         "biografia",
@@ -1489,7 +1489,7 @@
       "clase": "ing-4-02",
       "capsula": "c1",
       "boton": "Cómo se escribe -ing",
-      "otra_manera": "Casi siempre se agrega -ing ([[playing]]). Si termina en e, la e se va ([[dancing]]). Si es corto con consonante + vocal + consonante, se duplica la última letra ([[swimming]]).",
+      "otra_manera": "Casi siempre se agrega -ing ([[playing]]). Si termina en e, la e se va ([[dancing]]). Si tiene una sílaba y termina en consonante + vocal + consonante, se duplica la última letra ([[swimming]]).",
       "vida_real": "Son las mismas reglas que vas a usar en todos los tiempos continuos.",
       "claves": [
         "escribe",
@@ -1545,8 +1545,8 @@
       "id": "ing-4-02-c3-2",
       "clase": "ing-4-02",
       "capsula": "c3",
-      "boton": "El motivo en presente continuo",
-      "otra_manera": "Cuando rechazás, el motivo es un plan que ya tenés, por eso va en presente continuo: [[I'm visiting my grandma.]]",
+      "boton": "Un plan en presente continuo",
+      "otra_manera": "Si rechazás porque ya tenés un plan, ese plan va en presente continuo: [[I'm visiting my grandma.]]",
       "vida_real": "Un \"no\" con motivo suena más amable que un \"no\" solo.",
       "claves": [
         "motivo",
@@ -1602,7 +1602,7 @@
       "clase": "ing-4-04",
       "capsula": "c2",
       "boton": "When y while",
-      "otra_manera": "[[when]] va casi siempre con la acción corta; [[while]], con la larga: [[While I was walking, I saw a friend.]]",
+      "otra_manera": "Para contar que algo interrumpe una acción: [[when]] va con la acción corta; [[while]], con la larga: [[While I was walking, I saw a friend.]]",
       "vida_real": "While es \"mientras\": algo que dura.",
       "claves": [
         "when",
@@ -1644,7 +1644,7 @@
       "clase": "ing-4-06",
       "capsula": "c1",
       "boton": "Cuándo va -er y cuándo more",
-      "otra_manera": "Mirá el largo del adjetivo. Si es corto, se agrega -er: [[tall → taller]]. Si es largo, se pone more adelante: [[more expensive]]. Nunca van los dos juntos.",
+      "otra_manera": "Contá las sílabas del adjetivo:\n• Una sílaba: se agrega -er: [[tall → taller]].\n• Dos sílabas terminado en -y: la y cambia por -ier: [[happy → happier]].\n• Los demás de dos sílabas y los de tres o más: more adelante: [[more expensive]].\nNunca van los dos juntos.",
       "vida_real": "Es como en castellano \"mayor\" y \"más grande\": dos maneras de decir \"más\", según la palabra.",
       "claves": [
         "er",
@@ -1880,7 +1880,7 @@
       "clase": "ing-4-08",
       "capsula": "c2",
       "boton": "Ever y never",
-      "otra_manera": "Ever (alguna vez) va en preguntas: [[Have you ever…?]]. Never (nunca) va en afirmativas y ya niega: [[I have never…]], sin haven't.",
+      "otra_manera": "Ever (alguna vez) va sobre todo en preguntas: [[Have you ever…?]]. También va después de un superlativo: [[the best film I have ever seen]]. Never (nunca) va en afirmativas y ya niega: [[I have never…]], sin haven't.",
       "vida_real": "Son las preguntas típicas de una encuesta: \"¿Alguna vez…?\".",
       "claves": [
         "ever",

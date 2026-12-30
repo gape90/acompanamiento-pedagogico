@@ -1689,7 +1689,26 @@ html.vis-baja .modal.juego.jg-antes .ad-pie{min-height:30px;padding-bottom:6px}
 }
 @media (prefers-reduced-motion:reduce){.hi-retrato{transition:none}}
 .simulador .sm-resumen{margin:12px 0 0;padding:12px 14px;border-radius:12px;background:#fff;border:1px solid #E4DDF2;line-height:1.5}
-
+/* ---- TP: menú de partes (en el celular, plegado) ---- */
+.tp-menu-toggle{display:none}
+.tp-menu-lista button{display:flex;gap:10px;align-items:center;width:100%;border:0;background:transparent;text-align:left;padding:10px 12px;border-radius:12px;font-weight:700;color:var(--tinta)}
+.tp-titulo{margin:0 0 14px}
+.hueco-modelo.corto{width:2.6em}
+.sim-tandas{align-items:center;gap:12px;flex-wrap:wrap;margin-top:6px}
+@media(max-width:860px){
+  .tp-menu{position:relative;top:0;padding:8px}
+  .tp-menu-toggle{display:flex;flex-direction:column;align-items:flex-start;gap:2px;width:100%;border:0;background:transparent;text-align:left;padding:10px 12px;border-radius:12px;cursor:pointer}
+  .tp-menu-toggle .tp-menu-tit{font-weight:800;color:var(--sf-violeta)}
+  .tp-menu-toggle .tp-menu-actual{font-size:.9rem;color:var(--tinta);font-weight:700}
+  .tp-menu .tp-menu-lista{display:none}
+  .tp-menu.abierto .tp-menu-lista{display:block;border-top:1px solid var(--lavanda-2);margin-top:6px;padding-top:6px}
+}
+/* ---- aviso al avanzar con actividades pendientes ---- */
+.aviso-modal{max-width:440px;text-align:center;padding:26px 24px}
+.aviso-modal h3{margin:6px 0 10px;color:var(--sf-violeta)}
+.aviso-modal .aviso-icono{font-size:2rem}
+.aviso-botones{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:16px}
+@media(max-width:480px){.aviso-botones .btn{flex:1 1 100%;justify-content:center}}
 
 /* Sitio acompanamiento-pedagogico: botón a la página de inicio */
 .barra-inicio{background:#E4E4EA;padding:8px 22px;display:flex;justify-content:flex-start}

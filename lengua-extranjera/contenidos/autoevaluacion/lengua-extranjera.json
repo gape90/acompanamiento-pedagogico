@@ -80,7 +80,7 @@
       },
       {
         "tipo": "vf",
-        "texto": "En presente se niega con don't o doesn't, y en pasado, con didn't.",
+        "texto": "Salvo con el verbo be, en presente se niega con don't o doesn't, y en pasado, con didn't.",
         "respuesta": true,
         "explicacion": "Los dos van con el verbo base."
       }
@@ -316,7 +316,7 @@
           "I visit my grandma."
         ],
         "correcta": 0,
-        "explicacion": "Sorry, I can't + el motivo en presente continuo."
+        "explicacion": "Sorry, I can't + un plan que ya tenés, en presente continuo."
       },
       {
         "tipo": "vf",

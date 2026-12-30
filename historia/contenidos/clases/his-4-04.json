@@ -27,8 +27,8 @@
             },
             {
               "anio": "1945 (9 de octubre)",
-              "titulo": "Perón es detenido",
-              "texto": "Presionado por sectores opositores, es obligado a renunciar y queda detenido."
+              "titulo": "Perón es obligado a renunciar",
+              "texto": "Presionado por jefes militares y sectores opositores, renuncia a sus cargos. El 13 de octubre lo trasladan detenido a la isla Martín García."
             },
             {
               "anio": "1945 (17 de octubre)",
@@ -49,7 +49,7 @@
           "tipo": "foto",
           "alt": "Fotografía del 17 de octubre de 1945: una multitud llena la Plaza de Mayo, frente a la Casa Rosada.",
           "epigrafe": "Plaza de Mayo, 17 de octubre de 1945.",
-          "fuente": "Archivo General de la Nación.",
+          "fuente": "[Concentración en Plaza de Mayo, 17 de octubre de 1945](https://commons.wikimedia.org/wiki/File%3APlaza_de_Mayo_el_17_de_octubre_de_1945.jpg). Autor sin identificar. Archivo General de la Nación, Argentina. Referencia AR-AGN-AGAS01-rg-1660-47825. [Dominio público en Argentina según la ficha](https://commons.wikimedia.org/wiki/File%3APlaza_de_Mayo_el_17_de_octubre_de_1945.jpg#Licensing).",
           "animacion": "subir"
         },
         {
@@ -57,7 +57,7 @@
           "consigna": "Ordená estos hechos de más antiguo a más reciente. Las fechas no están: buscalas en la línea de tiempo.",
           "items": [
             "Golpe militar y Perón al frente de la Secretaría de Trabajo y Previsión",
-            "Perón es obligado a renunciar y queda detenido",
+            "Perón es obligado a renunciar y días después es detenido",
             "Una multitud de trabajadores llega a la Plaza de Mayo y reclama su liberación",
             "Perón gana las elecciones presidenciales"
           ],
@@ -66,9 +66,9 @@
         },
         {
           "t": "verificar",
-          "consigna": "¿Cuántos días pasaron entre la detención de Perón y la movilización a la Plaza de Mayo?",
+          "consigna": "Buscá en la línea de tiempo la fecha de la renuncia de Perón y la de la movilización. ¿Cuántos días pasaron entre una y otra?",
           "respuesta": "8",
-          "explicacion": "Perón fue detenido el 9 de octubre de 1945 y la movilización fue el 17 de octubre: pasaron 8 días.",
+          "explicacion": "Perón fue obligado a renunciar el 9 de octubre de 1945 y la movilización fue el 17 de octubre: pasaron 8 días. En ese tiempo fue detenido y trasladado a la isla Martín García.",
           "pista": "Las dos fechas son de octubre de 1945 y están en la línea de tiempo."
         },
         {
@@ -100,8 +100,8 @@
         },
         {
           "t": "revelar",
-          "pregunta": "Pensá: ¿por qué crees que el 17 de octubre se considera tan importante en la historia argentina?",
-          "respuesta": "Porque fue la primera vez que miles de trabajadores se movilizaron masivamente para defender a un líder político y reclamar su lugar en la política. Mostró la importancia de los sectores populares y marcó el nacimiento del peronismo como movimiento político."
+          "pregunta": "Pensá: ¿por qué creés que el 17 de octubre se considera tan importante en la historia argentina?",
+          "respuesta": "Porque miles de trabajadores se movilizaron para reclamar por un líder político y mostraron que tenían un lugar en la política. Por eso se considera el nacimiento del peronismo como movimiento político."
         }
       ],
       "carpeta": {
@@ -109,7 +109,7 @@
         "instruccion": "Explicá cómo llegó Perón a la presidencia. Contá qué cargo ocupó después del golpe de 1943 y qué hizo desde ahí, por qué generó apoyos y oposición, qué pasó en octubre de 1945 y qué ocurrió en 1946.",
         "guia": [
           "¿Qué cargo ocupó Perón después del golpe de 1943?",
-          "¿Qué medidas promovió desde allí y con quiénes se acercó?",
+          "¿Qué medidas promovió desde allí y a quiénes se acercó?",
           "¿Quiénes lo apoyaron y quiénes se le opusieron?",
           "¿Qué pasó entre el 9 y el 17 de octubre de 1945?",
           "¿Qué pasó en febrero y en junio de 1946?"
@@ -163,7 +163,7 @@
             "p": "la elección de 1946"
           }
         ],
-        "referencia": "Tras el golpe de 1943, Perón estuvo al frente de la Secretaría de Trabajo y Previsión: se acercó a los sindicatos y promovió mejoras salariales y derechos laborales. Tuvo apoyo obrero y oposición de conservadores, empresarios y militares. El 9/10/1945 fue obligado a renunciar y detenido; el 17 de octubre una multitud reclamó su liberación en Plaza de Mayo. Ganó las elecciones del 24/2/1946 y asumió el 4 de junio.",
+        "referencia": "Tras el golpe de 1943, Perón estuvo al frente de la Secretaría de Trabajo y Previsión: se acercó a los sindicatos y promovió mejoras salariales y derechos laborales. Tuvo apoyo obrero y oposición de conservadores, empresarios y militares. El 9/10/1945 fue obligado a renunciar y, días después, detenido; el 17 de octubre una multitud reclamó su liberación en Plaza de Mayo. Ganó las elecciones del 24/2/1946 y asumió el 4 de junio.",
         "minPalabras": 35
       },
       "juegos": [
@@ -181,7 +181,7 @@
         },
         {
           "tipo": "vf",
-          "texto": "El 9 de octubre de 1945 Perón fue obligado a renunciar y quedó detenido.",
+          "texto": "El 9 de octubre de 1945 Perón fue obligado a renunciar.",
           "respuesta": true,
           "explicacion": "Lo presionaron sectores opositores."
         },
@@ -355,7 +355,7 @@
         {
           "t": "texto",
           "titulo": "Derechos laborales y sociales del primer peronismo",
-          "texto": "Entre las medidas más recordadas están el **aguinaldo** (establecido a fines de 1945), las **vacaciones pagas** y la **indemnización por despido**, que protegen a los trabajadores en su empleo. En 1949 se estableció la **gratuidad universitaria**.\n\nLa **Fundación Eva Perón**, creada en 1948, brindaba ayuda social y construyó escuelas, hospitales y hogares."
+          "texto": "Entre las medidas más recordadas están el **aguinaldo** (establecido a fines de 1945) y la extensión a la mayoría de los trabajadores de las **vacaciones pagas** y la **indemnización por despido**, que antes tenían solo algunos sectores. En 1949 se estableció la **gratuidad universitaria**.\n\nLa **Fundación Eva Perón**, creada en 1948, brindaba ayuda social y construyó escuelas, hospitales y hogares."
         },
         {
           "t": "clasificar",
@@ -401,7 +401,7 @@
           "animacion": "recorrer-izq",
           "alt": "Fotografía de 1951: mujeres haciendo fila para votar, con sus documentos en la mano.",
           "epigrafe": "1951: mujeres hacen fila para votar por primera vez en elecciones nacionales.",
-          "fuente": "Autor desconocido, vía Wikimedia Commons (dominio público)."
+          "fuente": "[Mujeres en las elecciones nacionales argentinas de 1951](https://commons.wikimedia.org/wiki/File%3AElecciones_1951_-_voto_femenino_01.jpg). Autor desconocido. Fuente consignada en Commons: Ministerio de Cultura de la Nación. [Dominio público en Argentina según la ficha](https://commons.wikimedia.org/wiki/File%3AElecciones_1951_-_voto_femenino_01.jpg#Licensing)."
         },
         {
           "t": "opcion",
@@ -434,13 +434,13 @@
           "titulo": "Los derechos antes y durante el peronismo",
           "columnas": [
             "",
-            "Antes de 1946",
-            "Durante el primer peronismo"
+            "Antes de 1943",
+            "Entre 1943 y 1955"
           ],
           "filas": [
             [
               "Voto de las mujeres",
-              "No votaban",
+              "No votaban en elecciones nacionales",
               "Reconocido en 1947; primera votación en 1951"
             ],
             [
@@ -583,7 +583,7 @@
         },
         {
           "tipo": "vf",
-          "texto": "Antes de 1946 el Estado estaba muy presente en lo social.",
+          "texto": "Antes de 1943 el Estado estaba muy presente en lo social.",
           "respuesta": false,
           "explicacion": "Según la tabla, antes de 1946 estaba poco presente en lo social."
         },
@@ -657,7 +657,7 @@
             "Ninguno: se retiró de la economía"
           ],
           "correcta": 0,
-          "explicacion": "Antes de 1946 estaba poco presente en lo social."
+          "explicacion": "Antes de 1943 estaba poco presente en lo social."
         }
       ],
       "palabras": [
@@ -796,12 +796,12 @@
         {
           "t": "texto",
           "titulo": "El final del primer peronismo (1955)",
-          "texto": "En sus últimos años, el gobierno enfrentó dificultades económicas y fuertes conflictos con la oposición y con sectores de la Iglesia y de las Fuerzas Armadas. El **16 de septiembre de 1955** un golpe de Estado, que se autodenominó **\"Revolución Libertadora\"**, derrocó a Perón, que estaba en su segundo gobierno."
+          "texto": "En sus últimos años, el gobierno enfrentó dificultades económicas (desde 1949 bajaron los precios de lo que el país exportaba y hubo sequías; en 1952 se congelaron los salarios) y fuertes conflictos con la oposición y con sectores de la Iglesia y de las Fuerzas Armadas. El **16 de septiembre de 1955** comenzó un golpe de Estado, que se autodenominó **\"Revolución Libertadora\"**. Pocos días después derrocó a Perón, que estaba en su segundo gobierno."
         },
         {
           "t": "verificar",
           "etiqueta": "Completá el dato",
-          "consigna": "El golpe de Estado del 16 de septiembre de 1955 se llamó a sí mismo con un nombre. ¿Cuál?",
+          "consigna": "El golpe de Estado que comenzó el 16 de septiembre de 1955 se llamó a sí mismo con un nombre. ¿Cuál?",
           "respuesta": "Revolución Libertadora",
           "acepta": [
             "revolucion libertadora",
@@ -1118,20 +1118,6 @@
     {
       "palabra": "Gobiernos populares",
       "definicion": "Gobiernos latinoamericanos de mediados del siglo XX con apoyo de los trabajadores y un Estado fuerte."
-    }
-  ],
-  "errores_frecuentes": [
-    {
-      "error": "Perón llegó al gobierno por un golpe.",
-      "aclaracion": "Participó del gobierno militar de 1943, pero llegó a la presidencia ganando las elecciones de 1946."
-    },
-    {
-      "error": "Las mujeres votaron desde 1912.",
-      "aclaracion": "La ley es de 1947 y votaron por primera vez en 1951."
-    },
-    {
-      "error": "El peronismo no tuvo oposición.",
-      "aclaracion": "Tuvo mucha oposición y hubo tensiones fuertes en esos años."
     }
   ],
   "para_ir_mas_alla": {

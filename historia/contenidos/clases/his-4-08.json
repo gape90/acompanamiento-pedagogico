@@ -1,7 +1,7 @@
 {
   "id": "his-4-08",
   "espacio": "historia",
-  "eje": "Neoliberalismo y después",
+  "eje": "El modelo neoliberal y su crisis",
   "titulo": "El modelo neoliberal en la Argentina y América Latina",
   "intro": "En las últimas décadas del siglo XX, en la Argentina y en América Latina se aplicó un modelo económico que proponía achicar el papel del Estado y abrir la economía: el neoliberalismo. Vas a ver qué propone, cómo se aplicó primero bajo dictaduras y después en democracia, y qué debates genera.",
   "tp_aporte": "Para tu trabajo práctico ya tenés: qué es el neoliberalismo y en qué se diferencia del Estado interventor, cómo se aplicó en Chile y en la Argentina bajo dictaduras, y cómo se aplicó en democracia en los años 90, con los argumentos de quienes lo defienden y quienes lo critican.",
@@ -100,7 +100,7 @@
         {
           "t": "destacado",
           "titulo": "El Consenso de Washington (1989)",
-          "texto": "En 1989, economistas de organismos internacionales con sede en Washington (como el Fondo Monetario Internacional y el Banco Mundial) resumieron un conjunto de recomendaciones para los países de América Latina. Se lo llamó **Consenso de Washington**. Entre otras cosas, proponía:\n\n• Controlar el gasto del Estado.\n• **Abrir** la economía al comercio internacional.\n• **Privatizar** empresas públicas.\n• **Desregular**: reducir las reglas del Estado sobre la economía."
+          "texto": "En 1989, el economista John Williamson resumió en una lista diez recomendaciones para América Latina que, según él, tenían el apoyo de las instituciones con sede en Washington, como el Fondo Monetario Internacional y el Banco Mundial. A esa lista se la llamó **Consenso de Washington**. Entre otras cosas, proponía:\n\n• Controlar el gasto del Estado.\n• **Abrir** la economía al comercio internacional.\n• **Privatizar** empresas públicas.\n• **Desregular**: reducir las reglas del Estado sobre la economía."
         },
         {
           "t": "unir",
@@ -168,7 +168,7 @@
         },
         {
           "t": "revelar",
-          "pregunta": "Pensá: ¿por qué crees que, cuando un modelo económico entra en crisis, ganan fuerza las ideas opuestas?",
+          "pregunta": "Pensá: ¿por qué creés que, cuando un modelo económico entra en crisis, ganan fuerza las ideas opuestas?",
           "respuesta": "Porque si un modelo deja de dar resultados (por ejemplo, hay inflación o deudas), mucha gente busca alternativas, y las ideas que proponen lo contrario aparecen como una solución. Pasó en 1929 con el liberalismo y en la década de 1970 con el Estado interventor."
         }
       ],
@@ -408,7 +408,7 @@
         {
           "t": "texto",
           "titulo": "Las primeras aplicaciones, bajo dictaduras",
-          "texto": "En América Latina, las primeras políticas neoliberales se aplicaron durante **dictaduras militares**. Por eso el diseño curricular pide estudiar cómo se combinaron con el **terrorismo de Estado**: se aplicaron sin Congreso, sin partidos y sin sindicatos que pudieran discutirlas, y en un contexto de represión.\n\nEl primer caso fue **Chile**: después del golpe de 1973, el gobierno de Augusto Pinochet aplicó un programa económico basado en el libre mercado, con economistas formados en la Universidad de Chicago, en Estados Unidos."
+          "texto": "En América Latina, las primeras políticas neoliberales se aplicaron durante **dictaduras militares**. Por eso se estudian junto con el **terrorismo de Estado**: se aplicaron sin Congreso y con partidos y sindicatos sin poder actuar, de modo que no se podían discutir (en la Argentina, las estructuras político-sindicales continuaron existiendo, pero bajo una estricta suspensión de sus actividades colectivas y legales), y en un contexto de represión.\n\nEl primer caso fue **Chile**: después del golpe de 1973, el gobierno de Augusto Pinochet aplicó, sobre todo desde 1975, un programa económico basado en el libre mercado, con economistas formados en la Universidad de Chicago, en Estados Unidos."
         },
         {
           "t": "texto",
@@ -505,7 +505,7 @@
         {
           "t": "opcion",
           "etiqueta": "Chequeá",
-          "pregunta": "¿Por qué el diseño curricular pide estudiar el neoliberalismo junto con el terrorismo de Estado?",
+          "pregunta": "¿Por qué se estudia el neoliberalismo junto con el terrorismo de Estado?",
           "opciones": [
             "Las primeras medidas se aplicaron en dictaduras",
             "En todos los países se aplicó solo bajo dictaduras",
@@ -513,13 +513,13 @@
             "No tienen relación"
           ],
           "correcta": 0,
-          "explicacion": "Más adelante, en la década de 1990, también se aplicaron políticas neoliberales en gobiernos democráticos.",
+          "explicacion": "En la Argentina y en Chile, las primeras medidas neoliberales se aplicaron en dictaduras, con represión y sin que nadie pudiera discutirlas.",
           "pista": "Releé el primer texto de esta parte."
         },
         {
           "t": "revelar",
           "pregunta": "Pensá: ¿qué diferencia hay entre aplicar una política económica en una dictadura o en una democracia?",
-          "respuesta": "En una democracia, las medidas se pueden debatir en el Congreso, criticar en los medios, discutir con sindicatos y empresarios, y la ciudadanía puede votar a favor o en contra en las elecciones. En una dictadura, no hay Congreso ni partidos, los sindicatos están prohibidos y hay censura: nadie puede oponerse ni cambiar el rumbo por medios legales."
+          "respuesta": "En una democracia, las medidas se pueden debatir en el Congreso, criticar en los medios, discutir con sindicatos y empresarios, y la ciudadanía puede votar a favor o en contra en las elecciones. En una dictadura como la de 1976 no hay Congreso, los partidos y los sindicatos no pueden actuar y hay censura: nadie puede oponerse ni cambiar el rumbo por medios legales."
         }
       ],
       "carpeta": {
@@ -572,7 +572,7 @@
             "p": "la deuda externa"
           }
         ],
-        "referencia": "Las primeras políticas neoliberales de América Latina se aplicaron durante dictaduras: Chile desde 1973 (Pinochet) y la Argentina desde 1976 (Martínez de Hoz), sin Congreso, partidos ni sindicatos y en un contexto de terrorismo de Estado. En la Argentina hubo apertura a los importados, reforma financiera (1977) y menos regulaciones. Muchas fábricas cerraron, creció la deuda externa y en 1982 el Estado se hizo cargo de gran parte de la deuda privada.",
+        "referencia": "Las primeras políticas neoliberales de América Latina se aplicaron durante dictaduras: Chile desde 1973 (Pinochet) y la Argentina desde 1976 (Martínez de Hoz), sin Congreso y con partidos y sindicatos sin poder actuar, y en un contexto de terrorismo de Estado. En la Argentina hubo apertura a los importados, reforma financiera (1977) y menos regulaciones. Muchas fábricas cerraron, creció la deuda externa y en 1982 el Estado se hizo cargo de gran parte de la deuda privada.",
         "minPalabras": 40
       },
       "juegos": [
@@ -672,11 +672,11 @@
           "opciones": [
             "Porque en el Cono Sur se aplicó primero bajo dictaduras",
             "Porque fueron lo mismo",
-            "Porque el terrorismo de Estado fue un plan económico",
+            "Porque las dos empezaron en 1930",
             "Porque no tienen relación"
           ],
           "correcta": 0,
-          "explicacion": "Sin Congreso, partidos ni sindicatos."
+          "explicacion": "Sin Congreso y con partidos y sindicatos sin poder actuar."
         },
         {
           "tipo": "mc",
@@ -759,7 +759,7 @@
         {
           "t": "texto",
           "titulo": "De la hiperinflación a la convertibilidad",
-          "texto": "En 1983 volvió la democracia, pero la economía tenía problemas graves: deuda externa e inflación. En **1989** hubo **hiperinflación**: los precios subían tanto que cambiaban de un día para otro y el dinero perdía su valor muy rápido.\n\nEse año asumió **Carlos Menem**, elegido por el voto. Su gobierno aplicó políticas en la línea del **Consenso de Washington**. En **1991** se estableció la **convertibilidad**: por ley, **un peso valía un dólar** (\"el uno a uno\"). La inflación bajó mucho."
+          "texto": "En 1983 volvió la democracia, pero la economía tenía problemas graves: deuda externa e inflación. En **1989** hubo **hiperinflación**: los precios subían tanto que cambiaban de un día para otro y el dinero perdía su valor muy rápido.\n\nEse año asumió **Carlos Menem**, elegido por el voto. Su gobierno aplicó políticas en la línea del **Consenso de Washington**. En **1991** se estableció la **convertibilidad**: por ley, la moneda quedó atada al dólar (al principio, 10.000 australes por un dólar). Desde enero de 1992, con la nueva moneda, **un peso valía un dólar** (\"el uno a uno\"). La inflación bajó mucho."
         },
         {
           "t": "imagen",
@@ -767,7 +767,7 @@
           "src": "img/clases/his-4-08-convertibilidad.svg",
           "src_movil": "img/clases/his-4-08-convertibilidad-movil.svg",
           "tipo": "grafico",
-          "alt": "Infografía: en 1989, hiperinflación (los precios cambiaban de un día para otro); en 1991, convertibilidad: un peso igual a un dólar, y la inflación bajó mucho.",
+          "alt": "Infografía: en 1989, hiperinflación (los precios cambiaban de un día para otro); en 1991, convertibilidad: la moneda quedó atada al dólar y, desde 1992, un peso igual a un dólar (\"el uno a uno\"). La inflación bajó mucho.",
           "epigrafe": "Lo que cuenta el texto, en una infografía. Esquema elaborado para esta clase."
         },
         {
@@ -792,7 +792,7 @@
             {
               "anio": "1991",
               "titulo": "Convertibilidad",
-              "texto": "Por ley, un peso vale un dólar."
+              "texto": "Por ley, la moneda queda atada al dólar. Desde 1992, un peso vale un dólar."
             },
             {
               "anio": "1995",
@@ -835,7 +835,7 @@
             "La desocupación",
             "El fin de la hiperinflación de 1989",
             "La llegada de inversiones extranjeras",
-            "La ley que igualó el peso con el dólar"
+            "La ley que ató la moneda al dólar"
           ],
           "correcta": 0,
           "explicacion": "Es uno de los aspectos que señalan quienes critican las políticas de esos años.",
@@ -857,11 +857,11 @@
         },
         {
           "t": "verificar",
-          "consigna": "La convertibilidad terminó en 2002. Buscá en el material en qué año empezó: ¿cuántos años duró?",
+          "consigna": "La convertibilidad terminó en 2002. Buscá en el material el año de la ley de convertibilidad. ¿Cuántos años duró, aproximadamente?",
           "respuesta": "11",
-          "explicacion": "De 1991 a 2002 pasaron 11 años.",
-          "pista": "Restá el año en que empezó a 2002.",
-          "pista1": "El año en que empezó está en el texto \"De la hiperinflación a la convertibilidad\" y en la línea de tiempo."
+          "explicacion": "La ley es de 1991 y la convertibilidad terminó en enero de 2002: unos 11 años.",
+          "pista": "Restá el año de la ley a 2002.",
+          "pista1": "El año de la ley está en el texto \"De la hiperinflación a la convertibilidad\" y en la línea de tiempo."
         },
         {
           "t": "unir",
@@ -872,7 +872,7 @@
               "b": "1989"
             },
             {
-              "a": "Convertibilidad: un peso igual a un dólar",
+              "a": "Convertibilidad: la moneda atada al dólar",
               "b": "1991"
             },
             {
@@ -941,7 +941,7 @@
             "p": "los argumentos en contra"
           }
         ],
-        "referencia": "En 1989 hubo hiperinflación y asumió Carlos Menem, que aplicó políticas en la línea del Consenso de Washington. Con la Ley de Reforma del Estado se privatizaron teléfonos, aerolínea, ferrocarriles, YPF, gas, electricidad y agua. En 1991 la convertibilidad estableció que un peso valía un dólar y la inflación bajó. Sus defensores destacan la estabilidad y las inversiones; sus críticos, el endeudamiento, el cierre de fábricas y la desocupación, que llegó a su nivel más alto en 1995.",
+        "referencia": "En 1989 hubo hiperinflación y asumió Carlos Menem, que aplicó políticas en la línea del Consenso de Washington. Con la Ley de Reforma del Estado se privatizaron teléfonos, aerolínea, ferrocarriles, YPF, gas, electricidad y agua. En 1991 la convertibilidad ató la moneda al dólar (desde 1992, un peso igual a un dólar) y la inflación bajó. Sus defensores destacan la estabilidad y las inversiones; sus críticos, el endeudamiento, el cierre de fábricas y la desocupación, que llegó a su nivel más alto en 1995.",
         "minPalabras": 40
       },
       "juegos": [
@@ -953,9 +953,9 @@
         },
         {
           "tipo": "vf",
-          "texto": "La convertibilidad estableció que un peso valía un dólar.",
+          "texto": "Con la convertibilidad, desde 1992 un peso valía un dólar.",
           "respuesta": true,
-          "explicacion": "Empezó en 1991."
+          "explicacion": "La ley es de 1991; el uno a uno empezó con el peso, en 1992."
         },
         {
           "tipo": "vf",
@@ -991,7 +991,7 @@
           "tipo": "mc",
           "pregunta": "¿Qué fue la convertibilidad?",
           "opciones": [
-            "Un peso valía un dólar",
+            "El peso atado al dólar, uno a uno",
             "Una forma de votar",
             "Un golpe de Estado que derrocó al gobierno",
             "Un plan para nacionalizar las empresas privadas"
@@ -1067,7 +1067,7 @@
         },
         {
           "palabra": "CONVERTIBILIDAD",
-          "pista": "Ley de 1991: un peso igual a un dólar."
+          "pista": "Ley de 1991 que ató la moneda al dólar."
         },
         {
           "palabra": "PRIVATIZACIONES",
@@ -1115,7 +1115,7 @@
           "tipo": "vf",
           "texto": "En los años 90 se aplicaron políticas neoliberales en un gobierno elegido democráticamente.",
           "respuesta": true,
-          "explicacion": "El diseño curricular pide estudiar tanto los casos en dictadura como en democracia."
+          "explicacion": "Se aplicaron políticas neoliberales tanto en dictaduras (desde los años 70) como en democracia (en los años 90)."
         }
       ]
     }
@@ -1147,21 +1147,7 @@
     },
     {
       "palabra": "Convertibilidad",
-      "definicion": "Ley de 1991 que estableció que un peso valía un dólar."
-    }
-  ],
-  "errores_frecuentes": [
-    {
-      "error": "El neoliberalismo solo se aplicó en dictaduras.",
-      "aclaracion": "Las primeras medidas fueron en dictaduras (Chile 1973, Argentina 1976), pero en los años 90 también se aplicó en democracia."
-    },
-    {
-      "error": "Privatizar es pasar una empresa al Estado.",
-      "aclaracion": "Es lo contrario: pasarla del Estado a manos privadas. Pasarla al Estado es nacionalizar o estatizar."
-    },
-    {
-      "error": "Sobre los años 90 todos opinan lo mismo.",
-      "aclaracion": "Hay un debate: unos destacan la estabilidad y las inversiones; otros, la desocupación y el endeudamiento."
+      "definicion": "Ley de 1991 que ató la moneda al dólar. Desde 1992, un peso valía un dólar."
     }
   ],
   "para_ir_mas_alla": {

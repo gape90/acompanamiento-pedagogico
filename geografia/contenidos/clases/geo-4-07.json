@@ -38,7 +38,7 @@
      "tipo": "foto",
      "alt": "Al atardecer, en la orilla de un río ancho con neblina, muchas personas suben y bajan de barcas de madera pintadas de naranja; al fondo hay más barcas y luces.",
      "epigrafe": "Gente en los ghats de Varanasi (India), a orillas del Ganges, al atardecer, en 2023.",
-     "fuente": "Foto: Goutam1962, CC BY-SA 4.0, vía Wikimedia Commons. Imagen reducida.",
+     "fuente": "[Ghats de Varanasi al atardecer](https://commons.wikimedia.org/wiki/File:Ghats_of_Varanasi_During_Dusk_16.jpg). Goutam1962. [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).",
      "animacion": "recorrer"
     },
     {
@@ -356,23 +356,14 @@
      "src": "img/clases/geo-4-07-megalopolis.svg",
      "tipo": "grafico",
      "alt": "Esquema en tres pasos: seis ciudades separadas (Kobe, Osaka, Kioto, Nagoya, Yokohama y Tokio); cada una forma un área metropolitana; al final, las áreas se tocan y forman una franja continua, recorrida por una línea de tren de alta velocidad.",
-     "epigrafe": "Esquema elaborado para esta clase. No es un mapa ni está a escala.",
-     "animacion": "aparecer"
+     "epigrafe": "Megalópolis japonesa. No es un mapa ni está a escala.",
+     "animacion": "aparecer",
+     "fuente": "Esquema elaborado para el aula."
     },
     {
      "t": "texto",
      "titulo": "De Tokio a Osaka",
      "texto": "En Japón, sobre la costa del océano Pacífico, se extiende una de las megalópolis más grandes del mundo. Une las áreas metropolitanas de **Tokio** y Yokohama, **Nagoya**, Kioto, **Osaka** y Kobe. La mayor parte de la población y de la industria del país está en esa franja.\n\nJapón tiene mucha montaña y poca llanura, y las llanuras de la costa son el mejor lugar para construir ciudades, fábricas y puertos. Por eso la población se concentró allí y las ciudades terminaron uniéndose."
-    },
-    {
-     "t": "imagen",
-     "_imagen": true,
-     "src": "img/clases/geo-4-07-shibuya.jpg",
-     "tipo": "foto",
-     "alt": "Un cruce de calles lleno de gente que camina en todas las direcciones sobre las sendas peatonales, rodeado de edificios con grandes carteles y pantallas.",
-     "epigrafe": "El cruce de Shibuya, en Tokio, en 2023: uno de los más concurridos del mundo.",
-     "fuente": "Foto: N509FZ, CC BY-SA 4.0, vía Wikimedia Commons. Imagen reducida.",
-     "animacion": "acercar"
     },
     {
      "t": "destacado",
@@ -497,9 +488,9 @@
     },
     {
      "tipo": "vf",
-     "texto": "El cruce de Shibuya está en Tokio.",
+     "texto": "Kioto y Kobe forman parte de la megalópolis japonesa.",
      "respuesta": true,
-     "explicacion": "Es uno de los más concurridos del mundo."
+     "explicacion": "La franja une Tokio y Yokohama, Nagoya, Kioto, Osaka y Kobe."
     },
     {
      "tipo": "mc",
@@ -656,7 +647,7 @@
      "tipo": "foto",
      "alt": "Un tren blanco con una franja azul y la trompa alargada pasa sobre un terraplén; detrás se levanta un volcán con la cima nevada.",
      "epigrafe": "Un Shinkansen de la serie N700S pasa frente al monte Fuji, en 2023.",
-     "fuente": "Foto: Takeshi Aida, CC BY-SA 2.0, vía Wikimedia Commons. Imagen reducida.",
+     "fuente": "[Shinkansen N700S series photographed at Higashi-Tagonoura with Mount Fuji in the background, 10 April 2023](https://commons.wikimedia.org/wiki/File:Shinkansen_N700S_series_photographed_at_Higashi-Tagonoura_with_Mount_Fuji_in_the_background,_10_April_2023.jpg). Takeshi Aida. [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/).",
      "animacion": "subir"
     },
     {
@@ -980,20 +971,6 @@
   {
    "palabra": "Sismorresistente",
    "definicion": "Construido para soportar los movimientos de un sismo."
-  }
- ],
- "errores_frecuentes": [
-  {
-   "error": "Una megalópolis es una ciudad muy grande.",
-   "aclaracion": "Es una franja formada por varias áreas metropolitanas que crecieron hasta tocarse."
-  },
-  {
-   "error": "La religión no tiene que ver con la forma de las ciudades.",
-   "aclaracion": "En muchas ciudades de Asia, los templos, las calles y el calendario se organizan en torno a la religión."
-  },
-  {
-   "error": "El Shinkansen es un tren moderno de los últimos años.",
-   "aclaracion": "Su primera línea se inauguró en 1964, antes de los Juegos Olímpicos de Tokio."
   }
  ],
  "para_ir_mas_alla": {

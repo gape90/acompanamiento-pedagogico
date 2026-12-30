@@ -1,8 +1,8 @@
 {
   "id": "his-4-09",
   "espacio": "historia",
-  "eje": "Neoliberalismo y después",
-  "titulo": "La declinación del modelo neoliberal",
+  "eje": "El modelo neoliberal y su crisis",
+  "titulo": "La crisis de 2001 y los cambios en la región",
   "intro": "A fines de la década de 1990, el modelo neoliberal entró en crisis en la Argentina y en América Latina. Vas a ver cómo fue la crisis de 2001, qué nuevos actores sociales surgieron, cómo cambió el rol del Estado y cómo avanzó la integración entre los países de la región.",
   "tp_aporte": "Para tu trabajo práctico ya tenés: la crisis de la globalización financiera y la crisis de 2001, los nuevos actores sociales en la Argentina y en América Latina, el nuevo rol del Estado con su debate, y la integración regional (Mercosur, Unasur y CELAC).",
   "objetivos": [
@@ -13,7 +13,7 @@
   "capsulas": [
     {
       "id": "c1",
-      "titulo": "La crisis de 2001",
+      "titulo": "Cómo fue la crisis de 2001",
       "tiempo": "30 a 40 min",
       "recordas": "¿Escuchaste hablar del \"corralito\" o de diciembre de 2001? ¿Qué te contaron en tu familia?",
       "bloques": [
@@ -372,35 +372,14 @@
           "texto": "Durante gran parte del siglo XX, los **sindicatos** fueron la principal forma de organización de los trabajadores. Pero en los años 90 y en la crisis de 2001, mucha gente **quedó sin trabajo** y, por lo tanto, sin sindicato.\n\nEntonces aparecieron **nuevos actores sociales**: grupos que se organizaron de otras maneras para reclamar, ayudarse y buscar salidas."
         },
         {
-          "t": "comparar",
-          "titulo": "Algunos nuevos actores en la Argentina",
-          "columnas": [
-            "",
-            "Quiénes eran",
-            "Qué hacían"
-          ],
-          "filas": [
-            [
-              "Movimientos de trabajadores desocupados",
-              "Personas sin empleo organizadas",
-              "Reclamaban trabajo y ayuda; una forma de protesta fueron los cortes de ruta (\"piquetes\"), desde mediados de los años 90"
-            ],
-            [
-              "Asambleas barriales",
-              "Vecinos y vecinas de un barrio",
-              "Se reunían en plazas para debatir problemas y organizarse (2001-2002)"
-            ],
-            [
-              "Empresas recuperadas",
-              "Trabajadores de fábricas que habían cerrado",
-              "Volvieron a poner en marcha la fábrica, organizados en cooperativas"
-            ],
-            [
-              "Clubes de trueque",
-              "Personas de distintos barrios",
-              "Intercambiaban productos y servicios sin usar dinero"
-            ]
-          ]
+          "t": "imagen",
+          "_imagen": true,
+          "src": "img/clases/his-4-09-nuevos-actores.svg",
+          "src_movil": "img/clases/his-4-09-nuevos-actores-movil.svg",
+          "tipo": "grafico",
+          "alt": "Cuatro fichas. 1, movimientos de trabajadores desocupados: personas sin empleo organizadas, que reclamaban trabajo y ayuda y hacían cortes de ruta (piquetes). 2, asambleas barriales: vecinos y vecinas de un barrio, que se reunían en plazas para debatir problemas y organizarse. 3, empresas recuperadas: trabajadores de fábricas que habían cerrado, que volvieron a poner en marcha la fábrica en cooperativas. 4, clubes de trueque: personas de distintos barrios, que intercambiaban productos y servicios sin usar dinero.",
+          "epigrafe": "Esquema elaborado para esta clase.",
+          "animacion": "svg"
         },
         {
           "t": "unir",
@@ -424,7 +403,7 @@
             }
           ],
           "explicacion": "Son formas nuevas de organizarse, distintas del sindicato tradicional.",
-          "pista": "Mirá la tabla de los nuevos actores."
+          "pista": "Mirá las fichas de los nuevos actores."
         },
         {
           "t": "texto",
@@ -778,7 +757,7 @@
         {
           "t": "destacado",
           "titulo": "Un debate abierto",
-          "texto": "Estos cambios generaron **debates** que siguen hasta hoy. Quienes los apoyan sostienen que el Estado recuperó herramientas para proteger a la población y orientar la economía. Quienes los critican sostienen que aumentaron el gasto público y la intervención más allá de lo conveniente.\n\nDesde entonces, los gobiernos de la región **alternaron distintas orientaciones**, y la discusión sobre cuánto debe intervenir el Estado sigue abierta."
+          "texto": "Estos cambios generaron **debates** que siguen hasta hoy. Quienes los apoyan sostienen que el Estado volvió a tener herramientas para proteger a la población y orientar la economía. Quienes los critican sostienen que crecieron el gasto público y la intervención, y que eso generó déficit fiscal e inflación y desalentó la inversión.\n\nDesde entonces, los gobiernos de la región **alternaron distintas orientaciones**, y la discusión sobre cuánto debe intervenir el Estado sigue abierta."
         },
         {
           "t": "opcion",
@@ -797,7 +776,7 @@
         {
           "t": "texto",
           "titulo": "La integración regional",
-          "texto": "Otro cambio importante fue el avance de la **integración regional**: los países de América Latina buscaron unirse para comerciar más y tener más fuerza en el mundo.\n\n• **Mercosur** (1991): Argentina, Brasil, Paraguay y Uruguay acordaron reducir las trabas al comercio entre ellos.\n• **Unasur** (2008): unión de los doce países de América del Sur.\n• **CELAC** (2011): reúne a los países de América Latina y el Caribe."
+          "texto": "Otro cambio importante fue el avance de la **integración regional**: los países de América Latina buscaron unirse para comerciar más y tener más fuerza en el mundo.\n\n• **Mercosur** (1991): Argentina, Brasil, Paraguay y Uruguay acordaron reducir las trabas al comercio entre ellos.\n• **Unasur** (2008): se creó con los doce países de América del Sur.\n• **CELAC** (2011): reúne a los países de América Latina y el Caribe."
         },
         {
           "t": "imagen",
@@ -806,7 +785,7 @@
           "src_movil": "img/clases/his-4-09-integracion-movil.svg",
           "tipo": "grafico",
           "alt": "Esquema de óvalos uno dentro de otro: el Mercosur (1991: Argentina, Brasil, Paraguay y Uruguay) está dentro de la Unasur (2008: los doce países de América del Sur), que está dentro de la CELAC (2011: países de América Latina y el Caribe).",
-          "epigrafe": "Los países del Mercosur también forman parte de la Unasur y de la CELAC. Esquema elaborado para esta clase.",
+          "epigrafe": "Los cuatro países que fundaron el Mercosur participaron también en la creación de la Unasur (2008) y de la CELAC (2011). Esquema elaborado para esta clase.",
           "animacion": "svg"
         },
         {
@@ -920,7 +899,7 @@
             "p": "las organizaciones regionales"
           }
         ],
-        "referencia": "Después de las crisis, en la Argentina y en varios países de la región el Estado volvió a intervenir más. En la Argentina volvieron al Estado los fondos de jubilación y Aerolíneas (2008) y la mayoría de YPF (2012), y se creó la Asignación Universal por Hijo (2009). Quienes lo apoyan dicen que el Estado recuperó herramientas; quienes lo critican, que aumentaron el gasto y la intervención. El debate sigue abierto. La integración regional avanzó con el Mercosur (1991), la Unasur (2008) y la CELAC (2011).",
+        "referencia": "Después de las crisis, en la Argentina y en varios países de la región el Estado volvió a intervenir más. En la Argentina volvieron al Estado los fondos de jubilación y Aerolíneas (2008) y la mayoría de YPF (2012), y se creó la Asignación Universal por Hijo (2009). Quienes lo apoyan dicen que el Estado volvió a tener herramientas; quienes lo critican, que aumentaron el gasto y la intervención. El debate sigue abierto. La integración regional avanzó con el Mercosur (1991), la Unasur (2008) y la CELAC (2011).",
         "minPalabras": 40
       },
       "juegos": [
@@ -1006,7 +985,7 @@
           "tipo": "mc",
           "pregunta": "¿Qué sostienen quienes apoyan el nuevo rol del Estado?",
           "opciones": [
-            "Recuperó herramientas para proteger a la población",
+            "Volvió a tener herramientas para proteger a la población",
             "El Estado no debe intervenir nunca en la economía",
             "Hay que privatizar todas las empresas que quedan",
             "El Mercosur debe disolverse lo antes posible"
@@ -1076,7 +1055,7 @@
             "Se disolvió"
           ],
           "correcta": 0,
-          "explicacion": "Es lo que el diseño curricular llama \"redefinición del rol del Estado\"."
+          "explicacion": "Después de las crisis, el Estado volvió a intervenir más: con regulaciones, programas sociales y empresas que volvieron a sus manos."
         },
         {
           "tipo": "mc",
@@ -1127,20 +1106,6 @@
     {
       "palabra": "Mercosur",
       "definicion": "Acuerdo de 1991 entre Argentina, Brasil, Paraguay y Uruguay."
-    }
-  ],
-  "errores_frecuentes": [
-    {
-      "error": "La crisis de 2001 fue solo un problema argentino.",
-      "aclaracion": "Fue parte de una serie de crisis financieras en México, Asia, Rusia y Brasil, en el marco de la globalización financiera."
-    },
-    {
-      "error": "Los nuevos actores sociales reemplazaron a los sindicatos.",
-      "aclaracion": "Los sindicatos siguieron existiendo; los nuevos actores organizaron, sobre todo, a quienes no tenían empleo o enfrentaban la crisis de otras formas."
-    },
-    {
-      "error": "El debate sobre el rol del Estado ya está resuelto.",
-      "aclaracion": "Sigue abierto: los gobiernos de la región alternaron distintas orientaciones."
     }
   ],
   "para_ir_mas_alla": {

@@ -940,9 +940,6 @@ html.alto-auto,html.alto-auto body{overflow:visible;overscroll-behavior:auto;scr
 @media(max-width:560px) and (max-height:700px){.modal.juego.jg-antes .jg-instr{font-size:.78rem;padding:6px 10px;margin-bottom:6px}.modal.juego.jg-antes .ad-prog{margin-bottom:4px}.modal.juego.jg-antes .ad-preg{margin-bottom:4px;font-size:.95rem}.modal.juego.jg-antes .ad-tit{padding:6px 12px 0}.modal.juego.jg-antes .ad-pie{min-height:30px;padding-bottom:6px}}
 
 /* Lengua: contenidos exclusivos de una modalidad */
-.etq-modalidad{display:inline-block;font-size:.72rem;font-weight:700;border-radius:99px;padding:2px 10px;margin:4px 0 2px}
-.etq-modalidad.tecnica{background:#E3F0FB;color:#1D5A8E}
-.etq-modalidad.orientada{background:var(--lavanda-2);color:var(--sf-violeta)}
 
 /* ===== JUEGOS CON DISEÑO NUEVO: Atrapá la verdadera, Memotest, Múltiple choice y Palabra oculta (solo afectan a estos cuatro) ===== */
 .jg-toast{display:none}
@@ -1371,6 +1368,40 @@ html.vis-baja .modal.juego.jg-antes .ad-pie{min-height:30px;padding-bottom:6px}
 .pj-nombre{font-size:1.5rem;margin:0 0 6px}
 .pj-saludo{background:var(--lavanda);border-radius:14px;padding:10px 14px;display:inline-block;margin:0;position:relative}
 
+/* ---- TP: menú plegado en el celular ---- */
+.tp-menu .tp-plegar{display:none}
+@media(max-width:860px){
+  .tp-menu{position:static;padding:0;overflow:hidden}
+  .alto-auto .tp-menu{position:static}
+  .tp-menu .tp-plegar{display:flex;flex-direction:column;align-items:flex-start;gap:2px;width:100%;border:0;background:#fff;padding:14px 16px;text-align:left;font-weight:800;color:var(--sf-violeta);font-family:inherit;font-size:1rem;cursor:pointer}
+  .tp-menu .tp-plegar small{font-weight:600;color:var(--tinta);font-size:.88rem}
+  .tp-partes{display:none;padding:0 10px 10px}
+  .tp-menu.abierto .tp-partes{display:block}
+}
+.revisar-tp{margin:12px 0}
+.revisar-tp ul{margin:0}
+.otras-preg{align-items:center;gap:12px;margin-top:14px}
+/* ---- TP de Inglés: "Escuchá tu texto" ---- */
+.lector-cuerpo{gap:8px}
+.lector-et{font-weight:700;font-size:.9rem}
+.lector-panel textarea{width:100%;box-sizing:border-box;border:1.5px solid var(--lavanda-2);border-radius:12px;padding:10px 12px;font:inherit;font-size:1rem;resize:vertical;min-height:120px;background:#fff}
+.lector-panel textarea:focus-visible{outline:3px solid var(--sf-naranja);outline-offset:1px}
+.lector-cuenta{text-align:right;margin:-4px 0 0}
+.lector-acc{margin:0;flex-wrap:wrap;gap:8px}
+.lector-fb ul{margin:6px 0 0;padding-left:20px}
+/* ---- Título de la actividad de "Tu carpeta" ---- */
+.titulo-carpeta{margin:4px 0 10px;font-size:.98rem}
+/* ---- TP de Inglés: modelo de la carátula ---- */
+.hoja-car{width:min(420px,100%);min-height:min(594px,140vw);margin:12px auto 4px;background:#fff;border:1.5px solid #D9D4E8;border-radius:6px;box-shadow:0 6px 20px rgba(27,26,74,.12);padding:clamp(14px,5%,34px);box-sizing:border-box;display:flex;flex-direction:column;gap:14px;color:var(--tinta);font-size:clamp(.78rem,2.8vw,.9rem);line-height:1.6}
+.car-escuela{text-align:center}
+.car-centro{flex:1;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;gap:8px}
+.car-titulo{font-size:clamp(1.6rem,7vw,2.1rem);font-weight:800;line-height:1.15;margin:0;color:var(--sf-violeta)}
+.car-sub{margin:0 0 6px;font-size:1.05em}
+.car-datos-pj{width:min(280px,100%);text-align:left}
+.car-pie{border-top:1.5px solid var(--tinta);padding-top:8px}
+.car-fila{display:flex;gap:6px;align-items:flex-end;margin:3px 0}
+.car-fila>span:first-child{white-space:nowrap}
+.car-linea{flex:1;min-width:40px;border-bottom:1.5px dotted #8a83ad;height:1.1em}
 
 /* Sitio acompanamiento-pedagogico: botón a la página de inicio */
 .barra-inicio{background:#E4E4EA;padding:8px 22px;display:flex;justify-content:flex-start}

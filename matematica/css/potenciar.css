@@ -197,6 +197,7 @@ textarea{min-height:130px;resize:vertical;line-height:1.55}
 .tabla-comp td{padding:10px 14px;border-bottom:1px solid var(--lavanda-2);background:#fff;vertical-align:top}
 .tabla-comp tr:last-child td{border-bottom:0}
 .tabla-wrap{overflow-x:auto}
+@media (max-width:520px){.tabla-comp th,.tabla-comp td{padding:9px 10px}}
 
 .linea{position:relative;padding-left:30px;border-left:4px solid var(--lavanda-2);margin-left:10px}
 .linea .ev{position:relative;margin-bottom:18px}
@@ -1329,6 +1330,42 @@ html.vis-baja .modal.juego.nuevo.jg-vf .jg-pie{padding-top:6px;margin-top:4px}
 .modal-fondo .modal.juego.nuevo.jg-palabra .jg-cuerpo>:first-child{margin-top:auto}
 .modal-fondo .modal.juego.nuevo.jg-palabra .jg-cuerpo>:last-child{margin-bottom:auto}
 
+/* Aviso al avanzar con actividades sin realizar (js/aviso.js): nada se bloquea, el estudiante decide */
+.modal.aviso-avance{max-width:440px;text-align:center;padding:26px 24px 22px;animation:aviso-in .25s ease-out}
+.modal.aviso-avance .aviso-ic{font-size:2.2rem;line-height:1;margin-bottom:8px}
+.modal.aviso-avance h3{margin:0 0 8px;font-size:1.2rem;color:var(--tinta)}
+.modal.aviso-avance p{margin:0 0 18px;color:var(--tinta-suave)}
+.modal.aviso-avance .acciones{justify-content:center;gap:10px;flex-wrap:wrap}
+@keyframes aviso-in{from{opacity:0;transform:translateY(8px) scale(.98)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.modal.aviso-avance{animation:none}}
+.fig-fuente a{color:inherit;text-decoration:underline;text-underline-offset:2px}
+/* Ejercicios de "Tu carpeta" con resultado para cotejar */
+.ej-carpeta{margin:16px 0 4px;padding:14px 16px;border-radius:16px;background:#fff;border:1px dashed var(--lavanda-2)}
+.ej-carpeta h4{margin:0 0 4px}
+.ej-carpeta ol{margin:10px 0 0;padding-left:22px}
+.ej-carpeta li{margin:0 0 12px}
+.ej-carpeta li p{margin:0 0 6px}
+.ej-carpeta .ej-res{margin-top:8px;padding:8px 12px;border-radius:10px;background:#E4F6EE;color:var(--tinta)}
+@media (max-width:520px){.ej-carpeta{padding:12px 10px;margin-left:-6px;margin-right:-6px}.ej-carpeta ol{padding-left:18px}}
+/* Fotos verticales: no ocupan todo el ancho de la columna */
+.fig.fig-vertical{max-width:380px;margin-left:auto;margin-right:auto}
+/* Matemática: título de la clase para copiar en la carpeta */
+.titulo-carpeta{margin:12px 0;padding:12px 14px;border-radius:14px;background:#fff;border:1px solid var(--lavanda-2)}
+.titulo-carpeta p{margin:0 0 6px}
+.titulo-copiar{font-weight:800;font-size:1.08rem;color:var(--sf-violeta);text-decoration:underline;text-decoration-color:var(--sf-magenta);text-underline-offset:4px;margin:4px 0 0!important}
+/* Trabajo práctico de Matemática: revisión de la carpeta de cada clase */
+.rev-partes{margin:8px 0 14px;padding-left:20px}
+.rev-partes>li{margin:0 0 12px}
+.rev-partes details{margin-top:6px}
+.rev-partes summary{cursor:pointer;font-weight:700;color:var(--sf-violeta)}
+.rev-check li{margin-bottom:8px}
+.check-lista input[type=checkbox]{flex-shrink:0}
+.rev-fila{display:flex;align-items:center;gap:10px;margin:6px 0 0}
+.rev-fila span{font-weight:600;color:var(--tinta-suave)}
+.rev-lista{margin:6px 0 4px;padding:10px 12px 10px 30px;background:#fff;border:1px dashed var(--lavanda-2);border-radius:12px}
+.rev-lista li{margin:0 0 6px}
+.rev-partes{list-style:none;padding-left:0}
+.linea-nombre{display:inline-block;width:min(260px,60%);border-bottom:1px solid currentColor;height:1em;vertical-align:bottom}
 
 /* Sitio acompanamiento-pedagogico: botón a la página de inicio */
 .barra-inicio{background:#E4E4EA;padding:8px 22px;display:flex;justify-content:flex-start}

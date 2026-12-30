@@ -50,8 +50,7 @@
           "Propiedades de las operaciones con radicales",
           "Transformar escrituras de un radical",
           "Argumentar sobre equivalencias"
-        ],
-        "en_construccion": true
+        ]
       },
       {
         "id": "m4",
@@ -64,8 +63,7 @@
           "Sucesión aritmética: fórmula del término general",
           "Sucesión geométrica: fórmula del término general",
           "Producción de fórmulas"
-        ],
-        "en_construccion": true
+        ]
       },
       {
         "id": "m5",
@@ -77,8 +75,7 @@
           "Completamiento de cuadrados",
           "Fórmula resolvente",
           "Discriminante y naturaleza de las soluciones"
-        ],
-        "en_construccion": true
+        ]
       },
       {
         "id": "m6",
@@ -91,8 +88,7 @@
           "Racionales f(x) = k/g(x)",
           "Exponenciales y logarítmicas",
           "Modelización"
-        ],
-        "en_construccion": true
+        ]
       },
       {
         "id": "m7",
@@ -103,8 +99,7 @@
         "desglose": [
           "Seno y coseno de ángulos hasta un giro",
           "Ángulos de 30°, 45°, 60° y 90° y sus múltiplos"
-        ],
-        "en_construccion": true
+        ]
       },
       {
         "id": "m8",
@@ -116,8 +111,7 @@
           "Triángulos diversos",
           "Teorema del seno",
           "Teorema del coseno"
-        ],
-        "en_construccion": true
+        ]
       },
       {
         "id": "m9",
@@ -129,8 +123,7 @@
           "Por qué no alcanzan las medidas de posición",
           "Varianza",
           "Desviación estándar"
-        ],
-        "en_construccion": true
+        ]
       },
       {
         "id": "m10",
@@ -142,8 +135,7 @@
           "Sucesos excluyentes y no excluyentes",
           "Sucesos independientes y dependientes",
           "Probabilidad condicionada, total y de pruebas repetidas"
-        ],
-        "en_construccion": true
+        ]
       }
     ]
   }

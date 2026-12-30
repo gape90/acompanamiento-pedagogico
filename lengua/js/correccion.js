@@ -5,7 +5,7 @@ import { norm, esCopia, revisarEscritura } from './estado.js';
 
 // Solo se marcan las palabras: el estudiante revisa cómo se escriben en el material
 const textoAcentos = t => t.length
-  ? ' Revisá cómo escribiste ' + t.slice(0, 5).map(x => `"${x}"`).join(', ') + ' (acentos y letras): fijate cómo aparece' + (t.length > 1 ? 'n' : '') + ' en el material.'
+  ? ' Revisá cómo escribiste ' + t.slice(0, 5).map(x => `"${x}"`).join(', ') + ' (tildes y letras): fijate cómo aparece' + (t.length > 1 ? 'n' : '') + ' en el material.'
   : '';
 
 export async function corregir({ respuesta, claves = [], minPalabras = AJUSTES.MIN_PALABRAS, umbral = 0.6, refEscritura: ref = null, fuentes = [], conReferencia = false }) {

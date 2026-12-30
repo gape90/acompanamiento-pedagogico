@@ -22,16 +22,16 @@
           "titulo": "¿Para qué se usa el presente simple?",
           "porPersonaje": {
             "lucy": {
-              "texto": "El **presente simple** ([[Present simple]]) se usa para hablar de **rutinas**, cosas que hacemos siempre o seguido, y de **hechos** que son verdad hoy. Así cuenta {{nombre}} algunas cosas de su vida:\n\n[[~I walk to school every day.]] (Voy caminando a la escuela todos los días.)\n[[~My brother studies music.]] (Mi hermano estudia música.)\n[[~In England, most students wear a school uniform.]] (En Inglaterra, la mayoría de los estudiantes usa uniforme.)\n\nCasi siempre el verbo queda igual que en el diccionario. Hay una sola excepción, y es la que más se olvida: **he, she e it**."
+              "texto": "El **presente simple** ([[Present simple]]) se usa para hablar de **rutinas**, cosas que hacemos siempre o seguido, y de **hechos** que son verdad hoy. Así cuenta {{nombre}} algunas cosas de su vida:\n\n[[~I walk to school every day.]] (Voy caminando a la escuela todos los días.)\n[[~My brother studies music.]] (Mi hermano estudia música.)\n[[~In England, most students wear a school uniform.]] (En Inglaterra, la mayoría de los estudiantes usa uniforme.)\n\nCasi siempre el verbo queda igual que en el diccionario. Lo que cambia es con **he, she e it**: el verbo lleva -s, y es lo que más se olvida."
             },
             "ben": {
-              "texto": "El **presente simple** ([[Present simple]]) se usa para hablar de **rutinas**, cosas que hacemos siempre o seguido, y de **hechos** que son verdad hoy. Así cuenta {{nombre}} algunas cosas de su vida:\n\n[[~I take the yellow school bus.]] (Tomo el autobús escolar amarillo.)\n[[~My sister plays the guitar.]] (Mi hermana toca la guitarra.)\n[[~In the USA, many students take a school bus.]] (En Estados Unidos, muchos estudiantes van en autobús escolar.)\n\nCasi siempre el verbo queda igual que en el diccionario. Hay una sola excepción, y es la que más se olvida: **he, she e it**."
+              "texto": "El **presente simple** ([[Present simple]]) se usa para hablar de **rutinas**, cosas que hacemos siempre o seguido, y de **hechos** que son verdad hoy. Así cuenta {{nombre}} algunas cosas de su vida:\n\n[[~I take the yellow school bus.]] (Tomo el autobús escolar amarillo.)\n[[~My sister plays the guitar.]] (Mi hermana toca la guitarra.)\n[[~In the USA, many students take a school bus.]] (En Estados Unidos, muchos estudiantes van en autobús escolar.)\n\nCasi siempre el verbo queda igual que en el diccionario. Lo que cambia es con **he, she e it**: el verbo lleva -s, y es lo que más se olvida."
             },
             "mia": {
-              "texto": "El **presente simple** ([[Present simple]]) se usa para hablar de **rutinas**, cosas que hacemos siempre o seguido, y de **hechos** que son verdad hoy. Así cuenta {{nombre}} algunas cosas de su vida:\n\n[[~I take the train to school.]] (Voy a la escuela en tren.)\n[[~My little brother watches cartoons.]] (Mi hermanito mira dibujos animados.)\n[[~In Australia, the school year starts in summer.]] (En Australia, el año escolar empieza en verano.)\n\nCasi siempre el verbo queda igual que en el diccionario. Hay una sola excepción, y es la que más se olvida: **he, she e it**."
+              "texto": "El **presente simple** ([[Present simple]]) se usa para hablar de **rutinas**, cosas que hacemos siempre o seguido, y de **hechos** que son verdad hoy. Así cuenta {{nombre}} algunas cosas de su vida:\n\n[[~I take the train to school.]] (Voy a la escuela en tren.)\n[[~My little brother watches cartoons.]] (Mi hermanito mira dibujos animados.)\n[[~In Australia, the school year starts in summer.]] (En Australia, el año escolar empieza en verano.)\n\nCasi siempre el verbo queda igual que en el diccionario. Lo que cambia es con **he, she e it**: el verbo lleva -s, y es lo que más se olvida."
             },
             "liam": {
-              "texto": "El **presente simple** ([[Present simple]]) se usa para hablar de **rutinas**, cosas que hacemos siempre o seguido, y de **hechos** que son verdad hoy. Así cuenta {{nombre}} algunas cosas de su vida:\n\n[[~I play the guitar after school.]] (Toco la guitarra después de clase.)\n[[~My mum works at a hospital.]] (Mi mamá trabaja en un hospital.)\n[[~In Ireland, most students study Irish.]] (En Irlanda, la mayoría de los estudiantes estudia irlandés.)\n\nCasi siempre el verbo queda igual que en el diccionario. Hay una sola excepción, y es la que más se olvida: **he, she e it**."
+              "texto": "El **presente simple** ([[Present simple]]) se usa para hablar de **rutinas**, cosas que hacemos siempre o seguido, y de **hechos** que son verdad hoy. Así cuenta {{nombre}} algunas cosas de su vida:\n\n[[~I play the guitar after school.]] (Toco la guitarra después de clase.)\n[[~My mum works at a hospital.]] (Mi mamá trabaja en un hospital.)\n[[~In Ireland, most students study Irish.]] (En Irlanda, la mayoría de los estudiantes estudia irlandés.)\n\nCasi siempre el verbo queda igual que en el diccionario. Lo que cambia es con **he, she e it**: el verbo lleva -s, y es lo que más se olvida."
             }
           }
         },
@@ -111,6 +111,15 @@
             }
           ],
           "explicacion": "Regla general: -s. Terminados en s, sh, ch, x u o: -es. Consonante + y: -ies. Play termina en vocal + y, así que solo lleva -s."
+        },
+        {
+          "t": "imagen",
+          "src": "img/clases/ing-4-01-rutinas.svg",
+          "src_movil": "img/clases/ing-4-01-rutinas-movil.svg",
+          "tipo": "grafico",
+          "animacion": "svg",
+          "alt": "Ocho rutinas diarias, cada una con su dibujo: get up, levantarse; walk to school, caminar a la escuela; take the bus, tomar el colectivo; have classes, tener clases; have lunch, almorzar; do homework, hacer la tarea; play the guitar, tocar la guitarra; read in bed, leer en la cama.",
+          "epigrafe": "Dibujos elaborados para esta clase: algunas rutinas de todos los días, en inglés y en castellano."
         },
         {
           "t": "ordenar",
@@ -310,7 +319,7 @@
         },
         {
           "tipo": "vf",
-          "texto": "Las preguntas con he, she e it empiezan con does.",
+          "texto": "Las preguntas de sí o no (yes/no) con he, she e it empiezan con does.",
           "respuesta": true,
           "explicacion": "Does she play football?"
         },
@@ -1213,16 +1222,16 @@
           "titulo": "Adolescentes de distintas culturas",
           "porPersonaje": {
             "lucy": {
-              "texto": "En todos los países los y las adolescentes van a la escuela, pero los días no son iguales. Cambia cuándo empieza el año, cómo se viaja, qué se come y qué tareas se hacen. Para contarlo en inglés alcanza con el presente simple y los adverbios de frecuencia:\n\n[[In Argentina, many students go to school in the afternoon.]]\n[[In England, most students wear a school uniform.]]"
+              "texto": "En muchos países los y las adolescentes van a la escuela, pero los días no son iguales. Cambia cuándo empieza el año, cómo se viaja, qué se come y qué tareas se hacen. Para contarlo en inglés alcanza con el presente simple y los adverbios de frecuencia:\n\n[[In Argentina, many students go to school in the afternoon.]]\n[[In England, most students wear a school uniform.]]"
             },
             "ben": {
-              "texto": "En todos los países los y las adolescentes van a la escuela, pero los días no son iguales. Cambia cuándo empieza el año, cómo se viaja, qué se come y qué tareas se hacen. Para contarlo en inglés alcanza con el presente simple y los adverbios de frecuencia:\n\n[[In Argentina, many students go to school in the afternoon.]]\n[[In the United States, many students take a yellow school bus.]]"
+              "texto": "En muchos países los y las adolescentes van a la escuela, pero los días no son iguales. Cambia cuándo empieza el año, cómo se viaja, qué se come y qué tareas se hacen. Para contarlo en inglés alcanza con el presente simple y los adverbios de frecuencia:\n\n[[In Argentina, many students go to school in the afternoon.]]\n[[In the United States, many students take a yellow school bus.]]"
             },
             "mia": {
-              "texto": "En todos los países los y las adolescentes van a la escuela, pero los días no son iguales. Cambia cuándo empieza el año, cómo se viaja, qué se come y qué tareas se hacen. Para contarlo en inglés alcanza con el presente simple y los adverbios de frecuencia:\n\n[[In Argentina, many students go to school in the afternoon.]]\n[[In Australia, the school year starts in late January or early February.]]"
+              "texto": "En muchos países los y las adolescentes van a la escuela, pero los días no son iguales. Cambia cuándo empieza el año, cómo se viaja, qué se come y qué tareas se hacen. Para contarlo en inglés alcanza con el presente simple y los adverbios de frecuencia:\n\n[[In Argentina, many students go to school in the afternoon.]]\n[[In Australia, the school year starts in late January or early February.]]"
             },
             "liam": {
-              "texto": "En todos los países los y las adolescentes van a la escuela, pero los días no son iguales. Cambia cuándo empieza el año, cómo se viaja, qué se come y qué tareas se hacen. Para contarlo en inglés alcanza con el presente simple y los adverbios de frecuencia:\n\n[[In Argentina, many students go to school in the afternoon.]]\n[[In Ireland, most students study Irish at school.]]"
+              "texto": "En muchos países los y las adolescentes van a la escuela, pero los días no son iguales. Cambia cuándo empieza el año, cómo se viaja, qué se come y qué tareas se hacen. Para contarlo en inglés alcanza con el presente simple y los adverbios de frecuencia:\n\n[[In Argentina, many students go to school in the afternoon.]]\n[[In Ireland, most students study Irish at school.]]"
             }
           }
         },
@@ -1540,42 +1549,18 @@
           "porPersonaje": {
             "lucy": {
               "texto": "I [[wear]] a school uniform. Classes [[start]] at a quarter to nine. I usually [[have]] lunch at school. I [[don't]] like Mondays!",
-              "distractores": [
-                "wears",
-                "starts",
-                "has",
-                "doesn't"
-              ],
               "explicacion": "Con I y con classes (they) el verbo va sin -s, y el negativo es don't."
             },
             "ben": {
               "texto": "I [[take]] the yellow school bus. Classes [[start]] at eight. I never [[arrive]] late. I [[don't]] eat breakfast at home.",
-              "distractores": [
-                "takes",
-                "starts",
-                "arrives",
-                "doesn't"
-              ],
               "explicacion": "Con I y con classes (they) el verbo va sin -s, y el negativo es don't."
             },
             "mia": {
               "texto": "I [[take]] the train to school. I usually [[study]] on the train. My school year [[starts]] in summer. I [[don't]] like cold water.",
-              "distractores": [
-                "takes",
-                "studies",
-                "start",
-                "doesn't"
-              ],
               "explicacion": "Con I el verbo va sin -s y el negativo es don't. My school year es it: por eso starts lleva -s."
             },
             "liam": {
               "texto": "My mum [[drives]] me to school. I never [[get]] up early. I [[study]] Irish at school. I [[don't]] walk to school.",
-              "distractores": [
-                "drive",
-                "gets",
-                "studies",
-                "doesn't"
-              ],
               "explicacion": "My mum es she: drives lleva -s. Con I el verbo va sin -s y el negativo es don't."
             }
           },
@@ -1659,7 +1644,8 @@
             ]
           }
         },
-        "habla": true
+        "habla": true,
+        "titulo_hoja": "Biografía de {{nombre}}: quién es y cómo es su día"
       },
       "juegos": [
         {
@@ -1859,20 +1845,6 @@
     {
       "palabra": "[[school uniform]]",
       "definicion": "Uniforme escolar."
-    }
-  ],
-  "errores_frecuentes": [
-    {
-      "error": "She play football.",
-      "aclaracion": "Con he, she e it el verbo lleva -s: She plays football."
-    },
-    {
-      "error": "She doesn't plays football.",
-      "aclaracion": "Después de doesn't el verbo va sin -s: She doesn't play football."
-    },
-    {
-      "error": "I don't never watch TV.",
-      "aclaracion": "Never ya es negativo: I never watch TV."
     }
   ],
   "personaje_intro": {

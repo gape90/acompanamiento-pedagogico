@@ -19,7 +19,7 @@
     {
      "t": "texto",
      "titulo": "Argumentar es defender una idea",
-     "texto": "Un **texto argumentativo** busca **convencer** al lector de una idea. No alcanza con decir \"yo pienso esto\": hay que dar **razones** que lo sostengan.\n\nArgumentamos todo el tiempo: cuando pedimos permiso para salir, cuando reclamamos una nota o cuando opinamos en una red social. Los textos argumentativos más conocidos son la **nota de opinión**, el **ensayo**, la **carta de lectores** y el **debate**."
+     "texto": "Un **texto argumentativo** busca **convencer** a quien lee de una idea. No alcanza con decir \"yo pienso esto\": hay que dar **razones** que lo sostengan.\n\nArgumentamos todo el tiempo: cuando pedimos permiso para salir, cuando reclamamos una nota o cuando opinamos en una red social. Los textos argumentativos más conocidos son la **nota de opinión**, el **ensayo**, la **carta de lectores** y el **debate**."
     },
     {
      "t": "destacado",
@@ -223,7 +223,7 @@
    "juegos": [
     {
      "tipo": "vf",
-     "texto": "Un texto argumentativo busca convencer al lector de una idea.",
+     "texto": "Un texto argumentativo busca convencer a quien lee de una idea.",
      "respuesta": true,
      "explicacion": "Para eso da razones: los argumentos."
     },
@@ -726,7 +726,7 @@
     {
      "t": "texto",
      "titulo": "El ensayo: pensar por escrito",
-     "texto": "El **ensayo** es un texto en el que un autor reflexiona sobre un tema y da **su punto de vista personal**, con argumentos. No busca agotar el tema como un manual, sino **invitar a pensar**.\n\nTiene tono personal (el autor puede escribir en primera persona), usa ejemplos, citas y comparaciones, y suele tener una estructura libre, aunque siempre defiende una idea. Por eso se dice que el ensayo pertenece a la **literatura de ideas**."
+     "texto": "El **ensayo** es un texto en el que alguien reflexiona sobre un tema y da **su punto de vista personal**, con argumentos. No busca agotar el tema como un manual, sino **invitar a pensar**.\n\nTiene tono personal (el autor puede escribir en primera persona), usa ejemplos, citas y comparaciones, y suele tener una estructura libre, aunque siempre defiende una idea. Por eso se dice que el ensayo pertenece a la **literatura de ideas**."
     },
     {
      "t": "dato",
@@ -777,7 +777,7 @@
       [
        "Quiénes participan",
        "Un autor",
-       "Dos o más personas y un moderador"
+       "Dos o más personas y quien modera"
       ],
       [
        "Qué hace",
@@ -894,7 +894,7 @@
     },
     {
      "tipo": "vf",
-     "texto": "Sarmiento escribió Facundo.",
+     "texto": "Sarmiento escribió _Facundo_.",
      "respuesta": true,
      "explicacion": "En 1845, con la idea de \"civilización y barbarie\"."
     },
@@ -918,7 +918,7 @@
     },
     {
      "tipo": "mc",
-     "pregunta": "¿Qué idea plantea Sarmiento en Facundo?",
+     "pregunta": "¿Qué idea plantea Sarmiento en _Facundo_?",
      "opciones": [
       "Civilización y barbarie",
       "La independencia de Cuba",
@@ -1077,20 +1077,6 @@
   {
    "palabra": "Moderador",
    "definicion": "Quien organiza un debate: da la palabra y controla los tiempos."
-  }
- ],
- "errores_frecuentes": [
-  {
-   "error": "Confundir la tesis con un argumento.",
-   "aclaracion": "La tesis es lo que se defiende; el argumento responde \"¿por qué?\"."
-  },
-  {
-   "error": "Usar \"por lo tanto\" para dar una causa.",
-   "aclaracion": "\"Por lo tanto\" introduce una consecuencia; para la causa se usa \"porque\" o \"ya que\"."
-  },
-  {
-   "error": "Pensar que en el ensayo no hay que argumentar porque es personal.",
-   "aclaracion": "Es personal, pero siempre defiende una idea con razones."
   }
  ],
  "para_ir_mas_alla": {

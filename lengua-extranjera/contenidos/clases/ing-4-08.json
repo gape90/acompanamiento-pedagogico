@@ -36,7 +36,7 @@
         {
           "t": "texto",
           "titulo": "¿Para qué sirve el presente perfecto?",
-          "texto": "El **presente perfecto** ([[Present perfect]]) cuenta experiencias de la vida, cosas que hicimos alguna vez, **sin decir cuándo**:\n\n[[I have made a video call.]] (Hice una videollamada / alguna vez hice una videollamada.)\n[[She has sent a voice message.]] (Ella mandó un audio.)\n\nSi decimos cuándo pasó (yesterday, last week, in 2023), se usa el **pasado simple**: [[I made a video call yesterday.]]"
+          "texto": "El **presente perfecto** ([[Present perfect]]) cuenta experiencias de la vida, cosas que hicimos alguna vez, **sin decir cuándo**:\n\n[[I have made a video call.]] (Hice una videollamada / alguna vez hice una videollamada.)\n[[She has sent a voice message.]] (Ella mandó un audio.)\n\nTambién sirve para decir si algo ya pasó o todavía no, hasta este momento: [[I have already finished my homework.]]\n\nSi decimos cuándo pasó (yesterday, last week, in 2023), se usa el **pasado simple**: [[I made a video call yesterday.]]"
         },
         {
           "t": "comparar",
@@ -376,7 +376,7 @@
         {
           "t": "texto",
           "titulo": "Cuatro palabras que acompañan al presente perfecto",
-          "texto": "[[ever]] (alguna vez) va en preguntas: [[Have you ever lost your phone?]] (¿Alguna vez perdiste el celular?)\n[[never]] (nunca) va en oraciones afirmativas y ya niega: [[I have never made a website.]]\n[[already]] (ya) dice que algo pasó antes de lo esperado: [[I have already finished my homework.]]\n[[yet]] (todavía, ya) va al final de negativas y preguntas: [[I haven't finished yet.]] [[Have you finished yet?]]"
+          "texto": "[[ever]] (alguna vez) va sobre todo en preguntas: [[Have you ever lost your phone?]] (¿Alguna vez perdiste el celular?) También aparece después de un superlativo: [[the best film I have ever seen]].\n[[never]] (nunca) va en oraciones afirmativas y ya niega: [[I have never made a website.]]\n[[already]] (ya) dice que algo ya pasó; a veces suma que pasó antes de lo esperado: [[I have already finished my homework.]]\n[[yet]] (todavía, ya) va al final de negativas y preguntas: [[I haven't finished yet.]] [[Have you finished yet?]]"
         },
         {
           "t": "pasos",
@@ -429,11 +429,6 @@
           "t": "completar",
           "consigna": "Completá el chat con la palabra que falta.",
           "texto": "A: Have you [[ever]] made a podcast? B: No, I have [[never]] made one. But I have [[already]] recorded a video for school. A: Cool! Have you sent it to the teacher [[yet]]?",
-          "distractores": [
-            "always",
-            "did",
-            "still"
-          ],
           "explicacion": "Ever en la pregunta, never en la afirmativa que niega, already para algo que ya pasó, yet al final de la pregunta.",
           "pista": "Fijate dónde está cada espacio: en una pregunta, en una afirmativa o al final de la oración."
         },
@@ -820,7 +815,7 @@
               "texto": "Además de responder la encuesta, te cuento algunos detalles. Fijate cuándo uso el presente perfecto y cuándo el pasado simple. Tocá 🔊 para escucharlo.\n\n[[~I have made a website for a school project.]] [[~I have used a translator app with my grandma's recipes.]] [[~But I have never recorded a video. I'm too shy for that!]] [[~And I have never lost my phone.]]"
             },
             "liam": {
-              "texto": "Además de responder la encuesta, te cuento algunos detalles. Fijate cuándo uso el presente perfecto y cuándo el pasado simple. Tocá 🔊 para escucharlo.\n\n[[~I have recorded videos of my band many times.]] [[~I have sent voice messages with new songs to Conor.]] [[~I lost my phone last summer, at the festival.]] [[~I have never made a website, but I want to make one for the band.]]"
+              "texto": "Además de responder la encuesta, te cuento algunos detalles. Fijate cuándo uso el presente perfecto y cuándo el pasado simple. Tocá 🔊 para escucharlo.\n\n[[~I have recorded videos of my band many times.]] [[~I have sent voice messages with new songs to Conor.]] [[~I lost my phone last spring, at the festival.]] [[~I have never made a website, but I want to make one for the band.]]"
             }
           }
         },
@@ -921,7 +916,7 @@
                   "b": "Mandé audios."
                 },
                 {
-                  "a": "I lost my phone last summer.",
+                  "a": "I lost my phone last spring.",
                   "b": "Perdí el celular el verano pasado."
                 },
                 {
@@ -1116,7 +1111,7 @@
             "mia": {
               "texto": "I have used a translator app.",
               "traduccion": "(Usé una aplicación para traducir.)",
-              "explicacion": "Used se dice \"iúsd\", con una sola sílaba."
+              "explicacion": "Acá used suena \"iúzd\", con z. No es como used to, que suena con s (\"iústu\")."
             },
             "liam": {
               "texto": "I have sent voice messages with new songs.",
@@ -1140,7 +1135,7 @@
               "respuesta": "No hay ninguna. Todas cuentan experiencias sin decir cuándo (have made, have used, have never recorded). Si dijera cuándo, por ejemplo [[last year]], cambiaría al pasado simple."
             },
             "liam": {
-              "respuesta": "Sí: [[I lost my phone last summer, at the festival.]] Va en pasado simple porque dice cuándo pasó: last summer. Las demás cuentan experiencias sin fecha."
+              "respuesta": "Sí: [[I lost my phone last spring, at the festival.]] Va en pasado simple porque dice cuándo pasó: last spring. Las demás cuentan experiencias sin fecha."
             }
           }
         }
@@ -1190,7 +1185,8 @@
               "¿Agregaste un detalle que inventaste vos?"
             ]
           }
-        }
+        },
+        "titulo_hoja": "Biografía de {{nombre}}: sus experiencias con la tecnología"
       },
       "juegos": [
         {
@@ -1269,13 +1265,13 @@
           "tipo": "mc",
           "pregunta": "¿Qué oración dice cuándo pasó?",
           "opciones": [
-            "He lost his phone last summer.",
+            "He lost his phone last spring.",
             "He has lost his phone.",
             "He has never lost his phone.",
             "Has he ever lost his phone at school?"
           ],
           "correcta": 0,
-          "explicacion": "Last summer: pasado simple."
+          "explicacion": "Last spring: pasado simple."
         },
         {
           "tipo": "mc",
@@ -1343,7 +1339,7 @@
         },
         {
           "tipo": "mc",
-          "pregunta": "¿Qué tiempo se usa en \"Liam lost his phone last summer\"?",
+          "pregunta": "¿Qué tiempo se usa en \"Liam lost his phone last spring\"?",
           "opciones": [
             "Pasado simple",
             "Presente perfecto",
@@ -1351,7 +1347,7 @@
             "Pasado continuo"
           ],
           "correcta": 0,
-          "explicacion": "Last summer dice cuándo."
+          "explicacion": "Last spring dice cuándo."
         },
         {
           "tipo": "vf",
@@ -1369,7 +1365,7 @@
     },
     {
       "palabra": "[[ever]]",
-      "definicion": "Alguna vez. Va en preguntas: Have you ever…?"
+      "definicion": "Alguna vez. Va sobre todo en preguntas: Have you ever…?"
     },
     {
       "palabra": "[[never]]",
@@ -1390,20 +1386,6 @@
     {
       "palabra": "[[voice message]]",
       "definicion": "Audio, mensaje de voz."
-    }
-  ],
-  "errores_frecuentes": [
-    {
-      "error": "She have sent a message.",
-      "aclaracion": "Con she va has: She has sent a message."
-    },
-    {
-      "error": "I haven't never lost my phone.",
-      "aclaracion": "Never ya niega: I have never lost my phone."
-    },
-    {
-      "error": "I have made a video call yesterday.",
-      "aclaracion": "Si se dice cuándo, va el pasado simple: I made a video call yesterday."
     }
   ]
 }

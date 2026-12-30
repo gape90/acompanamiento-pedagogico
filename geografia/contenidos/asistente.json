@@ -8,12 +8,12 @@
   },
   {
    "palabra": "Territorio",
-   "definicion": "Porción de superficie, con su mar y espacio aéreo, sobre la que un Estado ejerce su autoridad.",
+   "definicion": "Porción de superficie, con su mar y espacio aéreo, sobre la que un Estado ejerce su autoridad, es decir, su soberanía.",
    "formas": []
   },
   {
    "palabra": "Frontera",
-   "definicion": "Límite entre el territorio de un Estado y el de otro; la acuerdan o la imponen las sociedades.",
+   "definicion": "Franja de transición social, económica y cultural a ambos lados de un límite. El límite es la línea imaginaria que divide el alcance de la soberanía de cada Estado.",
    "formas": []
   },
   {
@@ -26,14 +26,14 @@
   },
   {
    "palabra": "Armisticio",
-   "definicion": "Acuerdo para terminar los combates; sus líneas no son fronteras reconocidas.",
+   "definicion": "Acuerdo para terminar los combates; sus líneas no son límites reconocidos.",
    "formas": [
     "armisticios"
    ]
   },
   {
    "palabra": "Refugiado",
-   "definicion": "Persona que tuvo que dejar su lugar de origen y no puede volver.",
+   "definicion": "Persona que está fuera de su país y no puede volver sin correr peligro, porque teme ser perseguida o huye de la violencia o de un conflicto.",
    "formas": []
   },
   {
@@ -180,7 +180,7 @@
   },
   {
    "palabra": "Hidrocarburo",
-   "definicion": "Sustancia formada por restos de organismos, como el petróleo y el gas.",
+   "definicion": "Así se llama a recursos como el petróleo y el gas natural, que se formaron a partir de restos de organismos acumulados durante millones de años.",
    "formas": []
   },
   {
@@ -519,9 +519,27 @@
   },
   {
    "palabra": "Conflicto territorial",
-   "definicion": "Situación en la que dos grupos reclaman el mismo territorio.",
+   "definicion": "Situación que aparece cuando dos Estados reclaman el mismo territorio.",
    "formas": [
     "conflictos territoriales"
+   ]
+  },
+  {
+   "palabra": "Soberanía",
+   "definicion": "Autoridad que un Estado ejerce sobre su territorio.",
+   "formas": [
+    "soberano"
+   ]
+  },
+  {
+   "palabra": "Límite internacional",
+   "definicion": "Línea imaginaria que se traza para dividir territorios y delimitar el alcance de la soberanía de cada Estado. Puede ser geográfico (apoyado en un río o una cadena montañosa) o geodésico (sobre paralelos y meridianos).",
+   "formas": [
+    "limite",
+    "limites",
+    "limites internacionales",
+    "limite geografico",
+    "limite geodesico"
    ]
   },
   {
@@ -549,7 +567,7 @@
   },
   {
    "palabra": "Acuerdos de Oslo",
-   "definicion": "Acuerdos de 1993 a 1995 con los que se creó la Autoridad Palestina. Las fronteras definitivas, Jerusalén y los refugiados quedaron sin resolver.",
+   "definicion": "Acuerdos de 1993 a 1995 con los que se creó la Autoridad Palestina. Los límites definitivos, Jerusalén y los refugiados quedaron sin resolver.",
    "formas": [
     "oslo"
    ]
@@ -777,13 +795,15 @@
    "clase": "geo-4-01",
    "capsula": "c1",
    "boton": "Estado, territorio y frontera",
-   "otra_manera": "El **Estado** es el conjunto de instituciones que gobiernan un país. Su **territorio** es el lugar donde manda, con su mar y su espacio aéreo. Y la **frontera** es el borde donde termina su territorio y empieza el de otro Estado. Esa línea no la dibuja la naturaleza: la acuerdan o la imponen las sociedades, por eso puede cambiar.",
-   "vida_real": "Pensá en el límite entre dos terrenos vecinos: lo marca un alambrado que alguien puso. Si los dueños no se ponen de acuerdo, hay un conflicto.",
+   "otra_manera": "El **Estado** es el conjunto de instituciones que gobiernan un país. Su **territorio** es el lugar donde manda, con su mar y su espacio aéreo. Su autoridad sobre ese territorio es su **soberanía**. Los **límites** son las líneas imaginarias que marcan hasta dónde llega la soberanía de cada Estado, y la **frontera** es la franja de transición, social, económica y cultural, que hay a ambos lados de un límite. Los límites se definieron de distintas maneras a lo largo de la historia y están en redefinición constante.",
+   "vida_real": "Pensá en el alambrado entre dos terrenos vecinos: el alambrado es el límite, y la zona donde los vecinos se cruzan, charlan y comparten es la frontera. Si los dueños no se ponen de acuerdo, hay un conflicto.",
    "claves": [
     "estado",
     "territorio",
     "frontera",
-    "limite"
+    "limite",
+    "limites",
+    "soberania"
    ],
    "parte": "Un territorio reclamado por dos pueblos"
   },
@@ -849,14 +869,14 @@
    "id": "geo-4-01-c2-2",
    "clase": "geo-4-01",
    "capsula": "c2",
-   "boton": "Armisticio: líneas que no son fronteras",
-   "otra_manera": "Un **armisticio** es un acuerdo para terminar los combates. Las líneas que se trazan en un armisticio marcan hasta dónde llegó cada ejército, pero **no son fronteras reconocidas**: las fronteras definitivas se tienen que acordar aparte.",
+   "boton": "Armisticio: líneas que no son límites reconocidos",
+   "otra_manera": "Un **armisticio** es un acuerdo para terminar los combates. Las líneas que se trazan en un armisticio marcan hasta dónde llegó cada ejército, pero **no son límites internacionales reconocidos**: los límites definitivos se tienen que acordar aparte.",
    "vida_real": "Pensá en una tregua en un partido: se frena el juego, pero todavía no se decidió quién ganó.",
    "claves": [
     "armisticio",
     "1949",
     "linea verde",
-    "fronteras reconocidas"
+    "limites reconocidos"
    ],
    "parte": "Cómo se fueron trazando las líneas"
   },
@@ -865,7 +885,7 @@
    "clase": "geo-4-01",
    "capsula": "c2",
    "boton": "Los cambios de 1967 y los Acuerdos de Oslo",
-   "otra_manera": "En 1967, Israel pasó a controlar Cisjordania, Gaza, el Golán y el Sinaí. Entre 1993 y 1995, los **Acuerdos de Oslo** crearon la **Autoridad Palestina**. Pero tres temas siguen sin resolverse: las fronteras definitivas, Jerusalén y los refugiados.",
+   "otra_manera": "En 1967, Israel pasó a controlar Cisjordania, Gaza, el Golán y el Sinaí. Entre 1993 y 1995, los **Acuerdos de Oslo** crearon la **Autoridad Palestina**. Pero tres temas siguen sin resolverse: los límites definitivos, Jerusalén y los refugiados.",
    "vida_real": "Es como cuando se firma un acuerdo parcial: se arregla una parte, pero las cuestiones más difíciles quedan para después.",
    "claves": [
     "1967",
@@ -880,7 +900,7 @@
    "clase": "geo-4-01",
    "capsula": "c2",
    "boton": "Qué reclama cada parte",
-   "otra_manera": "Las dos partes reclaman cosas distintas. Del lado israelí se pide ser reconocido, vivir en paz y tener fronteras seguras. Del lado palestino se pide un Estado propio en Cisjordania y Gaza, tomando como base las líneas de 1967. Sobre Jerusalén y los refugiados también hay posiciones diferentes.",
+   "otra_manera": "Las dos partes reclaman cosas distintas. Del lado israelí se pide ser reconocido como Estado y tener límites acordados que garanticen su seguridad. Del lado palestino se pide un Estado propio en Cisjordania y Gaza, tomando como base las líneas de 1967. Sobre Jerusalén y los refugiados también hay posiciones diferentes.",
    "vida_real": "Es como una negociación entre dos personas: cada una cuenta qué necesita, y la dificultad es que sus pedidos no coinciden.",
    "claves": [
     "reclamos",
@@ -2243,7 +2263,7 @@
    "clase": "geo-4-11",
    "capsula": "c3",
    "boton": "Quién es un refugiado",
-   "otra_manera": "Es una persona que tuvo que dejar su país porque teme ser perseguida o porque huye de una guerra, y no puede volver sin correr peligro. La define la **Convención sobre el Estatuto de los Refugiados**, de 1951.",
+   "otra_manera": "Es una persona que está fuera de su país porque teme ser perseguida, y no puede volver sin correr peligro. Así la define la **Convención sobre el Estatuto de los Refugiados**, de 1951. En la Argentina, la **Ley 26.165** también protege a quien huye de la violencia generalizada o de conflictos internos.",
    "vida_real": "Es como alguien que se va de su casa porque quedarse es peligroso.",
    "claves": [
     "refugiado",
@@ -2257,7 +2277,7 @@
    "clase": "geo-4-11",
    "capsula": "c3",
    "boton": "Migrante, refugiado, solicitante de asilo y desplazado interno",
-   "otra_manera": "El **migrante** se traslada buscando mejores condiciones. El **refugiado** huye por persecución o guerra. El **solicitante de asilo** pidió protección y espera respuesta. El **desplazado interno** dejó su casa pero sigue dentro de su país.",
+   "otra_manera": "El **migrante** se traslada buscando mejores condiciones. El **refugiado** está fuera de su país por persecución, violencia o conflicto. El **solicitante de asilo** pidió protección y espera respuesta. El **desplazado interno** dejó su casa pero sigue dentro de su país.",
    "vida_real": "Cuatro situaciones distintas: mudarse por elección, huir, esperar una respuesta o irse sin salir del país.",
    "claves": [
     "migrante",

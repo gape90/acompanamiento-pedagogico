@@ -70,7 +70,7 @@
      "animacion": "alejar",
      "alt": "Fotografía antigua en blanco y negro: un grupo de hombres con sombreros de ala ancha, de pie, y un grupo de mujeres con rebozos, sentadas adelante.",
      "epigrafe": "Insurrectos y mujeres durante la Revolución mexicana, entre 1910 y 1915: la época que cuenta Los de abajo.",
-     "fuente": "Bain News Service, Biblioteca del Congreso de los Estados Unidos, vía Wikimedia Commons (sin restricciones conocidas)."
+     "fuente": "[Insurrectos & their women, Mexico](https://commons.wikimedia.org/wiki/File:Insurrectos_%26_their_women,_Mexico_%28LOC%29.jpg). Bain News Service (editor). George Grantham Bain Collection, Library of Congress, LC-DIG-ggbain-09400. Vía Wikimedia Commons. [Sin restricciones conocidas de publicación](https://www.loc.gov/pictures/item/2014689386/). Versión con encuadre modificado."
     },
     {
      "t": "opcion",
@@ -91,11 +91,10 @@
      "etiqueta": "🔎 Mirá con atención",
      "consigna": "Mirá la ilustración del cuento de Rulfo como lo haría un lector o una lectora atenta.",
      "imagen": {
-      "src": "img/clases/len-4-04-creciente.svg",
+      "src": "img/clases/len-4-04-creciente.webp",
       "tipo": "grafico",
       "alt": "Un río marrón muy crecido, bajo la lluvia, arrastra troncos y una vaca. En la orilla, tres personas de espaldas miran el agua.",
-      "epigrafe": "La creciente del río, en el cuento de Rulfo. Ilustración elaborada para esta clase.",
-      "animacion": "svg"
+      "epigrafe": "La creciente del río, en el cuento de Rulfo. Ilustración elaborada para esta clase."
      },
      "preguntas": [
       {
@@ -175,7 +174,7 @@
     },
     {
      "tipo": "vf",
-     "texto": "Los de abajo es una novela de la Revolución mexicana.",
+     "texto": "_Los de abajo_ es una novela de la Revolución mexicana.",
      "respuesta": true,
      "explicacion": "La escribió Mariano Azuela, que fue médico en esa guerra."
     },
@@ -205,7 +204,7 @@
     },
     {
      "tipo": "mc",
-     "pregunta": "¿Quién escribió Los de abajo?",
+     "pregunta": "¿Quién escribió _Los de abajo_?",
      "opciones": [
       "Mariano Azuela",
       "Juan Rulfo",
@@ -229,7 +228,7 @@
     },
     {
      "tipo": "mc",
-     "pregunta": "¿Cómo se llama el protagonista de Los de abajo?",
+     "pregunta": "¿Cómo se llama el protagonista de _Los de abajo_?",
      "opciones": [
       "Demetrio Macías",
       "Juan Rulfo",
@@ -341,7 +340,7 @@
      "animacion": "recorrer-izq",
      "alt": "Tres fotografías de árboles altos y aislados en el campo, una al lado de la otra.",
      "epigrafe": "Árboles del monte chaqueño. De izquierda a derecha: quebracho colorado santiagueño, quebracho blanco y quebracho colorado.",
-     "fuente": "Foto: Juan Antonio Alberto (composición de Peer V), CC BY-SA 3.0, vía Wikimedia Commons."
+     "fuente": "[Tres variedades de quebracho](https://commons.wikimedia.org/wiki/File:Fromleft-QuebrachoColoradoSantiague%C3%B1o,QuebrachoBlanco,Quebracho_Colorado.jpg). Juan Antonio Alberto (fotografía original). Peer V (composición). Vía Wikimedia Commons. [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/deed.es)."
     },
     {
      "t": "destacado",
@@ -359,7 +358,7 @@
     {
      "t": "ejemplo",
      "titulo": "Un ejemplo: la novela histórica",
-     "texto": "La **novela histórica** mezcla **hechos y personajes reales** del pasado con **personajes y situaciones inventados**. El escritor argentino **Abelardo Arias**, muy vinculado a Mendoza, escribió _Polvo y espanto_ (1971), una novela histórica ambientada en **Santiago del Estero** hacia 1840, durante las luchas entre unitarios y federales.\n\nLa novela está dividida en dos partes: una cuenta los hechos desde la mirada de una mujer de familia unitaria y la otra desde la del gobernador federal. Así, quien lee conoce **las dos miradas** sobre la misma época."
+     "texto": "La **novela histórica** mezcla **hechos y personajes reales** del pasado con **personajes y situaciones inventados**. El escritor argentino **Abelardo Arias**, muy vinculado a Mendoza, escribió _Polvo y espanto_ (1971), una novela histórica ambientada en **Santiago del Estero** hacia 1840, durante las luchas entre unitarios y federales.\n\nLa novela está dividida en dos partes, el \"Cuaderno unitario\" y el \"Cuaderno federal\": cada una cuenta los hechos desde uno de los dos bandos enfrentados. Así, quien lee conoce **las dos miradas** sobre la misma época."
     },
     {
      "t": "comparar",
@@ -404,7 +403,7 @@
       {
        "anio": "1970",
        "titulo": "Relato de un náufrago",
-       "texto": "Sale como libro la historia que García Márquez publicó en un diario en 1955."
+       "texto": "Sale como libro, con la firma de García Márquez, la historia que se publicó en un diario en 1955."
       },
       {
        "anio": "1971",
@@ -475,15 +474,15 @@
     },
     {
      "t": "opcion",
-     "pregunta": "\"Yo nací en Santiago del Estero y mi familia era unitaria: así viví esos años.\" ¿Quién podría decirlo en Polvo y espanto?",
+     "pregunta": "\"Yo nací en Santiago del Estero y mi familia era unitaria: así viví esos años\". ¿Quién podría decirlo en Polvo y espanto?",
      "opciones": [
-      "La mujer que cuenta una de las partes",
-      "El gobernador federal de la provincia",
+      "Alguien que cuenta en el Cuaderno unitario",
+      "Alguien que cuenta en el Cuaderno federal",
       "Odiseo, al volver a Ítaca",
       "El narrador del cuento de Rulfo"
      ],
      "correcta": 0,
-     "explicacion": "Una parte de la novela cuenta los hechos desde la mirada de una mujer de familia unitaria.",
+     "explicacion": "El Cuaderno unitario cuenta los hechos desde el lado de las familias unitarias.",
      "pista": "Releé el ejemplo de la novela histórica.",
      "etiqueta": "🗣️ ¿Quién lo diría?"
     },
@@ -531,15 +530,15 @@
     },
     {
      "tipo": "vf",
-     "texto": "Polvo y espanto es una novela de Abelardo Arias.",
+     "texto": "_Polvo y espanto_ es una novela de Abelardo Arias.",
      "respuesta": true,
      "explicacion": "Se publicó en 1971."
     },
     {
      "tipo": "vf",
-     "texto": "Polvo y espanto cuenta los hechos desde dos miradas distintas.",
+     "texto": "_Polvo y espanto_ cuenta los hechos desde dos miradas distintas.",
      "respuesta": true,
-     "explicacion": "Una desde una familia unitaria y otra desde el gobernador federal."
+     "explicacion": "Una desde el lado unitario y otra desde el lado federal."
     },
     {
      "tipo": "vf",
@@ -555,7 +554,7 @@
     },
     {
      "tipo": "mc",
-     "pregunta": "¿Dónde está ambientada Polvo y espanto?",
+     "pregunta": "¿Dónde está ambientada _Polvo y espanto_?",
      "opciones": [
       "En Santiago del Estero",
       "En Troya",
@@ -708,14 +707,14 @@
       [
        "Qué cuenta",
        "Un hecho real y reciente",
-       "Un hecho real, contado en orden y con detalle",
-       "Un hecho real, contado por quien lo vivió"
+       "Un hecho real, contado en orden cronológico y con detalle",
+       "Un hecho real, con la voz de quien lo vivió (a veces lo escribe otra persona que lo entrevista)"
       ],
       [
        "Cómo lo cuenta",
        "Breve, con los datos principales",
        "Con escenas, descripciones y la mirada de quien escribe",
-       "En primera persona, con la voz del testigo"
+       "En primera persona, con la voz de quien vivió los hechos"
       ],
       [
        "Qué busca",
@@ -736,7 +735,7 @@
     {
      "t": "ejemplo",
      "titulo": "Un ejemplo: \"Relato de un náufrago\"",
-     "texto": "En 1955, un marinero colombiano, **Luis Alejandro Velasco**, cayó al mar desde un barco de la Armada y sobrevivió **diez días** en una balsa, sin comida ni agua dulce. El periodista **Gabriel García Márquez** lo entrevistó durante muchas horas y escribió su historia **en primera persona**, como si la contara el propio marinero.\n\nSe publicó primero en un diario, por entregas, y en 1970 como libro: _Relato de un náufrago_. Es un hecho real, pero se lee como una novela de aventuras."
+     "texto": "En 1955, un marinero colombiano, **Luis Alejandro Velasco**, cayó al mar desde un barco de la Armada y sobrevivió **diez días** en una balsa, sin comida ni agua dulce. El periodista **Gabriel García Márquez** lo entrevistó durante muchas horas y escribió su historia **en primera persona**, con un **narrador protagonista**: el propio marinero cuenta lo que vivió.\n\nSe publicó primero en un diario, por entregas, y en 1970 como libro: _Relato de un náufrago_. Es un hecho real, pero se lee como una novela de aventuras."
     },
     {
      "t": "destacado",
@@ -753,7 +752,7 @@
       },
       {
        "a": "Crónica",
-       "b": "Cuenta un hecho real en orden, con escenas y detalles"
+       "b": "Cuenta un hecho real en orden cronológico, con escenas y detalles"
       },
       {
        "a": "Relato testimonial",
@@ -826,7 +825,7 @@
     },
     {
      "tipo": "vf",
-     "texto": "Relato de un náufrago es un cuento inventado.",
+     "texto": "_Relato de un náufrago_ es un cuento inventado.",
      "respuesta": false,
      "explicacion": "Cuenta lo que vivió de verdad un marinero colombiano en 1955."
     },
@@ -846,11 +845,11 @@
      "tipo": "vf",
      "texto": "Gabriel García Márquez escribió la historia del náufrago en primera persona.",
      "respuesta": true,
-     "explicacion": "Como si la contara el propio marinero."
+     "explicacion": "El narrador es el propio marinero: un narrador protagonista."
     },
     {
      "tipo": "mc",
-     "pregunta": "¿Quién escribió Relato de un náufrago?",
+     "pregunta": "¿Quién escribió _Relato de un náufrago_?",
      "opciones": [
       "Gabriel García Márquez",
       "Juan Rulfo",
@@ -924,7 +923,7 @@
    "palabras": [
     {
      "palabra": "CRÓNICA",
-     "pista": "Relato de un hecho real, en orden y con detalles."
+     "pista": "Relato de un hecho real, en orden cronológico y con detalles."
     },
     {
      "palabra": "TESTIMONIO",
@@ -1004,25 +1003,11 @@
   },
   {
    "palabra": "Crónica",
-   "definicion": "Relato de un hecho real, contado en orden y con detalles."
+   "definicion": "Relato de un hecho real, contado en orden cronológico y con detalles."
   },
   {
    "palabra": "Relato testimonial",
    "definicion": "Relato de un hecho real contado con la voz de quien lo vivió."
-  }
- ],
- "errores_frecuentes": [
-  {
-   "error": "Pensar que si un relato es ficción, entonces no dice nada verdadero.",
-   "aclaracion": "Una ficción puede mostrar con mucha verdad cómo vive la gente de un lugar."
-  },
-  {
-   "error": "Creer que la novela histórica solo cuenta lo que pasó.",
-   "aclaracion": "Mezcla hechos reales con invención."
-  },
-  {
-   "error": "Confundir el relato testimonial con un cuento.",
-   "aclaracion": "El testimonio cuenta hechos reales; el cuento, aunque sea realista, es ficción."
   }
  ],
  "para_ir_mas_alla": {

@@ -3,7 +3,7 @@
   "espacio": "historia",
   "eje": "El mundo de la posguerra",
   "titulo": "Tercer Mundo, No Alineados y Revolución Cubana",
-  "intro": "Después de la Segunda Guerra Mundial, el mundo quedó dividido entre dos superpotencias. Vas a ver qué se llamó \"Tercer Mundo\", cómo muchos países se organizaron para no depender de ningún bloque, y por qué la Revolución Cubana cambió la historia de América Latina.",
+  "intro": "Después de la Segunda Guerra Mundial, el mundo quedó dividido entre dos superpotencias. Vas a ver qué se llamó \"Tercer Mundo\", cómo muchos países se organizaron para no depender de ningún bloque y por qué la Revolución Cubana cambió la historia de América Latina.",
   "tp_aporte": "Para tu trabajo práctico ya tenés: qué fue la Guerra Fría y el Tercer Mundo, qué buscaban los No Alineados, la diferencia entre Este-Oeste y Norte-Sur, y el impacto de la Revolución Cubana en América Latina y en la política de Estados Unidos.",
   "objetivos": [
     "Explicar qué fue la Guerra Fría y qué se llamó Tercer Mundo.",
@@ -60,7 +60,7 @@
         {
           "t": "esquema",
           "_imagen": true,
-          "consigna": "Completá el esquema con lo que viste en la tabla \"Los \"tres mundos\" de la Guerra Fría\": ubicá cada etiqueta en su casillero.",
+          "consigna": "Completá el esquema con lo que viste en la tabla de arriba: ubicá cada etiqueta en su casillero.",
           "imagen": {
             "src": "img/clases/his-4-06-tres-mundos.svg",
             "src_movil": "img/clases/his-4-06-tres-mundos-movil.svg",
@@ -544,7 +544,7 @@
         {
           "t": "ejemplo",
           "titulo": "El problema de vender barato y comprar caro",
-          "texto": "El economista argentino **Raúl Prebisch**, desde la CEPAL (un organismo de Naciones Unidas para América Latina creado en 1948), explicó un problema clave: con el tiempo, los productos del campo valen cada vez menos comparados con los productos industriales.\n\nEs como si cada año tuvieras que vender más bolsas de trigo para comprar el mismo tractor. Así, el Sur trabajaba más y seguía siendo pobre."
+          "texto": "El economista argentino **Raúl Prebisch**, desde la CEPAL (un organismo de Naciones Unidas para América Latina creado en 1948), sostuvo que, con el tiempo, los productos del campo valen cada vez menos comparados con los productos industriales.\n\nSegún esta idea, es como si cada año tuvieras que vender más bolsas de trigo para comprar el mismo tractor. Por eso, para Prebisch, el Sur trabajaba más y seguía siendo pobre."
         },
         {
           "t": "imagen",
@@ -561,8 +561,8 @@
           "titulo": "Dos formas de ver el conflicto mundial",
           "columnas": [
             "",
-            "Este – Oeste",
-            "Norte – Sur"
+            "Este-Oeste",
+            "Norte-Sur"
           ],
           "filas": [
             [
@@ -922,9 +922,19 @@
           ]
         },
         {
+          "t": "imagen",
+          "_imagen": true,
+          "src": "img/clases/his-4-06-cuba-mapa.svg",
+          "src_movil": "img/clases/his-4-06-cuba-mapa-movil.svg",
+          "tipo": "grafico",
+          "alt": "Mapa de Cuba y del sur de Estados Unidos, con Florida muy cerca de la isla. Hay tres puntos con los lugares de la línea de tiempo: el Cuartel Moncada (1953) y la Sierra Maestra (1956), en el sudeste de la isla, y la Bahía de Cochinos (1961), en la costa sur.",
+          "epigrafe": "Los lugares de la línea de tiempo, en el mapa. Esquema elaborado para esta clase con contornos de Natural Earth (dominio público).",
+          "animacion": "svg"
+        },
+        {
           "t": "dato",
           "titulo": "Un rosarino en la revolución",
-          "texto": "Ernesto \"Che\" Guevara nació en **Rosario**, Santa Fe, en 1928. Era médico. Su imagen es una de las fotos más reproducidas del mundo y todavía aparece en remeras, banderas y murales."
+          "texto": "Ernesto \"Che\" Guevara, uno de los líderes de la Revolución Cubana, nació en **Rosario**, Santa Fe, en 1928."
         },
         {
           "t": "ordenar",
@@ -955,7 +965,7 @@
         {
           "t": "texto",
           "titulo": "Qué hizo el nuevo gobierno y cómo reaccionó Estados Unidos",
-          "texto": "El gobierno revolucionario hizo una **reforma agraria** (repartió tierras), **nacionalizó** empresas, muchas de ellas estadounidenses, y en 1961 hizo una gran **campaña de alfabetización**. También se extendió la salud pública.\n\nEstados Unidos respondió con dureza: rompió relaciones con Cuba, apoyó la invasión de **Bahía de Cochinos** y estableció un **bloqueo económico** (también llamado embargo). Cuba se acercó entonces a la **URSS** y se declaró socialista. Así, la Guerra Fría llegó a América Latina."
+          "texto": "El gobierno revolucionario hizo una **reforma agraria** (repartió tierras), **nacionalizó** empresas, muchas de ellas estadounidenses, y en 1961 hizo una gran **campaña de alfabetización**. También se extendió la salud pública.\n\nEstados Unidos respondió con dureza: rompió relaciones con Cuba, apoyó la invasión de **Bahía de Cochinos** y estableció un **bloqueo económico** (también llamado embargo). Cuba se acercó entonces a la **URSS** y se declaró socialista. Desde entonces, la Guerra Fría se volvió mucho más intensa en América Latina."
         },
         {
           "t": "comparar",
@@ -1046,7 +1056,7 @@
             "acuerdo",
             "Europa"
           ],
-          "explicacion": "Así la Guerra Fría llegó a América Latina.",
+          "explicacion": "Así la Guerra Fría se volvió más intensa en América Latina.",
           "pista": "Todas las palabras están en los textos de esta parte.",
           "_nuevo": true
         },

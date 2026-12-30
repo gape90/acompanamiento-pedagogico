@@ -45,7 +45,8 @@ try {
   document.getElementById('cuerpo').innerHTML = `<div class="clase-cab"><div class="eje-nombre">Repaso de todos tus temas</div><h1>Autoevaluación general</h1>
     <p>Terminaste las clases. Ahora repasá todos los contenidos juntos: son ${preguntas.length} preguntas. Algunas son de cada tema y otras —las que dicen "Relaciona"— los conectan entre sí, como te pueden preguntar en febrero.</p></div>
     <div class="tarjeta" id="ae"></div>
-    <div class="acciones"><a class="btn" href="recorrido.html">Volver a mi recorrido →</a></div>`;
+    <div class="destacado no-print"><h4>📒 Para tu trabajo práctico</h4><p style="margin:0">Anotá en tu carpeta las preguntas que te costaron: repasalas antes de armar tu trabajo práctico y consultalas con tu profesor o profesora. En la defensa te pueden preguntar sobre todos tus temas y sobre cómo se relacionan.</p></div>
+    <div class="acciones"><a class="btn" href="tp.html">Ir a mi trabajo práctico →</a><a class="btn sec" href="recorrido.html">Volver a mi recorrido</a></div>`;
   montarAutoevaluacion(document.getElementById('ae'), preguntas, {
     titulo: 'Autoevaluación general',
     intro: 'No tiene nota y la podés hacer todas las veces que quieras: cada vez aparecen algunas preguntas distintas. Después de cada respuesta vas a ver una explicación; si una pregunta te cuesta, volvé a ese tema en el material.',

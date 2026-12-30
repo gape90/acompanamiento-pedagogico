@@ -158,7 +158,7 @@
      "¿Qué disciplinas reúne la sociolingüística?",
      "¿Qué son el sistema, la norma y el habla?",
      "¿Qué ejemplo propio podés dar?",
-     "¿Qué es la competencia sociolingüística? Dá un ejemplo."
+     "¿Qué es la competencia sociolingüística? Da un ejemplo."
     ]
    },
    "juegos": [
@@ -300,15 +300,15 @@
    "autoevaluacion": [
     {
      "tipo": "mc",
-     "pregunta": "Una persona dice \"haiga\" en lugar de \"haya\". ¿Cómo lo explicarías con los niveles de Coseriu?",
+     "pregunta": "Al exponer, un compañero se apura y dice \"cuardeno\" en lugar de \"cuaderno\". ¿Cómo lo explicarías con los niveles de Coseriu?",
      "opciones": [
-      "Es su habla, distinta de la norma",
-      "Es el sistema de la lengua",
-      "Es un idioma distinto",
-      "Es la norma general"
+      "Es su habla en ese momento, distinta de la norma",
+      "Es el sistema de la lengua que comparten todos",
+      "Es un idioma distinto, con otras reglas propias",
+      "Es la norma general que sigue la comunidad"
      ],
      "correcta": 0,
-     "explicacion": "La norma general es \"haya\"."
+     "explicacion": "La norma es \"cuaderno\"; el error es de una persona en una situación concreta."
     },
     {
      "tipo": "mc",
@@ -457,7 +457,7 @@
        "cat": "Social"
       },
       {
-       "texto": "Los adolescentes usan palabras que sus abuelos no conocen",
+       "texto": "En una misma ciudad, un médico y un mecánico usan palabras distintas en su trabajo",
        "cat": "Social"
       },
       {
@@ -473,7 +473,7 @@
     },
     {
      "t": "opcion",
-     "pregunta": "\"Pasame la amoladora, que tengo que cortar este caño.\" ¿Quién lo diría con más probabilidad?",
+     "pregunta": "\"Pasame la amoladora, que tengo que cortar este caño\". ¿Quién lo diría con más probabilidad?",
      "opciones": [
       "Alguien que trabaja en un taller",
       "Un poeta de la antigua Grecia, en un banquete",
@@ -509,9 +509,9 @@
     "instruccion": "Explicá la diferencia entre lengua y dialecto, y las tres dimensiones de la variación con un ejemplo de cada una. Escribí una lista de al menos cinco palabras de la jerga de tu especialidad, con una explicación para alguien que no es del oficio.",
     "guia": [
      "¿Qué es un dialecto? ¿Por qué no es hablar mal?",
-     "¿Qué es la variación geográfica? Dá un ejemplo.",
-     "¿Qué es la variación social? Dá un ejemplo.",
-     "¿Qué es la variación temporal? Dá un ejemplo.",
+     "¿Qué es la variación geográfica? Da un ejemplo.",
+     "¿Qué es la variación social? Da un ejemplo.",
+     "¿Qué es la variación temporal? Da un ejemplo.",
      "¿Qué palabras de la jerga de tu especialidad conocés y qué significan?"
     ]
    },
@@ -554,7 +554,7 @@
     },
     {
      "tipo": "mc",
-     "pregunta": "¿Qué tipo de variación es que los adolescentes usen palabras que sus abuelos no conocen?",
+     "pregunta": "¿Qué tipo de variación es que un electricista y un cocinero usen palabras distintas en su trabajo?",
      "opciones": [
       "Social",
       "Geográfica",
@@ -562,7 +562,7 @@
       "Ninguna"
      ],
      "correcta": 0,
-     "explicacion": "Depende del grupo de edad."
+     "explicacion": "Depende del grupo social; en este caso, del oficio."
     },
     {
      "tipo": "mc",
@@ -1006,22 +1006,9 @@
    "definicion": "Palabra que una lengua toma de otra."
   }
  ],
- "errores_frecuentes": [
-  {
-   "error": "Pensar que hablar un dialecto es hablar mal.",
-   "aclaracion": "Todas las personas hablamos alguna variedad de la lengua."
-  },
-  {
-   "error": "Creer que la lengua no cambia.",
-   "aclaracion": "Cambia con el tiempo: \"vuestra merced\" se transformó en \"usted\"."
-  },
-  {
-   "error": "Usar la jerga del oficio con quien no la conoce.",
-   "aclaracion": "Conviene explicarla con palabras comunes, adecuándose a quien escucha."
-  }
- ],
  "para_ir_mas_alla": {
   "pregunta": "¿Qué palabras usan en tu casa que vengan de otra lengua o de otra región? Preguntale a alguien mayor de tu familia de dónde vienen.",
-  "conexion": "Con los textos técnicos: la terminología de tu especialidad es parte de la jerga del oficio. Y con la literatura latinoamericana, que muestra la lengua de cada región."
- }
+  "conexion": "Con los textos técnicos: muchas palabras del taller son también términos técnicos, con un significado preciso. En el manual se usa la terminología; entre compañeros, a veces, otras palabras más informales. Y con la literatura latinoamericana, que muestra la lengua de cada región."
+ },
+ "modalidad": "tecnica"
 }

@@ -19,12 +19,12 @@
     {
      "t": "texto",
      "titulo": "Para empezar",
-     "texto": "En la clase anterior viste que la nutrición empieza cuando el alimento entra a la boca. Pero una milanesa no puede llegar entera a tus células. ¿Qué tiene que pasarle en el camino? Pensalo un momento y después seguí leyendo."
+     "texto": "En la clase anterior viste que, desde que el alimento entra a la boca, casi todo ocurre sin que lo decidas. Pero una milanesa no puede llegar entera a tus células. ¿Qué tiene que pasarle en el camino? Pensalo un momento y después seguí leyendo."
     },
     {
      "t": "texto",
      "titulo": "Un tubo y sus glándulas",
-     "texto": "El **sistema digestivo** parte los nutrientes de los alimentos en unidades más chicas y las hace pasar a la sangre. Tiene dos tipos de órganos.\n\nEl **tubo digestivo** es un conducto que va de la boca al ano. El alimento pasa, en orden, por la boca, la faringe, el esófago, el estómago, el intestino delgado y el intestino grueso.\n\nLas **glándulas anexas** están fuera del tubo y vuelcan en él sus jugos. Son las glándulas salivales, que fabrican la saliva; el **hígado**, que produce la bilis; y el **páncreas**, que fabrica el jugo pancreático."
+     "texto": "El **sistema digestivo** parte las moléculas grandes de los alimentos en otras más chicas y las hace pasar a la sangre. Tiene dos tipos de órganos.\n\nEl **tubo digestivo** es un conducto que va de la boca al ano. El alimento pasa, en orden, por la boca, la faringe, el esófago, el estómago, el intestino delgado y el intestino grueso.\n\nLas **glándulas anexas** están fuera del tubo y vuelcan en él sus jugos. Son las glándulas salivales, que fabrican la saliva; el **hígado**, que produce la bilis; y el **páncreas**, que fabrica el jugo pancreático."
     },
     {
      "t": "imagen",
@@ -32,9 +32,8 @@
      "src": "img/clases/bio-4-03-digestivo.svg",
      "tipo": "grafico",
      "alt": "Ilustración del sistema digestivo de una persona. Se señalan la boca, las glándulas salivales, la faringe, el esófago, el hígado, el estómago, el páncreas, el intestino delgado, el intestino grueso y el ano. El tubo digestivo va de la boca al ano; las glándulas salivales, el hígado y el páncreas son glándulas anexas que vuelcan sus jugos al tubo.",
-     "epigrafe": "Ilustración: Mariana Ruiz Villarreal (LadyofHats). Los rótulos y la animación se agregaron para esta clase.",
+     "epigrafe": "[Aparato digestivo](https://commons.wikimedia.org/wiki/File:Digestive_system_diagram_es.svg). Ilustración: Mariana Ruiz Villarreal (LadyofHats), con modificaciones de Jmarchn. Dominio público, vía Wikimedia Commons. Se quitaron los rótulos originales; los rótulos en castellano y la animación se agregaron para esta clase.",
      "src_movil": "img/clases/bio-4-03-digestivo-movil.svg",
-     "fuente": "Wikimedia Commons (dominio público).",
      "animacion": "svg",
      "_imagen": true
     },
@@ -55,7 +54,7 @@
     {
      "t": "texto",
      "titulo": "Qué le pasa al alimento",
-     "texto": "En la boca, los dientes cortan y trituran el alimento. La saliva lo humedece y, con una de sus enzimas, empieza a digerir el almidón. Así se forma el **bolo alimenticio**, que se traga y baja por el esófago gracias a contracciones de sus paredes.\n\nLa **digestión** tiene dos partes. La **mecánica** rompe el alimento en pedazos más chicos: la masticación y los movimientos del estómago, que lo mezclan. La **química** la hacen las enzimas de los jugos digestivos, que parten las moléculas grandes en otras más chicas. En el estómago, el jugo gástrico empieza a digerir las proteínas.\n\nEn el **intestino delgado**, con la ayuda de la bilis y del jugo pancreático, termina la digestión. Sus paredes tienen muchos pliegues y pequeñas prolongaciones, las **vellosidades**, por donde los nutrientes pasan a la sangre: es la **absorción**. En el intestino grueso se absorbe agua y se forma la materia fecal, que se elimina por el ano."
+     "texto": "En la boca, los dientes cortan y trituran el alimento. La saliva lo humedece y, con una de sus enzimas, empieza a digerir el almidón. Así se forma el **bolo alimenticio**, que se traga y baja por el esófago gracias a contracciones de sus paredes.\n\nLa **digestión** tiene dos partes. La **mecánica** rompe el alimento en pedazos más chicos: la masticación y los movimientos del estómago, que lo mezclan. La **química** la hacen las enzimas de los jugos digestivos, que parten las moléculas grandes en otras más chicas. En el estómago, el jugo gástrico empieza a digerir las proteínas.\n\nEn el **intestino delgado**, con la ayuda de la bilis y del jugo pancreático, termina la digestión. Sus paredes tienen muchos pliegues y pequeñas prolongaciones, las **vellosidades**, por donde los nutrientes pasan a la sangre: es la **absorción**. Las grasas son la excepción: la mayor parte pasa primero a la **linfa**, un líquido que después se vuelca en la sangre. En el intestino grueso se absorbe agua y se forma la materia fecal, que se elimina por el ano."
     },
     {
      "t": "clasificar",
@@ -130,7 +129,7 @@
      "consigna": "Imaginá que sos un bocado de comida. Vas a recorrer el tubo digestivo de punta a punta. En cada parada, decí en qué órgano estás. Si no te acordás, mirá la tabla de arriba.",
      "intro": "Acabás de entrar al cuerpo. Tocá el botón y seguí el bocado marrón: la vista te va a acompañar.",
      "alt": "Ilustración del sistema digestivo de una persona. Se señalan la boca, las glándulas salivales, la faringe, el esófago, el hígado, el estómago, el páncreas, el intestino delgado, el intestino grueso y el ano. El tubo digestivo va de la boca al ano; las glándulas salivales, el hígado y el páncreas son glándulas anexas que vuelcan sus jugos al tubo.",
-     "fuente": "Ilustración: Mariana Ruiz Villarreal (LadyofHats), vía Wikimedia Commons (dominio público).",
+     "fuente": "[Aparato digestivo](https://commons.wikimedia.org/wiki/File:Digestive_system_diagram_es.svg). Ilustración: Mariana Ruiz Villarreal (LadyofHats), con modificaciones de Jmarchn. Dominio público, vía Wikimedia Commons. Se quitaron los rótulos originales; los rótulos en castellano y la animación se agregaron para esta clase.",
      "cierre": "Lo que el cuerpo no aprovechó salió como materia fecal. Por el camino, los nutrientes pasaron a la sangre en el intestino delgado.",
      "paradas": [
       {
@@ -190,7 +189,7 @@
        ],
        "correcta": 0,
        "titulo": "Estás en el intestino delgado",
-       "texto": "Llegan la **bilis** del hígado y el **jugo pancreático**, y termina la digestión. Tus nutrientes atraviesan las vellosidades y pasan a la sangre: es la **absorción**.",
+       "texto": "Llegan la **bilis** del hígado y el **jugo pancreático**, y termina la digestión. Tus nutrientes atraviesan las vellosidades y pasan a la sangre (las grasas, primero a la linfa): es la **absorción**.",
        "pista": "Es el órgano que sigue al estómago en el tubo digestivo."
       },
       {
@@ -327,7 +326,7 @@
     {
      "t": "destacado",
      "titulo": "Para recordar",
-     "texto": "El sistema digestivo tiene un **tubo digestivo** (boca, faringe, esófago, estómago, intestino delgado, intestino grueso y ano) y **glándulas anexas** (salivales, hígado y páncreas). La **digestión** parte los nutrientes en unidades más chicas y la **absorción** las hace pasar a la sangre, sobre todo en el intestino delgado."
+     "texto": "El sistema digestivo tiene un **tubo digestivo** (boca, faringe, esófago, estómago, intestino delgado, intestino grueso y ano) y **glándulas anexas** (salivales, hígado y páncreas). La **digestión** parte las moléculas grandes de los alimentos en otras más chicas y la **absorción** las hace pasar a la sangre (la mayor parte de las grasas, primero a la linfa), sobre todo en el intestino delgado."
     },
     {
      "t": "verificar",
@@ -557,16 +556,15 @@
      "src": "img/clases/bio-4-03-respiratorio.svg",
      "tipo": "grafico",
      "alt": "Ilustración del sistema respiratorio. El aire entra por las fosas nasales, pasa por la faringe y la laringe, baja por la tráquea, que se divide en dos bronquios, y estos en bronquiolos cada vez más finos dentro de los pulmones. Abajo está el diafragma. En un recuadro ampliado se ven los alvéolos rodeados de capilares, donde el oxígeno pasa a la sangre y el dióxido de carbono sale de ella.",
-     "epigrafe": "Ilustración: Mariana Ruiz Villarreal (LadyofHats). Los rótulos y la animación se agregaron para esta clase.",
+     "epigrafe": "[Sistema respiratorio](https://commons.wikimedia.org/wiki/File:Respiratory_system_complete_es.svg). Ilustración: Mariana Ruiz Villarreal (LadyofHats), con modificaciones de Ortisa y Jmarchn. Dominio público, vía Wikimedia Commons. Se quitaron los rótulos originales; los rótulos en castellano y la animación se agregaron para esta clase.",
      "src_movil": "img/clases/bio-4-03-respiratorio-movil.svg",
-     "fuente": "Wikimedia Commons (dominio público).",
      "animacion": "svg",
      "_imagen": true
     },
     {
      "t": "texto",
      "titulo": "El intercambio en los alvéolos",
-     "texto": "Los alvéolos están rodeados de **capilares**, vasos sanguíneos muy finos. Las paredes de los dos son tan delgadas que los gases las atraviesan. El **oxígeno** pasa del aire del alvéolo a la sangre, y el **dióxido de carbono** pasa de la sangre al alvéolo para salir con el aire. Es el **intercambio gaseoso**. Después, la sangre lleva el oxígeno a todas las células, que lo usan en la respiración celular."
+     "texto": "Los alvéolos están rodeados de **capilares**, vasos sanguíneos muy finos. Las paredes de los dos son tan delgadas que los gases las atraviesan. El **oxígeno** pasa del aire del alvéolo a la sangre, y el **dióxido de carbono** pasa de la sangre al alvéolo para salir con el aire. Es el **intercambio gaseoso**. Después, la sangre lleva el oxígeno a las células del cuerpo, que lo usan en la respiración celular."
     },
     {
      "t": "completar",
@@ -578,7 +576,7 @@
     {
      "t": "texto",
      "titulo": "Inspiración y espiración",
-     "texto": "Los pulmones no tienen músculos propios. El aire entra y sale gracias al **diafragma**, un músculo que está debajo de los pulmones, y a los músculos que hay entre las costillas. Ese movimiento se llama **ventilación pulmonar** y tiene dos momentos.\n\nEn la **inspiración**, el diafragma se contrae y baja, las costillas se elevan y el tórax se agranda: el aire entra. En la **espiración**, el diafragma se relaja y sube, el tórax se achica y el aire sale."
+     "texto": "Los pulmones no tienen músculos que los inflen. El aire entra y sale gracias al **diafragma**, un músculo que está debajo de los pulmones, y a los músculos que hay entre las costillas. Ese movimiento se llama **ventilación pulmonar** y tiene dos momentos.\n\nEn la **inspiración**, el diafragma se contrae y baja, las costillas se elevan y el tórax se agranda: el aire entra. En la **espiración**, el diafragma se relaja y sube, el tórax se achica y el aire sale."
     },
     {
      "t": "imagen",
@@ -642,9 +640,9 @@
      "consigna": "Leé cada afirmación y marcá si es verdadera o falsa.",
      "afirmaciones": [
       {
-       "texto": "Los pulmones se mueven solos porque tienen músculos propios.",
+       "texto": "Los pulmones tienen músculos propios que los inflan.",
        "v": false,
-       "explicacion": "No tienen músculos propios: los mueven el diafragma y los músculos de entre las costillas."
+       "explicacion": "No tienen músculos que los inflen: los mueven el diafragma y los músculos de entre las costillas."
       },
       {
        "texto": "En los alvéolos el oxígeno pasa a la sangre.",
@@ -654,7 +652,7 @@
       {
        "texto": "Respirar con los pulmones y la respiración celular son exactamente lo mismo.",
        "v": false,
-       "explicacion": "La ventilación lleva el aire a los pulmones; la respiración celular ocurre en las mitocondrias de cada célula. Están conectadas, pero son distintas."
+       "explicacion": "La ventilación lleva el aire a los pulmones; la respiración celular ocurre en las mitocondrias de las células. Están conectadas, pero son distintas."
       },
       {
        "texto": "En las fosas nasales el aire se calienta, se humedece y se filtra.",
@@ -727,7 +725,7 @@
     },
     {
      "tipo": "vf",
-     "texto": "La sangre lleva el oxígeno desde los pulmones a todas las células.",
+     "texto": "La sangre lleva el oxígeno desde los pulmones a las células del cuerpo.",
      "respuesta": true,
      "explicacion": "Lo usan en la respiración celular."
     },
@@ -978,7 +976,7 @@
     {
      "t": "verificar",
      "etiqueta": "Completá el dato",
-     "consigna": "¿Cómo se llama la proteína del trigo, la avena, la cebada y el centeno que daña el intestino de las personas celíacas?",
+     "consigna": "¿Cómo se llama el componente del trigo, la avena, la cebada y el centeno que daña el intestino de las personas celíacas?",
      "respuesta": "gluten",
      "acepta": [
       "gluten",
@@ -1225,7 +1223,7 @@
   },
   {
    "palabra": "Digestión",
-   "definicion": "Proceso que parte los nutrientes de los alimentos en unidades más chicas. Puede ser mecánica (en pedazos) o química (con enzimas)."
+   "definicion": "Proceso que parte las moléculas grandes de los alimentos en otras más chicas. Puede ser mecánica (en pedazos) o química (con enzimas)."
   },
   {
    "palabra": "Absorción",
@@ -1242,20 +1240,6 @@
   {
    "palabra": "Ventilación pulmonar",
    "definicion": "Entrada (inspiración) y salida (espiración) del aire de los pulmones, gracias al diafragma."
-  }
- ],
- "errores_frecuentes": [
-  {
-   "error": "La digestión ocurre solo en el estómago.",
-   "aclaracion": "Empieza en la boca y termina en el intestino delgado, donde además se absorben los nutrientes."
-  },
-  {
-   "error": "Al inspirar, el diafragma sube.",
-   "aclaracion": "Al inspirar, el diafragma se contrae y baja; sube en la espiración."
-  },
-  {
-   "error": "Respirar con los pulmones es lo mismo que la respiración celular.",
-   "aclaracion": "Los pulmones consiguen el oxígeno; la respiración celular lo usa dentro de las mitocondrias de cada célula."
   }
  ],
  "para_ir_mas_alla": {

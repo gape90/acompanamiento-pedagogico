@@ -6,9 +6,10 @@
       "items": [
         "Leé tu trabajo en voz alta dos o tres veces, en el orden en que lo escribiste. No lo memorices palabra por palabra: aprendete el orden de las ideas.",
         "Leé en voz alta, varias veces, la versión final de tu biografía en inglés. Andá despacio y pronunciá cada palabra.",
+        "Practicá en voz alta tu biografía y \"Mis reglas\". Para escuchar cómo se pronuncia tu biografía, usá el Asistente de esta página, abajo a la derecha: escribís una oración y te la lee en inglés.",
         "Para cada parte, pensá cuál es la idea más importante y un ejemplo. Si te acordás de eso, el resto sale solo.",
         "Contáselo a alguien de tu casa o grabate con el celular: así te das cuenta de qué partes todavía no te salen claras.",
-        "Tené la carpeta completa y ordenada. Consultá con tu escuela qué materiales podés llevar."
+        "Tené tu trabajo práctico completo y ordenado: la biografía y \"Mis reglas\". Consultá con tu escuela qué materiales podés llevar."
       ]
     },
     {
@@ -24,13 +25,12 @@
       "titulo": "Mientras explicás",
       "icono": "🗣️",
       "items": [
-        "Seguí el orden de tu trabajo: primero leé la biografía y después explicá las reglas que usaste, con ejemplos de tu texto.",
-        "Mirá a quienes te escuchan. La carpeta es un apoyo, no un texto para leer de corrido.",
+        "Seguí el orden de tu trabajo: primero leé la biografía en inglés y después explicá en castellano \"Mis reglas\", con ejemplos de tu texto.",
+        "Mirá a quienes te escuchan. Tu trabajo es un apoyo, no un texto para leer de corrido (salvo la biografía, que sí se lee).",
         "Usá ejemplos: \"por ejemplo…\", \"esto sirve para…\". Demuestran que entendiste.",
         "Mostrá cómo pensás: el paso a paso, las causas y las consecuencias.",
         "Usá el vocabulario de la materia que anotaste en tu carpeta.",
-        "Hablá con un ritmo tranquilo, como cuando le explicás algo a alguien de tu curso.",
-        "Si te piden leer en voz alta en inglés, andá despacio y pronunciá cada palabra. Antes de presentar, practicá con el botón 🔊 de las clases."
+        "Hablá con un ritmo tranquilo, como cuando le explicás algo a alguien de tu curso."
       ]
     },
     {
@@ -38,7 +38,7 @@
       "icono": "🧍",
       "items": [
         "Hablá con un volumen que se escuche bien en el aula.",
-        "Postura cómoda y derecha. Podés señalar en tu carpeta lo que estás explicando.",
+        "Postura cómoda y derecha. Podés señalar en tu trabajo lo que estás explicando.",
         "Evitá las muletillas (\"eh\", \"tipo\", \"como que\"): una pausa corta queda mejor."
       ]
     },
@@ -66,15 +66,14 @@
     "Que expliques con claridad y con tus palabras.",
     "Que puedas dar ejemplos propios.",
     "Que uses bien los tiempos verbales en tu texto y sepas explicar por qué los elegiste.",
-    "Que tu carpeta esté completa y prolija.",
+    "Que tu trabajo esté completo y prolijo.",
     "Que uses el vocabulario de la materia."
   ],
   "antes_de_presentar": [
     "Tengo la carpeta completa y ordenada.",
-    "Escribí en mi carpeta las actividades de cada clase y todas las partes de la biografía.",
+    "Escribí la carátula, todos los párrafos de la biografía y \"Mis reglas\".",
     "Leí mi trabajo en voz alta, en orden, al menos dos veces.",
-    "Sé cuál es la idea principal y un ejemplo de cada parte de mi trabajo.",
-    "Ensayé las preguntas del simulacro con mis palabras.",
+    "Ensayé las preguntas del simulacro.",
     "Consulté con mi docente lo que quedó marcado como duda.",
     "Sé el día, la hora y el lugar donde presento el trabajo."
   ]

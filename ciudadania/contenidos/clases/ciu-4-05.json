@@ -465,7 +465,7 @@
         {
           "t": "dato",
           "titulo": "En Santa Fe",
-          "texto": "Para sacar cualquier licencia de conducir en Santa Fe hay que tener **18 años**. La ley nacional permite empezar antes, a los 16 o 17 años, pero la Ley 13.133 fija los 18 y no admite excepciones."
+          "texto": "En Santa Fe, ninguna licencia de conducir se saca antes de los **18 años**. Para manejar camiones o colectivos hace falta tener **21**. La ley nacional permite empezar antes, a los 16 o 17 años, pero la Ley 13.133 fija los 18 como edad mínima."
         },
         {
           "t": "imagen",
@@ -474,7 +474,7 @@
           "titulo": "Las reglas en una mirada",
           "src": "img/clases/ciu-4-05-transito.svg",
           "src_movil": "img/clases/ciu-4-05-transito-movil.svg",
-          "alt": "Infografía de las reglas de tránsito que rigen en Santa Fe. En grande: en Santa Fe, 18 años para cualquier licencia, según la Ley provincial 13.133. Más chico: la ley nacional 24.449 permite desde los 16 y 17 años. Cuatro reglas: casco en moto y bicicleta, cinturón para todas las personas que viajan en el auto, celular prohibido mientras se maneja y alcohol cero en rutas nacionales (Ley 27.714).",
+          "alt": "Infografía de las reglas de tránsito que rigen en Santa Fe. En grande: en Santa Fe, 18 años es la edad mínima para la licencia, según la Ley provincial 13.133; para camiones y colectivos, 21. Más chico: la ley nacional 24.449 permite desde los 16 y 17 años. Cuatro reglas: casco en moto y bicicleta, cinturón para todas las personas que viajan en el auto, celular prohibido mientras se maneja y alcohol cero en rutas nacionales (Ley 27.714).",
           "epigrafe": "Esquema elaborado para esta clase.",
           "animacion": "svg"
         },
@@ -488,7 +488,7 @@
           "filas": [
             [
               "Edad para la licencia",
-              "18 años para cualquier licencia (Ley provincial 13.133)"
+              "Desde los 18 años; para camiones o colectivos, 21 (Ley provincial 13.133)"
             ],
             [
               "Bicicleta",
@@ -514,7 +514,7 @@
         },
         {
           "t": "verificar",
-          "consigna": "Completá el dato: ¿qué edad hay que tener en Santa Fe para sacar la licencia de conducir?",
+          "consigna": "Completá el dato: ¿desde qué edad se puede sacar en Santa Fe la licencia para manejar un auto particular?",
           "respuesta": "18",
           "acepta": [
             "18",
@@ -522,14 +522,14 @@
             "18 años"
           ],
           "formato": "Escribí solo el número.",
-          "explicacion": "En Santa Fe, la Ley 13.133 fija 18 años para cualquier licencia.",
+          "explicacion": "En Santa Fe, ninguna licencia se saca antes de los 18. Para manejar camiones o colectivos hace falta tener 21.",
           "pista1": "Buscá la primera fila de la tabla.",
           "pista": "Es la misma edad desde la que el voto es obligatorio."
         },
         {
           "t": "destacado",
           "titulo": "Para recordar",
-          "texto": "La **Ley 24.449** es la Ley Nacional de Tránsito y Santa Fe adhiere con la **Ley 13.133**. En Santa Fe, la licencia se saca desde los **18 años**. **Casco** en moto y bici, **cinturón** en el auto, **sin celular** al manejar y, en rutas nacionales, **alcohol cero** (Ley 27.714)."
+          "texto": "La **Ley 24.449** es la Ley Nacional de Tránsito y Santa Fe adhiere con la **Ley 13.133**. En Santa Fe, ninguna licencia se saca antes de los **18 años**; para camiones o colectivos, hace falta tener 21. **Casco** en moto y bici, **cinturón** en el auto, **sin celular** al manejar y, en rutas nacionales, **alcohol cero** (Ley 27.714)."
         },
         {
           "t": "clasificar",
@@ -566,7 +566,7 @@
             }
           ],
           "pista": "Fijate primero en la edad y después en si ya tiene licencia.",
-          "explicacion": "En Santa Fe, la Ley 13.133 fija 18 años para cualquier licencia. La ley nacional permite desde los 16 o 17, pero cada provincia puede poner sus propias reglas, y Santa Fe exige 18. La bicicleta no necesita licencia."
+          "explicacion": "En Santa Fe, ninguna licencia se saca antes de los 18. La ley nacional permite desde los 16 o 17, pero cada provincia puede poner sus propias reglas, y Santa Fe exige 18 como mínimo. La bicicleta no necesita licencia."
         },
         {
           "t": "completar",
@@ -580,7 +580,7 @@
           "t": "opcion",
           "pregunta": "¿Por qué en Santa Fe no se puede sacar la licencia a los 16, si la ley nacional lo permite?",
           "opciones": [
-            "Porque la ley provincial fija 18 años",
+            "Porque la ley provincial fija 18 como mínimo",
             "Porque la ley nacional no rige en el país",
             "Porque a los 16 el voto es obligatorio",
             "Porque el municipio lo decide en cada caso"
@@ -654,7 +654,7 @@
             "p": "el alcohol cero"
           }
         ],
-        "referencia": "Ley nacional 24.449; Santa Fe adhiere con la Ley 13.133 (2010), que rige en lo que fija la provincia. En Santa Fe, 18 años para cualquier licencia (la ley nacional permite 16 y 17). Bicicleta sin licencia, con casco. Casco en moto (conductor y acompañante); cinturón para todos; prohibido el celular al manejar. Ley 27.714 (2023): alcohol cero en rutas nacionales.",
+        "referencia": "Ley nacional 24.449; Santa Fe adhiere con la Ley 13.133 (2010), que rige en lo que fija la provincia. En Santa Fe, ninguna licencia antes de los 18; para camiones o colectivos, 21 (la ley nacional permite 16 y 17). Bicicleta sin licencia, con casco. Casco en moto (conductor y acompañante); cinturón para todos; prohibido el celular al manejar. Ley 27.714 (2023): alcohol cero en rutas nacionales.",
         "minPalabras": 45
       },
       "juegos": [
@@ -674,7 +674,7 @@
           "tipo": "vf",
           "texto": "En Santa Fe se puede sacar la licencia de ciclomotor a los 16.",
           "respuesta": false,
-          "explicacion": "En Santa Fe hay que tener 18 años para cualquier licencia."
+          "explicacion": "En Santa Fe, ninguna licencia se saca antes de los 18."
         },
         {
           "tipo": "vf",
@@ -696,7 +696,7 @@
         },
         {
           "tipo": "mc",
-          "pregunta": "¿Desde qué edad se saca la licencia en Santa Fe?",
+          "pregunta": "¿Desde qué edad se saca en Santa Fe la licencia para manejar un auto?",
           "opciones": [
             "Desde los 18 años",
             "Desde los 16 años",
@@ -704,7 +704,7 @@
             "Desde los 21 años"
           ],
           "correcta": 0,
-          "explicacion": "Lo fija la Ley 13.133."
+          "explicacion": "Lo fija la Ley 13.133. Para camiones o colectivos, hace falta tener 21."
         },
         {
           "tipo": "mc",
@@ -1198,7 +1198,7 @@
     },
     {
       "palabra": "Licencia de conducir",
-      "definicion": "Permiso para manejar un vehículo; en Santa Fe se saca desde los 18 años."
+      "definicion": "Permiso para manejar un vehículo; en Santa Fe, ninguna se saca antes de los 18 años."
     },
     {
       "palabra": "Alcohol cero",
@@ -1213,22 +1213,9 @@
       "definicion": "Pedirles algo por escrito a las autoridades."
     }
   ],
-  "errores_frecuentes": [
-    {
-      "error": "Las normas de tránsito son solo para quienes manejan autos.",
-      "aclaracion": "También para peatones, ciclistas y motociclistas: todos comparten la calle."
-    },
-    {
-      "error": "En Santa Fe se puede sacar la licencia a los 16 o 17 años, como dice la ley nacional.",
-      "aclaracion": "En Santa Fe, la Ley 13.133 fija 18 años para cualquier licencia."
-    },
-    {
-      "error": "Si son pocas cuadras, no hace falta el casco.",
-      "aclaracion": "El casco es obligatorio y protege en cualquier recorrido."
-    }
-  ],
   "para_ir_mas_alla": {
-    "pregunta": "Recorré el camino de tu casa a la escuela y anotá qué ayuda a que sea seguro y qué falta. ¿Qué podría pedir el centro de estudiantes?",
+    "buscar": "Buscá en noticias, un podcast o un video una campaña o una noticia actual sobre seguridad vial.",
+    "pregunta": "Recorré una calle o una esquina cercana a la escuela y anotá qué ayuda a que sea segura y qué falta. ¿Qué podría pedir el centro de estudiantes?",
     "conexion": "Con la clase 4: peticionar a las autoridades es una de las formas de participación que reconoce la Constitución Nacional."
   },
   "objetivos": [

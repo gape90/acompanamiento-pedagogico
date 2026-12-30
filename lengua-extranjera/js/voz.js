@@ -66,6 +66,34 @@ export function hablar(texto, { genero = generoActual(), persona = document.body
   if (alTerminar) { u.onend = alTerminar; u.onerror = alTerminar; }
   window.speechSynthesis.speak(u);
 }
+// Texto en castellano con partes en inglés entre [[ ]] (simulacro del TP): el castellano con una voz en castellano
+// y el inglés con la voz del personaje. Se encola todo y alTerminar se llama al final.
+const enCastellano = () => {
+  const v = (window.speechSynthesis?.getVoices() || []).filter(x => /^es([-_]|$)/i.test(x.lang || ''));
+  return v.find(x => /es[-_]AR/i.test(x.lang)) || v.find(x => /es[-_](419|US|MX)/i.test(x.lang)) || v.find(x => /google/i.test(x.name)) || v[0] || null;
+};
+export function hablarMixto(texto, { alTerminar, persona = document.body?.dataset.pvoz || '' } = {}) {
+  if (!('speechSynthesis' in window)) { avisoSinVoz(); alTerminar?.(); return; }
+  window.speechSynthesis.cancel();
+  const limpio = t => t.replace(/\*\*|__|[*_`#>]/g, '').replace(/\s+/g, ' ').trim();
+  const partes = [];
+  String(texto).split(/(\[\[~?[^\]]+\]\])/).forEach(seg => {
+    const m = seg.match(/^\[\[~?([^\]]+)\]\]$/);
+    const t = limpio(m ? m[1] : seg);
+    // un tramo sin [[ ]] también va en inglés si está escrito en inglés (preguntas del simulacro como "What is your character's name?")
+    const pareceIngles = !/[áéíóúñ¿¡]/i.test(t) && (t.match(/\b(the|what|is|are|does|did|do|your|you|he|she|when|where|how|who|why|has|have|was|were)\b/gi) || []).length >= 2;
+    if (/[a-záéíóúñ0-9]/i.test(t)) partes.push({ t, en: !!m || pareceIngles });
+  });
+  if (!partes.length) { alTerminar?.(); return; }
+  const es = enCastellano();
+  partes.forEach((p, i) => {
+    const u = new SpeechSynthesisUtterance(p.t);
+    if (p.en) { const { voz, tono } = (persona && vozPersona(persona)) || elegirVoz('mujer'); u.lang = voz?.lang || 'en-US'; if (voz) u.voice = voz; u.pitch = tono; u.rate = RITMO; }
+    else { u.lang = es?.lang || 'es-AR'; if (es) u.voice = es; u.rate = 0.95; }
+    if (i === partes.length - 1 && alTerminar) { u.onend = alTerminar; u.onerror = alTerminar; }
+    window.speechSynthesis.speak(u);
+  });
+}
 function avisoSinVoz() {
   const d = document.createElement('div'); d.className = 'aviso-voz'; d.setAttribute('role', 'status');
   d.textContent = 'Este navegador no puede pronunciar. Probá con Chrome o Edge actualizados.';
