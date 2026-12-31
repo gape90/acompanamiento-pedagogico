@@ -484,12 +484,12 @@
     {
      "t": "texto",
      "titulo": "Qué es el coaching",
-     "texto": "La palabra **coaching** viene del inglés *coach*, que significa entrenador. En una organización, es una manera de acompañar a una persona para que mejore en su tarea. Quien hace de coach no da la solución: hace **preguntas** que ayudan a la otra persona a pensar, a encontrar sus propias respuestas y a comprometerse con ellas.\n\nNo hace falta un cargo especial. Quien lidera un equipo puede trabajar así con cada integrante."
+     "texto": "La palabra **coaching** viene del inglés \"coach\", que significa entrenador. En una organización, es una manera de acompañar a una persona para que mejore en su tarea. Quien hace de coach no da la solución: hace **preguntas** que ayudan a la otra persona a pensar, a encontrar sus propias respuestas y a comprometerse con ellas.\n\nNo hace falta un cargo especial. Quien lidera un equipo puede trabajar así con cada integrante."
     },
     {
      "t": "texto",
      "titulo": "Un camino en cuatro etapas",
-     "texto": "Uno de los modelos más usados para ordenar una conversación de coaching es el modelo **GROW**. Lo desarrollaron en el Reino Unido, en los años ochenta, Graham Alexander, Alan Fine y John Whitmore, y Whitmore lo difundió en su libro *Coaching for Performance* (1992). *Grow* significa \"crecer\" en inglés, y cada letra es una etapa.\n\nEl caso es el del club de robótica de una escuela. Ailén programa el robot, que tiene que seguir una línea negra en una competencia dentro de tres semanas, pero en las curvas se sale del camino. Tomás coordina el club. Podría decirle qué cambiar, pero elige preguntarle."
+     "texto": "Uno de los modelos más usados para ordenar una conversación de coaching es el modelo **GROW**. Lo desarrollaron en el Reino Unido, en los años ochenta, Graham Alexander, Alan Fine y John Whitmore, y Whitmore lo difundió en su libro \"Coaching for Performance\" (1992). \"Grow\" significa \"crecer\" en inglés, y cada letra es una etapa.\n\nEl caso es el del club de robótica de una escuela. Ailén programa el robot, que tiene que seguir una línea negra en una competencia dentro de tres semanas, pero en las curvas se sale del camino. Tomás coordina el club. Podría decirle qué cambiar, pero elige preguntarle."
     },
     {
      "t": "ruta",
@@ -571,7 +571,7 @@
     {
      "t": "texto",
      "titulo": "Empoderar: dar poder para decidir",
-     "texto": "**Empoderar** (del inglés *empowerment*) es darle a una persona autoridad para decidir sobre su tarea, junto con la **información**, los **recursos** y la **confianza** que necesita para hacerlo bien.\n\nNo es lo mismo que desentenderse. En la clase 1 viste que, en el estilo liberal, quien coordina casi no interviene. Cuando se empodera a alguien, esa persona decide, pero sabe que cuenta con apoyo y que después va a contar qué decidió y cómo le fue.\n\nEl empoderamiento se da de a poco, a medida que la persona gana experiencia. Una forma de verlo es como una escalera."
+     "texto": "**Empoderar** (del inglés \"empowerment\") es darle a una persona autoridad para decidir sobre su tarea, junto con la **información**, los **recursos** y la **confianza** que necesita para hacerlo bien.\n\nNo es lo mismo que desentenderse. En la clase 1 viste que, en el estilo liberal, quien coordina casi no interviene. Cuando se empodera a alguien, esa persona decide, pero sabe que cuenta con apoyo y que después va a contar qué decidió y cómo le fue.\n\nEl empoderamiento se da de a poco, a medida que la persona gana experiencia. Una forma de verlo es como una escalera."
     },
     {
      "t": "escalera",

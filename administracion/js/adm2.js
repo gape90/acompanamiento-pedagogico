@@ -158,6 +158,10 @@ const ESTILOS = `
   .nj-leg{gap:8px}.nj-leg>div{padding:8px 10px}
   .ac-partes,.ac-ops,.rd-msj{grid-template-columns:1fr}
   .ac-centro{display:none}
+  .md-rot{font-size:20px}
+  .rt-par .rt-nom{font-size:18px}
+  .es-r{font-size:17px}.es-nm{font-size:17px}
+  .rd-t1{font-size:13px}.rd-t3{font-size:15px}.rd-t4,.rd-t5{font-size:15.5px}
 }
 @media (prefers-reduced-motion:reduce){
   .md-ca,.md-cb,.md-b i,.es-cuerpo{transition:none!important}
