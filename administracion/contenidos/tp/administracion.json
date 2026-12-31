@@ -24,6 +24,38 @@
    "supuestos basicos",
    "schein",
    "pertenencia"
+  ],
+  "a2": [
+   "conflicto",
+   "competir",
+   "acomodarse",
+   "evitar",
+   "transigir",
+   "colaborar",
+   "thomas",
+   "kilmann",
+   "negociar",
+   "posicion",
+   "interes",
+   "fisher",
+   "ury",
+   "maan",
+   "coaching",
+   "grow",
+   "meta",
+   "realidad",
+   "opciones",
+   "voluntad",
+   "empoderar",
+   "empoderamiento",
+   "diversidad",
+   "emisor",
+   "receptor",
+   "canal",
+   "ruido",
+   "retroalimentacion",
+   "asertiva",
+   "escucha activa"
   ]
  },
  "portada": {
@@ -52,17 +84,38 @@
    "referencia": "Autoridad (cargo) y liderazgo (influencia). Estilos autoritario, democrático y liberal según Lewin. Liderazgo situacional: dirigir, entrenar, apoyar y delegar según el nivel de desarrollo en cada tarea. Cultura: artefactos, valores declarados y supuestos básicos. El equipo aprende de lo que hace quien lidera; el sentido de pertenencia crece cuando lo que se dice coincide con lo que se hace.",
    "minPalabras": 60,
    "modelo": "La autoridad es ……, mientras que el liderazgo es ……. Por ejemplo, en …… \n\nEl estudio de Lewin comparó tres estilos: el autoritario, que ……; el democrático, que ……; y el liberal, que ……. Más tarde, Hersey y Blanchard propusieron el liderazgo situacional: quien lidera elige entre dirigir, entrenar, apoyar y delegar según ……\n\nLa cultura organizacional es ……. Tiene tres niveles: lo que se ve, como ……; lo que se dice, como ……; y lo que se da por hecho, como ……. Quien lidera influye en la cultura porque ……"
+  },
+  "a2": {
+   "instruccion": "Explicá cuáles son las nuevas habilidades gerenciales y para qué le sirven a quien conduce un equipo: el manejo del conflicto y la negociación, el coaching y el empoderamiento, la gestión de la diversidad y la comunicación. Usá ejemplos de una organización inventada.",
+   "guia": [
+    "¿Cuáles son las cinco maneras de enfrentar un conflicto según Thomas y Kilmann?",
+    "¿Qué diferencia hay entre posición e interés? ¿Por qué negociar por intereses permite que las dos partes ganen?",
+    "¿Qué es el coaching y cuáles son las etapas del modelo GROW?",
+    "¿Qué es empoderar y por qué se hace de a poco?",
+    "¿Qué es gestionar la diversidad? ¿Qué elementos tiene la comunicación y cómo es un mensaje asertivo?"
+   ],
+   "claves": [],
+   "referencia": "Cinco maneras de enfrentar un conflicto: competir, acomodarse, evitar, transigir y colaborar. Posición (lo que se pide) e interés (para qué se pide), según Fisher y Ury. Coaching: acompañar con preguntas; modelo GROW: meta, realidad, opciones y voluntad. Empoderar: autoridad para decidir con información, recursos y confianza, de a poco. Gestionar la diversidad: condiciones para que todas las personas participen. Comunicación: emisor, mensaje, canal, receptor, retroalimentación y ruido; forma asertiva y escucha activa.",
+   "minPalabras": 60,
+   "modelo": "Hoy, quien conduce un equipo necesita habilidades como ……. Cuando aparece un conflicto, se lo puede enfrentar de cinco maneras: ……. Para negociar conviene distinguir la posición, que es ……, del interés, que es ……. Por ejemplo, en ……\n\nEl coaching es ……. El modelo GROW tiene cuatro etapas: ……. Empoderar es ……, y se hace de a poco porque ……\n\nGestionar la diversidad es ……. En la comunicación intervienen ……, y el ruido puede ……. Un mensaje asertivo tiene ……"
   }
  },
  "integracion": {
   "intro": "Integrar es mostrar que los temas se conectan: unos explican a otros, se parecen o se complementan. Las preguntas de abajo relacionan **solo los contenidos que elegiste**.",
   "intro_uno": "Elegiste un solo contenido. Integrar, en este caso, es mostrar cómo se conectan sus partes: qué explica qué.",
-  "pares": {},
+  "pares": {
+   "a1|a2": "¿Qué estilo de liderazgo de la clase 1 se parece más al coaching y al empoderamiento? ¿Y en qué se diferencia empoderar del estilo liberal?"
+  },
   "individual": {
    "a1": [
     "¿Qué relación hay entre el estilo de liderazgo de quien conduce un equipo y la cultura que se forma en ese equipo?",
     "¿Por qué elegir bien el estilo de liderazgo ayuda a que las personas se sientan parte de la organización?",
     "¿Qué pasa con la cultura cuando quien lidera dice una cosa y hace otra?"
+   ],
+   "a2": [
+    "¿Qué tienen en común negociar por intereses y escuchar activamente a otra persona?",
+    "¿Por qué el coaching y el empoderamiento ayudan a que las personas de un equipo crezcan?",
+    "¿Cómo puede una buena comunicación evitar que un conflicto se agrave en un equipo diverso?"
    ]
   },
   "generales": [
@@ -72,7 +125,7 @@
   "modelo": "Los temas de mi trabajo se relacionan entre sí. Por ejemplo, …… y …… se conectan porque …….\n\nAdemás, …… explica por qué ……, y …… se complementa con …… porque …….",
   "modelo_uno": "Las partes de este tema se relacionan entre sí. Primero ……, y eso lleva a ……. Por eso, …….\n\nAdemás, …… se conecta con …… porque …….",
   "minPalabras": 60,
-  "referencia": "Texto que relaciona las partes de la clase: cómo la manera de liderar influye en la cultura del equipo y en el sentido de pertenencia."
+  "referencia": "Texto que relaciona los contenidos elegidos o las partes de un contenido, con causas, consecuencias, semejanzas o ejemplos de organizaciones."
  },
  "realidad": {
   "intro": "Relacionar con la realidad es mostrar dónde aparece lo que estudiaste fuera de la carpeta. Para cada contenido que elegiste tenés una pregunta y algunas ideas: elegí un ejemplo concreto de un club, un emprendimiento, un comercio o una institución que conozcas, sin contar datos personales.",
@@ -83,6 +136,14 @@
      "Un club deportivo o de e-sports: cómo conduce quien entrena y qué costumbres tiene el equipo.",
      "Un comercio o un emprendimiento del barrio: qué se ve al entrar, qué dicen sus carteles o sus redes.",
      "Una película o una serie donde un personaje lidera un grupo."
+    ]
+   },
+   "a2": {
+    "pregunta": "¿Dónde ves, fuera de la escuela, una negociación, un conflicto bien o mal manejado, o una forma de comunicarse en un equipo?",
+    "ideas": [
+     "Un club o un grupo que organiza un evento y tiene que ponerse de acuerdo con otras personas u organizaciones.",
+     "Un equipo deportivo o de un comercio: cómo acompaña quien lo coordina y cuánto deja decidir a cada integrante.",
+     "Una película o una serie donde dos personajes resuelven un conflicto conversando."
     ]
    }
   }
@@ -128,6 +189,34 @@
    "nivel": "Integradora",
    "pregunta": "¿Por qué un cartel con valores no alcanza para cambiar la cultura de un equipo? ¿Qué tiene que ver quien lidera?",
    "orientacion": "El cartel es un valor declarado, un solo nivel de la cultura. El equipo aprende de lo que ve hacer, sobre todo a quien lidera. Para cambiar una costumbre, quien lidera tiene que actuar distinto y sostenerlo hasta que se dé por hecho. Cuando lo que se dice y lo que se hace coinciden, crece el sentido de pertenencia."
+  },
+  {
+   "id": "q-a2-1",
+   "contenido": "a2",
+   "nivel": "Básica",
+   "pregunta": "¿Cuáles son las cinco maneras de enfrentar un conflicto? Explicá una con un ejemplo.",
+   "orientacion": "Según Thomas y Kilmann: competir, acomodarse, evitar, transigir y colaborar. Se distinguen por cuánto se ocupa cada persona de lo suyo y de lo que necesita la otra. Por ejemplo, colaborar es buscar una solución que cubra lo que necesitan las dos partes."
+  },
+  {
+   "id": "q-a2-2",
+   "contenido": "a2",
+   "nivel": "Media",
+   "pregunta": "¿Qué diferencia hay entre una posición y un interés? Explicalo con el ejemplo de la naranja.",
+   "orientacion": "La posición es lo que se pide; el interés, para qué se pide. Las dos hermanas pedían la naranja, pero una quería el jugo y la otra la cáscara. Partirla al medio les daba la mitad a cada una; preguntar por el interés les dio todo lo que necesitaban."
+  },
+  {
+   "id": "q-a2-3",
+   "contenido": "a2",
+   "nivel": "Media",
+   "pregunta": "¿Qué es el coaching? ¿Qué se pregunta en cada etapa del modelo GROW?",
+   "orientacion": "Es acompañar con preguntas para que la persona encuentre sus propias respuestas. Meta: qué querés lograr. Realidad: qué pasa hoy. Opciones: qué caminos hay. Voluntad: qué vas a hacer y cuándo."
+  },
+  {
+   "id": "q-a2-4",
+   "contenido": "a2",
+   "nivel": "Integradora",
+   "pregunta": "¿Por qué un mensaje asertivo y la escucha activa ayudan a resolver un conflicto en un equipo?",
+   "orientacion": "El mensaje asertivo dice con claridad el hecho, cómo afecta y qué se propone, sin callarse ni atacar. La escucha activa permite conocer la razón de la otra persona, es decir, su interés. Con eso se puede buscar un acuerdo que sirva a las dos partes, como en la negociación por intereses."
   }
  ]
 }

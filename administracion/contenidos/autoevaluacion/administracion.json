@@ -1,6 +1,69 @@
 {
  "espacio": "administracion",
- "pares": {},
+ "pares": {
+  "a1|a2": [
+   {
+    "tipo": "mc",
+    "pregunta": "¿En qué se diferencia empoderar del estilo liberal de la clase 1?",
+    "opciones": [
+     "En el estilo liberal la persona tiene más información para decidir",
+     "Empoderar da autonomía con apoyo; el liberal casi no interviene",
+     "Son iguales: en los dos casos quien coordina se desentiende",
+     "Empoderar es dar órdenes claras y el liberal, pedir opiniones"
+    ],
+    "correcta": 1,
+    "explicacion": "Quien empodera da información, recursos y confianza, y sigue acompañando."
+   },
+   {
+    "tipo": "mc",
+    "pregunta": "¿Qué estilo de liderazgo situacional se parece más a hacer coaching con preguntas?",
+    "opciones": [
+     "Dirigir, porque se dan indicaciones detalladas",
+     "Entrenar y apoyar, porque se acompaña a la persona",
+     "Delegar, porque quien coordina ya no participa",
+     "Ninguno, porque el coaching no tiene relación"
+    ],
+    "correcta": 1,
+    "explicacion": "Al entrenar y al apoyar, quien lidera acompaña y escucha, como en el coaching."
+   },
+   {
+    "tipo": "mc",
+    "pregunta": "Según el estudio de Lewin, el grupo democrático seguía trabajando sin quien coordinaba. ¿Qué habilidad de la clase 2 ayuda a explicarlo?",
+    "opciones": [
+     "La comunicación agresiva, que deja las órdenes claras",
+     "La manera de enfrentar conflictos llamada evitar",
+     "El empoderamiento: el grupo participaba de las decisiones",
+     "La mejor alternativa a un acuerdo negociado (MAAN)"
+    ],
+    "correcta": 2,
+    "explicacion": "Cuando el grupo decide y se compromete, no depende de que alguien lo mire."
+   },
+   {
+    "tipo": "mc",
+    "pregunta": "¿Qué relación hay entre la comunicación de quien lidera y la cultura de un equipo?",
+    "opciones": [
+     "La manera de comunicarse se repite y se vuelve costumbre del equipo",
+     "La comunicación solo importa en los conflictos, no en la cultura",
+     "La cultura depende de los carteles y no de cómo se habla",
+     "Quien lidera no influye en cómo se comunican los demás"
+    ],
+    "correcta": 0,
+    "explicacion": "Como viste en la clase 1, el equipo aprende de lo que ve hacer a quien lidera."
+   },
+   {
+    "tipo": "mc",
+    "pregunta": "Si quien lidera siempre compite en los conflictos, ¿qué puede pasar con el sentido de pertenencia?",
+    "opciones": [
+     "Crece, porque el equipo ve que siempre se gana",
+     "No cambia, porque los conflictos no influyen en él",
+     "Desaparece la necesidad de que haya liderazgo",
+     "Baja, porque el equipo siente que no se lo escucha"
+    ],
+    "correcta": 3,
+    "explicacion": "Si las personas sienten que sus necesidades no cuentan, se sienten menos parte del equipo."
+   }
+  ]
+ },
  "individual": {
   "a1": [
    {
@@ -86,6 +149,80 @@
     "texto": "Quien lidera puede usar estilos distintos con una misma persona, según la tarea.",
     "respuesta": true,
     "explicacion": "El nivel de desarrollo depende de la tarea: se puede delegar una y dirigir otra con la misma persona."
+   }
+  ],
+  "a2": [
+   {
+    "tipo": "mc",
+    "pregunta": "¿Qué tienen en común negociar por intereses y escuchar activamente?",
+    "opciones": [
+     "Las dos buscan entender qué necesita de verdad la otra persona",
+     "Las dos sirven para convencer al otro de ceder en lo que pide",
+     "Las dos se usan solo cuando el conflicto ya no tiene arreglo",
+     "Las dos consisten en repetir lo que se pidió hasta que se cumpla"
+    ],
+    "correcta": 0,
+    "explicacion": "Preguntar \"para qué\" y mostrar que se entendió ayudan a que aparezca el interés detrás del pedido."
+   },
+   {
+    "tipo": "mc",
+    "pregunta": "En el chat de la radio, Bruno había sacado una canción por un audio fallado. ¿Con qué idea de la parte 1 se relaciona?",
+    "opciones": [
+     "Con la manera de enfrentar un conflicto llamada evitar",
+     "Con la idea de transigir y quedarse a mitad de camino",
+     "Con el interés que estaba detrás de lo que hizo Bruno",
+     "Con la mejor alternativa si no hay ningún acuerdo"
+    ],
+    "correcta": 2,
+    "explicacion": "La razón de Bruno era su interés: que el programa no saliera con un audio fallado. Conocerlo permitió un acuerdo para los dos."
+   },
+   {
+    "tipo": "mc",
+    "pregunta": "¿Qué relación hay entre el coaching y el empoderamiento?",
+    "opciones": [
+     "El coaching reemplaza al empoderamiento cuando la persona ya tiene experiencia",
+     "Con preguntas, la persona aprende a decidir, y eso permite darle más autonomía",
+     "El empoderamiento se usa con personas nuevas y el coaching, con las expertas",
+     "No tienen relación: uno es para conflictos y el otro, para la comunicación"
+    ],
+    "correcta": 1,
+    "explicacion": "Quien aprende a pensar sus propias soluciones puede subir en la escalera de la autonomía."
+   },
+   {
+    "tipo": "mc",
+    "pregunta": "En un equipo diverso, una persona nueva no entiende las palabras técnicas que usa el resto. ¿Qué conviene hacer?",
+    "opciones": [
+     "Que la persona nueva aprenda sola las palabras del equipo",
+     "Dejar de darle tareas hasta que conozca todas las palabras",
+     "Pedirle a la persona nueva que no haga preguntas en las reuniones",
+     "Explicarle las palabras y pedirle que cuente lo que entendió"
+    ],
+    "correcta": 3,
+    "explicacion": "Las palabras desconocidas son ruido. Explicarlas y pedir retroalimentación ayuda a que el mensaje llegue y a que la persona participe."
+   },
+   {
+    "tipo": "mc",
+    "pregunta": "Dos integrantes de un equipo discuten y cada uno repite su pedido sin escuchar al otro. ¿Qué habilidad de la clase los ayudaría primero?",
+    "opciones": [
+     "Buscar los intereses detrás de cada pedido",
+     "Elegir el estilo competir para terminar rápido",
+     "Que quien coordina decida sin consultarlos",
+     "Postergar el tema hasta la próxima reunión"
+    ],
+    "correcta": 0,
+    "explicacion": "Si se quedan en las posiciones, parece que uno gana y el otro pierde. Preguntar para qué pide cada uno abre otras salidas."
+   },
+   {
+    "tipo": "mc",
+    "pregunta": "¿Por qué quien coordina un equipo necesita las habilidades de esta clase y no solo dar indicaciones?",
+    "opciones": [
+     "Porque así evita tener que tomar decisiones difíciles en el equipo",
+     "Porque las indicaciones están prohibidas en las organizaciones de hoy",
+     "Porque ayudan a que las personas crezcan, se entiendan y resuelvan conflictos",
+     "Porque reemplazan la necesidad de tener objetivos comunes en el equipo"
+    ],
+    "correcta": 2,
+    "explicacion": "Negociar, acompañar, empoderar, integrar y comunicar hacen que el equipo funcione mejor y que cada persona desarrolle lo que sabe hacer."
    }
   ]
  }

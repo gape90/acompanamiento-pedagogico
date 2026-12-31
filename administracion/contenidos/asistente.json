@@ -1,7 +1,7 @@
 {
  "descripcion": "Contenido del asistente de Administración (sin IA). Revisar con docente de Administración antes de usar con estudiantes.",
  "materia": "Administración",
- "ejemplos": "\"liderazgo\" o \"cultura organizacional\"",
+ "ejemplos": "\"liderazgo\", \"negociación\" o \"comunicación asertiva\"",
  "palabras": [
   {
    "palabra": "Autoridad",
@@ -156,6 +156,165 @@
    "formas": [
     "pertenencia"
    ]
+  },
+  {
+   "palabra": "Conflicto",
+   "definicion": "Situación en la que dos personas o grupos quieren cosas que, a primera vista, no se pueden cumplir a la vez.",
+   "formas": [
+    "conflictos"
+   ]
+  },
+  {
+   "palabra": "Competir",
+   "definicion": "Manera de enfrentar un conflicto que busca ganar y que la otra parte ceda.",
+   "formas": [
+    "competencia en un conflicto"
+   ]
+  },
+  {
+   "palabra": "Acomodarse",
+   "definicion": "Manera de enfrentar un conflicto en la que una persona cede para que la otra consiga lo que quiere.",
+   "formas": [
+    "acomodar",
+    "ceder"
+   ]
+  },
+  {
+   "palabra": "Evitar",
+   "definicion": "Manera de enfrentar un conflicto que lo posterga o hace como si no existiera.",
+   "formas": [
+    "evitacion",
+    "evitarlo"
+   ]
+  },
+  {
+   "palabra": "Transigir",
+   "definicion": "Manera de enfrentar un conflicto en la que cada parte cede un poco para llegar a un punto medio.",
+   "formas": [
+    "transaccion",
+    "punto medio"
+   ]
+  },
+  {
+   "palabra": "Colaborar",
+   "definicion": "Manera de enfrentar un conflicto que busca una solución que cubra lo que necesitan las dos partes.",
+   "formas": [
+    "colaboracion"
+   ]
+  },
+  {
+   "palabra": "Negociar",
+   "definicion": "Conversar para llegar a un acuerdo que convenga a las dos partes.",
+   "formas": [
+    "negociacion",
+    "negociaciones"
+   ]
+  },
+  {
+   "palabra": "Posición",
+   "definicion": "Lo que una persona pide en una negociación.",
+   "formas": [
+    "posicion",
+    "posiciones"
+   ]
+  },
+  {
+   "palabra": "Interés",
+   "definicion": "Lo que una persona necesita de verdad, que está detrás de lo que pide.",
+   "formas": [
+    "interes",
+    "intereses"
+   ]
+  },
+  {
+   "palabra": "MAAN",
+   "definicion": "Mejor alternativa a un acuerdo negociado: lo que una parte puede hacer si no hay acuerdo.",
+   "formas": [
+    "maan",
+    "mejor alternativa"
+   ]
+  },
+  {
+   "palabra": "Coaching",
+   "definicion": "Manera de acompañar a una persona con preguntas para que mejore en su tarea y encuentre sus propias respuestas.",
+   "formas": [
+    "coach"
+   ]
+  },
+  {
+   "palabra": "Modelo GROW",
+   "definicion": "Modelo que ordena una conversación de coaching en cuatro etapas: meta, realidad, opciones y voluntad.",
+   "formas": [
+    "grow"
+   ]
+  },
+  {
+   "palabra": "Empoderar",
+   "definicion": "Dar a una persona autoridad para decidir sobre su tarea, con la información, los recursos y la confianza que necesita.",
+   "formas": [
+    "empoderamiento",
+    "empowerment"
+   ]
+  },
+  {
+   "palabra": "Diversidad",
+   "definicion": "Presencia en un equipo de personas de distintas edades, géneros, orígenes, formas de pensar y capacidades.",
+   "formas": [
+    "gestion de la diversidad",
+    "diverso"
+   ]
+  },
+  {
+   "palabra": "Emisor",
+   "definicion": "Quien arma y envía el mensaje.",
+   "formas": [
+    "emisora"
+   ]
+  },
+  {
+   "palabra": "Receptor",
+   "definicion": "Quien recibe e interpreta el mensaje.",
+   "formas": [
+    "receptora"
+   ]
+  },
+  {
+   "palabra": "Canal",
+   "definicion": "Medio por el que viaja el mensaje: en persona, un audio, un chat.",
+   "formas": [
+    "canales"
+   ]
+  },
+  {
+   "palabra": "Ruido",
+   "definicion": "Todo lo que hace que un mensaje llegue distinto de como se pensó.",
+   "formas": [
+    "ruidos"
+   ]
+  },
+  {
+   "palabra": "Retroalimentación",
+   "definicion": "Respuesta del receptor que muestra cómo entendió el mensaje.",
+   "formas": [
+    "retroalimentacion",
+    "feedback"
+   ]
+  },
+  {
+   "palabra": "Asertiva",
+   "definicion": "Forma de comunicarse que dice con claridad lo que se piensa y se necesita, con respeto por la otra persona.",
+   "formas": [
+    "asertivo",
+    "asertividad",
+    "comunicacion asertiva"
+   ]
+  },
+  {
+   "palabra": "Escucha activa",
+   "definicion": "Prestar atención a la otra persona y mostrar que se entendió lo que dijo.",
+   "formas": [
+    "escuchar activamente"
+   ]
   }
  ],
  "temas": [
@@ -261,6 +420,130 @@
     "costumbre",
     "coincide",
     "cambiar"
+   ],
+   "parte": "Parte 3"
+  },
+  {
+   "id": "t-a2-1",
+   "clase": "adm-4-02",
+   "capsula": "c1",
+   "boton": "Las cinco maneras de enfrentar un conflicto",
+   "otra_manera": "Hacete dos preguntas: ¿cuánto me ocupo de lo mío? ¿Cuánto me ocupo de lo que necesita la otra persona? Si me ocupo solo de lo mío, compito. Si solo de lo otro, me acomodo. Si de ninguna, evito. Si de las dos a medias, transijo. Y si de las dos por completo, colaboro.",
+   "vida_real": "Dos amigos quieren ver películas distintas. Si uno impone la suya, compite. Si buscan una que les guste a los dos, colaboran.",
+   "claves": [
+    "conflicto",
+    "competir",
+    "acomodarse",
+    "evitar",
+    "transigir",
+    "colaborar",
+    "thomas",
+    "kilmann",
+    "cinco maneras"
+   ],
+   "parte": "Parte 1"
+  },
+  {
+   "id": "t-a2-2",
+   "clase": "adm-4-02",
+   "capsula": "c1",
+   "boton": "Posición e interés",
+   "otra_manera": "La posición es la respuesta a \"¿qué pedís?\". El interés es la respuesta a \"¿para qué lo pedís?\". Cuando dos posiciones chocan, preguntar para qué abre otras salidas.",
+   "vida_real": "Alguien pide la ventana abierta y otra persona, cerrada. Si una quiere aire fresco y la otra no quiere corriente, se puede abrir la ventana de la habitación de al lado.",
+   "claves": [
+    "posicion",
+    "interes",
+    "naranja",
+    "negociar",
+    "negociacion",
+    "fisher",
+    "ury",
+    "maan"
+   ],
+   "parte": "Parte 1"
+  },
+  {
+   "id": "t-a2-3",
+   "clase": "adm-4-02",
+   "capsula": "c2",
+   "boton": "El coaching y el modelo GROW",
+   "otra_manera": "El coaching es ayudar con preguntas, no con respuestas. GROW ordena esas preguntas: ¿a dónde querés llegar? ¿Dónde estás hoy? ¿Qué caminos hay? ¿Cuál vas a tomar y cuándo?",
+   "vida_real": "Un entrenador que pregunta \"¿qué viste en esa jugada?\" en lugar de decir \"lo hiciste mal\" está haciendo coaching.",
+   "claves": [
+    "coaching",
+    "coach",
+    "grow",
+    "meta",
+    "realidad",
+    "opciones",
+    "voluntad",
+    "whitmore"
+   ],
+   "parte": "Parte 2"
+  },
+  {
+   "id": "t-a2-4",
+   "clase": "adm-4-02",
+   "capsula": "c2",
+   "boton": "Empoderar",
+   "otra_manera": "Empoderar es soltar de a poco: la persona decide cada vez más sobre su tarea, pero con información, recursos y alguien que acompaña. No es dejarla sola.",
+   "vida_real": "Primero te dejan armar la lista de compras; después, hacer las compras; con el tiempo, manejar el presupuesto del mes.",
+   "claves": [
+    "empoderar",
+    "empoderamiento",
+    "autonomia",
+    "escalera",
+    "delegar"
+   ],
+   "parte": "Parte 2"
+  },
+  {
+   "id": "t-a2-5",
+   "clase": "adm-4-02",
+   "capsula": "c3",
+   "boton": "Diversidad en un equipo",
+   "otra_manera": "Un equipo diverso tiene personas distintas. Gestionar esa diversidad es hacer cosas concretas para que todas puedan participar: horarios, espacios accesibles, reglas para hablar por turnos.",
+   "vida_real": "En una reunión, pedir que cada persona opine una vez antes de que alguien hable por segunda vez ayuda a que se escuchen todas las voces.",
+   "claves": [
+    "diversidad",
+    "diverso",
+    "gestion de la diversidad",
+    "inclusion"
+   ],
+   "parte": "Parte 3"
+  },
+  {
+   "id": "t-a2-6",
+   "clase": "adm-4-02",
+   "capsula": "c3",
+   "boton": "Los elementos de la comunicación",
+   "otra_manera": "Pensá en un mensaje como un paquete: alguien lo arma (emisor), lo manda por un medio (canal) y otra persona lo abre (receptor). El ruido es lo que lo daña en el camino. La respuesta (retroalimentación) muestra cómo llegó.",
+   "vida_real": "Un audio con mucho ruido de fondo, o una palabra que la otra persona no conoce, hacen que el mensaje llegue distinto.",
+   "claves": [
+    "emisor",
+    "receptor",
+    "canal",
+    "mensaje",
+    "ruido",
+    "retroalimentacion",
+    "comunicacion"
+   ],
+   "parte": "Parte 3"
+  },
+  {
+   "id": "t-a2-7",
+   "clase": "adm-4-02",
+   "capsula": "c3",
+   "boton": "Comunicación asertiva y escucha activa",
+   "otra_manera": "Asertivo es decir lo que necesitás sin callarte y sin atacar: el hecho, cómo te afecta y qué proponés. Y escuchar activamente es mostrar que entendiste lo que te dijeron antes de responder.",
+   "vida_real": "\"Cuando llegás tarde, empezamos sin vos. ¿Podés avisar si te vas a demorar?\" es un pedido asertivo.",
+   "claves": [
+    "asertiva",
+    "asertivo",
+    "pasiva",
+    "agresiva",
+    "escucha activa",
+    "escuchar"
    ],
    "parte": "Parte 3"
   }

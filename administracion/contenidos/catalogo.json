@@ -30,8 +30,7 @@
     "id": "a2",
     "eje": "Habilidades gerenciales necesarias para la administración estratégica",
     "titulo": "Nuevas habilidades gerenciales",
-    "activo": false,
-    "leyenda": "En construcción",
+    "activo": true,
     "clase": "adm-4-02",
     "desglose": [
      "Negociación y manejo del conflicto",

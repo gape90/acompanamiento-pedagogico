@@ -3,6 +3,7 @@
 // y, al terminar, habilita los juegos de práctica. Nada se envía al docente.
 import { confirmarAvance } from './aviso.js';
 import { bConversacion } from './conversacion.js';
+import { bMedidores, bNaranja, bAcuerdo, bRuta, bEscalera, bRuido, bArmar } from './adm2.js';
 import { bExperimento, bPerillas, bEscena, bGirar, bDupla } from './adm.js';
 import { leer, guardar, capsula, capHecha, progresoClase, esc, md, norm, consignaHTML, plano, hayLMS } from './estado.js';
 import { AJUSTES, ETIQUETA_OBSERVAR } from './config.js';
@@ -271,6 +272,13 @@ export function renderBloque(w, b, { resuelto, marcar }) {
     case 'escena': return bEscena(w, b, resuelto, marcar);
     case 'girar': return bGirar(w, b, resuelto, marcar);
     case 'dupla': return bDupla(w, b);
+    case 'medidores': return bMedidores(w, b);
+    case 'naranja': return bNaranja(w, b);
+    case 'acuerdo': return bAcuerdo(w, b, resuelto, marcar);
+    case 'ruta': return bRuta(w, b, resuelto, marcar);
+    case 'escalera': return bEscalera(w, b);
+    case 'ruido': return bRuido(w, b);
+    case 'armar': return bArmar(w, b, resuelto, marcar);
     case 'simulador': return bSimulador(w, b, resuelto, marcar);
     case 'cadena': w.innerHTML = `${b.titulo ? `<h3>${esc(b.titulo)}</h3>` : ''}<ol class="cadena">${b.pasos.map((p, i) => `<li class="cad-paso"><span class="cad-n">${i + 1}</span><div><h4>${esc(p.titulo)}</h4><p>${md(p.texto)}</p></div></li>`).join('<li class="cad-flecha" aria-hidden="true"></li>')}</ol>`; return false;
     case 'vf': return bVF(w, b, resuelto, marcar);

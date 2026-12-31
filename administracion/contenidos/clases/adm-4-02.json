@@ -1,0 +1,1257 @@
+{
+ "id": "adm-4-02",
+ "espacio": "administracion",
+ "eje": "Habilidades gerenciales necesarias para la administración estratégica",
+ "titulo": "Nuevas habilidades gerenciales",
+ "intro": "Hoy, conducir un equipo es mucho más que dar indicaciones. En esta clase vas a ver cómo manejar conflictos y negociar, cómo acompañar y dar autonomía a las personas, y cómo comunicarse en un equipo diverso.",
+ "objetivos": [
+  "Reconocer las cinco maneras de enfrentar un conflicto y distinguir la posición del interés en una negociación.",
+  "Explicar qué es el coaching, cuáles son las etapas del modelo GROW y qué significa empoderar.",
+  "Identificar los elementos de la comunicación y diferenciar la forma asertiva de la pasiva y la agresiva en un equipo diverso."
+ ],
+ "tp_aporte": "Para tu trabajo práctico ya tenés: las cinco maneras de enfrentar un conflicto, la diferencia entre posición e interés al negociar, el coaching con el modelo GROW, el empoderamiento, la gestión de la diversidad, los elementos de la comunicación y la comunicación asertiva.",
+ "capsulas": [
+  {
+   "id": "c1",
+   "titulo": "Conflictos y negociación: lo que se pide y lo que se necesita",
+   "tiempo": "Aproximadamente 30 min",
+   "bloques": [
+    {
+     "t": "texto",
+     "titulo": "En todo equipo aparecen conflictos",
+     "texto": "Hay un **conflicto** cuando dos personas o dos grupos quieren cosas que, a primera vista, no se pueden cumplir a la vez. En una organización pasa todo el tiempo: dos áreas quieren usar el mismo dinero, dos bandas quieren ensayar el mismo día, alguien quiere terminar rápido y otra persona quiere revisar todo con calma.\n\nUn conflicto no es bueno ni malo en sí mismo. Lo que cambia el resultado es cómo se lo maneja. Quien conduce un equipo no lo esconde ni espera a que estalle: lo detecta a tiempo y elige cómo enfrentarlo."
+    },
+    {
+     "t": "texto",
+     "titulo": "Cinco maneras de responder",
+     "texto": "En 1974, Kenneth **Thomas** y Ralph **Kilmann** describieron cinco maneras de enfrentar un conflicto. Para distinguirlas, se hicieron dos preguntas: ¿cuánto se ocupa cada persona de conseguir lo suyo? ¿Y cuánto se ocupa de que la otra persona consiga lo que necesita?\n\nEl caso que vas a seguir en esta parte es el del club Los Aromos, que organiza un festival de bandas del barrio. Tocá cada manera para ver cómo responde y qué pasaría en el festival."
+    },
+    {
+     "t": "medidores",
+     "titulo": "Las cinco maneras de enfrentar un conflicto",
+     "intro": "El círculo violeta muestra cuánto se ocupa la persona de lo suyo. El naranja, cuánto se ocupa de lo que necesita la otra.",
+     "ejes": [
+      "Cuánto se ocupa de lo suyo",
+      "Cuánto se ocupa de lo que necesita la otra persona"
+     ],
+     "items": [
+      {
+       "nombre": "Competir",
+       "a": 95,
+       "b": 10,
+       "texto": "Busca ganar y que la otra persona ceda. Sirve cuando hay que decidir rápido algo urgente, pero si se usa siempre, el otro lado se siente atropellado.",
+       "ejemplo": "dos bandas quieren cerrar el festival y la que tiene más seguidores exige el horario sin escuchar a la otra."
+      },
+      {
+       "nombre": "Acomodarse",
+       "a": 10,
+       "b": 95,
+       "texto": "Cede para que la otra persona consiga lo que quiere. Sirve cuando el tema importa poco o cuando conviene cuidar la relación, pero quien siempre cede termina relegado.",
+       "ejemplo": "una de las bandas dice \"tocá vos al final, no hay problema\", aunque quería ese horario."
+      },
+      {
+       "nombre": "Evitar",
+       "a": 10,
+       "b": 10,
+       "texto": "No enfrenta el conflicto: lo posterga o hace como si no existiera. Sirve para ganar tiempo si los ánimos están muy alterados, pero el problema sigue ahí.",
+       "ejemplo": "nadie decide quién cierra el festival y el tema queda para \"más adelante\"."
+      },
+      {
+       "nombre": "Transigir",
+       "a": 50,
+       "b": 50,
+       "texto": "Cada parte cede un poco para llegar a un punto medio. Es rápido y parejo, aunque ninguna de las dos consigue del todo lo que necesitaba.",
+       "ejemplo": "cada banda toca la mitad del tiempo que quería en el horario de cierre."
+      },
+      {
+       "nombre": "Colaborar",
+       "a": 95,
+       "b": 95,
+       "texto": "Busca una solución que cubra lo que necesitan las dos partes. Lleva más tiempo y exige conversar, pero el acuerdo suele ser mejor y la relación sale fortalecida.",
+       "ejemplo": "conversando, descubren que a una banda le interesa el horario de más público y a la otra, tener tiempo para probar el sonido. Se puede cumplir con las dos cosas."
+      }
+     ]
+    },
+    {
+     "t": "opcion",
+     "etiqueta": "🗣️ ¿Quién lo diría?",
+     "pregunta": "Esta frase es inventada: \"Hagamos así: este sábado ensaya tu banda y el próximo, la mía. Ninguno consigue todo, pero los dos ensayamos\". ¿Qué manera de enfrentar el conflicto muestra?",
+     "opciones": [
+      "Competir",
+      "Evitar",
+      "Transigir",
+      "Colaborar"
+     ],
+     "correcta": 2,
+     "explicacion": "Cada parte cede algo para llegar a un punto medio. Eso es transigir: rápido y parejo, aunque ninguna consigue del todo lo que quería.",
+     "pista": "Fijate si alguna de las partes gana todo, si nadie decide o si las dos ceden un poco."
+    },
+    {
+     "t": "texto",
+     "titulo": "Negociar: buscar lo que hay detrás del pedido",
+     "texto": "Cuando dos partes conversan para llegar a un acuerdo que les convenga a las dos, **negocian**. En 1981, Roger **Fisher** y William **Ury**, del Proyecto de Negociación de Harvard, publicaron un libro que cambió la manera de pensar la negociación. Su idea central es distinguir dos cosas:\n\n- La **posición** es lo que una persona pide.\n- El **interés** es para qué lo pide: lo que de verdad necesita.\n\nSi la conversación se queda en las posiciones, parece que una parte gana y la otra pierde. Cuando aparecen los intereses, muchas veces hay más salidas de las que parecía."
+    },
+    {
+     "t": "naranja",
+     "titulo": "El ejemplo de la naranja",
+     "intro": "Fisher y Ury cuentan el caso de dos hermanas que discuten por la única naranja de la casa. Probá las dos maneras de resolverlo.",
+     "alt": "Esquema animado: una naranja entre dos hermanas. Si se parte al medio, cada una consigue la mitad de lo que necesita. Si se pregunta para qué la quiere cada una, una se queda con todo el jugo y la otra con toda la cáscara.",
+     "persona_a": "Una hermana",
+     "quiere_a": "Quiere el jugo para tomar.",
+     "persona_b": "La otra hermana",
+     "quiere_b": "Quiere la cáscara para una torta.",
+     "boton_mitad": "Partirla al medio",
+     "boton_interes": "Preguntar para qué la quiere cada una",
+     "texto_inicio": "Las dos piden lo mismo: \"Quiero la naranja\". Esa es su **posición**. Elegí cómo resolverlo.",
+     "texto_mitad": "Partirla parece justo, pero cada una se queda con **la mitad** de lo que necesitaba: media naranja da poco jugo y poca cáscara.",
+     "texto_interes": "Al preguntar, aparecen los **intereses**: una quería el jugo y la otra, la cáscara para una torta. Las dos consiguen **todo** lo que necesitaban."
+    },
+    {
+     "t": "destacado",
+     "titulo": "Para recordar",
+     "texto": "La **posición** es lo que una persona pide; el **interés** es lo que necesita. Fisher y Ury proponen cuatro principios para negociar: separar a las personas del problema, concentrarse en los intereses y no en las posiciones, inventar opciones que sirvan a las dos partes y usar criterios objetivos para decidir."
+    },
+    {
+     "t": "texto",
+     "titulo": "Un caso para trabajar",
+     "texto": "Lucía es de la comisión del club Los Aromos y organiza el festival. Martín tiene un food truck y quiere vender en el festival. Esto es lo que pide cada uno:\n\n- El club pide un **pago fijo y alto, por adelantado**, porque tiene que alquilar el equipo de sonido.\n- Martín ofrece **pagar solo si le va bien**, porque si llueve y va poca gente, pierde dinero.\n\nSi se quedan en las posiciones, no hay acuerdo. Pero detrás de cada pedido hay intereses."
+    },
+    {
+     "t": "acuerdo",
+     "titulo": "Una solución para el club y el food truck",
+     "consigna": "Elegí las propuestas que forman un acuerdo en el que **las dos partes consigan lo que necesitan**. Mirá cómo se van tildando los intereses de cada una.",
+     "partes": [
+      {
+       "nombre": "El club",
+       "posicion": "un pago fijo y alto, por adelantado.",
+       "intereses": [
+        {
+         "id": "c1",
+         "texto": "Tener asegurada una parte del dinero del sonido antes del festival."
+        },
+        {
+         "id": "c2",
+         "texto": "Que el público se quede toda la tarde."
+        }
+       ]
+      },
+      {
+       "nombre": "El food truck",
+       "posicion": "pagar solo si le va bien.",
+       "intereses": [
+        {
+         "id": "t1",
+         "texto": "No perder dinero si llueve y va poca gente."
+        },
+        {
+         "id": "t2",
+         "texto": "Que más gente conozca su comida."
+        }
+       ]
+      }
+     ],
+     "grupos": {
+      "pago": "Forma de pago"
+     },
+     "opciones": [
+      {
+       "id": "o1",
+       "grupo": "pago",
+       "texto": "Paga todo por adelantado, llueva o no.",
+       "cubre": [
+        "c1"
+       ],
+       "rompe": [
+        "t1"
+       ],
+       "nota": "Con esta forma de pago, el club se asegura el dinero, pero el food truck pierde si llueve."
+      },
+      {
+       "id": "o2",
+       "grupo": "pago",
+       "texto": "Paga solo un porcentaje de lo que venda.",
+       "cubre": [
+        "t1"
+       ],
+       "rompe": [],
+       "nota": ""
+      },
+      {
+       "id": "o3",
+       "grupo": "pago",
+       "texto": "Paga una seña chica por adelantado y el resto, según lo que venda.",
+       "cubre": [
+        "c1",
+        "t1"
+       ],
+       "rompe": [],
+       "nota": ""
+      },
+      {
+       "id": "o4",
+       "texto": "Ofrece un combo con descuento a quienes tengan la entrada del festival.",
+       "cubre": [
+        "c2",
+        "t2"
+       ],
+       "rompe": [],
+       "nota": ""
+      },
+      {
+       "id": "o5",
+       "texto": "El club lo presenta desde el escenario y en sus redes.",
+       "cubre": [
+        "t2"
+       ],
+       "rompe": [],
+       "nota": ""
+      },
+      {
+       "id": "o6",
+       "texto": "El food truck cierra a las seis de la tarde para no quedarse sin mercadería.",
+       "cubre": [],
+       "rompe": [
+        "c2"
+       ],
+       "nota": "Si el food truck cierra temprano, la gente se va a comer a otro lado y el club no consigue que el público se quede."
+      }
+     ],
+     "solucion": [
+      "o3",
+      "o4",
+      "o5"
+     ],
+     "pista": "Buscá una forma de pago que le dé algo seguro al club sin hacerle perder dinero al food truck si llueve.",
+     "explicacion": "La seña asegura una parte del dinero del sonido y el resto según las ventas protege al food truck si va poca gente. El combo con descuento hace que el público se quede y que más personas prueben la comida. Ninguna de las dos posiciones del principio se cumplió, pero los cuatro intereses quedaron cubiertos."
+    },
+    {
+     "t": "unir",
+     "consigna": "Cada persona pide algo: esa es su posición. Uní cada pedido con el interés que podría haber detrás.",
+     "pares": [
+      {
+       "a": "\"Quiero entrar a trabajar a las diez\"",
+       "b": "Llevar a su hermano a la escuela antes"
+      },
+      {
+       "a": "\"Quiero el salón grande para el ensayo\"",
+       "b": "Que entren todos los instrumentos"
+      },
+      {
+       "a": "\"No quiero cubrir el turno del sábado\"",
+       "b": "Tener tiempo para estudiar para un examen"
+      },
+      {
+       "a": "\"Quiero que la reunión sea por videollamada\"",
+       "b": "No perder dos horas de viaje"
+      }
+     ],
+     "explicacion": "En cada caso, el interés es el para qué del pedido. Conocerlo abre otras salidas: por ejemplo, quien pide entrar a las diez quizás pueda entrar temprano dos días por semana.",
+     "pista": "Preguntate para qué pide eso cada persona."
+    },
+    {
+     "t": "texto",
+     "titulo": "¿Y si no hay acuerdo?",
+     "texto": "Fisher y Ury recomiendan pensar, antes de negociar, qué vas a hacer si no se llega a un acuerdo. En castellano se la suele llamar **MAAN**: la mejor alternativa a un acuerdo negociado.\n\nMartín, por ejemplo, sabe que si no arregla con el club puede ir a la feria del domingo. Conocer esa alternativa lo ayuda a no aceptar un acuerdo que le haga perder dinero, y también a no levantarse de la mesa por algo que le conviene."
+    },
+    {
+     "t": "vf",
+     "afirmaciones": [
+      {
+       "texto": "La posición es lo que una persona pide, y el interés es para qué lo pide.",
+       "v": true,
+       "explicacion": "En la naranja, las dos pedían la naranja (posición), pero una quería el jugo y la otra la cáscara (interés)."
+      },
+      {
+       "texto": "Transigir es buscar una solución que cubra todo lo que necesitan las dos partes.",
+       "v": false,
+       "explicacion": "Eso es colaborar. Al transigir, cada parte cede un poco y ninguna consigue del todo lo que necesitaba."
+      },
+      {
+       "texto": "Evitar un conflicto puede servir para ganar tiempo, pero no lo resuelve.",
+       "v": true,
+       "explicacion": "Si los ánimos están muy alterados, postergar puede ayudar. Pero el problema sigue ahí."
+      },
+      {
+       "texto": "Para negociar bien conviene concentrarse en las posiciones y no ceder en ninguna.",
+       "v": false,
+       "explicacion": "Fisher y Ury proponen lo contrario: concentrarse en los intereses, que es donde aparecen más salidas."
+      }
+     ]
+    },
+    {
+     "t": "revelar",
+     "pregunta": "En el caso del festival, ninguna de las dos posiciones del principio se cumplió. ¿Eso quiere decir que el club y el food truck perdieron?",
+     "respuesta": "No. Las posiciones eran solo una manera de conseguir lo que cada parte necesitaba. El acuerdo cubrió los intereses de las dos: el club tiene parte del dinero asegurada y público toda la tarde; el food truck no pierde si llueve y se da a conocer. Por eso se dice que negociar por intereses permite que las dos partes ganen."
+    }
+   ],
+   "carpeta": {
+    "titulo": "Anotá en tu carpeta",
+    "instruccion": "Explicá las cinco maneras de enfrentar un conflicto y la diferencia entre posición e interés. Después, inventá un conflicto en una organización (un club, un local, un equipo) y mostrá cómo se podría negociar por intereses.",
+    "guia": [
+     "¿Qué es un conflicto en una organización?",
+     "¿Cuáles son las cinco maneras de enfrentarlo según Thomas y Kilmann? ¿Qué hace cada una?",
+     "¿Qué diferencia hay entre una posición y un interés? Usá el ejemplo de la naranja.",
+     "En tu conflicto inventado, ¿qué pide cada parte y qué necesita?",
+     "¿Qué acuerdo podría cubrir los intereses de las dos partes?"
+    ]
+   },
+   "juegos": [
+    {
+     "tipo": "vf",
+     "texto": "Un conflicto aparece cuando dos partes quieren cosas que, a primera vista, no se pueden cumplir a la vez.",
+     "respuesta": true,
+     "explicacion": "Por ejemplo, dos bandas que quieren ensayar el mismo día."
+    },
+    {
+     "tipo": "vf",
+     "texto": "Thomas y Kilmann describieron cinco maneras de enfrentar un conflicto.",
+     "respuesta": true,
+     "explicacion": "Competir, acomodarse, evitar, transigir y colaborar."
+    },
+    {
+     "tipo": "vf",
+     "texto": "Acomodarse es ceder para que la otra persona consiga lo que quiere.",
+     "respuesta": true,
+     "explicacion": "Sirve cuando el tema importa poco, pero quien siempre cede queda relegado."
+    },
+    {
+     "tipo": "vf",
+     "texto": "Al colaborar, cada parte cede un poco y se queda a mitad de camino.",
+     "respuesta": false,
+     "explicacion": "Eso es transigir. Al colaborar se busca cubrir lo que necesitan las dos partes."
+    },
+    {
+     "tipo": "vf",
+     "texto": "El interés es lo que una persona pide en voz alta.",
+     "respuesta": false,
+     "explicacion": "Lo que se pide es la posición. El interés es para qué se pide."
+    },
+    {
+     "tipo": "vf",
+     "texto": "La MAAN es la mejor alternativa que tiene una parte si no se llega a un acuerdo.",
+     "respuesta": true,
+     "explicacion": "Conocerla ayuda a no aceptar un mal acuerdo."
+    },
+    {
+     "tipo": "mc",
+     "pregunta": "¿Qué manera de enfrentar un conflicto busca ganar y que la otra parte ceda?",
+     "opciones": [
+      "Colaborar",
+      "Competir",
+      "Acomodarse",
+      "Transigir"
+     ],
+     "correcta": 1,
+     "explicacion": "Competir se ocupa mucho de lo propio y poco de lo que necesita la otra persona."
+    },
+    {
+     "tipo": "mc",
+     "pregunta": "¿Qué hace quien evita un conflicto?",
+     "opciones": [
+      "Lo enfrenta con todas sus fuerzas",
+      "Cede todo lo que pide la otra parte",
+      "Lo posterga o hace como si no existiera",
+      "Busca una solución buena para las dos partes"
+     ],
+     "correcta": 2,
+     "explicacion": "Evitar se ocupa poco de lo propio y poco de lo ajeno: el problema queda pendiente."
+    },
+    {
+     "tipo": "mc",
+     "pregunta": "En el ejemplo de la naranja, ¿qué querían las dos hermanas?",
+     "opciones": [
+      "Las dos querían el jugo para tomar",
+      "Una quería el jugo y la otra, la cáscara",
+      "Las dos querían la cáscara para una torta",
+      "Una quería la naranja y la otra, una manzana"
+     ],
+     "correcta": 1,
+     "explicacion": "Al preguntar para qué la quería cada una, apareció una solución en la que las dos conseguían todo."
+    },
+    {
+     "tipo": "mc",
+     "pregunta": "¿Quiénes publicaron en 1981 un libro sobre negociar por intereses?",
+     "opciones": [
+      "Thomas y Kilmann",
+      "Hersey y Blanchard",
+      "Fisher y Ury",
+      "Lewin y sus colegas"
+     ],
+     "correcta": 2,
+     "explicacion": "Roger Fisher y William Ury, del Proyecto de Negociación de Harvard."
+    },
+    {
+     "tipo": "mc",
+     "pregunta": "¿Cuál de estos es uno de los principios de Fisher y Ury?",
+     "opciones": [
+      "Concentrarse en los intereses y no en las posiciones",
+      "No ceder nunca en lo que se pidió al principio",
+      "Dejar que decida siempre quien tiene el cargo más alto",
+      "Partir siempre todo por la mitad entre las partes"
+     ],
+     "correcta": 0,
+     "explicacion": "Los otros son separar a las personas del problema, inventar opciones y usar criterios objetivos."
+    },
+    {
+     "tipo": "mc",
+     "pregunta": "En el festival, ¿qué propuesta cubría a la vez un interés del club y uno del food truck?",
+     "opciones": [
+      "Pagar todo por adelantado, llueva o no",
+      "Cerrar a las seis para no quedarse sin mercadería",
+      "Un combo con descuento para quien tenga entrada",
+      "Que el club no cobre nada al food truck"
+     ],
+     "correcta": 2,
+     "explicacion": "El combo hace que el público se quede y que más gente pruebe la comida."
+    }
+   ],
+   "palabras": [
+    {
+     "palabra": "CONFLICTO",
+     "pista": "Situación en la que dos partes quieren cosas que parecen incompatibles."
+    },
+    {
+     "palabra": "NEGOCIAR",
+     "pista": "Conversar para llegar a un acuerdo que convenga a las dos partes."
+    },
+    {
+     "palabra": "POSICION",
+     "pista": "Lo que una persona pide en una negociación."
+    },
+    {
+     "palabra": "INTERES",
+     "pista": "Para qué pide algo una persona: lo que de verdad necesita."
+    },
+    {
+     "palabra": "COLABORAR",
+     "pista": "Buscar una solución que cubra lo que necesitan las dos partes."
+    },
+    {
+     "palabra": "TRANSIGIR",
+     "pista": "Que cada parte ceda un poco para llegar a un punto medio."
+    }
+   ],
+   "autoevaluacion": [
+    {
+     "tipo": "mc",
+     "pregunta": "¿Qué diferencia hay entre una posición y un interés?",
+     "opciones": [
+      "La posición es lo que se pide y el interés, para qué se pide",
+      "La posición es lo que se necesita y el interés, lo que se pide",
+      "La posición es de la empresa y el interés, de cada persona",
+      "La posición y el interés son dos nombres de la misma idea"
+     ],
+     "correcta": 0,
+     "explicacion": "En la naranja, las dos pedían la naranja, pero cada una la quería para algo distinto."
+    },
+    {
+     "tipo": "mc",
+     "pregunta": "¿Qué manera de enfrentar un conflicto se ocupa mucho de lo propio y de lo ajeno a la vez?",
+     "opciones": [
+      "Competir",
+      "Colaborar",
+      "Acomodarse",
+      "Evitar"
+     ],
+     "correcta": 1,
+     "explicacion": "Colaborar busca una solución que cubra lo que necesitan las dos partes."
+    },
+    {
+     "tipo": "mc",
+     "pregunta": "¿Por qué conviene conocer la MAAN antes de negociar?",
+     "opciones": [
+      "Porque obliga a la otra parte a aceptar lo que se le propone",
+      "Porque así se evita conversar sobre los intereses de cada parte",
+      "Porque permite saber si un acuerdo conviene más que no tenerlo",
+      "Porque reemplaza al acuerdo cuando las dos partes ya coinciden"
+     ],
+     "correcta": 2,
+     "explicacion": "Si un acuerdo es peor que la mejor alternativa, no conviene aceptarlo; si es mejor, sí."
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "titulo": "Acompañar para que cada persona crezca: coaching y empoderamiento",
+   "tiempo": "Aproximadamente 30 min",
+   "bloques": [
+    {
+     "t": "texto",
+     "titulo": "Para empezar",
+     "texto": "Cuando un ejercicio no te sale, ¿qué te sirve más: que te digan el resultado o que te ayuden a encontrarlo? Con el resultado terminás ese ejercicio. Si te ayudan a pensar, la próxima vez lo podés resolver sin ayuda. Esa diferencia está en el centro de esta parte."
+    },
+    {
+     "t": "texto",
+     "titulo": "Qué es el coaching",
+     "texto": "La palabra **coaching** viene del inglés *coach*, que significa entrenador. En una organización, es una manera de acompañar a una persona para que mejore en su tarea. Quien hace de coach no da la solución: hace **preguntas** que ayudan a la otra persona a pensar, a encontrar sus propias respuestas y a comprometerse con ellas.\n\nNo hace falta un cargo especial. Quien lidera un equipo puede trabajar así con cada integrante."
+    },
+    {
+     "t": "texto",
+     "titulo": "Un camino en cuatro etapas",
+     "texto": "Uno de los modelos más usados para ordenar una conversación de coaching es el modelo **GROW**. Lo desarrollaron en el Reino Unido, en los años ochenta, Graham Alexander, Alan Fine y John Whitmore, y Whitmore lo difundió en su libro *Coaching for Performance* (1992). *Grow* significa \"crecer\" en inglés, y cada letra es una etapa.\n\nEl caso es el del club de robótica de una escuela. Ailén programa el robot, que tiene que seguir una línea negra en una competencia dentro de tres semanas, pero en las curvas se sale del camino. Tomás coordina el club. Podría decirle qué cambiar, pero elige preguntarle."
+    },
+    {
+     "t": "ruta",
+     "titulo": "El modelo GROW",
+     "alt": "Esquema animado de un camino con cuatro paradas: G, meta; R, realidad; O, opciones; W, voluntad. Una bandera avanza de parada en parada.",
+     "quien_pregunta": "Tomás le pregunta a Ailén",
+     "paradas": [
+      {
+       "letra": "G",
+       "nombre": "Meta",
+       "en": "Goal",
+       "texto": "Se define qué quiere lograr la persona. Una meta clara orienta toda la conversación.",
+       "ejemplo": "\"¿Qué querés que haga el robot el día de la competencia?\""
+      },
+      {
+       "letra": "R",
+       "nombre": "Realidad",
+       "en": "Reality",
+       "texto": "Se mira la situación actual tal como es, sin buscar culpables: qué pasa, qué se probó, qué falta.",
+       "ejemplo": "\"¿Qué pasa justo cuando el robot llega a una curva? ¿Qué probaste hasta ahora?\""
+      },
+      {
+       "letra": "O",
+       "nombre": "Opciones",
+       "en": "Options",
+       "texto": "Se piensan varias maneras de avanzar, sin descartar ninguna demasiado rápido.",
+       "ejemplo": "\"¿Qué podrías cambiar? Pensemos al menos tres ideas.\""
+      },
+      {
+       "letra": "W",
+       "nombre": "Voluntad",
+       "en": "Will",
+       "texto": "La persona elige qué va a hacer, cuándo y cómo, y se compromete con eso.",
+       "ejemplo": "\"¿Cuál vas a probar primero y para cuándo?\""
+      }
+     ]
+    },
+    {
+     "t": "destacado",
+     "titulo": "Para recordar",
+     "texto": "El **coaching** es acompañar con preguntas para que la persona encuentre sus propias respuestas. El modelo **GROW** ordena la conversación en cuatro etapas: **meta**, **realidad**, **opciones** y **voluntad**."
+    },
+    {
+     "t": "clasificar",
+     "consigna": "Estas son cosas que Tomás podría decirle a Ailén. ¿Cuáles le dan la respuesta y cuáles la ayudan a pensar?",
+     "categorias": [
+      "Le da la respuesta",
+      "La ayuda a pensar"
+     ],
+     "items": [
+      {
+       "texto": "\"Bajale la velocidad en las curvas.\"",
+       "cat": "Le da la respuesta"
+      },
+      {
+       "texto": "\"Hacelo como lo hizo el equipo del año pasado.\"",
+       "cat": "Le da la respuesta"
+      },
+      {
+       "texto": "\"Dejá, yo lo arreglo esta noche.\"",
+       "cat": "Le da la respuesta"
+      },
+      {
+       "texto": "\"¿Qué hace el robot justo antes de salirse?\"",
+       "cat": "La ayuda a pensar"
+      },
+      {
+       "texto": "\"¿Qué probaste hasta ahora y qué pasó?\"",
+       "cat": "La ayuda a pensar"
+      },
+      {
+       "texto": "\"¿Qué otras formas se te ocurren de resolverlo?\"",
+       "cat": "La ayuda a pensar"
+      }
+     ],
+     "pista": "Fijate si la frase le dice a Ailén qué hacer o si la invita a buscar ella la solución.",
+     "explicacion": "Las preguntas abiertas hacen que Ailén mire su problema y piense salidas. Las indicaciones pueden resolver el momento, pero no la ayudan a aprender."
+    },
+    {
+     "t": "texto",
+     "titulo": "Empoderar: dar poder para decidir",
+     "texto": "**Empoderar** (del inglés *empowerment*) es darle a una persona autoridad para decidir sobre su tarea, junto con la **información**, los **recursos** y la **confianza** que necesita para hacerlo bien.\n\nNo es lo mismo que desentenderse. En la clase 1 viste que, en el estilo liberal, quien coordina casi no interviene. Cuando se empodera a alguien, esa persona decide, pero sabe que cuenta con apoyo y que después va a contar qué decidió y cómo le fue.\n\nEl empoderamiento se da de a poco, a medida que la persona gana experiencia. Una forma de verlo es como una escalera."
+    },
+    {
+     "t": "escalera",
+     "titulo": "La escalera de la autonomía",
+     "intro": "Tocá cada peldaño. Cuanto más arriba, más decide la persona del equipo y menos decide quien coordina.",
+     "alt": "Esquema animado de una escalera de cinco peldaños, de izquierda a derecha: hacé esto; averiguá y contame; proponé y lo decidimos; decidí y avisame; decidí vos.",
+     "rotulo_ejemplo": "En el club de robótica",
+     "rotulo_abajo": "Decide quien coordina",
+     "rotulo_arriba": "Decide la persona del equipo",
+     "peldanos": [
+      {
+       "nombre": "Hacé esto",
+       "decide": "quien coordina, que además indica cómo hacerlo.",
+       "ejemplo": "Tomás le dice a una integrante nueva qué piezas armar y en qué orden."
+      },
+      {
+       "nombre": "Averiguá y contame",
+       "decide": "quien coordina, después de que la persona busca información.",
+       "ejemplo": "Tomás le pide a Ailén que averigüe qué sensores usan otros equipos."
+      },
+      {
+       "nombre": "Proponé y lo decidimos",
+       "decide": "las dos personas juntas, a partir de una propuesta.",
+       "ejemplo": "Ailén propone dos cambios en el programa y los eligen entre los dos."
+      },
+      {
+       "nombre": "Decidí y avisame",
+       "decide": "la persona del equipo, que después cuenta qué decidió.",
+       "ejemplo": "Ailén cambia la velocidad en las curvas y le avisa a Tomás cómo resultó."
+      },
+      {
+       "nombre": "Decidí vos",
+       "decide": "la persona del equipo, con total autonomía en esa tarea.",
+       "ejemplo": "Ailén queda a cargo de toda la programación del robot."
+      }
+     ]
+    },
+    {
+     "t": "ejemplo",
+     "titulo": "Pensalo así: aprender a nadar",
+     "texto": "Quien enseña a nadar no tira a alguien al agua profunda el primer día, pero tampoco lo sostiene para siempre. Primero está al lado, después lo deja ir unos metros solo y, con el tiempo, lo deja nadar mientras mira desde el borde. Empoderar es parecido: se da más autonomía a medida que la persona puede con ella, y el apoyo sigue ahí."
+    },
+    {
+     "t": "ordenar",
+     "consigna": "Estas son las preguntas que Tomás le hizo a Ailén. Ordenalas según las etapas del modelo GROW.",
+     "items": [
+      "¿Qué querés que haga el robot el día de la competencia?",
+      "¿Qué pasa ahora cuando el robot llega a una curva?",
+      "¿Qué podrías cambiar? Pensemos al menos tres ideas.",
+      "¿Cuál vas a probar primero y para cuándo?"
+     ],
+     "pista": "Primero se define a dónde se quiere llegar; al final, qué se va a hacer.",
+     "explicacion": "Meta, realidad, opciones y voluntad: primero se aclara a dónde se quiere llegar, después dónde se está, luego qué caminos hay y, por último, qué se va a hacer."
+    },
+    {
+     "t": "verificar",
+     "etiqueta": "Completá el dato",
+     "consigna": "¿Cómo se llama darle a una persona autoridad para decidir sobre su tarea, junto con la información, los recursos y la confianza que necesita?",
+     "respuesta": "empoderamiento",
+     "acepta": [
+      "empoderamiento",
+      "el empoderamiento",
+      "empoderar",
+      "empowerment"
+     ],
+     "formato": "Escribí una sola palabra.",
+     "explicacion": "Empoderar es dar poder para decidir, con apoyo. No es desentenderse de lo que pasa.",
+     "pista1": "Es una palabra que viene del inglés y que significa, literalmente, dar poder.",
+     "relee": "Releé el texto Empoderar: dar poder para decidir."
+    },
+    {
+     "t": "revelar",
+     "pregunta": "¿Por qué Tomás no se pasó directamente a \"Decidí vos\" con Ailén desde el primer día del club?",
+     "respuesta": "Porque la autonomía se da a medida que la persona gana experiencia y confianza en esa tarea. Si Ailén hubiera quedado sola con todo desde el principio, sin información ni apoyo, eso se parecería más al estilo liberal que a empoderar. Primero conviene subir la escalera de a un peldaño."
+    }
+   ],
+   "carpeta": {
+    "titulo": "Anotá en tu carpeta",
+    "instruccion": "Explicá qué es el coaching y qué es el empoderamiento. Inventá un equipo (deportivo, de un comercio, de un proyecto escolar) y escribí cuatro preguntas que podría hacer quien lo coordina, una por cada etapa del modelo GROW.",
+    "guia": [
+     "¿Qué hace quien acompaña con coaching y qué no hace?",
+     "¿Qué significa cada letra del modelo GROW?",
+     "En tu equipo inventado, ¿qué meta tiene la persona y qué le pasa hoy?",
+     "¿Qué pregunta harías en cada etapa?",
+     "¿Qué es empoderar y en qué se diferencia del estilo liberal?"
+    ]
+   },
+   "juegos": [
+    {
+     "tipo": "vf",
+     "texto": "En el coaching, quien acompaña da la solución para que la persona no pierda tiempo.",
+     "respuesta": false,
+     "explicacion": "Quien hace de coach pregunta para que la persona encuentre sus propias respuestas."
+    },
+    {
+     "tipo": "vf",
+     "texto": "La palabra coach viene del inglés y significa entrenador.",
+     "respuesta": true,
+     "explicacion": "Por eso el coaching se piensa como un entrenamiento para mejorar en una tarea."
+    },
+    {
+     "tipo": "vf",
+     "texto": "El modelo GROW tiene cuatro etapas: meta, realidad, opciones y voluntad.",
+     "respuesta": true,
+     "explicacion": "En inglés: goal, reality, options y will."
+    },
+    {
+     "tipo": "vf",
+     "texto": "En la etapa de realidad se busca quién tuvo la culpa del problema.",
+     "respuesta": false,
+     "explicacion": "Se mira la situación tal como es, sin buscar culpables."
+    },
+    {
+     "tipo": "vf",
+     "texto": "Empoderar es dar autoridad para decidir, con información, recursos y confianza.",
+     "respuesta": true,
+     "explicacion": "Y la persona sigue contando con apoyo."
+    },
+    {
+     "tipo": "vf",
+     "texto": "Empoderar y desentenderse del equipo son lo mismo.",
+     "respuesta": false,
+     "explicacion": "Quien empodera da autonomía, pero acompaña y espera que le cuenten cómo resultó."
+    },
+    {
+     "tipo": "mc",
+     "pregunta": "¿Qué hace quien acompaña con coaching?",
+     "opciones": [
+      "Hace preguntas para que la persona piense",
+      "Corrige cada error apenas lo ve aparecer",
+      "Hace la tarea para mostrar cómo se hace",
+      "Decide qué tiene que hacer cada persona"
+     ],
+     "correcta": 0,
+     "explicacion": "Las preguntas ayudan a que la persona encuentre sus respuestas y se comprometa con ellas."
+    },
+    {
+     "tipo": "mc",
+     "pregunta": "¿En qué etapa del modelo GROW se piensan varias maneras de avanzar?",
+     "opciones": [
+      "En la meta",
+      "En la realidad",
+      "En las opciones",
+      "En la voluntad"
+     ],
+     "correcta": 2,
+     "explicacion": "En las opciones se buscan caminos sin descartarlos demasiado rápido."
+    },
+    {
+     "tipo": "mc",
+     "pregunta": "¿Qué pregunta corresponde a la etapa de voluntad?",
+     "opciones": [
+      "¿Qué querés lograr para la competencia?",
+      "¿Qué pasa hoy cuando llega a la curva?",
+      "¿Qué ideas se te ocurren para cambiarlo?",
+      "¿Qué vas a probar primero y para cuándo?"
+     ],
+     "correcta": 3,
+     "explicacion": "La voluntad es elegir qué hacer, cuándo y cómo, y comprometerse."
+    },
+    {
+     "tipo": "mc",
+     "pregunta": "¿Quién difundió el modelo GROW en su libro Coaching for Performance (1992)?",
+     "opciones": [
+      "Kurt Lewin",
+      "John Whitmore",
+      "Roger Fisher",
+      "Kenneth Thomas"
+     ],
+     "correcta": 1,
+     "explicacion": "Whitmore lo desarrolló junto con Graham Alexander y Alan Fine."
+    },
+    {
+     "tipo": "mc",
+     "pregunta": "En la escalera de la autonomía, ¿qué peldaño da más autonomía?",
+     "opciones": [
+      "Hacé esto",
+      "Averiguá y contame",
+      "Proponé y lo decidimos",
+      "Decidí vos"
+     ],
+     "correcta": 3,
+     "explicacion": "En el último peldaño, la persona decide sola en esa tarea."
+    },
+    {
+     "tipo": "mc",
+     "pregunta": "¿Por qué el empoderamiento se da de a poco?",
+     "opciones": [
+      "Porque así quien coordina conserva el control de todo",
+      "Porque la autonomía crece con la experiencia",
+      "Porque las personas nuevas no pueden decidir nunca nada",
+      "Porque el reglamento obliga a subir un peldaño por año"
+     ],
+     "correcta": 1,
+     "explicacion": "Se da más autonomía a medida que la persona puede con ella."
+    }
+   ],
+   "palabras": [
+    {
+     "palabra": "COACHING",
+     "pista": "Acompañar con preguntas para que una persona mejore en su tarea."
+    },
+    {
+     "palabra": "META",
+     "pista": "Primera etapa del modelo GROW: lo que se quiere lograr."
+    },
+    {
+     "palabra": "REALIDAD",
+     "pista": "Etapa en la que se mira la situación actual tal como es."
+    },
+    {
+     "palabra": "OPCIONES",
+     "pista": "Etapa en la que se piensan varias maneras de avanzar."
+    },
+    {
+     "palabra": "VOLUNTAD",
+     "pista": "Etapa en la que la persona elige qué va a hacer y se compromete."
+    },
+    {
+     "palabra": "EMPODERAR",
+     "pista": "Dar autoridad para decidir, con información, recursos y confianza."
+    }
+   ],
+   "autoevaluacion": [
+    {
+     "tipo": "mc",
+     "pregunta": "¿Qué diferencia hay entre dar una indicación y acompañar con coaching?",
+     "opciones": [
+      "La indicación dice qué hacer; el coaching ayuda a pensar con preguntas",
+      "La indicación es para personas nuevas y el coaching, para quien coordina",
+      "La indicación se hace por escrito y el coaching, siempre en una reunión",
+      "La indicación y el coaching son dos nombres para la misma manera de guiar"
+     ],
+     "correcta": 0,
+     "explicacion": "Con preguntas, la persona encuentra su respuesta y la próxima vez puede resolverlo sola."
+    },
+    {
+     "tipo": "mc",
+     "pregunta": "¿Cuál es el orden de las etapas del modelo GROW?",
+     "opciones": [
+      "Realidad, meta, voluntad y opciones",
+      "Meta, realidad, opciones y voluntad",
+      "Opciones, meta, realidad y voluntad",
+      "Meta, opciones, voluntad y realidad"
+     ],
+     "correcta": 1,
+     "explicacion": "Primero a dónde se quiere llegar, después dónde se está, qué caminos hay y qué se va a hacer."
+    },
+    {
+     "tipo": "mc",
+     "pregunta": "¿Qué necesita una persona, además de autoridad, para que se la empodere de verdad?",
+     "opciones": [
+      "Un cargo más alto y un aumento de sueldo",
+      "Que nadie le pregunte cómo le fue después",
+      "Información, recursos y confianza",
+      "Que quien coordina decida antes por ella"
+     ],
+     "correcta": 2,
+     "explicacion": "Sin información, recursos ni confianza, la autonomía se parece más a quedarse solo que a empoderar."
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "titulo": "Equipos diversos y comunicación clara",
+   "tiempo": "Aproximadamente 30 min",
+   "bloques": [
+    {
+     "t": "texto",
+     "titulo": "Equipos con personas distintas",
+     "texto": "En un equipo trabajan personas de distintas edades, géneros, lugares de origen, formas de pensar y capacidades. Esa **diversidad** trae puntos de vista diferentes: alguien ve un problema que otra persona no había notado, o conoce a un público al que el resto no llegaba.\n\nPara aprovecharla no alcanza con juntar gente distinta. **Gestionar la diversidad** es crear condiciones para que todas las personas puedan participar y aportar: horarios posibles para quienes estudian o cuidan a alguien, espacios a los que se pueda llegar en silla de ruedas, reglas para que todas las voces se escuchen en una reunión y tareas que aprovechen lo que cada persona sabe hacer."
+    },
+    {
+     "t": "texto",
+     "titulo": "Comunicar: que el mensaje llegue",
+     "texto": "En un equipo diverso, comunicarse bien es todavía más necesario. La comunicación tiene varios elementos: un **emisor** arma un **mensaje** y lo envía por un **canal** (en persona, un audio, un chat) a un **receptor**, que lo interpreta. La respuesta del receptor es la **retroalimentación**: muestra cómo se entendió.\n\nEn el camino puede aparecer **ruido**: todo lo que hace que el mensaje llegue distinto de como se pensó. El caso de esta parte es el de una radio comunitaria del barrio. Sofía conduce el programa del sábado y le manda un mensaje a Bruno, que maneja la consola."
+    },
+    {
+     "t": "ruido",
+     "titulo": "El mensaje y el ruido",
+     "intro": "Tocá \"Enviar el mensaje\". Después activá cada ruido y mirá qué le llega a Bruno.",
+     "alt": "Esquema animado: el emisor, Sofía, envía un mensaje por un canal hacia el receptor, Bruno. Sobre el canal puede aparecer ruido. Una flecha de retroalimentación vuelve del receptor al emisor.",
+     "emisor": "Sofía",
+     "receptor": "Bruno",
+     "canal": "audio de chat",
+     "mensaje": "El sábado salimos al aire a las 10 y la entrevista va primero.",
+     "sin_ruido": "Sin ruido, Bruno entiende lo que Sofía quiso decir. Si le responde \"Listo: 10 en punto, entrevista primero\", esa retroalimentación le confirma a Sofía que el mensaje llegó bien.",
+     "ruidos": [
+      {
+       "id": "lugar",
+       "nombre": "Ruido del lugar",
+       "recibe": "El sábado salimos… a las… y la… va primero.",
+       "explica": "Sofía grabó el audio en un colectivo y el ruido tapa palabras. Es un **ruido físico**: está en el ambiente."
+      },
+      {
+       "id": "palabras",
+       "nombre": "Palabras que no conoce",
+       "recibe": "El sábado salimos al aire a las 10 y \"la nota en piso\" va primero. ¿Qué será \"la nota en piso\"?",
+       "explica": "En lugar de decir \"la entrevista\", Sofía usó una expresión de radio que Bruno, que es nuevo, no conoce. Las palabras que una de las partes no maneja también son ruido."
+      },
+      {
+       "id": "apuro",
+       "nombre": "Mensaje apurado",
+       "recibe": "\"Sábado, después te digo bien.\" ¿A qué hora? ¿Qué va primero?",
+       "explica": "Sofía estaba apurada y solo mandó \"Sábado, después te digo bien\". El mensaje salió incompleto. A Bruno le faltan datos para hacer su tarea."
+      }
+     ]
+    },
+    {
+     "t": "texto",
+     "titulo": "Tres maneras de decir lo mismo",
+     "texto": "Además de lo que se dice, importa **cómo** se dice. Hay tres maneras habituales de expresar lo que una persona piensa o necesita:\n\n- La **pasiva** se calla o dice que está todo bien aunque no lo esté.\n- La **agresiva** dice lo que piensa atacando, culpando o levantando la voz.\n- La **asertiva** dice con claridad lo que piensa y necesita, con respeto por la otra persona.\n\nLa forma asertiva suele tener tres pasos: describir el hecho sin juzgar, decir cómo afecta y proponer algo concreto."
+    },
+    {
+     "t": "comparar",
+     "titulo": "Las tres maneras, en la radio",
+     "columnas": [
+      "",
+      "Cómo se expresa",
+      "Ejemplo",
+      "Qué suele pasar"
+     ],
+     "filas": [
+      [
+       "Pasiva",
+       "Se calla lo que necesita para evitar el roce",
+       "\"No pasa nada, dejalo así.\"",
+       "El problema se repite y el malestar crece"
+      ],
+      [
+       "Agresiva",
+       "Ataca o culpa a la otra persona",
+       "\"Siempre hacés lo que querés.\"",
+       "La otra persona se defiende y la relación se daña"
+      ],
+      [
+       "Asertiva",
+       "Dice el hecho, cómo la afecta y qué propone",
+       "\"Cuando cambiás el orden sin avisarme, no llego a preparar la presentación. ¿Me avisás el viernes?\"",
+       "La otra persona entiende qué pasa y se puede buscar un acuerdo"
+      ]
+     ]
+    },
+    {
+     "t": "destacado",
+     "titulo": "Para recordar",
+     "texto": "**Gestionar la diversidad** es crear condiciones para que todas las personas del equipo participen y aporten. En la comunicación hay **emisor**, **mensaje**, **canal**, **receptor** y **retroalimentación**, y el **ruido** puede deformar el mensaje. La comunicación **asertiva** dice con claridad lo que se necesita, con respeto. La **escucha activa** es prestar atención y mostrar que se entendió."
+    },
+    {
+     "t": "conversacion",
+     "etiqueta": "💬 Elegí qué decir",
+     "contexto": "Es la tercera vez que Bruno cambia el orden de las canciones del programa sin avisarle a Sofía, y ella se entera al aire. Vos sos Sofía y le escribís por chat después del programa.",
+     "personaje": "Bruno",
+     "yo": "Sofía (vos)",
+     "inicio": "n1",
+     "nodos": {
+      "n1": {
+       "habla": "Bruno",
+       "texto": "¡Buen programa hoy! 🙌",
+       "opciones": [
+        {
+         "texto": "Gracias. Todo bien, no pasa nada.",
+         "sigue": "p1",
+         "nota": "Respuesta **pasiva**: Sofía calla lo que le molesta."
+        },
+        {
+         "texto": "¿Buen programa? Siempre hacés lo que querés con la lista.",
+         "sigue": "a1",
+         "nota": "Respuesta **agresiva**: culpa a Bruno con un \"siempre\"."
+        },
+        {
+         "texto": "Gracias. Te quería comentar algo: hoy cambiaste el orden de las canciones y me enteré al aire. No pude preparar la presentación. ¿Podemos acordar que me avises antes?",
+         "sigue": "s1",
+         "nota": "Respuesta **asertiva**: hecho, cómo la afecta y una propuesta."
+        }
+       ]
+      },
+      "p1": {
+       "habla": "Bruno",
+       "texto": "¡Genial! El sábado que viene también voy a ir cambiando sobre la marcha, así queda más dinámico.",
+       "fin": "seguir",
+       "cierre": "Como Sofía no dijo lo que le pasaba, Bruno no tiene manera de saberlo y el problema va a repetirse. Probá otro camino."
+      },
+      "a1": {
+       "habla": "Bruno",
+       "texto": "¿Perdón? Yo me mato toda la mañana con la consola y encima me tratás así. Hacé la lista vos sola, entonces.",
+       "fin": "seguir",
+       "cierre": "Bruno se sintió atacado y se puso a la defensiva. La conversación ya no trata del problema sino de quién tiene la culpa. Probá otro camino."
+      },
+      "s1": {
+       "habla": "Bruno",
+       "texto": "Uh, no me di cuenta de que te complicaba. Lo cambié porque una canción tenía mal el audio y la tuve que sacar.",
+       "opciones": [
+        {
+         "texto": "Ah, entonces lo hiciste por un problema técnico. Tiene sentido. ¿Qué te parece si, cuando pase eso, me hacés una seña desde la consola?",
+         "sigue": "s2",
+         "nota": "**Escucha activa**: Sofía muestra que entendió la razón de Bruno y propone algo para los dos."
+        },
+        {
+         "texto": "Bueno, pero la próxima vez avisá y listo.",
+         "sigue": "s3",
+         "nota": "Sofía no recoge lo que explicó Bruno: la propuesta llega, pero sin escucharlo."
+        }
+       ]
+      },
+      "s2": {
+       "habla": "Bruno",
+       "texto": "Me parece bien. Y el viernes reviso todos los audios, así no tengo que sacar canciones al aire. ¿Te paso la lista revisada esa noche?",
+       "fin": "logrado",
+       "cierre": "Sofía dijo con claridad lo que necesitaba, escuchó la razón de Bruno y juntos encontraron una solución que sirve a los dos. Eso es comunicación asertiva con escucha activa."
+      },
+      "s3": {
+       "habla": "Bruno",
+       "texto": "Ok… igual si un audio falla no voy a poder avisarte por chat en medio del programa.",
+       "fin": "seguir",
+       "cierre": "El pedido fue claro, pero Sofía no escuchó la razón de Bruno y el acuerdo no resuelve el problema real. Probá escuchar primero lo que te explica."
+      }
+     }
+    },
+    {
+     "t": "armar",
+     "consigna": "Ordená las piezas para armar un mensaje asertivo que Sofía podría decirle a Bruno.",
+     "piezas": [
+      "Cuando cambiás el orden",
+      "sin avisarme,",
+      "no llego a preparar",
+      "la presentación.",
+      "¿Podemos acordar",
+      "que me avises",
+      "el viernes?"
+     ],
+     "pista": "Un mensaje asertivo empieza por el hecho, sigue con cómo afecta y termina con una propuesta.",
+     "explicacion": "Primero el hecho (\"cuando cambiás el orden sin avisarme\"), después cómo afecta (\"no llego a preparar la presentación\") y al final una propuesta concreta (\"¿podemos acordar que me avises el viernes?\")."
+    },
+    {
+     "t": "marcar",
+     "unidad": "frase",
+     "consigna": "En esta reunión de la radio, marcá las frases que muestran **escucha activa**.",
+     "texto": "Bruno explica que le cuesta llegar a las 8 los sábados porque trabaja hasta tarde el viernes. Sofía responde: [[Entonces, si entendí bien, el problema es el horario de llegada, no el programa.]] Lucas mira el celular y dice: {{Bueno, sigamos con otro tema.}} Ana pregunta: [[¿Te serviría llegar a las 9 si otra persona prende los equipos?]] Lucas agrega: {{A mí me pasaba lo mismo y lo resolví solo.}}",
+     "pista": "La escucha activa muestra que se entendió lo que dijo la otra persona o pregunta para entenderlo mejor.",
+     "explicacion": "Sofía repite con sus palabras lo que entendió, y Ana hace una pregunta a partir de lo que dijo Bruno. Lucas, en cambio, cambia de tema o habla de sí mismo."
+    },
+    {
+     "t": "opcion",
+     "etiqueta": "🔍 Encontrá el error",
+     "pregunta": "Una de estas frases sobre los equipos y la comunicación es falsa. ¿Cuál?",
+     "opciones": [
+      "El ruido es todo lo que hace que un mensaje llegue distinto de como se pensó",
+      "La retroalimentación muestra cómo entendió el receptor el mensaje",
+      "Gestionar la diversidad es armar equipos con personas que piensan igual",
+      "La comunicación asertiva dice lo que se necesita con respeto por el otro"
+     ],
+     "correcta": 2,
+     "explicacion": "Gestionar la diversidad es lo contrario: crear condiciones para que personas distintas participen y aporten.",
+     "pista": "Revisá qué significa gestionar la diversidad."
+    },
+    {
+     "t": "revelar",
+     "pregunta": "En el chat, Sofía usó la forma asertiva y también escuchó a Bruno. ¿Por qué no alcanzaba solo con decir con claridad lo que necesitaba?",
+     "respuesta": "Porque Bruno tenía una razón que Sofía no conocía: un audio fallado. Si ella solo repetía su pedido, el acuerdo no iba a resolver el problema real. Al escucharlo, apareció el interés de Bruno, y la solución cubrió lo que necesitaban los dos, como en la negociación de la parte 1."
+    }
+   ],
+   "carpeta": {
+    "titulo": "Anotá en tu carpeta",
+    "instruccion": "Explicá qué es gestionar la diversidad y cuáles son los elementos de la comunicación. Después, escribí un mismo pedido de tres maneras (pasiva, agresiva y asertiva) en una situación inventada de un equipo.",
+    "guia": [
+     "¿Qué aporta la diversidad a un equipo?",
+     "¿Qué acciones concretas ayudan a gestionarla?",
+     "¿Cuáles son los elementos de la comunicación? ¿Qué es el ruido? Dá un ejemplo.",
+     "¿Cómo sería tu pedido dicho de manera pasiva, agresiva y asertiva?",
+     "¿Qué es la escucha activa y cómo se nota en una conversación?"
+    ]
+   },
+   "juegos": [
+    {
+     "tipo": "vf",
+     "texto": "Gestionar la diversidad es crear condiciones para que todas las personas participen.",
+     "respuesta": true,
+     "explicacion": "Por ejemplo, horarios posibles, espacios accesibles y reglas para que todas las voces se escuchen."
+    },
+    {
+     "tipo": "vf",
+     "texto": "El canal es la persona que recibe el mensaje.",
+     "respuesta": false,
+     "explicacion": "Quien recibe es el receptor. El canal es el medio: en persona, un audio, un chat."
+    },
+    {
+     "tipo": "vf",
+     "texto": "El ruido puede ser físico, pero también una palabra que el receptor no conoce.",
+     "respuesta": true,
+     "explicacion": "Todo lo que deforma el mensaje es ruido."
+    },
+    {
+     "tipo": "vf",
+     "texto": "La retroalimentación es la respuesta que muestra cómo se entendió el mensaje.",
+     "respuesta": true,
+     "explicacion": "Le permite al emisor saber si el mensaje llegó bien."
+    },
+    {
+     "tipo": "vf",
+     "texto": "La comunicación agresiva es la más efectiva porque deja todo claro.",
+     "respuesta": false,
+     "explicacion": "La otra persona suele defenderse y el problema queda en segundo plano."
+    },
+    {
+     "tipo": "vf",
+     "texto": "Escuchar activamente es esperar callado a que la otra persona termine.",
+     "respuesta": false,
+     "explicacion": "Es prestar atención y mostrar que se entendió, por ejemplo, repitiendo con otras palabras."
+    },
+    {
+     "tipo": "mc",
+     "pregunta": "¿Qué es el emisor?",
+     "opciones": [
+      "Quien arma y envía el mensaje",
+      "El medio por el que viaja el mensaje",
+      "Quien recibe e interpreta el mensaje",
+      "Lo que deforma el mensaje en el camino"
+     ],
+     "correcta": 0,
+     "explicacion": "El emisor arma el mensaje; el receptor lo interpreta."
+    },
+    {
+     "tipo": "mc",
+     "pregunta": "¿Qué manera de comunicarse calla lo que necesita para evitar el roce?",
+     "opciones": [
+      "La asertiva",
+      "La agresiva",
+      "La pasiva",
+      "La técnica"
+     ],
+     "correcta": 2,
+     "explicacion": "En la forma pasiva, el problema se repite porque la otra persona no se entera."
+    },
+    {
+     "tipo": "mc",
+     "pregunta": "¿Qué tiene un mensaje asertivo?",
+     "opciones": [
+      "Un reproche, un ejemplo anterior y una amenaza",
+      "Un hecho, cómo afecta y una propuesta concreta",
+      "Una disculpa, un silencio y un cambio de tema",
+      "Una queja, una comparación y una orden directa"
+     ],
+     "correcta": 1,
+     "explicacion": "Por ejemplo: \"Cuando cambiás el orden sin avisarme, no llego a preparar la presentación. ¿Me avisás el viernes?\"."
+    },
+    {
+     "tipo": "mc",
+     "pregunta": "¿Cuál de estas frases muestra escucha activa?",
+     "opciones": [
+      "\"A mí me pasó algo peor la semana pasada\"",
+      "\"Bueno, sigamos con otro tema\"",
+      "\"Eso no es tan grave como decís\"",
+      "\"Si entendí bien, te falta tiempo\""
+     ],
+     "correcta": 3,
+     "explicacion": "Repetir con otras palabras lo que dijo la otra persona muestra que se la escuchó."
+    },
+    {
+     "tipo": "mc",
+     "pregunta": "Sofía grabó un audio en un colectivo y no se entienden algunas palabras. ¿Qué tipo de ruido es?",
+     "opciones": [
+      "Un ruido físico",
+      "Una palabra desconocida",
+      "Un mensaje incompleto",
+      "Una retroalimentación"
+     ],
+     "correcta": 0,
+     "explicacion": "Está en el ambiente: tapa parte del mensaje."
+    },
+    {
+     "tipo": "mc",
+     "pregunta": "¿Qué aporta la diversidad a un equipo?",
+     "opciones": [
+      "Que todas las personas opinen lo mismo",
+      "Que las reuniones terminen mucho más rápido",
+      "Puntos de vista y conocimientos distintos",
+      "Que no haga falta comunicarse tanto"
+     ],
+     "correcta": 2,
+     "explicacion": "Alguien puede ver un problema o un público que el resto no había notado."
+    }
+   ],
+   "palabras": [
+    {
+     "palabra": "DIVERSIDAD",
+     "pista": "Presencia en un equipo de personas de distintas edades, orígenes, formas de pensar y capacidades."
+    },
+    {
+     "palabra": "EMISOR",
+     "pista": "Quien arma y envía el mensaje."
+    },
+    {
+     "palabra": "RECEPTOR",
+     "pista": "Quien recibe e interpreta el mensaje."
+    },
+    {
+     "palabra": "RUIDO",
+     "pista": "Todo lo que hace que el mensaje llegue distinto de como se pensó."
+    },
+    {
+     "palabra": "ASERTIVA",
+     "pista": "Forma de comunicarse que dice con claridad lo que se necesita, con respeto."
+    },
+    {
+     "palabra": "CANAL",
+     "pista": "Medio por el que viaja el mensaje: en persona, un audio, un chat."
+    }
+   ],
+   "autoevaluacion": [
+    {
+     "tipo": "mc",
+     "pregunta": "¿Qué es gestionar la diversidad en un equipo?",
+     "opciones": [
+      "Elegir solo a personas parecidas para evitar desacuerdos",
+      "Crear condiciones para que todas las personas aporten",
+      "Asignar las mismas tareas a todas las personas del equipo",
+      "Dejar que cada persona se organice sin reglas comunes"
+     ],
+     "correcta": 1,
+     "explicacion": "Por ejemplo, con horarios posibles, espacios accesibles y reglas para que todas las voces se escuchen."
+    },
+    {
+     "tipo": "mc",
+     "pregunta": "Un mensaje llega incompleto porque el emisor estaba apurado. ¿Qué elemento de la comunicación aparece?",
+     "opciones": [
+      "La retroalimentación",
+      "El canal",
+      "El receptor",
+      "El ruido"
+     ],
+     "correcta": 3,
+     "explicacion": "El apuro hizo que faltaran datos: el mensaje llegó distinto de como debía."
+    },
+    {
+     "tipo": "mc",
+     "pregunta": "¿Por qué conviene combinar la comunicación asertiva con la escucha activa?",
+     "opciones": [
+      "Porque así se conoce la razón del otro y el acuerdo resuelve el problema real",
+      "Porque así quien habla primero se asegura de que su pedido se cumpla tal cual",
+      "Porque así se evita tener que proponer una solución concreta al final",
+      "Porque así la conversación termina rápido aunque no haya ningún acuerdo"
+     ],
+     "correcta": 0,
+     "explicacion": "En el chat, escuchar a Bruno hizo aparecer el audio fallado, y la solución sirvió a los dos."
+    }
+   ]
+  }
+ ],
+ "vocabulario": [
+  {
+   "palabra": "Conflicto",
+   "definicion": "Situación en la que dos personas o grupos quieren cosas que, a primera vista, no se pueden cumplir a la vez."
+  },
+  {
+   "palabra": "Negociación",
+   "definicion": "Conversación entre dos partes para llegar a un acuerdo que convenga a las dos."
+  },
+  {
+   "palabra": "Interés",
+   "definicion": "Lo que una persona necesita de verdad, que está detrás de lo que pide (su posición)."
+  },
+  {
+   "palabra": "Coaching",
+   "definicion": "Manera de acompañar a una persona con preguntas para que mejore en su tarea y encuentre sus propias respuestas."
+  },
+  {
+   "palabra": "Empoderamiento",
+   "definicion": "Dar a una persona autoridad para decidir sobre su tarea, con la información, los recursos y la confianza que necesita."
+  },
+  {
+   "palabra": "Gestión de la diversidad",
+   "definicion": "Crear condiciones para que personas distintas puedan participar y aportar en un equipo."
+  },
+  {
+   "palabra": "Comunicación asertiva",
+   "definicion": "Decir con claridad lo que se piensa y se necesita, con respeto por la otra persona."
+  }
+ ],
+ "para_ir_mas_alla": {
+  "pregunta": "Si un club quiere ganar más socios y otro club del barrio quiere lo mismo, ¿cómo decide cada uno qué hacer para diferenciarse?",
+  "conexion": "Con la clase 3, sobre la función gerencial y las estrategias: ahí vas a ver cómo se analiza el entorno y cómo se elige una estrategia."
+ }
+}
