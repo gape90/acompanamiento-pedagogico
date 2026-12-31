@@ -596,6 +596,124 @@
     "publico objetivo",
     "mercado objetivo"
    ]
+  },
+  {
+   "palabra": "Marketing",
+   "definicion": "Todo lo que hace una organización para crear valor para sus clientes, comunicarlo, entregarlo y construir relaciones duraderas.",
+   "formas": [
+    "mercadeo",
+    "mercadotecnia"
+   ]
+  },
+  {
+   "palabra": "Creatividad",
+   "definicion": "Capacidad de pensar cosas nuevas.",
+   "formas": [
+    "creativo",
+    "creativa"
+   ]
+  },
+  {
+   "palabra": "Innovación",
+   "definicion": "Llevar a la práctica una idea nueva que aporta valor.",
+   "formas": [
+    "innovacion",
+    "innovar"
+   ]
+  },
+  {
+   "palabra": "Producto",
+   "definicion": "Lo que se ofrece para responder a una necesidad o un deseo: un objeto, un servicio o una experiencia.",
+   "formas": [
+    "productos"
+   ]
+  },
+  {
+   "palabra": "Producto aumentado",
+   "definicion": "Servicios que acompañan a un producto, como la garantía o los arreglos.",
+   "formas": [
+    "producto real",
+    "producto basico"
+   ]
+  },
+  {
+   "palabra": "Ciclo de vida del producto",
+   "definicion": "Recorrido de las ventas de un producto: introducción, crecimiento, madurez y declive.",
+   "formas": [
+    "ciclo de vida",
+    "declive",
+    "madurez"
+   ]
+  },
+  {
+   "palabra": "Costo",
+   "definicion": "Lo que se gasta en hacer y vender un producto.",
+   "formas": [
+    "costos"
+   ]
+  },
+  {
+   "palabra": "Valor percibido",
+   "definicion": "Lo que el cliente cree que vale un producto.",
+   "formas": [
+    "valor"
+   ]
+  },
+  {
+   "palabra": "Canal de distribución",
+   "definicion": "Camino que recorre un producto desde quien lo hace hasta quien lo compra.",
+   "formas": [
+    "canal",
+    "canales",
+    "distribucion"
+   ]
+  },
+  {
+   "palabra": "Intermediario",
+   "definicion": "Persona u organización que está entre quien produce y quien compra, como un comercio o una distribuidora.",
+   "formas": [
+    "intermediarios",
+    "distribuidora"
+   ]
+  },
+  {
+   "palabra": "Promoción de ventas",
+   "definicion": "Beneficio por tiempo limitado para que alguien se decida a comprar.",
+   "formas": [
+    "promocion",
+    "promociones"
+   ]
+  },
+  {
+   "palabra": "Relaciones públicas",
+   "definicion": "Acciones que cuidan la imagen de una organización y su vínculo con la comunidad.",
+   "formas": [
+    "relaciones publicas"
+   ]
+  },
+  {
+   "palabra": "Mezcla de marketing",
+   "definicion": "Combinación de las cuatro P: producto, precio, plaza y promoción.",
+   "formas": [
+    "cuatro p",
+    "las 4 p",
+    "4p",
+    "mezcla"
+   ]
+  },
+  {
+   "palabra": "Plaza",
+   "definicion": "En las cuatro P, nombre que recibe la distribución: dónde y cómo llega el producto al cliente.",
+   "formas": [
+    "plaza"
+   ]
+  },
+  {
+   "palabra": "Plan de marketing",
+   "definicion": "Documento que ordena el análisis, los objetivos, la mezcla, las acciones y el control.",
+   "formas": [
+    "plan de marketing"
+   ]
   }
  ],
  "temas": [
@@ -1056,6 +1174,135 @@
     "conducta",
     "criterio",
     "criterios"
+   ],
+   "parte": "Parte 3"
+  },
+  {
+   "id": "t-a5-1",
+   "clase": "adm-4-05",
+   "capsula": "c1",
+   "boton": "Creatividad e innovación",
+   "otra_manera": "Pensá en una receta. Imaginar un sabor que nadie probó es creatividad. Cocinarlo, servirlo y que alguien lo disfrute es innovación. La primera ocurre en la cabeza; la segunda, en la práctica.",
+   "vida_real": "Un club que tiene la idea de prestar libros es creativo. Cuando arma el estante y empieza a prestarlos, innova.",
+   "claves": [
+    "creatividad",
+    "innovacion",
+    "levitt",
+    "idea"
+   ],
+   "parte": "Parte 1"
+  },
+  {
+   "id": "t-a5-2",
+   "clase": "adm-4-05",
+   "capsula": "c1",
+   "boton": "Las tres capas de un producto",
+   "otra_manera": "Hacete tres preguntas sobre lo que compra alguien. ¿Qué quiere resolver? Es el producto básico. ¿Qué se lleva en la mano? Es el real. ¿Qué lo acompaña después? Es el aumentado.",
+   "vida_real": "Con una bicicleta: poder moverse es el básico; el cuadro y las ruedas, el real; el ajuste gratis al mes, el aumentado.",
+   "claves": [
+    "capas",
+    "basico",
+    "real",
+    "aumentado",
+    "producto"
+   ],
+   "parte": "Parte 1"
+  },
+  {
+   "id": "t-a5-3",
+   "clase": "adm-4-05",
+   "capsula": "c1",
+   "boton": "El ciclo de vida de un producto",
+   "otra_manera": "Imaginá una canción nueva. Primero la escuchan pocas personas, después suena en todos lados, más tarde se mantiene y al final casi nadie la pide. Las ventas de un producto suelen seguir ese recorrido.",
+   "vida_real": "Muchos juguetes de moda pasan por las cuatro etapas en poco tiempo.",
+   "claves": [
+    "ciclo de vida",
+    "introduccion",
+    "crecimiento",
+    "madurez",
+    "declive"
+   ],
+   "parte": "Parte 1"
+  },
+  {
+   "id": "t-a5-4",
+   "clase": "adm-4-05",
+   "capsula": "c2",
+   "boton": "Cómo se pone un precio",
+   "otra_manera": "Imaginá una habitación. El piso es el costo: por debajo, se pierde dinero. El techo es el valor percibido: por encima, nadie compra. La competencia ayuda a decidir en qué altura ubicarse.",
+   "vida_real": "En una feria, quien vende mira sus gastos, los puestos vecinos y lo que la gente está dispuesta a pagar.",
+   "claves": [
+    "precio",
+    "costo",
+    "competencia",
+    "valor percibido",
+    "ganancia"
+   ],
+   "parte": "Parte 2"
+  },
+  {
+   "id": "t-a5-5",
+   "clase": "adm-4-05",
+   "capsula": "c2",
+   "boton": "Los canales de distribución",
+   "otra_manera": "Contá cuántas manos tocan el producto entre quien lo hace y quien lo compra. Si no hay ninguna, el canal es directo. Si hay una o más, es indirecto.",
+   "vida_real": "Comprar verdura en una quinta es un canal directo; comprarla en la verdulería, uno indirecto.",
+   "claves": [
+    "canal",
+    "distribucion",
+    "directo",
+    "indirecto",
+    "intermediario"
+   ],
+   "parte": "Parte 2"
+  },
+  {
+   "id": "t-a5-6",
+   "clase": "adm-4-05",
+   "capsula": "c3",
+   "boton": "Herramientas de comunicación",
+   "otra_manera": "Son maneras distintas de hablarle al cliente: pagar un mensaje (publicidad), dar un beneficio por poco tiempo (promoción de ventas), cuidar el vínculo con la comunidad (relaciones públicas), conversar en persona (venta personal) y usar redes o chats (marketing digital).",
+   "vida_real": "Un gimnasio puede poner un cartel, regalar una clase de prueba y mostrar rutinas en redes.",
+   "claves": [
+    "comunicacion",
+    "publicidad",
+    "promocion",
+    "relaciones publicas",
+    "venta personal"
+   ],
+   "parte": "Parte 3"
+  },
+  {
+   "id": "t-a5-7",
+   "clase": "adm-4-05",
+   "capsula": "c3",
+   "boton": "Las cuatro P",
+   "otra_manera": "Son cuatro preguntas que se responden juntas: qué ofrezco (producto), a cuánto (precio), dónde (plaza) y cómo se enteran (promoción). Funcionan como un equipo: si una apunta a otro público, las demás pierden fuerza.",
+   "vida_real": "Un helado para chicos, a precio familiar, en la plaza y con un cartel con dibujos: las cuatro apuntan al mismo grupo.",
+   "claves": [
+    "cuatro p",
+    "mezcla",
+    "producto",
+    "precio",
+    "plaza",
+    "promocion",
+    "mccarthy"
+   ],
+   "parte": "Parte 3"
+  },
+  {
+   "id": "t-a5-8",
+   "clase": "adm-4-05",
+   "capsula": "c3",
+   "boton": "Plan de marketing y relaciones duraderas",
+   "otra_manera": "El plan es como preparar un viaje: ver dónde estás, elegir a dónde ir, decidir cómo, salir y revisar el camino. Y el destino no es vender una sola vez: es que el cliente quiera volver.",
+   "vida_real": "Un comercio que recuerda lo que te gusta y cumple lo que promete te da un motivo para volver.",
+   "claves": [
+    "plan",
+    "objetivo",
+    "control",
+    "relacion",
+    "clientes"
    ],
    "parte": "Parte 3"
   }

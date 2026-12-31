@@ -1,0 +1,1184 @@
+{
+ "id": "adm-4-05",
+ "espacio": "administracion",
+ "eje": "Mercadeo para crear y entregar valor a los clientes internos y externos",
+ "titulo": "El marketing y su planificación",
+ "intro": "Ya sabés cómo se conoce a los clientes. En esta clase vas a ver cómo se les responde: qué producto crear, a qué precio, por qué camino hacerlo llegar y cómo comunicarlo para que quieran volver.",
+ "objetivos": [
+  "Diferenciar creatividad e innovación, y describir las capas y el ciclo de vida de un producto.",
+  "Explicar cómo se fija un precio y comparar canales de distribución directos e indirectos.",
+  "Combinar las cuatro P en una mezcla coherente y ordenar los pasos de un plan de marketing."
+ ],
+ "tp_aporte": "Para tu trabajo práctico ya tenés: la diferencia entre creatividad e innovación, las capas y el ciclo de vida de un producto, los tres factores del precio, los canales de distribución, las herramientas de comunicación, las cuatro P y el plan de marketing.",
+ "capsulas": [
+  {
+   "id": "c1",
+   "titulo": "Crear algo que valga la pena: el producto",
+   "tiempo": "Aproximadamente 30 min",
+   "bloques": [
+    {
+     "t": "texto",
+     "titulo": "Mucho más que publicidad",
+     "texto": "Cuando se habla de marketing, casi todo el mundo piensa en avisos. Pero la publicidad es solo una parte. El **marketing** abarca todo lo que hace una organización para crear algo valioso para sus clientes, darlo a conocer, hacérselo llegar y construir con ellos una relación que dure.\n\nEn la clase 4 viste cómo se conoce a los clientes. Ahora toca responderles: con qué producto, a qué precio, en qué lugar y con qué mensaje."
+    },
+    {
+     "t": "texto",
+     "titulo": "Primero, tener ideas. Después, hacerlas",
+     "texto": "En 1963, el profesor Theodore **Levitt** propuso una diferencia muy útil. La **creatividad** consiste en pensar cosas nuevas; la **innovación**, en hacerlas. Una idea brillante que queda en un cuaderno todavía no es una innovación.\n\nY para que sirva, tiene que darle algo valioso a alguien. El caso de esta parte es el de Paso Propio, un taller donde Mora e Iván personalizan zapatillas."
+    },
+    {
+     "t": "combinador",
+     "titulo": "La máquina de ideas de Paso Propio",
+     "intro": "Mora e Iván combinan algo que piden los clientes con un cambio posible. Girá los rodillos y decidí si vale la pena hacer cada idea.",
+     "rotulos": [
+      "Lo que piden",
+      "Un cambio posible"
+     ],
+     "pregunta": "¿Vale la pena llevarla a la práctica?",
+     "respuestas": [
+      "Sí, responde a lo que piden",
+      "Es original, pero no lo resuelve"
+     ],
+     "pista": "Compará la idea con lo que pedían los clientes en el primer rodillo.",
+     "rondas": [
+      {
+       "necesidad": "Que la pintura no se arruine con la lluvia",
+       "cambio": "Cambiar un material",
+       "idea": "Terminar cada zapatilla con un sellador que resiste el agua.",
+       "sirve": true,
+       "explicacion": "Resuelve justo lo que pedían. Si la aplican, la idea se convierte en innovación."
+      },
+      {
+       "necesidad": "Que sean únicas de verdad",
+       "cambio": "Invitar al cliente a participar",
+       "idea": "Abrir el taller los sábados para que cada persona pinte las suyas.",
+       "sirve": true,
+       "explicacion": "Nadie va a tener un par igual. Y no hizo falta inventar un objeto nuevo: cambió la manera de hacerlo."
+      },
+      {
+       "necesidad": "Que duren más tiempo",
+       "cambio": "Agregar algo",
+       "idea": "Ponerles un parlante en la suela.",
+       "sirve": false,
+       "explicacion": "Llama la atención, pero no hace que duren más. Una idea puede ser muy creativa y no crear valor para el cliente."
+      },
+      {
+       "necesidad": "Que las viejas no terminen en la basura",
+       "cambio": "Volver a usar",
+       "idea": "Renovar zapatillas gastadas, además de vender nuevas.",
+       "sirve": true,
+       "explicacion": "Responde a lo que pedían y abre un servicio que el taller no tenía."
+      }
+     ],
+     "cierre": "las cuatro ideas fueron creativas. Se vuelven innovación las que se llevan a la práctica y le resuelven algo a alguien."
+    },
+    {
+     "t": "texto",
+     "titulo": "¿Qué compra alguien cuando compra zapatillas?",
+     "texto": "Un **producto** es todo lo que se ofrece para responder a una necesidad o un deseo: un objeto, un servicio, una experiencia. Philip Kotler propone mirarlo por capas, desde lo que resuelve hasta los servicios que lo acompañan. Armalo capa por capa."
+    },
+    {
+     "t": "capas",
+     "titulo": "Una zapatilla en tres capas",
+     "alt": "Esquema animado de una zapatilla. Primero se ve solo su contorno; después aparece pintada, con cordones y suela; por último se suman la caja, un escudo de garantía y un globo de mensajes.",
+     "capas": [
+      {
+       "nombre": "Producto básico",
+       "texto": "Lo que el cliente busca resolver: caminar con comodidad y sentirse a gusto con lo que usa."
+      },
+      {
+       "nombre": "Producto real",
+       "texto": "Lo que se ve y se toca: el diseño pintado a mano, los materiales, la calidad, la marca."
+      },
+      {
+       "nombre": "Producto aumentado",
+       "texto": "Lo que se suma: garantía de la pintura, arreglos, consejos para cuidarlas y atención por mensaje."
+      }
+     ]
+    },
+    {
+     "t": "opcion",
+     "etiqueta": "🗣️ ¿Quién lo diría?",
+     "pregunta": "Un cliente inventado escribe: \"Se me despegó un detalle y me lo arreglaron gratis en dos días\". ¿De qué capa habla?",
+     "opciones": [
+      "Del producto básico",
+      "Del producto real",
+      "Del producto aumentado",
+      "De ninguna de las tres"
+     ],
+     "correcta": 2,
+     "explicacion": "El arreglo gratis es un servicio que acompaña a la zapatilla. Muchas veces, esa capa decide a dónde vuelve un cliente.",
+     "pista": "Fijate si habla de lo que resuelve la zapatilla, de cómo es o de un servicio que la acompaña."
+    },
+    {
+     "t": "texto",
+     "titulo": "Los productos también tienen etapas",
+     "texto": "Las ventas de un producto cambian con el tiempo. A ese recorrido se lo llama **ciclo de vida del producto** y se lo suele dividir en cuatro etapas: **introducción**, **crecimiento**, **madurez** y **declive**. No todos lo recorren a la misma velocidad: una moda puede durar meses y un clásico, décadas.\n\nSaber en qué etapa está ayuda a decidir qué hacer."
+    },
+    {
+     "t": "ciclovida",
+     "titulo": "¿En qué etapa está?",
+     "intro": "La curva muestra la forma típica, sin cifras. Elegí la etapa de cada situación.",
+     "alt": "Gráfico animado sin cifras. La curva de ventas sube despacio en la introducción, crece rápido, se mantiene alta en la madurez y baja en el declive.",
+     "etapas": [
+      {
+       "nombre": "Introducción",
+       "texto": "El producto es nuevo y pocas personas lo conocen. Conviene darlo a conocer y explicar para qué sirve."
+      },
+      {
+       "nombre": "Crecimiento",
+       "texto": "Las ventas suben rápido y aparecen imitadores. Conviene mejorar el producto y llegar a más lugares."
+      },
+      {
+       "nombre": "Madurez",
+       "texto": "Las ventas son altas, pero ya casi no crecen. Conviene cuidar a los clientes y renovar algo."
+      },
+      {
+       "nombre": "Declive",
+       "texto": "Las ventas bajan. Hay que decidir si se renueva, se reemplaza o se deja de ofrecer."
+      }
+     ],
+     "casos": [
+      {
+       "texto": "Paso Propio acaba de presentar sus cordones que cambian de color con el sol. Casi nadie los conoce.",
+       "etapa": 0,
+       "pista": "Recién sale y todavía se vende poco.",
+       "explicacion": "Es nuevo. Todavía hay que explicar qué es y conseguir a los primeros clientes."
+      },
+      {
+       "texto": "Las zapatillas pintadas a mano se venden desde hace años. Todos las conocen y las ventas se mantienen parejas.",
+       "etapa": 2,
+       "pista": "Las ventas no suben ni bajan.",
+       "explicacion": "Son conocidas y estables. Es un buen momento para renovar diseños y cuidar a los clientes."
+      },
+      {
+       "texto": "Los talleres de los sábados se llenan. Cada mes hay más inscriptos y otro local empezó a copiarlos.",
+       "etapa": 1,
+       "pista": "Fijate en lo que pasa mes a mes.",
+       "explicacion": "Las ventas suben rápido y llega la competencia: dos señales típicas de esta etapa."
+      },
+      {
+       "texto": "Los llaveros con forma de zapatilla fueron furor hace dos años. Ahora casi no se venden.",
+       "etapa": 3,
+       "pista": "Compará lo que se vendía antes con lo que se vende hoy.",
+       "explicacion": "Pasó la moda. Mora e Iván pueden renovarlos o dejar de hacerlos."
+      }
+     ],
+     "cierre": "Cada etapa pide decisiones distintas. Por eso conviene ofrecer productos en etapas diferentes: mientras uno baja, otro puede estar creciendo."
+    },
+    {
+     "t": "destacado",
+     "titulo": "Para recordar",
+     "texto": "El **marketing** crea valor para los clientes, lo comunica y lo entrega para construir relaciones duraderas. La **creatividad** piensa cosas nuevas; la **innovación** las lleva a la práctica. Un **producto** tiene tres capas: básico, real y aumentado. Su **ciclo de vida** pasa por introducción, crecimiento, madurez y declive."
+    },
+    {
+     "t": "revelar",
+     "pregunta": "Los discos de vinilo habían quedado casi en el olvido y volvieron a venderse. ¿Contradice eso la idea del ciclo de vida?",
+     "respuesta": "No, pero muestra que no es una ley fija. El ciclo describe un recorrido habitual, y un producto puede salir del declive si aparece un nuevo motivo para elegirlo. En el caso del vinilo, hay quienes lo buscan por el objeto en sí, por el arte de la tapa o por la experiencia de escucharlo."
+    }
+   ],
+   "carpeta": {
+    "titulo": "Anotá en tu carpeta",
+    "instruccion": "Explicá qué es el marketing, la diferencia entre creatividad e innovación y las tres capas de un producto. Después, elegí un producto que conozcas, describí sus tres capas y decí en qué etapa de su ciclo de vida te parece que está.",
+    "guia": [
+     "¿Por qué el marketing es más que publicidad?",
+     "¿Qué diferencia hay entre creatividad e innovación?",
+     "¿Cuáles son las tres capas de un producto?",
+     "¿Qué pasa con las ventas en cada etapa del ciclo de vida?",
+     "En tu producto, ¿qué hay en cada capa? ¿Qué señales muestran su etapa?"
+    ]
+   },
+   "juegos": [
+    {
+     "tipo": "vf",
+     "texto": "El marketing es lo mismo que la publicidad.",
+     "respuesta": false,
+     "explicacion": "La publicidad es solo una parte. También incluye el producto, el precio y cómo se lo hace llegar."
+    },
+    {
+     "tipo": "vf",
+     "texto": "Según Levitt, la innovación consiste en hacer cosas nuevas, y no solo en pensarlas.",
+     "respuesta": true,
+     "explicacion": "Pensarlas es la creatividad."
+    },
+    {
+     "tipo": "vf",
+     "texto": "Una idea muy original siempre crea valor para el cliente.",
+     "respuesta": false,
+     "explicacion": "El parlante en la suela era original, pero no resolvía lo que pedían."
+    },
+    {
+     "tipo": "vf",
+     "texto": "La garantía forma parte del producto aumentado.",
+     "respuesta": true,
+     "explicacion": "Es un servicio que se suma al producto real."
+    },
+    {
+     "tipo": "vf",
+     "texto": "Un servicio también es un producto.",
+     "respuesta": true,
+     "explicacion": "Un producto es todo lo que se ofrece para responder a una necesidad o un deseo."
+    },
+    {
+     "tipo": "vf",
+     "texto": "En la madurez, las ventas crecen cada vez más rápido.",
+     "respuesta": false,
+     "explicacion": "Eso pasa en el crecimiento. En la madurez son altas, pero ya casi no crecen."
+    },
+    {
+     "tipo": "mc",
+     "pregunta": "¿Cuál es el orden de las etapas del ciclo de vida de un producto?",
+     "opciones": [
+      "Crecimiento, introducción, declive y madurez",
+      "Introducción, madurez, crecimiento y declive",
+      "Introducción, crecimiento, madurez y declive",
+      "Madurez, crecimiento, introducción y declive"
+     ],
+     "correcta": 2,
+     "explicacion": "Es el recorrido habitual, aunque cada producto lo hace a su velocidad."
+    },
+    {
+     "tipo": "mc",
+     "pregunta": "¿Qué capa del producto incluye el diseño, la calidad y la marca?",
+     "opciones": [
+      "El producto real",
+      "El producto básico",
+      "El producto aumentado",
+      "El ciclo de vida"
+     ],
+     "correcta": 0,
+     "explicacion": "Es lo que se ve y se toca."
+    },
+    {
+     "tipo": "mc",
+     "pregunta": "Un juego nuevo salió ayer y casi nadie lo conoce. ¿En qué etapa está?",
+     "opciones": [
+      "Madurez",
+      "Declive",
+      "Crecimiento",
+      "Introducción"
+     ],
+     "correcta": 3,
+     "explicacion": "Recién sale al mercado."
+    },
+    {
+     "tipo": "mc",
+     "pregunta": "¿Quién diferenció la creatividad de la innovación en 1963?",
+     "opciones": [
+      "Henri Fayol",
+      "Theodore Levitt",
+      "Michael Porter",
+      "Kurt Lewin"
+     ],
+     "correcta": 1,
+     "explicacion": "Para él, una es pensar cosas nuevas y la otra, hacerlas."
+    },
+    {
+     "tipo": "mc",
+     "pregunta": "¿Qué conviene hacer con un producto en la etapa de introducción?",
+     "opciones": [
+      "Darlo a conocer y explicar para qué sirve",
+      "Dejar de ofrecerlo, porque se vende poco",
+      "Esperar a que la competencia lo copie",
+      "Mantenerlo igual, porque todos lo conocen"
+     ],
+     "correcta": 0,
+     "explicacion": "Todavía hay que conseguir a los primeros clientes."
+    },
+    {
+     "tipo": "mc",
+     "pregunta": "¿Qué busca resolver alguien que compra un paraguas? Esa respuesta es el producto…",
+     "opciones": [
+      "real",
+      "aumentado",
+      "básico",
+      "nuevo"
+     ],
+     "correcta": 2,
+     "explicacion": "El básico es lo que el cliente quiere resolver: no mojarse."
+    }
+   ],
+   "palabras": [
+    {
+     "palabra": "MARKETING",
+     "pista": "Crear valor para los clientes, comunicarlo y entregarlo."
+    },
+    {
+     "palabra": "CREATIVIDAD",
+     "pista": "Pensar cosas nuevas."
+    },
+    {
+     "palabra": "INNOVACION",
+     "pista": "Llevar a la práctica una idea nueva que aporta valor."
+    },
+    {
+     "palabra": "PRODUCTO",
+     "pista": "Lo que se ofrece para responder a una necesidad o un deseo."
+    },
+    {
+     "palabra": "MADUREZ",
+     "pista": "Etapa en la que las ventas son altas, pero ya casi no crecen."
+    },
+    {
+     "palabra": "DECLIVE",
+     "pista": "Etapa en la que las ventas bajan."
+    }
+   ],
+   "autoevaluacion": [
+    {
+     "tipo": "mc",
+     "pregunta": "¿Qué diferencia hay entre creatividad e innovación?",
+     "opciones": [
+      "La creatividad es de artistas y la innovación, de empresas",
+      "La creatividad piensa ideas y la innovación las lleva a la práctica",
+      "La creatividad cuesta dinero y la innovación se hace gratis",
+      "La creatividad y la innovación son dos nombres de la misma idea"
+     ],
+     "correcta": 1,
+     "explicacion": "Además, la innovación tiene que aportarle valor a alguien."
+    },
+    {
+     "tipo": "mc",
+     "pregunta": "Una cafetería ofrece internet, enchufes y tarjeta de puntos. ¿A qué capa del producto pertenecen?",
+     "opciones": [
+      "Al producto básico",
+      "Al producto real",
+      "A la introducción",
+      "Al producto aumentado"
+     ],
+     "correcta": 3,
+     "explicacion": "Son servicios que acompañan al café."
+    },
+    {
+     "tipo": "mc",
+     "pregunta": "Las ventas suben rápido y aparecen imitadores. ¿En qué etapa está el producto?",
+     "opciones": [
+      "Crecimiento",
+      "Introducción",
+      "Declive",
+      "Madurez"
+     ],
+     "correcta": 0,
+     "explicacion": "Son las dos señales típicas de esa etapa."
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "titulo": "A qué precio y por qué camino",
+   "tiempo": "Aproximadamente 30 min",
+   "bloques": [
+    {
+     "t": "texto",
+     "titulo": "El precio también habla",
+     "texto": "¿Te pasó de ver algo tan barato que desconfiaste? El **precio** es lo que se paga por un producto, pero además da un mensaje sobre su calidad.\n\nPara decidirlo se miran tres cosas a la vez:\n\n- Los **costos**: cuánto se gasta en hacerlo y venderlo. Por debajo de eso, se pierde dinero.\n- La **competencia**: cuánto cobran quienes ofrecen algo parecido.\n- El **valor percibido**: cuánto cree el cliente que vale. Por encima de eso, nadie compra.\n\nEl caso de esta parte es el de Rita, que hace alfajores artesanales."
+    },
+    {
+     "t": "precio",
+     "titulo": "El precio de la caja de alfajores",
+     "consigna": "Mové el control y encontrá el precio que le deja a Rita la mayor ganancia.",
+     "intro": "Es un ejemplo inventado y los precios están en fichas. Cuanto más alto es el precio, menos cajas se venden.",
+     "costo": 4,
+     "competencia": 6,
+     "maximo": 10,
+     "por_ficha": 8,
+     "mensajes": {
+      "pierde": "Se venden muchas cajas, pero cada una cuesta más de lo que se cobra. Cuanto más vende, más pierde.",
+      "empata": "Cobra justo lo que gasta. Trabaja mucho y no le queda nada.",
+      "nadie": "Ya nadie está dispuesto a pagarlo. El precio superó el valor que los clientes ven en la caja.",
+      "bajo": "Gana, pero en cada caja queda poco. ¿Qué pasa si sube un poco el precio?",
+      "alto": "En cada caja queda bastante, pero se venden pocas. ¿Qué pasa si lo baja un poco?",
+      "mejor": "Con 7 fichas vende 24 cajas y le quedan 3 por cada una: 72 en total. No es el precio con el que más vende ni el más alto. Y puede cobrar un poco más que la competencia porque los clientes valoran que sean artesanales."
+     }
+    },
+    {
+     "t": "texto",
+     "titulo": "Dos estrategias para empezar",
+     "texto": "Al lanzar un producto hay dos caminos frecuentes. Uno es entrar con un **precio bajo** para que mucha gente lo pruebe pronto. El otro es empezar con un **precio alto**, para quienes quieren tenerlo primero, y bajarlo con el tiempo, como suele pasar con los celulares nuevos.\n\nNinguno es mejor siempre. Depende del segmento, de los costos y de la estrategia competitiva que viste en la clase 3."
+    },
+    {
+     "t": "vf",
+     "afirmaciones": [
+      {
+       "texto": "Si el precio está por debajo del costo, vender más empeora la situación.",
+       "v": true,
+       "explicacion": "En cada venta se pierde dinero, así que más ventas son más pérdida."
+      },
+      {
+       "texto": "El precio más alto siempre deja la mayor ganancia.",
+       "v": false,
+       "explicacion": "Si sube demasiado, se venden pocas unidades o ninguna."
+      },
+      {
+       "texto": "Dos clientes pueden percibir un valor distinto en el mismo producto.",
+       "v": true,
+       "explicacion": "Depende de sus necesidades, sus gustos y lo que conocen del producto."
+      },
+      {
+       "texto": "Conviene copiar siempre el precio de la competencia.",
+       "v": false,
+       "explicacion": "Hay que mirarlo, pero también cuentan los costos propios y lo que el cliente valora."
+      }
+     ]
+    },
+    {
+     "t": "texto",
+     "titulo": "Que el producto llegue",
+     "texto": "De nada sirve un buen alfajor si no está donde el cliente lo busca. La **distribución** es todo lo que se hace para que el producto llegue a quien lo compra, y el camino que recorre es el **canal de distribución**.\n\nEn un canal **directo**, quien produce le vende al cliente sin nadie en el medio. En uno **indirecto** aparecen **intermediarios**, como comercios o distribuidoras, que acercan el producto y cobran por ese trabajo."
+    },
+    {
+     "t": "canal",
+     "titulo": "Los caminos de los alfajores",
+     "consigna": "Armá el canal que corresponde a cada situación, desde quien produce hasta quien compra.",
+     "eslabones": [
+      {
+       "id": "productor",
+       "nombre": "Rita, que los hace"
+      },
+      {
+       "id": "distribuidora",
+       "nombre": "Distribuidora"
+      },
+      {
+       "id": "comercio",
+       "nombre": "Kiosco"
+      },
+      {
+       "id": "cliente",
+       "nombre": "Cliente"
+      }
+     ],
+     "rondas": [
+      {
+       "nombre": "Canal directo",
+       "situacion": "Los domingos, Rita atiende su propio puesto en la feria.",
+       "camino": [
+        "productor",
+        "cliente"
+       ],
+       "pista": "En la feria, ¿hay alguien entre Rita y quien compra?",
+       "explicacion": "No hay intermediarios. Rita conversa con sus clientes y se queda con todo lo que cobra, pero llega solo a quienes van a la feria."
+      },
+      {
+       "nombre": "Canal corto",
+       "situacion": "Rita les lleva alfajores a tres kioscos del barrio, que los venden en el mostrador.",
+       "camino": [
+        "productor",
+        "comercio",
+        "cliente"
+       ],
+       "pista": "Ella misma los lleva. ¿Quién se los vende al cliente?",
+       "explicacion": "Hay un intermediario. Se venden todos los días y en más lugares, a cambio de que el kiosco se quede con una parte."
+      },
+      {
+       "nombre": "Canal largo",
+       "situacion": "Una empresa le compra muchas cajas y las reparte en kioscos de toda la provincia.",
+       "camino": [
+        "productor",
+        "distribuidora",
+        "comercio",
+        "cliente"
+       ],
+       "pista": "Rita ya no reparte. ¿Quién lo hace y a quién se los lleva?",
+       "explicacion": "Hay dos intermediarios. Los alfajores llegan muy lejos, pero cada uno cobra su parte y Rita ya no conoce a quienes los comen."
+      }
+     ],
+     "cierre": "Cuanto más largo es el canal, a más lugares se llega y menos control tiene quien produce. Muchas organizaciones combinan varios, y suman ventas por internet."
+    },
+    {
+     "t": "unir",
+     "consigna": "Uní cada situación con la decisión que se está tomando.",
+     "pares": [
+      {
+       "a": "\"Calculemos cuánto gastamos en cada caja\"",
+       "b": "Mirar los costos"
+      },
+      {
+       "a": "\"Averigüemos cuánto cobran los otros puestos\"",
+       "b": "Mirar la competencia"
+      },
+      {
+       "a": "\"Preguntemos cuánto pagarían por algo artesanal\"",
+       "b": "Mirar el valor percibido"
+      },
+      {
+       "a": "\"Ofrezcamos los alfajores también en kioscos\"",
+       "b": "Sumar un canal"
+      }
+     ],
+     "explicacion": "Las tres primeras ayudan a poner el precio. La última cambia el camino por el que el producto llega al cliente.",
+     "pista": "Preguntate si se habla de gastos, de otros vendedores, de lo que piensa el cliente o del lugar de venta."
+    },
+    {
+     "t": "destacado",
+     "titulo": "Para recordar",
+     "texto": "Para fijar el **precio** se miran los **costos**, la **competencia** y el **valor percibido**. La **distribución** hace llegar el producto. Un canal puede ser **directo**, sin intermediarios, o **indirecto**, con uno o más."
+    },
+    {
+     "t": "revelar",
+     "pregunta": "Rita vende la misma caja en la feria y en el kiosco. ¿Tendría que costar lo mismo?",
+     "respuesta": "Es una decisión con ventajas y problemas. En el kiosco hay un intermediario que cobra su parte, así que el precio podría ser mayor. Pero si la diferencia es grande, los clientes pueden enojarse, y el kiosco también, si ella vende más barato a pocas cuadras. Por eso muchas marcas buscan mantener precios parecidos en todos sus canales."
+    }
+   ],
+   "carpeta": {
+    "titulo": "Anotá en tu carpeta",
+    "instruccion": "Explicá qué se tiene en cuenta para fijar un precio y qué tipos de canales de distribución existen. Después, elegí un producto inventado y decidí cómo le pondrías precio y por qué canal lo venderías.",
+    "guia": [
+     "¿Qué tres cosas se miran para fijar un precio?",
+     "¿Qué pasa si el precio está por debajo del costo? ¿Y por encima del valor percibido?",
+     "¿Qué diferencia hay entre un canal directo y uno indirecto?",
+     "¿Qué se gana y qué se pierde al sumar intermediarios?",
+     "En tu producto, ¿qué canal elegirías y por qué?"
+    ]
+   },
+   "juegos": [
+    {
+     "tipo": "vf",
+     "texto": "El precio también da un mensaje sobre la calidad del producto.",
+     "respuesta": true,
+     "explicacion": "Algo demasiado barato puede generar desconfianza."
+    },
+    {
+     "tipo": "vf",
+     "texto": "Si se vende por debajo del costo, se gana más vendiendo mucho.",
+     "respuesta": false,
+     "explicacion": "Cuanto más se vende, más se pierde."
+    },
+    {
+     "tipo": "vf",
+     "texto": "El valor percibido es lo que el cliente cree que vale el producto.",
+     "respuesta": true,
+     "explicacion": "Por encima de ese valor, no lo compra."
+    },
+    {
+     "tipo": "vf",
+     "texto": "En un canal directo hay al menos un intermediario.",
+     "respuesta": false,
+     "explicacion": "En el directo, quien produce le vende al cliente sin nadie en el medio."
+    },
+    {
+     "tipo": "vf",
+     "texto": "Los intermediarios acercan el producto y cobran por ese trabajo.",
+     "respuesta": true,
+     "explicacion": "Por ejemplo, un kiosco o una distribuidora."
+    },
+    {
+     "tipo": "vf",
+     "texto": "Un canal más largo permite llegar a más lugares.",
+     "respuesta": true,
+     "explicacion": "A cambio, quien produce tiene menos control y contacto con sus clientes."
+    },
+    {
+     "tipo": "mc",
+     "pregunta": "¿Qué tres cosas se miran para poner un precio?",
+     "opciones": [
+      "El color de la caja, el tamaño del local y el día de la semana",
+      "La feria, el kiosco y la distribuidora",
+      "Los costos, la competencia y el valor percibido",
+      "La introducción, la madurez y el declive"
+     ],
+     "correcta": 2,
+     "explicacion": "Las tres se miran a la vez."
+    },
+    {
+     "tipo": "mc",
+     "pregunta": "Un productor de miel vende en su casa a quien se acerca. ¿Qué canal usa?",
+     "opciones": [
+      "Uno directo",
+      "Uno largo",
+      "Uno con dos intermediarios",
+      "Uno indirecto"
+     ],
+     "correcta": 0,
+     "explicacion": "No hay nadie entre él y el cliente."
+    },
+    {
+     "tipo": "mc",
+     "pregunta": "¿Qué hace una distribuidora?",
+     "opciones": [
+      "Inventa los productos nuevos que después venden los comercios",
+      "Pone el precio que quiere el cliente",
+      "Hace la publicidad en las redes",
+      "Compra a quien produce y reparte a los comercios"
+     ],
+     "correcta": 3,
+     "explicacion": "Es un intermediario."
+    },
+    {
+     "tipo": "mc",
+     "pregunta": "Rita podía cobrar un poco más que la competencia. ¿Por qué?",
+     "opciones": [
+      "Porque sus costos eran más altos que los demás",
+      "Porque los clientes valoraban lo artesanal",
+      "Porque vendía menos cajas que los demás",
+      "Porque no conocía los otros precios"
+     ],
+     "correcta": 1,
+     "explicacion": "El valor percibido era mayor."
+    },
+    {
+     "tipo": "mc",
+     "pregunta": "Una marca lanza un celular caro y lo baja de precio con los meses. ¿A quiénes busca primero?",
+     "opciones": [
+      "A quienes quieren tenerlo antes que nadie",
+      "A quienes buscan el precio más bajo",
+      "A quienes nunca usaron un celular",
+      "A quienes venden celulares usados por internet"
+     ],
+     "correcta": 0,
+     "explicacion": "Más adelante, con el precio más bajo, llega a otros segmentos."
+    },
+    {
+     "tipo": "mc",
+     "pregunta": "¿Qué pierde quien produce cuando el canal es muy largo?",
+     "opciones": [
+      "La posibilidad de vender lejos",
+      "La calidad de sus ingredientes y recetas",
+      "El contacto con quienes compran",
+      "El derecho a ponerle un nombre"
+     ],
+     "correcta": 2,
+     "explicacion": "Entre medio hay varios intermediarios."
+    }
+   ],
+   "palabras": [
+    {
+     "palabra": "PRECIO",
+     "pista": "Lo que se paga por un producto."
+    },
+    {
+     "palabra": "COSTO",
+     "pista": "Lo que se gasta en hacer y vender un producto."
+    },
+    {
+     "palabra": "GANANCIA",
+     "pista": "Lo que queda después de descontar los costos."
+    },
+    {
+     "palabra": "CANAL",
+     "pista": "Camino que recorre el producto hasta el cliente."
+    },
+    {
+     "palabra": "DIRECTO",
+     "pista": "Canal sin intermediarios."
+    },
+    {
+     "palabra": "INTERMEDIARIO",
+     "pista": "Quien está entre el que produce y el que compra."
+    }
+   ],
+   "autoevaluacion": [
+    {
+     "tipo": "mc",
+     "pregunta": "Una emprendedora cobra menos de lo que gasta en cada producto. ¿Qué le pasa?",
+     "opciones": [
+      "Gana más, porque vende muchas unidades",
+      "Pierde dinero en cada venta que hace",
+      "Queda igual, porque los costos no cambian",
+      "Aumenta el valor que perciben los clientes"
+     ],
+     "correcta": 1,
+     "explicacion": "El costo marca el piso del precio."
+    },
+    {
+     "tipo": "mc",
+     "pregunta": "¿Qué ventaja tiene un canal directo?",
+     "opciones": [
+      "Llega a todas las ciudades del país",
+      "Reparte el trabajo entre varios comercios",
+      "Permite vender sin fijar un precio",
+      "Permite conocer a quienes compran"
+     ],
+     "correcta": 3,
+     "explicacion": "Quien produce trata con sus clientes, sin nadie en el medio."
+    },
+    {
+     "tipo": "mc",
+     "pregunta": "¿Qué límite pone el valor percibido?",
+     "opciones": [
+      "Por encima de ese valor, el cliente no compra",
+      "Por debajo de ese valor, se pierde dinero siempre",
+      "Obliga a cobrar lo mismo que la competencia",
+      "Indica cuántos intermediarios puede haber"
+     ],
+     "correcta": 0,
+     "explicacion": "Marca lo máximo que está dispuesto a pagar."
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "titulo": "Comunicar, combinar y cuidar la relación",
+   "tiempo": "Aproximadamente 30 min",
+   "bloques": [
+    {
+     "t": "texto",
+     "titulo": "Que se sepa",
+     "texto": "Un buen producto que nadie conoce no se vende. La **comunicación** es la parte del marketing que informa, invita y recuerda. Además de la publicidad, tiene otras herramientas, y conviene elegirlas según a quién se le quiere hablar.\n\nEl caso de esta parte es el de Miga, una panadería de barrio que quiere atraer a más clientes a la hora de la merienda."
+    },
+    {
+     "t": "comparar",
+     "titulo": "Herramientas para comunicar",
+     "columnas": [
+      "",
+      "Qué es",
+      "En la panadería"
+     ],
+     "filas": [
+      [
+       "Publicidad",
+       "Un mensaje pago que se difunde en medios o redes",
+       "Un aviso en la radio del barrio"
+      ],
+      [
+       "Promoción de ventas",
+       "Un beneficio por tiempo limitado para que alguien se decida",
+       "Dos cafés al precio de uno, los martes"
+      ],
+      [
+       "Relaciones públicas",
+       "Acciones que cuidan la imagen y el vínculo con la comunidad",
+       "Donar el pan para la fiesta de la escuela"
+      ],
+      [
+       "Venta personal",
+       "La conversación cara a cara con el cliente",
+       "Recomendar una factura en el mostrador"
+      ],
+      [
+       "Marketing digital",
+       "Contenidos y mensajes en redes, buscadores o chats",
+       "Mostrar en un video cómo se hace el pan"
+      ]
+     ]
+    },
+    {
+     "t": "anuncio",
+     "titulo": "La publicación de Miga",
+     "consigna": "Miga quiere invitar a las familias del barrio a merendar. Elegí las tres partes de la publicación y mirá cómo queda.",
+     "marca": "Miga",
+     "partes": [
+      {
+       "nombre": "El título",
+       "hueco": "Acá va el título",
+       "opciones": [
+        {
+         "texto": "Facturas recién horneadas a las cinco",
+         "bien": true
+        },
+        {
+         "texto": "Empresa líder en panificados desde siempre",
+         "nota": "Habla de la panadería, no de lo que gana quien lee. ¿Qué le interesa a una familia a la hora de la merienda?"
+        },
+        {
+         "texto": "¡¡No lo vas a poder creer!!",
+         "nota": "Llama la atención, pero no dice de qué se trata. Un buen título ya adelanta algo valioso."
+        }
+       ]
+      },
+      {
+       "nombre": "El texto",
+       "hueco": "Acá va el texto que explica la propuesta.",
+       "opciones": [
+        {
+         "texto": "Todo gratis este sábado. (Con compras mayores, hasta agotar, consultar condiciones.)",
+         "nota": "Promete algo que no es así y lo aclara en letra chica. Quien vaya se va a sentir engañado."
+        },
+        {
+         "texto": "De lunes a viernes, media docena de facturas y dos cafés con leche a precio de merienda.",
+         "bien": true
+        },
+        {
+         "texto": "Elaboramos con procesos de fermentación controlada y harinas de fuerza media.",
+         "nota": "Puede ser cierto, pero usa palabras técnicas. Pensá qué necesita saber una familia para decidirse."
+        }
+       ]
+      },
+      {
+       "nombre": "La invitación",
+       "hueco": "Acá va la invitación",
+       "opciones": [
+        {
+         "texto": "Seguinos en todas las redes, comentá, compartí y etiquetá a diez personas",
+         "nota": "Pide demasiadas cosas y ninguna es ir a merendar. Conviene una sola invitación, fácil de cumplir."
+        },
+        {
+         "texto": "Gracias por leer",
+         "nota": "Es amable, pero no dice qué hacer después de leer."
+        },
+        {
+         "texto": "Reservá por mensaje y retirá sin esperar",
+         "bien": true
+        }
+       ]
+      }
+     ],
+     "explicacion": "El título promete algo que le interesa a ese público, el texto lo explica con claridad y sin engaños, y la invitación dice qué hacer. Es un mensaje pensado para alguien en particular."
+    },
+    {
+     "t": "dato",
+     "titulo": "Lo que se promete, se cumple",
+     "texto": "En la Argentina, la Ley 24.240 de Defensa del Consumidor dice, en su artículo 8, que lo que se precisa en una publicidad obliga a quien la hace. Si un aviso ofrece un precio o un regalo en ciertas condiciones, el negocio tiene que cumplirlo."
+    },
+    {
+     "t": "texto",
+     "titulo": "Las cuatro P",
+     "texto": "Ya viste cuatro grupos de decisiones. En 1960, Jerome **McCarthy** los reunió con un nombre fácil de recordar: las **cuatro P**. Son **producto**, **precio**, **plaza** (la distribución) y **promoción** (la comunicación).\n\nJuntas forman la **mezcla de marketing**. Se la llama mezcla porque lo que importa es la combinación: las cuatro tienen que hablarle al mismo segmento."
+    },
+    {
+     "t": "mezcla",
+     "titulo": "Una propuesta para la salida de la escuela",
+     "consigna": "Miga eligió un segmento: **estudiantes que salen a las cinco de la tarde, en grupo y con poco dinero**. Elegí una opción de cada P para que las cuatro combinen.",
+     "pes": [
+      {
+       "nombre": "Producto",
+       "pregunta": "¿Qué les ofrece?",
+       "opciones": [
+        {
+         "texto": "Una caja con ocho facturas para compartir",
+         "bien": true
+        },
+        {
+         "texto": "Una torta de tres pisos por encargo",
+         "nota": "Hay que encargarla y es para una fiesta. ¿Qué come un grupo al paso?"
+        },
+        {
+         "texto": "Un pan casero de un kilo",
+         "nota": "Sirve para llevar a casa. Pensá en algo listo para comer entre varios."
+        }
+       ]
+      },
+      {
+       "nombre": "Precio",
+       "pregunta": "¿Cuánto cobra?",
+       "opciones": [
+        {
+         "texto": "Uno alto, para que parezca exclusiva",
+         "nota": "Este segmento tiene poco dinero. Un precio alto lo deja afuera."
+        },
+        {
+         "texto": "Uno por debajo del costo, para que se llene",
+         "nota": "Se va a llenar, pero en cada caja se pierde dinero."
+        },
+        {
+         "texto": "Uno que, dividido entre cuatro, sea accesible",
+         "bien": true
+        }
+       ]
+      },
+      {
+       "nombre": "Plaza",
+       "pregunta": "¿Dónde y cuándo la vende?",
+       "opciones": [
+        {
+         "texto": "Solo en el local, de siete a nueve de la mañana",
+         "nota": "A esa hora están entrando a clase. ¿Cuándo pueden comprar?"
+        },
+        {
+         "texto": "En un puesto cerca de la escuela, desde las cinco menos cuarto",
+         "bien": true
+        },
+        {
+         "texto": "En un supermercado de otra ciudad",
+         "nota": "Está muy lejos de donde se junta este grupo."
+        }
+       ]
+      },
+      {
+       "nombre": "Promoción",
+       "pregunta": "¿Cómo la da a conocer?",
+       "opciones": [
+        {
+         "texto": "Con un aviso en una revista de economía",
+         "nota": "¿Leen esa revista los estudiantes que salen de la escuela?"
+        },
+        {
+         "texto": "Sin avisar, para que sea una sorpresa",
+         "nota": "Si nadie se entera, nadie la busca."
+        },
+        {
+         "texto": "Con videos cortos en redes y un cartel en el puesto",
+         "bien": true
+        }
+       ]
+      }
+     ],
+     "explicacion": "Un producto para compartir, un precio que se puede dividir, un puesto a la salida y un mensaje donde ese grupo lo ve. Si una sola P apuntara a otro público, la propuesta perdería fuerza."
+    },
+    {
+     "t": "texto",
+     "titulo": "Ponerlo por escrito",
+     "texto": "Todo esto se ordena en un **plan de marketing**: un documento que dice a dónde se quiere llegar, cómo, con qué dinero y de qué manera se va a saber si funcionó. Se parece al ciclo de la clase 3: planificar, organizar, dirigir y controlar."
+    },
+    {
+     "t": "ordenar",
+     "consigna": "Ordená los pasos del plan de marketing de Miga.",
+     "items": [
+      "Analizar la situación: el barrio, la competencia y los clientes",
+      "Fijar un objetivo: vender 30 cajas por tarde en tres meses",
+      "Elegir el segmento y armar la mezcla con las cuatro P",
+      "Llevar a cabo las acciones, con fechas y presupuesto",
+      "Medir los resultados y corregir lo que haga falta"
+     ],
+     "pista": "Primero se mira dónde se está y a dónde se quiere llegar. Al final se revisa si se llegó.",
+     "explicacion": "Se analiza, se fija un objetivo, se decide la mezcla, se actúa y se controla. Con lo aprendido, el plan siguiente sale mejor."
+    },
+    {
+     "t": "texto",
+     "titulo": "Que quieran volver",
+     "texto": "Vender una vez es el comienzo. El marketing busca **relaciones duraderas**: clientes que vuelven porque los trataron bien, cumplieron lo prometido y se acordaron de ellos. ¿Conviene más atraer clientes nuevos todo el tiempo o cuidar a los que ya están? Mirá qué pasa con dos panaderías."
+    },
+    {
+     "t": "balde",
+     "titulo": "Dos panaderías, seis meses",
+     "intro": "Ejemplo inventado. El agua representa a los clientes que vuelven.",
+     "meses": 6,
+     "negocios": [
+      {
+       "nombre": "Solo atrae",
+       "texto": "Diez clientes nuevos por mes. La mitad no vuelve.",
+       "nuevos": 10,
+       "quedan": 0.5
+      },
+      {
+       "nombre": "Atrae y cuida",
+       "texto": "Seis clientes nuevos por mes. Casi todos vuelven.",
+       "nuevos": 6,
+       "quedan": 0.9
+      }
+     ],
+     "cierre": "la primera consigue más clientes nuevos cada mes, pero los pierde por los agujeros y se estanca. La segunda atrae menos y termina con más del doble, porque los cuida."
+    },
+    {
+     "t": "destacado",
+     "titulo": "Para recordar",
+     "texto": "La **comunicación** usa publicidad, promoción de ventas, relaciones públicas, venta personal y marketing digital. La **mezcla de marketing** combina las cuatro P: **producto**, **precio**, **plaza** y **promoción**. El **plan de marketing** las ordena para cumplir un objetivo. La meta final es una **relación duradera** con los clientes."
+    },
+    {
+     "t": "revelar",
+     "pregunta": "¿Se te ocurre por qué a los clientes internos, es decir, a quienes trabajan en la organización, también conviene cuidarlos?",
+     "respuesta": "Porque son quienes atienden, preparan y cumplen lo que el marketing promete. Si el equipo de Miga no conoce la promoción o trabaja mal, el cliente lo nota enseguida. Por eso se dice que el marketing empieza por adentro: explicar la propuesta al equipo, escuchar sus ideas y tratarlo bien también es crear valor. En la clase 6 vas a ver más sobre esto."
+    }
+   ],
+   "carpeta": {
+    "titulo": "Anotá en tu carpeta",
+    "instruccion": "Explicá qué es la mezcla de marketing y qué decide cada una de las cuatro P. Después, armá la mezcla de un producto inventado para un segmento concreto y escribí el texto de una publicación para darlo a conocer.",
+    "guia": [
+     "¿Qué herramientas de comunicación existen, además de la publicidad?",
+     "¿Cuáles son las cuatro P y qué se decide en cada una?",
+     "¿Por qué tienen que apuntar al mismo segmento?",
+     "¿Qué pasos tiene un plan de marketing?",
+     "Tu publicación, ¿es clara, cumple lo que promete e invita a hacer algo?"
+    ]
+   },
+   "juegos": [
+    {
+     "tipo": "vf",
+     "texto": "Las cuatro P son producto, precio, plaza y promoción.",
+     "respuesta": true,
+     "explicacion": "Juntas forman la mezcla de marketing."
+    },
+    {
+     "tipo": "vf",
+     "texto": "En las cuatro P, \"plaza\" quiere decir distribución.",
+     "respuesta": true,
+     "explicacion": "Es dónde y cómo llega el producto al cliente."
+    },
+    {
+     "tipo": "vf",
+     "texto": "La publicidad es la única herramienta de comunicación.",
+     "respuesta": false,
+     "explicacion": "También están la promoción de ventas, las relaciones públicas, la venta personal y el marketing digital."
+    },
+    {
+     "tipo": "vf",
+     "texto": "En la Argentina, lo que se precisa en una publicidad obliga a quien la hace.",
+     "respuesta": true,
+     "explicacion": "Lo dice la Ley 24.240 de Defensa del Consumidor."
+    },
+    {
+     "tipo": "vf",
+     "texto": "Un plan de marketing termina cuando se publica el primer aviso.",
+     "respuesta": false,
+     "explicacion": "Después hay que medir los resultados y corregir."
+    },
+    {
+     "tipo": "vf",
+     "texto": "Un negocio que atrae a muchos clientes, pero no los cuida, puede estancarse.",
+     "respuesta": true,
+     "explicacion": "Los pierde tan rápido como los consigue."
+    },
+    {
+     "tipo": "mc",
+     "pregunta": "¿Quién reunió las decisiones de marketing en las cuatro P?",
+     "opciones": [
+      "Theodore Levitt",
+      "Jerome McCarthy",
+      "Philip Kotler",
+      "Roger Fisher"
+     ],
+     "correcta": 1,
+     "explicacion": "Lo hizo en un libro de 1960."
+    },
+    {
+     "tipo": "mc",
+     "pregunta": "Una marca de agua regala una botella a quien compre dos durante una semana. ¿Qué herramienta usa?",
+     "opciones": [
+      "Relaciones públicas",
+      "Venta personal",
+      "Publicidad en medios",
+      "Promoción de ventas"
+     ],
+     "correcta": 3,
+     "explicacion": "Es un beneficio por tiempo limitado."
+    },
+    {
+     "tipo": "mc",
+     "pregunta": "¿Por qué se habla de \"mezcla\" de marketing?",
+     "opciones": [
+      "Porque las cuatro P tienen que combinar entre sí",
+      "Porque se mezclan todos los segmentos",
+      "Porque cada P la decide una persona distinta del equipo",
+      "Porque se cambia de producto cada semana"
+     ],
+     "correcta": 0,
+     "explicacion": "Todas tienen que apuntar al mismo público."
+    },
+    {
+     "tipo": "mc",
+     "pregunta": "¿Qué se hace primero en un plan de marketing?",
+     "opciones": [
+      "Contratar publicidad en las redes",
+      "Medir los resultados obtenidos",
+      "Analizar la situación",
+      "Elegir el color de los envases"
+     ],
+     "correcta": 2,
+     "explicacion": "Antes de decidir hay que saber dónde se está."
+    },
+    {
+     "tipo": "mc",
+     "pregunta": "Un club organiza una jornada gratuita para limpiar la plaza. ¿Qué herramienta de comunicación usa?",
+     "opciones": [
+      "Venta personal",
+      "Relaciones públicas",
+      "Promoción de ventas",
+      "Fijación de precios"
+     ],
+     "correcta": 1,
+     "explicacion": "Cuida su vínculo con la comunidad."
+    },
+    {
+     "tipo": "mc",
+     "pregunta": "¿Qué busca el marketing más allá de la primera venta?",
+     "opciones": [
+      "Vender siempre al precio más alto posible",
+      "Que la competencia cierre sus puertas",
+      "Tener la mayor cantidad de productos",
+      "Una relación duradera con los clientes"
+     ],
+     "correcta": 3,
+     "explicacion": "Clientes que vuelven porque los cuidaron."
+    }
+   ],
+   "palabras": [
+    {
+     "palabra": "PUBLICIDAD",
+     "pista": "Mensaje pago que se difunde en medios o redes."
+    },
+    {
+     "palabra": "PLAZA",
+     "pista": "P que se ocupa de la distribución."
+    },
+    {
+     "palabra": "PROMOCION",
+     "pista": "P que se ocupa de la comunicación."
+    },
+    {
+     "palabra": "MEZCLA",
+     "pista": "Combinación de las cuatro P."
+    },
+    {
+     "palabra": "PLAN",
+     "pista": "Documento que ordena objetivos, acciones y control."
+    },
+    {
+     "palabra": "RELACION",
+     "pista": "Lo que se construye cuando el cliente quiere volver."
+    }
+   ],
+   "autoevaluacion": [
+    {
+     "tipo": "mc",
+     "pregunta": "Un producto infantil se anuncia de madrugada, cuando los chicos y sus familias duermen. ¿Qué P no combina?",
+     "opciones": [
+      "El producto",
+      "El precio",
+      "La promoción",
+      "Las cuatro combinan bien"
+     ],
+     "correcta": 2,
+     "explicacion": "El mensaje no llega al segmento elegido."
+    },
+    {
+     "tipo": "mc",
+     "pregunta": "¿Cuál es un buen objetivo para un plan de marketing?",
+     "opciones": [
+      "Vender más",
+      "Sumar 50 clientes nuevos en seis meses",
+      "Ser la mejor marca de todas",
+      "Que a la gente le guste el producto"
+     ],
+     "correcta": 1,
+     "explicacion": "Dice cuánto y para cuándo: se puede medir."
+    },
+    {
+     "tipo": "mc",
+     "pregunta": "¿Qué convierte a una publicación en un mensaje honesto?",
+     "opciones": [
+      "Que lo que promete se pueda cumplir tal como se dice",
+      "Que use muchos signos de exclamación y palabras en mayúscula",
+      "Que aclare las condiciones en letra muy chica",
+      "Que compare la marca con todas las demás"
+     ],
+     "correcta": 0,
+     "explicacion": "Además, en la Argentina es una obligación legal."
+    }
+   ]
+  }
+ ],
+ "vocabulario": [
+  {
+   "palabra": "Marketing",
+   "definicion": "Todo lo que hace una organización para crear valor para sus clientes, comunicarlo, entregarlo y construir relaciones duraderas."
+  },
+  {
+   "palabra": "Innovación",
+   "definicion": "Llevar a la práctica una idea nueva que aporta valor."
+  },
+  {
+   "palabra": "Ciclo de vida del producto",
+   "definicion": "Recorrido de las ventas de un producto: introducción, crecimiento, madurez y declive."
+  },
+  {
+   "palabra": "Valor percibido",
+   "definicion": "Lo que el cliente cree que vale un producto."
+  },
+  {
+   "palabra": "Canal de distribución",
+   "definicion": "Camino que recorre un producto desde quien lo hace hasta quien lo compra."
+  },
+  {
+   "palabra": "Mezcla de marketing",
+   "definicion": "Combinación de las cuatro P: producto, precio, plaza y promoción."
+  },
+  {
+   "palabra": "Plan de marketing",
+   "definicion": "Documento que ordena el análisis, los objetivos, la mezcla, las acciones y el control."
+  }
+ ],
+ "para_ir_mas_alla": {
+  "pregunta": "La propuesta de Miga atrajo a muchos estudiantes, pero una tarde alguien recibió una caja equivocada y se fue enojado. ¿Qué se puede hacer para que vuelva?",
+  "conexion": "Con la clase 6, sobre las ventas y la atención al cliente: ahí vas a ver cómo se atiende un reclamo."
+ }
+}

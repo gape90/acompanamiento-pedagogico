@@ -67,8 +67,7 @@
     "id": "a5",
     "eje": "Mercadeo para crear y entregar valor a los clientes internos y externos",
     "titulo": "El marketing y su planificación",
-    "activo": false,
-    "leyenda": "En construcción",
+    "activo": true,
     "clase": "adm-4-05",
     "desglose": [
      "Creatividad e innovación",

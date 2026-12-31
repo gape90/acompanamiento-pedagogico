@@ -102,6 +102,33 @@
    "psicografico",
    "conducta",
    "mercado meta"
+  ],
+  "a5": [
+   "marketing",
+   "creatividad",
+   "innovacion",
+   "producto",
+   "basico",
+   "real",
+   "aumentado",
+   "ciclo de vida",
+   "introduccion",
+   "crecimiento",
+   "madurez",
+   "declive",
+   "precio",
+   "costo",
+   "competencia",
+   "valor percibido",
+   "canal",
+   "distribucion",
+   "intermediario",
+   "comunicacion",
+   "publicidad",
+   "promocion",
+   "plaza",
+   "mezcla",
+   "plan"
   ]
  },
  "portada": {
@@ -172,6 +199,20 @@
    "referencia": "Subsistema de comercialización: conecta a la organización con sus clientes. Necesidad (lo que falta), deseo (forma que toma) y demanda (deseo que se puede y se quiere pagar). Investigación: definir el problema y los objetivos, armar el plan, reunir los datos, analizarlos y presentar los resultados. Datos primarios y secundarios. La muestra tiene que parecerse al grupo completo. Segmentación: criterios geográficos, demográficos, psicográficos y de conducta; mercado meta.",
    "minPalabras": 60,
    "modelo": "El subsistema de comercialización se ocupa de ……. Para entender a los clientes hay que distinguir la necesidad, que es ……, del deseo, que es ……, y de la demanda, que aparece cuando ……\n\nUna investigación de mercado tiene cinco etapas: ……. Los datos pueden ser primarios, como ……, o secundarios, como ……. La muestra tiene que ……\n\nSegmentar es ……. Se puede hacer con criterios ……. En mi negocio inventado, los segmentos serían …… y elegiría …… porque ……"
+  },
+  "a5": {
+   "instruccion": "Explicá cómo una organización crea valor para sus clientes y lo planifica: el producto, el precio, la distribución, la comunicación y el plan de marketing. Usá como ejemplo un producto inventado.",
+   "guia": [
+    "¿Qué es el marketing? ¿Qué diferencia hay entre creatividad e innovación?",
+    "¿Cuáles son las capas de un producto y las etapas de su ciclo de vida?",
+    "¿Qué se mira para fijar un precio? ¿Qué tipos de canales de distribución existen?",
+    "¿Cuáles son las cuatro P y por qué tienen que apuntar al mismo segmento?",
+    "¿Qué pasos tiene un plan de marketing? ¿Cómo sería la mezcla de tu producto inventado?"
+   ],
+   "claves": [],
+   "referencia": "Marketing: crear valor para los clientes, comunicarlo y entregarlo para construir relaciones duraderas. Creatividad (pensar cosas nuevas) e innovación (llevarlas a la práctica), según Levitt. Producto básico, real y aumentado. Ciclo de vida: introducción, crecimiento, madurez y declive. Precio: costos, competencia y valor percibido. Canal directo o indirecto, con intermediarios. Cuatro P de McCarthy: producto, precio, plaza y promoción. Plan: analizar, fijar objetivos, elegir segmento y mezcla, actuar y controlar.",
+   "minPalabras": 60,
+   "modelo": "El marketing es ……. La creatividad consiste en ……, mientras que la innovación ……. Un producto tiene tres capas: ……. Sus ventas pasan por cuatro etapas: ……\n\nPara fijar un precio se miran ……. El producto llega al cliente por un canal, que puede ser directo, cuando ……, o indirecto, cuando ……\n\nLas cuatro P son ……. Tienen que combinar porque ……. Todo se ordena en un plan de marketing, que empieza por …… y termina con ……\n\nPor ejemplo, mi producto inventado es ……, para el segmento de ……. Su mezcla sería ……"
   }
  },
  "integracion": {
@@ -183,7 +224,11 @@
    "a2|a3": "Dirigir es una de las cuatro funciones de quien gerencia. ¿Qué habilidades de la clase 2 hacen falta para cumplirla bien?",
    "a1|a4": "Una organización hace una encuesta y descubre que sus clientes quieren un cambio. ¿Qué tiene que ver la cultura organizacional con que ese cambio se haga o no?",
    "a2|a4": "¿En qué se parecen buscar el interés detrás de un pedido (clase 2) y averiguar la necesidad detrás de un deseo (clase 4)?",
-   "a3|a4": "¿Cómo ayuda la investigación de mercado a elegir una estrategia competitiva? Relacioná la segmentación con la estrategia de enfoque."
+   "a3|a4": "¿Cómo ayuda la investigación de mercado a elegir una estrategia competitiva? Relacioná la segmentación con la estrategia de enfoque.",
+   "a1|a5": "Una organización quiere innovar, pero su equipo no se anima a proponer ideas. ¿Qué tienen que ver el liderazgo y la cultura organizacional con la innovación?",
+   "a2|a5": "Un kiosco y quien le lleva los productos discuten cuánto se queda cada uno. ¿Cómo ayuda lo que viste sobre negociación (clase 2) a sostener un canal de distribución (clase 5)?",
+   "a3|a5": "¿Cómo tendrían que ser las cuatro P de un negocio que compite por precio bajo? ¿Y las de uno que elige diferenciarse?",
+   "a4|a5": "¿Por qué conviene investigar el mercado y elegir un segmento antes de decidir las cuatro P?"
   },
   "individual": {
    "a1": [
@@ -205,6 +250,11 @@
     "¿Por qué hay que conocer las necesidades y los deseos antes de decidir qué ofrecer?",
     "¿Cómo ayuda una investigación de mercado a segmentar mejor?",
     "¿Qué puede pasar si la muestra de una encuesta representa a un solo segmento?"
+   ],
+   "a5": [
+    "¿Por qué las cuatro P tienen que decidirse juntas y no de a una?",
+    "¿Cómo cambian las decisiones de precio o de comunicación según la etapa del ciclo de vida del producto?",
+    "¿Por qué conviene cuidar a los clientes que ya se tienen, además de buscar otros nuevos?"
    ]
   },
   "generales": [
@@ -249,6 +299,14 @@
      "Una encuesta de satisfacción de un comercio, un club o una aplicación: qué pregunta y a quiénes.",
      "Una plataforma de música o de series: qué ofrece a grupos con gustos distintos.",
      "Un club del barrio: qué actividades tiene para cada edad u horario."
+    ]
+   },
+   "a5": {
+    "pregunta": "¿Dónde ves, fuera de la escuela, que las cuatro P de un producto apunten al mismo público?",
+    "ideas": [
+     "Un producto del supermercado: qué ofrece, cuánto cuesta frente a otros parecidos, en qué estante está y cómo es su envase.",
+     "Una feria o un emprendimiento de tu localidad: cómo vende y cómo se da a conocer.",
+     "Una publicidad que te haya llamado la atención: a quién le habla y qué promete."
     ]
    }
   }
@@ -378,6 +436,34 @@
    "nivel": "Integradora",
    "pregunta": "¿Qué es segmentar y con qué criterios se hace? ¿Por qué ayuda a responder mejor a las necesidades y los deseos?",
    "orientacion": "Es dividir el mercado en grupos parecidos, con criterios geográficos, demográficos, psicográficos y de conducta. Como cada grupo necesita o desea cosas distintas, la organización puede elegir un mercado meta y pensar una propuesta para esas personas."
+  },
+  {
+   "id": "q-a5-1",
+   "contenido": "a5",
+   "nivel": "Básica",
+   "pregunta": "¿Cuáles son las cuatro P del marketing y qué se decide en cada una?",
+   "orientacion": "Producto: qué se ofrece. Precio: cuánto se cobra. Plaza: dónde y por qué canal se consigue. Promoción: cómo se lo comunica. Las reunió McCarthy en 1960."
+  },
+  {
+   "id": "q-a5-2",
+   "contenido": "a5",
+   "nivel": "Media",
+   "pregunta": "¿Qué diferencia hay entre creatividad e innovación? Da un ejemplo.",
+   "orientacion": "La creatividad es pensar cosas nuevas; la innovación, llevarlas a la práctica con algo que aporte valor. En Paso Propio, imaginar un sellador para la lluvia es creatividad; aplicarlo en las zapatillas, innovación."
+  },
+  {
+   "id": "q-a5-3",
+   "contenido": "a5",
+   "nivel": "Media",
+   "pregunta": "¿Qué tres cosas se miran para fijar un precio? ¿Qué pasa si alguna se deja de lado?",
+   "orientacion": "Los costos, la competencia y el valor percibido. Por debajo del costo se pierde dinero; por encima del valor percibido nadie compra; y sin mirar a la competencia, el precio puede quedar lejos de lo que cobran los demás."
+  },
+  {
+   "id": "q-a5-4",
+   "contenido": "a5",
+   "nivel": "Integradora",
+   "pregunta": "Elegí un segmento y armá una mezcla de marketing para él. ¿Cómo sabrías si el plan funcionó?",
+   "orientacion": "Las cuatro P tienen que apuntar a ese segmento. Para saber si funcionó hace falta un objetivo que se pueda medir, con una cantidad y un plazo, y comparar el resultado con lo planificado. También cuenta si los clientes vuelven."
   }
  ]
 }

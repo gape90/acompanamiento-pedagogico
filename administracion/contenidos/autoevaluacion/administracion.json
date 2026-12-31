@@ -372,6 +372,254 @@
     "correcta": 0,
     "explicacion": "Conocerlos ayuda a saber por qué elegirían a otra organización."
    }
+  ],
+  "a1|a5": [
+   {
+    "tipo": "mc",
+    "pregunta": "En un equipo nadie propone ideas porque \"acá siempre se hizo así\". ¿Qué frena la innovación?",
+    "opciones": [
+     "El precio de los productos",
+     "El canal de distribución que usan",
+     "Un supuesto de la cultura organizacional",
+     "La etapa de madurez"
+    ],
+    "correcta": 2,
+    "explicacion": "Es algo que el equipo da por hecho y nadie discute."
+   },
+   {
+    "tipo": "mc",
+    "pregunta": "¿Qué estilo de liderazgo ayuda más a que surjan ideas de todo el equipo?",
+    "opciones": [
+     "El democrático, porque invita a participar",
+     "El autoritario, porque decide más rápido que los otros",
+     "Ninguno: las ideas no dependen de quien lidera",
+     "El que cambia de producto cada mes"
+    ],
+    "correcta": 0,
+    "explicacion": "Cuando el grupo participa, hay más miradas sobre el mismo problema."
+   },
+   {
+    "tipo": "mc",
+    "pregunta": "Una marca promete trato amable, pero en el local atienden de mala gana. ¿Qué falla?",
+    "opciones": [
+     "El costo es más alto que el precio",
+     "El producto está en la etapa de introducción",
+     "El canal tiene demasiados intermediarios en el medio",
+     "La cultura no acompaña lo que se comunica"
+    ],
+    "correcta": 3,
+    "explicacion": "Lo que se promete afuera lo cumple el equipo, adentro."
+   },
+   {
+    "tipo": "mc",
+    "pregunta": "Alguien del equipo es nuevo y tiene que lanzar una publicación. Según el liderazgo situacional, ¿qué conviene?",
+    "opciones": [
+     "Delegarle todo desde el primer día",
+     "Darle indicaciones claras y acompañar",
+     "Esperar a que aprenda sin ayuda de nadie",
+     "Quitarle la tarea"
+    ],
+    "correcta": 1,
+    "explicacion": "Quien recién empieza necesita más guía."
+   },
+   {
+    "tipo": "mc",
+    "pregunta": "¿Qué tiene en común el sentido de pertenencia con las relaciones duraderas con clientes?",
+    "opciones": [
+     "Los dos dependen solo del dinero",
+     "Los dos aparecen el primer día",
+     "Los dos hacen que alguien quiera quedarse",
+     "Los dos se consiguen con una sola publicidad bien hecha"
+    ],
+    "correcta": 2,
+    "explicacion": "En un caso es quien trabaja; en el otro, quien compra."
+   }
+  ],
+  "a2|a5": [
+   {
+    "tipo": "mc",
+    "pregunta": "Un kiosco pide quedarse con más dinero por cada alfajor. ¿Cómo conviene negociar?",
+    "opciones": [
+     "Aceptar todo para no discutir",
+     "Averiguar qué necesita y buscar una salida que sirva a ambos",
+     "Dejar de venderle ese mismo día, sin dar explicaciones",
+     "Subir el precio sin avisarle"
+    ],
+    "correcta": 1,
+    "explicacion": "El vínculo con un intermediario se sostiene si ambos ganan."
+   },
+   {
+    "tipo": "mc",
+    "pregunta": "En un anuncio aparecen palabras que el público no entiende. En la comunicación, eso es…",
+    "opciones": [
+     "un ruido que tapa el mensaje",
+     "una forma de empoderamiento",
+     "una negociación por intereses",
+     "un canal directo de venta"
+    ],
+    "correcta": 0,
+    "explicacion": "El mensaje no llega como se pensó."
+   },
+   {
+    "tipo": "mc",
+    "pregunta": "¿Cómo ayuda la diversidad de un equipo a crear productos?",
+    "opciones": [
+     "Evita tener que preguntarles a los clientes",
+     "Hace que todas las personas piensen lo mismo",
+     "Reduce los costos de cada producto que se fabrica",
+     "Suma miradas distintas sobre lo que hace falta"
+    ],
+    "correcta": 3,
+    "explicacion": "Personas distintas notan necesidades distintas."
+   },
+   {
+    "tipo": "mc",
+    "pregunta": "Quien atiende puede resolver un cambio sin pedir permiso. ¿Qué dos ideas se unen?",
+    "opciones": [
+     "Coaching y ciclo de vida",
+     "Conflicto y precio bajo",
+     "Empoderamiento y cuidado del cliente",
+     "Diversidad y canal de distribución largo"
+    ],
+    "correcta": 2,
+    "explicacion": "El equipo tiene poder de decisión y el cliente recibe una respuesta rápida."
+   },
+   {
+    "tipo": "mc",
+    "pregunta": "En la venta personal, ¿qué habilidad de la clase 2 es la más útil?",
+    "opciones": [
+     "Escuchar con atención lo que pide el cliente",
+     "Hablar sin pausas para no perder la venta",
+     "Repetir el mismo discurso con todos los clientes",
+     "Evitar las preguntas"
+    ],
+    "correcta": 0,
+    "explicacion": "Escuchar permite ofrecer algo que le sirva."
+   }
+  ],
+  "a3|a5": [
+   {
+    "tipo": "mc",
+    "pregunta": "Un negocio compite por ser el más barato. ¿Qué tiene que cuidar sobre todo?",
+    "opciones": [
+     "Que su envase sea el más lujoso",
+     "Que sus costos sean bajos",
+     "Que haya un solo cliente por día",
+     "Que nadie conozca sus precios hasta entrar al local"
+    ],
+    "correcta": 1,
+    "explicacion": "Si los costos suben, no puede sostener un precio bajo."
+   },
+   {
+    "tipo": "mc",
+    "pregunta": "Una marca se diferencia por hacer todo a mano. ¿Qué P lo muestra con más claridad?",
+    "opciones": [
+     "La plaza",
+     "El presupuesto",
+     "El producto",
+     "El segmento"
+    ],
+    "correcta": 2,
+    "explicacion": "Lo que la distingue está en cómo es lo que ofrece."
+   },
+   {
+    "tipo": "mc",
+    "pregunta": "¿Qué parte del plan de marketing se parece más al análisis FODA?",
+    "opciones": [
+     "Analizar la situación al comienzo",
+     "Publicar el primer anuncio",
+     "Medir los resultados al terminar cada mes",
+     "Fijar el precio de lanzamiento"
+    ],
+    "correcta": 0,
+    "explicacion": "Las dos miran dónde está parada la organización."
+   },
+   {
+    "tipo": "mc",
+    "pregunta": "El ciclo de la función gerencial y el plan de marketing terminan igual. ¿Cómo?",
+    "opciones": [
+     "Con una publicidad en redes",
+     "Con la elección de un segmento",
+     "Con el cambio de todo el equipo",
+     "Con el control de los resultados"
+    ],
+    "correcta": 3,
+    "explicacion": "Se compara lo logrado con lo planificado y se corrige."
+   },
+   {
+    "tipo": "mc",
+    "pregunta": "Un negocio elige la estrategia de enfoque. ¿Cómo será su mezcla de marketing?",
+    "opciones": [
+     "Pensada para que le guste a todo el mundo",
+     "Igual a la del competidor más grande",
+     "Pensada para un segmento en particular",
+     "Sin precio, para no dejar a nadie afuera de la propuesta"
+    ],
+    "correcta": 2,
+    "explicacion": "El enfoque concentra la propuesta en un grupo."
+   }
+  ],
+  "a4|a5": [
+   {
+    "tipo": "mc",
+    "pregunta": "¿Qué conviene hacer antes de decidir las cuatro P?",
+    "opciones": [
+     "Contratar a una distribuidora grande",
+     "Conocer al segmento al que se le quiere hablar",
+     "Fijar el precio más alto de la zona y esperar",
+     "Copiar la mezcla de otro negocio"
+    ],
+    "correcta": 1,
+    "explicacion": "Las cuatro P responden a lo que ese grupo necesita."
+   },
+   {
+    "tipo": "mc",
+    "pregunta": "Una encuesta muestra que el público compra desde el celular. ¿Qué P cambia primero?",
+    "opciones": [
+     "La plaza",
+     "El costo",
+     "La madurez",
+     "El producto básico"
+    ],
+    "correcta": 0,
+    "explicacion": "Ese dato dice dónde quiere comprar el cliente."
+   },
+   {
+    "tipo": "mc",
+    "pregunta": "¿Cómo se averigua el valor percibido de un producto nuevo?",
+    "opciones": [
+     "Sumando todos los costos",
+     "Mirando la fecha de lanzamiento",
+     "Contando los intermediarios que tiene el canal",
+     "Investigando qué opinan los posibles clientes"
+    ],
+    "correcta": 3,
+    "explicacion": "Es lo que el cliente cree que vale: hay que preguntarle u observarlo."
+   },
+   {
+    "tipo": "mc",
+    "pregunta": "Dos segmentos quieren cosas distintas de la misma panadería. ¿Qué puede hacer?",
+    "opciones": [
+     "Una mezcla de marketing para cada uno",
+     "Una sola mezcla, a mitad de camino entre los dos",
+     "Dejar de investigar, porque los datos se contradicen",
+     "Atender solo a quien llegue primero"
+    ],
+    "correcta": 0,
+    "explicacion": "Cada grupo puede necesitar un producto, un precio o un mensaje distintos."
+   },
+   {
+    "tipo": "mc",
+    "pregunta": "Tener hambre a la salida de la escuela es una necesidad. ¿Qué es la caja para compartir de Miga?",
+    "opciones": [
+     "Un dato secundario",
+     "Una muestra del barrio",
+     "Un producto que responde a ella",
+     "Un segmento de estudiantes con poco dinero"
+    ],
+    "correcta": 2,
+    "explicacion": "El producto se crea para responder a una necesidad o un deseo."
+   }
   ]
  },
  "individual": {
@@ -681,6 +929,80 @@
     ],
     "correcta": 2,
     "explicacion": "Lo reúne por primera vez y muestra cómo usan el club."
+   }
+  ],
+  "a5": [
+   {
+    "tipo": "mc",
+    "pregunta": "Un producto pasó su mejor momento y sus ventas bajan. ¿Qué decisión tiene más sentido?",
+    "opciones": [
+     "Subir el precio para compensar lo que no se vende",
+     "Renovarlo, reemplazarlo o dejar de ofrecerlo",
+     "Explicar de qué se trata, porque nadie lo conoce todavía",
+     "Mantener todo igual y esperar"
+    ],
+    "correcta": 1,
+    "explicacion": "Son las opciones típicas de la etapa de declive."
+   },
+   {
+    "tipo": "mc",
+    "pregunta": "Un producto muy bueno se vende poco porque casi nadie sabe que existe. ¿Qué P hay que revisar?",
+    "opciones": [
+     "El producto",
+     "El precio",
+     "La plaza",
+     "La promoción"
+    ],
+    "correcta": 3,
+    "explicacion": "La promoción se ocupa de que el producto se conozca."
+   },
+   {
+    "tipo": "mc",
+    "pregunta": "Una marca de ropa cara abre un puesto junto a tiendas de ofertas. ¿Qué problema tiene?",
+    "opciones": [
+     "La plaza no combina con el precio ni con su público",
+     "El producto está en la etapa de introducción",
+     "El canal tiene demasiados intermediarios para esa ropa",
+     "Ninguno, porque lo que importa es vender"
+    ],
+    "correcta": 0,
+    "explicacion": "Las cuatro P tienen que apuntar al mismo segmento."
+   },
+   {
+    "tipo": "mc",
+    "pregunta": "¿Qué idea se convirtió en innovación?",
+    "opciones": [
+     "Una app que alguien imaginó y nunca hizo",
+     "Un parlante para la suela que nadie necesita",
+     "Un envase que se vuelve a cargar y ya usan los clientes",
+     "Una lista con cien ideas originales pegada en una pared"
+    ],
+    "correcta": 2,
+    "explicacion": "Se llevó a la práctica y le sirve a alguien."
+   },
+   {
+    "tipo": "mc",
+    "pregunta": "Un taller vende por su cuenta y también en tres comercios. ¿Qué canales usa?",
+    "opciones": [
+     "Dos canales directos",
+     "Uno directo y otro indirecto",
+     "Dos canales indirectos y uno largo",
+     "Ninguno, porque es un taller"
+    ],
+    "correcta": 1,
+    "explicacion": "Cuando vende por su cuenta es directo; en los comercios hay un intermediario."
+   },
+   {
+    "tipo": "mc",
+    "pregunta": "El plan de marketing se cumplió, pero las ventas no subieron. ¿Qué paso ayuda a entender por qué?",
+    "opciones": [
+     "El control: medir y comparar con el objetivo",
+     "La publicidad: hacer más avisos que antes",
+     "El presupuesto: gastar todo lo que quedaba disponible",
+     "El segmento: venderle a todo el mundo"
+    ],
+    "correcta": 0,
+    "explicacion": "Medir permite corregir y armar mejor el plan siguiente."
    }
   ]
  }
