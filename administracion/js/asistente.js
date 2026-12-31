@@ -116,6 +116,51 @@ const SALUDOS = new Set(['hola', 'holaa', 'buenas', 'buen dia', 'buenos dias', '
 const AYUDA = new Set(['ayuda', 'ayudame', 'help', 'no entiendo', 'no entiendo nada', 'no se', 'no se nada', 'no entendi', 'no entendi nada', 'socorro']);
 const GRACIAS = new Set(['gracias', 'muchas gracias', 'genial', 'ok', 'dale', 'listo', 'perfecto', 'buenisimo']);
 
+
+// Pantallas de poca altura (celular en horizontal o con el teclado abierto): el texto ocupa casi todo el asistente.
+// Los estilos viajan con el panel, porque dentro de Moodle este se coloca sobre la página del aula.
+const ESTILOS_BAJA = `
+.tv-asist .asist-panel{overscroll-behavior:contain}
+.tv-asist .asist-log{overscroll-behavior:contain;-webkit-overflow-scrolling:touch;min-height:0}
+@media (max-height:520px) and (min-width:561px){
+  .tv-asist .asist-panel{display:grid;grid-template:auto auto minmax(0,1fr) auto / minmax(200px,31%) minmax(0,1fr);top:6px;bottom:6px;height:auto;right:var(--asist-der,8px);width:min(780px,calc(100vw - var(--asist-der,8px) - 8px));border-radius:16px}
+  .tv-asist .asist-panel[hidden]{display:none}
+  .tv-asist .asist-cab{grid-area:1/1;padding:8px 12px;align-items:center;font-size:.95rem;line-height:1.25}
+  .tv-asist .asist-cab small{display:none}
+  .tv-asist .asist-x{flex:none;width:36px;height:36px}
+  .tv-asist .asist-modos{grid-area:2/1;flex-direction:column;padding:8px 10px;border-bottom:0}
+  .tv-asist .asist-modos button{flex:none}
+  .tv-asist .asist-panel>.asist-form{grid-area:4/1;padding:8px 10px;gap:5px}
+  .tv-asist .asist-form input{padding:9px 8px}
+  .tv-asist .asist-form button{padding:9px 10px}
+  .tv-asist .asist-log{grid-area:1/2/-1/3;padding:10px 12px;border-left:1px solid var(--lavanda-2)}
+  .tv-asist .asist-guia{grid-area:1/2/-1/3;align-self:start;z-index:1}
+  .tv-asist .asist-panel.con-modo .asist-guia{display:none}
+}
+@media (max-height:520px) and (max-width:560px){
+  .tv-asist .asist-panel{height:auto;top:6px;bottom:0}
+  .tv-asist .asist-cab{padding:7px 12px;align-items:center}
+  .tv-asist .asist-cab small,.tv-asist .asist-panel.con-modo .asist-guia{display:none}
+  .tv-asist .asist-modos{padding:6px 10px}
+  .tv-asist .asist-modos button{padding:6px 8px}
+  .tv-asist .asist-panel>.asist-form{padding:7px 10px}
+}
+@media (max-height:230px) and (min-width:561px){.tv-asist .asist-panel.con-modo .asist-modos{display:none}}
+`;
+// Con el dedo o la rueda sobre el asistente se mueve su texto, nunca la página de atrás.
+function soloElAsistente(panel, log) {
+  const cede = (blanco, dy) => log.contains(blanco) && log.scrollHeight > log.clientHeight + 1
+    && (dy > 0 ? log.scrollTop + log.clientHeight < log.scrollHeight - 1 : log.scrollTop > 0);
+  let y = 0;
+  panel.addEventListener('touchstart', e => { y = e.touches[0].clientY; }, { passive: true });
+  panel.addEventListener('touchmove', e => {
+    if (e.touches.length > 1 || !e.cancelable) return;
+    const dy = y - e.touches[0].clientY; y = e.touches[0].clientY;
+    if (dy && !cede(e.target, dy)) e.preventDefault();
+  }, { passive: false });
+  panel.addEventListener('wheel', e => { if (!e.ctrlKey && e.deltaY && !cede(e.target, e.deltaY)) e.preventDefault(); }, { passive: false });
+}
+
 // ---------- Interfaz ----------
 export async function montarAsistente() {
   let datos, catalogo;
@@ -142,18 +187,20 @@ export async function montarAsistente() {
       <button type="button" data-modo="palabra" aria-pressed="false">Entender una palabra</button>
       <button type="button" data-modo="tema" aria-pressed="false">Repasar un tema</button>
     </div>
-    <p class="asist-guia">¡Hola! Elegí una de las dos opciones de arriba para empezar: <b>entender una palabra</b> o <b>repasar un tema</b> de lo que estás viendo.</p>
+    <p class="asist-guia">¡Hola! Elegí una de las dos opciones para empezar: <b>entender una palabra</b> o <b>repasar un tema</b> de lo que estás viendo.</p>
     <div class="asist-log" aria-live="polite"></div>
-    <form class="asist-form" autocomplete="off"><input type="text" maxlength="80" disabled placeholder="Primero elegí una opción de arriba" aria-label="Escribí la palabra"><button type="submit" disabled>Buscar</button></form>`;
+    <form class="asist-form" autocomplete="off"><input type="text" maxlength="80" disabled placeholder="Primero elegí una opción" aria-label="Escribí la palabra"><button type="submit" disabled>Buscar</button></form>`;
   // Dentro de Moodle (una sola barra), el asistente se coloca sobre la página del aula: así queda realmente fijo
   // al desplazarse, sin reacomodarse. En cualquier otro caso, va en esta misma página.
   const raiz = document.createElement('div'); raiz.className = 'tv-asist'; raiz.append(boton, panel);
+  const estilos = document.createElement('style'); estilos.textContent = ESTILOS_BAJA; raiz.prepend(estilos);
   let destino = document.body;
   try { const m = window.parent !== window ? window.parent.TV : null; const d = m && m.altoAuto && m.capaFlotante ? m.capaFlotante() : null; if (d && d.body) destino = d.body; } catch {}
   destino.appendChild(raiz);
   if (destino !== document.body) addEventListener('pagehide', () => raiz.remove());
   const log = panel.querySelector('.asist-log'), input = panel.querySelector('input'), enviar = panel.querySelector('.asist-form button');
   let modo = '', ultimaNoEncontrada = '';
+  soloElAsistente(panel, log);
 
   const abrir = () => { panel.hidden = false; boton.setAttribute('aria-expanded', 'true'); setTimeout(() => (input.disabled ? panel.querySelector('.asist-modos button').focus() : input.focus()), 30); };
   const cerrar = () => { panel.hidden = true; boton.setAttribute('aria-expanded', 'false'); boton.focus(); };
@@ -177,7 +224,7 @@ export async function montarAsistente() {
 
   // --- modos ---
   function elegirModo(m) {
-    modo = m; ultimaNoEncontrada = '';
+    modo = m; ultimaNoEncontrada = ''; panel.classList.add('con-modo');
     panel.querySelectorAll('.asist-modos button').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.modo === m)));
     const escribe = m === 'palabra';
     input.disabled = !escribe; enviar.disabled = !escribe;
