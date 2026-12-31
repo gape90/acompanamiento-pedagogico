@@ -1,7 +1,7 @@
 {
  "descripcion": "Contenido del asistente de Administración (sin IA). Revisar con docente de Administración antes de usar con estudiantes.",
  "materia": "Administración",
- "ejemplos": "\"liderazgo\", \"negociación\" o \"comunicación asertiva\"",
+ "ejemplos": "\"liderazgo\", \"negociación\" o \"estrategia\"",
  "palabras": [
   {
    "palabra": "Autoridad",
@@ -315,6 +315,154 @@
    "formas": [
     "escuchar activamente"
    ]
+  },
+  {
+   "palabra": "Función gerencial",
+   "definicion": "Tarea de conducir una organización hacia sus objetivos. Incluye planificar, organizar, dirigir y controlar.",
+   "formas": [
+    "gerencia",
+    "gerenciar",
+    "gerente",
+    "gerencial"
+   ]
+  },
+  {
+   "palabra": "Planificar",
+   "definicion": "Fijar objetivos y decidir cómo alcanzarlos.",
+   "formas": [
+    "planificacion",
+    "plan"
+   ]
+  },
+  {
+   "palabra": "Organizar",
+   "definicion": "Repartir las tareas y los recursos: quién hace qué, cuándo y con qué.",
+   "formas": [
+    "organizacion del trabajo"
+   ]
+  },
+  {
+   "palabra": "Controlar",
+   "definicion": "Comparar lo que pasó con lo planeado, para corregir a tiempo.",
+   "formas": [
+    "control"
+   ]
+  },
+  {
+   "palabra": "Objetivo",
+   "definicion": "Lo que una organización se propone lograr.",
+   "formas": [
+    "objetivos",
+    "meta de la organizacion"
+   ]
+  },
+  {
+   "palabra": "Estrategia",
+   "definicion": "Camino que elige una organización para llegar a la posición que quiere ocupar.",
+   "formas": [
+    "estrategias",
+    "estrategia competitiva",
+    "estrategias competitivas"
+   ]
+  },
+  {
+   "palabra": "Entorno",
+   "definicion": "Todo lo que rodea a una organización e influye en ella.",
+   "formas": [
+    "entornos"
+   ]
+  },
+  {
+   "palabra": "Microentorno",
+   "definicion": "Parte más cercana del entorno: clientes, proveedores y competidores.",
+   "formas": [
+    "micro entorno"
+   ]
+  },
+  {
+   "palabra": "Macroentorno",
+   "definicion": "Parte más general del entorno: leyes, economía, costumbres y tecnología. Afecta a todos los negocios a la vez.",
+   "formas": [
+    "macro entorno"
+   ]
+  },
+  {
+   "palabra": "Cinco fuerzas",
+   "definicion": "Lo que presiona a un negocio según Porter: competidores, clientes, proveedores, nuevos competidores y productos sustitutos.",
+   "formas": [
+    "cinco fuerzas de porter",
+    "fuerzas",
+    "porter"
+   ]
+  },
+  {
+   "palabra": "Proveedor",
+   "definicion": "Quien le vende a la organización lo que necesita para trabajar.",
+   "formas": [
+    "proveedores",
+    "proveedora"
+   ]
+  },
+  {
+   "palabra": "Competidor",
+   "definicion": "Negocio que busca a los mismos clientes con un producto parecido.",
+   "formas": [
+    "competidores",
+    "competencia"
+   ]
+  },
+  {
+   "palabra": "Sustituto",
+   "definicion": "Producto distinto que resuelve la misma necesidad.",
+   "formas": [
+    "sustitutos",
+    "producto sustituto"
+   ]
+  },
+  {
+   "palabra": "FODA",
+   "definicion": "Tablero que ordena las fortalezas y debilidades (de adentro) y las oportunidades y amenazas (de afuera).",
+   "formas": [
+    "foda",
+    "fortaleza",
+    "fortalezas",
+    "debilidad",
+    "debilidades",
+    "oportunidad",
+    "oportunidades",
+    "amenaza",
+    "amenazas"
+   ]
+  },
+  {
+   "palabra": "Liderazgo en costos",
+   "definicion": "Estrategia de gastar menos que los demás para poder vender más barato.",
+   "formas": [
+    "costos",
+    "costo"
+   ]
+  },
+  {
+   "palabra": "Diferenciación",
+   "definicion": "Estrategia de ofrecer algo distinto que el público valora.",
+   "formas": [
+    "diferenciacion",
+    "diferenciarse"
+   ]
+  },
+  {
+   "palabra": "Enfoque",
+   "definicion": "Estrategia de dedicarse a un grupo particular de clientes y atenderlo mejor que nadie.",
+   "formas": [
+    "enfocarse"
+   ]
+  },
+  {
+   "palabra": "Estructura",
+   "definicion": "Manera en que se reparten las tareas, se decide y se coordina el trabajo en una organización.",
+   "formas": [
+    "estructura organizacional"
+   ]
   }
  ],
  "temas": [
@@ -544,6 +692,125 @@
     "agresiva",
     "escucha activa",
     "escuchar"
+   ],
+   "parte": "Parte 3"
+  },
+  {
+   "id": "t-a3-1",
+   "clase": "adm-4-03",
+   "capsula": "c1",
+   "boton": "Las cuatro funciones de quien gerencia",
+   "otra_manera": "Pensá en cuatro preguntas. ¿A dónde vamos? Es planificar. ¿Quién hace qué? Es organizar. ¿Cómo acompaño al equipo? Es dirigir. ¿Salió como esperábamos? Es controlar. Y con esa última respuesta se vuelve a la primera.",
+   "vida_real": "Para organizar un viaje de estudios se elige el destino, se reparten las tareas, se acompaña al grupo y al final se revisa qué se puede mejorar.",
+   "claves": [
+    "planificar",
+    "organizar",
+    "dirigir",
+    "controlar",
+    "funciones",
+    "fayol",
+    "gerencia",
+    "ciclo"
+   ],
+   "parte": "Parte 1"
+  },
+  {
+   "id": "t-a3-2",
+   "clase": "adm-4-03",
+   "capsula": "c1",
+   "boton": "Posición y estrategia",
+   "otra_manera": "La posición es el lugar que una organización quiere ocupar en la cabeza de sus clientes. La estrategia es el camino para llegar ahí.",
+   "vida_real": "Un club puede querer ser conocido como el que mejor forma a los más chicos. Para eso elige invertir en entrenadores de las categorías menores.",
+   "claves": [
+    "posicion",
+    "estrategia",
+    "objetivo"
+   ],
+   "parte": "Parte 1"
+  },
+  {
+   "id": "t-a3-3",
+   "clase": "adm-4-03",
+   "capsula": "c2",
+   "boton": "Las cinco fuerzas de Porter",
+   "otra_manera": "Son cinco preguntas sobre un negocio: ¿quién vende lo mismo?, ¿quién me compra?, ¿quién me vende lo que necesito?, ¿quién podría abrir algo parecido? y ¿qué otra cosa podrían elegir en lugar de lo mío?",
+   "vida_real": "Un cine compite con otros cines, pero también con las películas que se ven en casa: ese es un sustituto.",
+   "claves": [
+    "cinco fuerzas",
+    "porter",
+    "fuerzas",
+    "competidores",
+    "clientes",
+    "proveedores",
+    "sustitutos",
+    "nuevos competidores"
+   ],
+   "parte": "Parte 2"
+  },
+  {
+   "id": "t-a3-4",
+   "clase": "adm-4-03",
+   "capsula": "c2",
+   "boton": "El macroentorno",
+   "otra_manera": "Es lo que les pasa a todos los negocios a la vez, sin que ninguno lo pueda cambiar solo: normas, precios, costumbres y tecnología.",
+   "vida_real": "Cuando cambian los horarios permitidos para abrir, cambian para todos los comercios de la ciudad.",
+   "claves": [
+    "macroentorno",
+    "microentorno",
+    "entorno",
+    "factores",
+    "politico",
+    "economico",
+    "social",
+    "tecnologico"
+   ],
+   "parte": "Parte 2"
+  },
+  {
+   "id": "t-a3-5",
+   "clase": "adm-4-03",
+   "capsula": "c2",
+   "boton": "El FODA",
+   "otra_manera": "Hacete dos preguntas sobre cada situación. ¿Es de adentro o de afuera? ¿Ayuda o complica? De adentro y ayuda: fortaleza. De adentro y complica: debilidad. De afuera y ayuda: oportunidad. De afuera y complica: amenaza.",
+   "vida_real": "Para un grupo de música, tocar muy bien es una fortaleza; que abra un lugar nuevo para recitales, una oportunidad.",
+   "claves": [
+    "foda",
+    "fortalezas",
+    "oportunidades",
+    "debilidades",
+    "amenazas"
+   ],
+   "parte": "Parte 2"
+  },
+  {
+   "id": "t-a3-6",
+   "clase": "adm-4-03",
+   "capsula": "c3",
+   "boton": "Las tres estrategias competitivas",
+   "otra_manera": "Preguntate por qué la gente elige ese negocio. Si es por el precio, busca liderazgo en costos. Si es porque ofrece algo que nadie más tiene, se diferencia. Si es porque atiende a un grupo particular, hace enfoque.",
+   "vida_real": "Una librería dedicada solo a historietas usa el enfoque.",
+   "claves": [
+    "costos",
+    "diferenciacion",
+    "enfoque",
+    "estrategias",
+    "estrategia competitiva",
+    "atrapada en el medio"
+   ],
+   "parte": "Parte 3"
+  },
+  {
+   "id": "t-a3-7",
+   "clase": "adm-4-03",
+   "capsula": "c3",
+   "boton": "Estrategia, estructura y cultura",
+   "otra_manera": "La estrategia dice a dónde ir. La estructura es cómo está armado el equipo para llegar. La cultura es lo que el equipo valora mientras lo hace. Si una empuja para otro lado, cuesta avanzar.",
+   "vida_real": "Un grupo que quiere entregar un trabajo original, pero no deja que nadie proponga ideas, tiene la estrategia y la cultura en contra.",
+   "claves": [
+    "estructura",
+    "cultura",
+    "encajan",
+    "sostener"
    ],
    "parte": "Parte 3"
   }

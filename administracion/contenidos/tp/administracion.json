@@ -56,6 +56,30 @@
    "retroalimentacion",
    "asertiva",
    "escucha activa"
+  ],
+  "a3": [
+   "planificar",
+   "organizar",
+   "dirigir",
+   "controlar",
+   "fayol",
+   "entorno",
+   "microentorno",
+   "macroentorno",
+   "cinco fuerzas",
+   "porter",
+   "sustitutos",
+   "proveedores",
+   "foda",
+   "fortalezas",
+   "oportunidades",
+   "debilidades",
+   "amenazas",
+   "costos",
+   "diferenciacion",
+   "enfoque",
+   "estructura",
+   "cultura"
   ]
  },
  "portada": {
@@ -74,10 +98,10 @@
   "a1": {
    "instruccion": "Explicá qué es el liderazgo y cómo se relaciona con la cultura de una organización. Contá la diferencia entre autoridad y liderazgo, los estilos de liderazgo que estudiaste y los tres niveles de la cultura, con ejemplos de una organización inventada.",
    "guia": [
-    "¿En qué se diferencian la autoridad y el liderazgo? Dá un ejemplo de cada una.",
+    "¿En qué se diferencian la autoridad y el liderazgo? Da un ejemplo de cada una.",
     "¿Cómo son los estilos autoritario, democrático y liberal? ¿Qué pasaba en cada grupo del estudio de Lewin cuando quien coordinaba salía de la sala?",
     "¿Qué propone el liderazgo situacional? ¿Qué dos cosas se miran para elegir entre dirigir, entrenar, apoyar y delegar?",
-    "¿Cuáles son los tres niveles de la cultura organizacional? Dá un ejemplo de cada uno en tu organización inventada.",
+    "¿Cuáles son los tres niveles de la cultura organizacional? Da un ejemplo de cada uno en tu organización inventada.",
     "¿Qué tiene que ver quien lidera con la cultura y con el sentido de pertenencia?"
    ],
    "claves": [],
@@ -98,13 +122,29 @@
    "referencia": "Cinco maneras de enfrentar un conflicto: competir, acomodarse, evitar, transigir y colaborar. Posición (lo que se pide) e interés (para qué se pide), según Fisher y Ury. Coaching: acompañar con preguntas; modelo GROW: meta, realidad, opciones y voluntad. Empoderar: autoridad para decidir con información, recursos y confianza, de a poco. Gestionar la diversidad: condiciones para que todas las personas participen. Comunicación: emisor, mensaje, canal, receptor, retroalimentación y ruido; forma asertiva y escucha activa.",
    "minPalabras": 60,
    "modelo": "Hoy, quien conduce un equipo necesita habilidades como ……. Cuando aparece un conflicto, se lo puede enfrentar de cinco maneras: ……. Para negociar conviene distinguir la posición, que es ……, del interés, que es ……. Por ejemplo, en ……\n\nEl coaching es ……. El modelo GROW tiene cuatro etapas: ……. Empoderar es ……, y se hace de a poco porque ……\n\nGestionar la diversidad es ……. En la comunicación intervienen ……, y el ruido puede ……. Un mensaje asertivo tiene ……"
+  },
+  "a3": {
+   "instruccion": "Explicá qué hace quien gerencia, cómo se analiza el entorno de una organización y qué estrategias puede elegir para competir. Usá como ejemplo un negocio inventado y su FODA.",
+   "guia": [
+    "¿Qué es la función gerencial y qué se hace en cada una de sus cuatro funciones?",
+    "¿Qué diferencia hay entre el microentorno y el macroentorno?",
+    "¿Cuáles son las cinco fuerzas de Porter? Da un ejemplo de cada una.",
+    "¿Para qué sirve el FODA y cómo quedaría el de tu negocio inventado?",
+    "¿Cuáles son las tres estrategias competitivas? ¿Cuál elegirías y qué estructura y cultura la sostendrían?"
+   ],
+   "claves": [],
+   "referencia": "Función gerencial: planificar, organizar, dirigir y controlar, en un ciclo. Entorno: microentorno (cinco fuerzas: competidores, clientes, proveedores, nuevos competidores y sustitutos) y macroentorno (factores político-legal, económico, social y tecnológico). FODA: fortalezas y debilidades de adentro; oportunidades y amenazas de afuera. Estrategias de Porter: liderazgo en costos, diferenciación y enfoque. La estructura y la cultura tienen que sostener la estrategia.",
+   "minPalabras": 60,
+   "modelo": "La función gerencial consiste en ……. Se cumple con cuatro funciones: ……. Forman un ciclo porque ……\n\nPara decidir, quien gerencia mira el entorno. El microentorno incluye …… y se analiza con ……. El macroentorno incluye …… Con el FODA se ordena ……. En mi negocio inventado, por ejemplo, ……\n\nLas estrategias competitivas son ……. Para mi negocio elegiría ……, porque ……. Para sostenerla, el trabajo se organizaría …… y el equipo valoraría ……"
   }
  },
  "integracion": {
   "intro": "Integrar es mostrar que los temas se conectan: unos explican a otros, se parecen o se complementan. Las preguntas de abajo relacionan **solo los contenidos que elegiste**.",
   "intro_uno": "Elegiste un solo contenido. Integrar, en este caso, es mostrar cómo se conectan sus partes: qué explica qué.",
   "pares": {
-   "a1|a2": "¿Qué estilo de liderazgo de la clase 1 se parece más al coaching y al empoderamiento? ¿Y en qué se diferencia empoderar del estilo liberal?"
+   "a1|a2": "¿Qué estilo de liderazgo de la clase 1 se parece más al coaching y al empoderamiento? ¿Y en qué se diferencia empoderar del estilo liberal?",
+   "a1|a3": "En la clase 1 viste la cultura organizacional. ¿Por qué una estrategia puede fallar si la cultura del equipo no la acompaña?",
+   "a2|a3": "Dirigir es una de las cuatro funciones de quien gerencia. ¿Qué habilidades de la clase 2 hacen falta para cumplirla bien?"
   },
   "individual": {
    "a1": [
@@ -116,6 +156,11 @@
     "¿Qué tienen en común negociar por intereses y escuchar activamente a otra persona?",
     "¿Por qué el coaching y el empoderamiento ayudan a que las personas de un equipo crezcan?",
     "¿Cómo puede una buena comunicación evitar que un conflicto se agrave en un equipo diverso?"
+   ],
+   "a3": [
+    "¿Por qué conviene analizar el entorno antes de elegir una estrategia?",
+    "¿Qué relación hay entre controlar, la cuarta función, y volver a armar el FODA cada tanto?",
+    "¿Cómo ayudan la estructura y la cultura a que una estrategia funcione?"
    ]
   },
   "generales": [
@@ -145,6 +190,14 @@
      "Un equipo deportivo o de un comercio: cómo acompaña quien lo coordina y cuánto deja decidir a cada integrante.",
      "Una película o una serie donde dos personajes resuelven un conflicto conversando."
     ]
+   },
+   "a3": {
+    "pregunta": "¿Qué negocio u organización conocés que se destaque por su precio, por ofrecer algo distinto o por atender a un grupo particular?",
+    "ideas": [
+     "Un comercio del barrio: por qué lo elige la gente y con quiénes compite.",
+     "Una plataforma de videojuegos, música o series: qué la hace distinta y qué sustitutos tiene.",
+     "Un club o un grupo que tuvo que adaptarse a un cambio de su entorno."
+    ]
    }
   }
  },
@@ -166,7 +219,7 @@
    "id": "q-a1-1",
    "contenido": "a1",
    "nivel": "Básica",
-   "pregunta": "¿En qué se diferencian la autoridad y el liderazgo? Dá un ejemplo.",
+   "pregunta": "¿En qué se diferencian la autoridad y el liderazgo? Da un ejemplo.",
    "orientacion": "La autoridad viene del cargo: es el derecho a tomar ciertas decisiones. El liderazgo es la capacidad de influir para que las personas quieran trabajar por un objetivo común. Se puede tener una sin la otra: una capitana puede armar la lista por su cargo, y un compañero sin cargo puede lograr que el equipo lo escuche."
   },
   {
@@ -217,6 +270,34 @@
    "nivel": "Integradora",
    "pregunta": "¿Por qué un mensaje asertivo y la escucha activa ayudan a resolver un conflicto en un equipo?",
    "orientacion": "El mensaje asertivo dice con claridad el hecho, cómo afecta y qué se propone, sin callarse ni atacar. La escucha activa permite conocer la razón de la otra persona, es decir, su interés. Con eso se puede buscar un acuerdo que sirva a las dos partes, como en la negociación por intereses."
+  },
+  {
+   "id": "q-a3-1",
+   "contenido": "a3",
+   "nivel": "Básica",
+   "pregunta": "¿Cuáles son las cuatro funciones de quien gerencia? Explicalas con un ejemplo.",
+   "orientacion": "Planificar (fijar objetivos y cómo alcanzarlos), organizar (repartir tareas y recursos), dirigir (conducir y acompañar a las personas) y controlar (comparar lo que pasó con lo planeado). Forman un ciclo: lo que se aprende al controlar sirve para planificar mejor."
+  },
+  {
+   "id": "q-a3-2",
+   "contenido": "a3",
+   "nivel": "Media",
+   "pregunta": "¿Cuáles son las cinco fuerzas de Porter? Da un ejemplo de producto sustituto.",
+   "orientacion": "La rivalidad entre competidores, el poder de los clientes, el poder de los proveedores, la amenaza de nuevos competidores y la amenaza de productos sustitutos. Un sustituto es un producto distinto que resuelve la misma necesidad: por ejemplo, un sándwich en lugar de una hamburguesa."
+  },
+  {
+   "id": "q-a3-3",
+   "contenido": "a3",
+   "nivel": "Media",
+   "pregunta": "¿Cómo se arma un FODA? ¿Qué diferencia hay entre una debilidad y una amenaza?",
+   "orientacion": "Con dos preguntas: ¿es de adentro o de afuera? ¿Ayuda o complica? La debilidad y la amenaza complican, pero la debilidad es de adentro y la organización puede cambiarla; la amenaza viene de afuera y hay que prepararse."
+  },
+  {
+   "id": "q-a3-4",
+   "contenido": "a3",
+   "nivel": "Integradora",
+   "pregunta": "¿Cuáles son las tres estrategias competitivas y por qué dependen de la estructura y la cultura?",
+   "orientacion": "Liderazgo en costos, diferenciación y enfoque. La estructura es cómo se reparte y coordina el trabajo; la cultura, lo que el equipo valora. Si no acompañan, la estrategia no se cumple: por ejemplo, no se pueden inventar sabores nuevos si nadie tiene libertad para probar."
   }
  ]
 }

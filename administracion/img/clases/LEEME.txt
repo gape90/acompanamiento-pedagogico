@@ -17,3 +17,7 @@ Clase 1. Ilustraciones de Gabi (ChatGPT), en .webp, y esquemas propios en .svg:
   adm-4-01-iceberg.webp                    iceberg; se usa dentro de adm-4-01-iceberg(.svg / -movil.svg), con los rótulos animados (parte 3)
   adm-4-01-escena.webp                     sala del club; se usa dentro de adm-4-01-escena.svg, con los textos del cartel, el reglamento y la pizarra (parte 3)
   adm-4-01-org-*.webp                      íconos de las tarjetas que giran (parte 3)
+
+Clase 2. No lleva ilustraciones: usa esquemas animados propios, dibujados por la plataforma (js/adm2.js).
+Clase 3. Ilustración de Gabi (ChatGPT), en .webp:
+  adm-4-03-plaza.webp                      plaza con food trucks, para ubicar las cinco fuerzas de Porter (parte 2)

@@ -62,6 +62,130 @@
     "correcta": 3,
     "explicacion": "Si las personas sienten que sus necesidades no cuentan, se sienten menos parte del equipo."
    }
+  ],
+  "a1|a3": [
+   {
+    "tipo": "mc",
+    "pregunta": "¿Qué idea de la clase 1 explica por qué una estrategia puede fallar aunque esté bien pensada?",
+    "opciones": [
+     "Los estilos de liderazgo del estudio de Lewin",
+     "La cultura: el equipo sigue haciendo lo de siempre",
+     "La autoridad que da un cargo en la organización",
+     "Los artefactos que se ven al entrar a un lugar"
+    ],
+    "correcta": 1,
+    "explicacion": "Si lo que el equipo da por hecho va para otro lado, la estrategia no se cumple."
+   },
+   {
+    "tipo": "mc",
+    "pregunta": "Copo Violeta necesita que el equipo proponga sabores. ¿Qué estilo de liderazgo de la clase 1 la ayuda más?",
+    "opciones": [
+     "El autoritario, porque ordena rápido",
+     "El liberal, porque nadie interviene",
+     "Ninguno, porque el estilo no influye",
+     "El democrático, porque el grupo participa"
+    ],
+    "correcta": 3,
+    "explicacion": "Para diferenciarse con ideas nuevas hace falta que el equipo opine."
+   },
+   {
+    "tipo": "mc",
+    "pregunta": "¿A cuál de las cuatro funciones gerenciales se vincula más el liderazgo?",
+    "opciones": [
+     "A dirigir",
+     "A controlar",
+     "A planificar",
+     "A organizar"
+    ],
+    "correcta": 0,
+    "explicacion": "Dirigir es conducir a las personas: ahí se nota cómo lidera cada quien."
+   },
+   {
+    "tipo": "mc",
+    "pregunta": "Un cartel dice \"Cuidamos cada gasto\", pero todos los días se tira mercadería. ¿Qué pasa con el liderazgo en costos?",
+    "opciones": [
+     "Se sostiene, porque el cartel lo deja escrito",
+     "Se vuelve una estrategia de enfoque",
+     "No se sostiene, porque lo que se hace lo contradice",
+     "Mejora, porque el público lee el cartel"
+    ],
+    "correcta": 2,
+    "explicacion": "El valor declarado no alcanza si las costumbres dicen otra cosa."
+   },
+   {
+    "tipo": "mc",
+    "pregunta": "¿Qué relación hay entre la estructura y el liderazgo situacional?",
+    "opciones": [
+     "La estructura reparte tareas; el liderazgo se adapta a cada persona",
+     "Las dos ideas significan lo mismo en una organización",
+     "La estructura solo existe si el liderazgo es autoritario",
+     "El liderazgo situacional reemplaza a la estructura"
+    ],
+    "correcta": 0,
+    "explicacion": "Una define quién hace qué; el otro, cómo acompañar a cada persona en esa tarea."
+   }
+  ],
+  "a2|a3": [
+   {
+    "tipo": "mc",
+    "pregunta": "¿Qué habilidad de la clase 2 usa Bruno cuando acuerda precios con un proveedor?",
+    "opciones": [
+     "El empoderamiento",
+     "La negociación",
+     "El modelo GROW",
+     "La gestión de la diversidad"
+    ],
+    "correcta": 1,
+    "explicacion": "Si busca los intereses de las dos partes, puede lograr un acuerdo que les sirva a ambas."
+   },
+   {
+    "tipo": "mc",
+    "pregunta": "Para diferenciarse, una heladería deja que su equipo decida qué sabores probar. ¿Qué idea de la clase 2 aplica?",
+    "opciones": [
+     "Evitar el conflicto",
+     "Transigir",
+     "Empoderar",
+     "La MAAN"
+    ],
+    "correcta": 2,
+    "explicacion": "Les da autoridad para decidir, con recursos y confianza."
+   },
+   {
+    "tipo": "mc",
+    "pregunta": "¿En cuál de las funciones gerenciales se usa más la comunicación asertiva?",
+    "opciones": [
+     "Al dirigir, cuando se conduce a las personas",
+     "Al controlar, cuando se cuentan los productos",
+     "Al comprar, cuando se elige la mercadería",
+     "Al planificar en soledad los objetivos"
+    ],
+    "correcta": 0,
+    "explicacion": "Dirigir es comunicar, acompañar y resolver conflictos."
+   },
+   {
+    "tipo": "mc",
+    "pregunta": "Dos integrantes discuten si conviene bajar los precios o crear sabores nuevos. ¿Qué conviene mirar primero?",
+    "opciones": [
+     "Quién de los dos trabaja hace más tiempo",
+     "Cuál de las dos ideas es más rápida",
+     "Qué hizo la competencia el año pasado",
+     "Qué estrategia eligió la organización"
+    ],
+    "correcta": 3,
+    "explicacion": "La estrategia ayuda a decidir qué idea va para el mismo lado."
+   },
+   {
+    "tipo": "mc",
+    "pregunta": "¿Cómo ayuda un equipo diverso a analizar el entorno?",
+    "opciones": [
+     "Hace que todas las opiniones sean iguales",
+     "Evita que haya que armar un FODA",
+     "Aporta puntos de vista sobre distintos públicos",
+     "Logra que no aparezcan nuevos competidores"
+    ],
+    "correcta": 2,
+    "explicacion": "Cada persona puede notar oportunidades o amenazas que el resto no vio."
+   }
   ]
  },
  "individual": {
@@ -223,6 +347,80 @@
     ],
     "correcta": 2,
     "explicacion": "Negociar, acompañar, empoderar, integrar y comunicar hacen que el equipo funcione mejor y que cada persona desarrolle lo que sabe hacer."
+   }
+  ],
+  "a3": [
+   {
+    "tipo": "mc",
+    "pregunta": "¿Por qué conviene armar el FODA antes de elegir la estrategia?",
+    "opciones": [
+     "Porque el FODA reemplaza a la estrategia y evita tener que decidir",
+     "Porque el FODA solo sirve cuando la estrategia ya está elegida",
+     "Porque muestra en qué apoyarse y de qué cuidarse al elegir el camino",
+     "Porque así se logra que el entorno cambie a favor de la organización"
+    ],
+    "correcta": 2,
+    "explicacion": "Las fortalezas y las oportunidades ayudan a ver qué estrategia conviene."
+   },
+   {
+    "tipo": "mc",
+    "pregunta": "Bruno descubre al controlar que gasta de más. ¿Dónde lo anotaría en su FODA?",
+    "opciones": [
+     "En amenazas, porque es un problema de afuera",
+     "En debilidades, porque es de adentro y complica",
+     "En oportunidades, porque lo puede corregir",
+     "En fortalezas, porque ahora ya lo sabe"
+    ],
+    "correcta": 1,
+    "explicacion": "Controlar da información que sirve para actualizar el FODA."
+   },
+   {
+    "tipo": "mc",
+    "pregunta": "Una heladería quiere competir por precio. ¿Qué fuerza de Porter tiene que mirar con más atención para cuidar sus gastos?",
+    "opciones": [
+     "El poder de los proveedores",
+     "La amenaza de productos sustitutos",
+     "La amenaza de nuevos competidores",
+     "El poder de los clientes"
+    ],
+    "correcta": 0,
+    "explicacion": "Lo que le cobran los proveedores influye en cuánto gasta."
+   },
+   {
+    "tipo": "mc",
+    "pregunta": "¿Qué función gerencial se cumple al definir cómo se reparten las tareas para sostener una estrategia?",
+    "opciones": [
+     "Controlar",
+     "Planificar",
+     "Dirigir",
+     "Organizar"
+    ],
+    "correcta": 3,
+    "explicacion": "Organizar da forma a la estructura."
+   },
+   {
+    "tipo": "mc",
+    "pregunta": "Una organización elige diferenciarse, pero castiga a quien propone algo que no sale bien. ¿Qué falla?",
+    "opciones": [
+     "Falta analizar a sus proveedores",
+     "La cultura no acompaña a la estrategia",
+     "El macroentorno cambió de golpe",
+     "La estrategia debería ser otra siempre"
+    ],
+    "correcta": 1,
+    "explicacion": "Para crear cosas nuevas, el equipo tiene que animarse a probar."
+   },
+   {
+    "tipo": "mc",
+    "pregunta": "Aparece una nueva costumbre en el barrio. ¿Qué camino sigue quien gerencia bien?",
+    "opciones": [
+     "Espera a que la costumbre pase y vuelve a lo de siempre",
+     "Cambia de estrategia el mismo día sin analizar nada",
+     "La analiza en su FODA y después planifica qué hacer",
+     "Le pide a la competencia que no se adapte tampoco"
+    ],
+    "correcta": 2,
+    "explicacion": "Primero se entiende el cambio y después se decide."
    }
   ]
  }

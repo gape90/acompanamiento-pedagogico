@@ -1,0 +1,1258 @@
+{
+ "id": "adm-4-03",
+ "espacio": "administracion",
+ "eje": "Lógicas organizacionales para alcanzar posiciones deseables",
+ "titulo": "La función gerencial y las estrategias para alcanzar posiciones deseables",
+ "intro": "Toda organización quiere ocupar un buen lugar frente a sus clientes y a su competencia. En esta clase vas a ver qué hace quien gerencia, cómo se analiza lo que rodea a un negocio y cómo se elige una estrategia que se pueda sostener.",
+ "objetivos": [
+  "Explicar qué es la función gerencial y qué se hace al planificar, organizar, dirigir y controlar.",
+  "Analizar el entorno y la situación de un negocio con las cinco fuerzas, los factores del macroentorno y el FODA.",
+  "Diferenciar las estrategias competitivas y justificar cuál conviene según la estructura y la cultura de la organización."
+ ],
+ "tp_aporte": "Para tu trabajo práctico ya tenés: las cuatro funciones de quien gerencia, las cinco fuerzas de Porter, los factores del macroentorno, el FODA, las tres estrategias competitivas y su relación con la estructura y la cultura.",
+ "capsulas": [
+  {
+   "id": "c1",
+   "titulo": "La función gerencial: conducir hacia un objetivo",
+   "tiempo": "Aproximadamente 30 min",
+   "bloques": [
+    {
+     "t": "texto",
+     "titulo": "Qué hace quien gerencia",
+     "texto": "Seguro conocés un local que funciona bien: tiene lo que buscás, el equipo sabe qué hacer y, si algo falla, lo resuelven rápido. Eso no pasa solo. Hay alguien que pensó cómo hacerlo y lo revisa todas las semanas.\n\nEse trabajo es la **función gerencial**: conducir una organización para que alcance sus objetivos, con las personas y los recursos que tiene. La cumple quien gerencia una empresa grande, pero también quien maneja un kiosco, un club o un emprendimiento."
+    },
+    {
+     "t": "texto",
+     "titulo": "Cuatro funciones que se repiten",
+     "texto": "En 1916, el ingeniero francés Henri **Fayol** describió por primera vez qué hace quien administra. Nombró cinco tareas: prever, organizar, mandar, coordinar y controlar. Hoy se las suele agrupar en cuatro: **planificar**, **organizar**, **dirigir** y **controlar**.\n\nEl caso de esta parte es el de una heladería artesanal inventada, que gerencia Juana. Recorré el ciclo para ver qué hace en cada función."
+    },
+    {
+     "t": "ciclo",
+     "titulo": "Las cuatro funciones de quien gerencia",
+     "rotulo_ejemplo": "En la heladería",
+     "alt": "Esquema circular con las cuatro funciones en orden: planificar, organizar, dirigir y controlar. Después de controlar, el ciclo vuelve a planificar.",
+     "funciones": [
+      {
+       "nombre": "Planificar",
+       "texto": "Es decidir a dónde se quiere llegar y cómo. Se fijan los objetivos y los pasos para alcanzarlos.",
+       "pregunta": "¿Qué queremos lograr y de qué manera?",
+       "ejemplo": "Juana se propone vender más los días de semana y decide lanzar una promoción por la tarde."
+      },
+      {
+       "nombre": "Organizar",
+       "texto": "Es repartir las tareas y los recursos: quién hace qué, cuándo y con qué.",
+       "pregunta": "¿Quién hace cada cosa y con qué recursos?",
+       "ejemplo": "Arma los turnos, asigna quién prepara y quién atiende, y calcula cuánta crema hay que comprar."
+      },
+      {
+       "nombre": "Dirigir",
+       "texto": "Es conducir a las personas para que el plan se cumpla: comunicar, motivar, acompañar y resolver conflictos.",
+       "pregunta": "¿Cómo acompañamos al equipo para que salga bien?",
+       "ejemplo": "Explica la promoción al equipo, escucha sus dudas y ayuda a quien atiende por primera vez."
+      },
+      {
+       "nombre": "Controlar",
+       "texto": "Es comparar lo que pasó con lo que se había planeado, para corregir a tiempo.",
+       "pregunta": "¿Se cumplió el plan? ¿Qué hay que cambiar?",
+       "ejemplo": "Al final de la semana revisa las ventas de cada tarde y ajusta lo que no funcionó."
+      }
+     ]
+    },
+    {
+     "t": "destacado",
+     "titulo": "Para recordar",
+     "texto": "La **función gerencial** es conducir una organización hacia sus objetivos. Se cumple con cuatro funciones: **planificar**, **organizar**, **dirigir** y **controlar**. Forman un ciclo: lo que se aprende al controlar sirve para planificar mejor."
+    },
+    {
+     "t": "semana",
+     "titulo": "Una semana en la heladería",
+     "intro": "Ahora quien gerencia sos vos. Tomá una decisión en cada función y mirá qué pasa con la heladería. Podés jugarla más de una vez.",
+     "indicadores": [
+      "Ventas",
+      "Ánimo del equipo",
+      "Cuidado de los gastos"
+     ],
+     "dias": [
+      {
+       "cuando": "Lunes",
+       "funcion": "Planificar",
+       "situacion": "El pronóstico anuncia calor para el sábado y hay un torneo en la plaza de enfrente. ¿Cómo empezás la semana?",
+       "opciones": [
+        {
+         "texto": "Me fijo un objetivo para el sábado: tener lista una promoción para el público del torneo y la mercadería que hace falta.",
+         "efecto": [
+          1,
+          0,
+          1
+         ],
+         "consecuencia": "Con un objetivo claro, sabés qué comprar y qué preparar. El resto de las decisiones se vuelve más fácil."
+        },
+        {
+         "texto": "Compro mucha mercadería de todos los sabores, por las dudas.",
+         "efecto": [
+          1,
+          0,
+          -2
+         ],
+         "consecuencia": "No va a faltar helado, pero gastaste de más y una parte puede echarse a perder. Faltó pensar cuánto y para qué."
+        },
+        {
+         "texto": "Espero a ver qué pasa el sábado y resuelvo en el momento.",
+         "efecto": [
+          -1,
+          -1,
+          0
+         ],
+         "consecuencia": "El equipo pregunta qué va a pasar y no tenés respuesta. Sin un plan, el sábado te puede tomar por sorpresa."
+        }
+       ]
+      },
+      {
+       "cuando": "Miércoles",
+       "funcion": "Organizar",
+       "situacion": "Son cuatro personas en el equipo. Hay que preparar helado, atender y cobrar. ¿Cómo repartís el trabajo?",
+       "opciones": [
+        {
+         "texto": "Que el sábado cada quien haga lo que vea necesario.",
+         "efecto": [
+          -1,
+          -1,
+          0
+         ],
+         "consecuencia": "Dos personas terminan haciendo lo mismo y nadie cobra. No alcanza con tener ganas: hay que repartir tareas."
+        },
+        {
+         "texto": "Armo los turnos con el equipo y dejo por escrito quién prepara, quién atiende y quién cobra.",
+         "efecto": [
+          1,
+          1,
+          0
+         ],
+         "consecuencia": "Cada persona sabe qué le toca y pudo decir qué horario le convenía. El sábado arranca ordenado."
+        },
+        {
+         "texto": "Le doy casi todo a quien tiene más experiencia, así sale rápido.",
+         "efecto": [
+          0,
+          -2,
+          1
+         ],
+         "consecuencia": "Esa persona trabaja bien, pero termina agotada, y el resto no aprende. A la larga, el equipo se resiente."
+        }
+       ]
+      },
+      {
+       "cuando": "Sábado",
+       "funcion": "Dirigir",
+       "situacion": "Hay una fila larga. Una persona nueva en el equipo se pone nerviosa y se confunde con un pedido. ¿Qué hacés?",
+       "opciones": [
+        {
+         "texto": "Se lo marco delante de los clientes, para que preste atención.",
+         "efecto": [
+          -1,
+          -2,
+          0
+         ],
+         "consecuencia": "Se pone más nerviosa y el clima se vuelve tenso. Los clientes lo notan."
+        },
+        {
+         "texto": "Atiendo toda la fila sin ayuda y le pido que espere atrás.",
+         "efecto": [
+          0,
+          -1,
+          0
+         ],
+         "consecuencia": "La fila avanza un poco, pero perdiste a una persona del equipo y nadie está mirando el resto del local."
+        },
+        {
+         "texto": "Me acerco, la ayudo con ese pedido y le muestro un truco para no confundirse con los siguientes.",
+         "efecto": [
+          1,
+          2,
+          0
+         ],
+         "consecuencia": "Se tranquiliza y sigue sin ayuda. Acompañar a tiempo le hizo bien a esa persona y también a la fila."
+        }
+       ]
+      },
+      {
+       "cuando": "Domingo",
+       "funcion": "Controlar",
+       "situacion": "Terminó la semana. ¿Cómo la cerrás?",
+       "opciones": [
+        {
+         "texto": "Comparo las ventas y los gastos con lo que me había propuesto, y lo converso con el equipo.",
+         "efecto": [
+          1,
+          1,
+          1
+         ],
+         "consecuencia": "Descubren que un sabor sobró y otro faltó. La próxima vez van a comprar mejor."
+        },
+        {
+         "texto": "Miro cuánto dinero entró y listo.",
+         "efecto": [
+          0,
+          0,
+          -1
+         ],
+         "consecuencia": "Sabés cuánto entró, pero no cuánto se gastó ni si se cumplió el objetivo. Falta información para mejorar."
+        },
+        {
+         "texto": "Busco quién fue responsable de lo que salió mal.",
+         "efecto": [
+          0,
+          -2,
+          0
+         ],
+         "consecuencia": "El equipo se pone a la defensiva y nadie cuenta qué pasó. Controlar es mirar los resultados para corregir, no buscar culpables."
+        }
+       ]
+      }
+     ],
+     "finales": [
+      {
+       "desde": 12,
+       "titulo": "¡La semana salió muy bien!",
+       "texto": "Las cuatro funciones trabajaron juntas: un plan claro, tareas repartidas, un equipo acompañado y una revisión que deja aprendizajes."
+      },
+      {
+       "desde": 8,
+       "titulo": "La semana salió, con cosas para ajustar.",
+       "texto": "Algunas decisiones ayudaron y otras trajeron problemas. Pensá en cuál de las cuatro funciones te conviene cambiar algo."
+      },
+      {
+       "desde": 0,
+       "titulo": "La semana fue difícil.",
+       "texto": "Varias funciones quedaron flojas y el negocio lo sintió. Probá de nuevo: cambiar una sola decisión ya mejora el resultado."
+      }
+     ],
+     "cierre": "Fijate cómo una función afecta a las demás: sin plan es difícil organizar, y sin control no se sabe qué cambiar la semana siguiente."
+    },
+    {
+     "t": "clasificar",
+     "consigna": "Estas son otras tareas de Juana. ¿A qué función corresponde cada una?",
+     "categorias": [
+      "Planificar",
+      "Organizar",
+      "Dirigir",
+      "Controlar"
+     ],
+     "items": [
+      {
+       "texto": "Decidir abrir un segundo local el año que viene",
+       "cat": "Planificar"
+      },
+      {
+       "texto": "Armar la lista de turnos de enero",
+       "cat": "Organizar"
+      },
+      {
+       "texto": "Conversar con el equipo para resolver un desacuerdo",
+       "cat": "Dirigir"
+      },
+      {
+       "texto": "Revisar si se cumplió el objetivo de ventas del mes",
+       "cat": "Controlar"
+      },
+      {
+       "texto": "Definir qué sabores nuevos lanzar en primavera",
+       "cat": "Planificar"
+      },
+      {
+       "texto": "Contar cuánta mercadería sobró y compararla con lo previsto",
+       "cat": "Controlar"
+      }
+     ],
+     "pista": "Preguntate si la tarea mira hacia adelante, reparte el trabajo, conduce personas o compara resultados.",
+     "explicacion": "Planificar mira hacia adelante, organizar reparte tareas y recursos, dirigir conduce personas y controlar compara lo que pasó con lo previsto."
+    },
+    {
+     "t": "texto",
+     "titulo": "Del día a día a la estrategia",
+     "texto": "Quien gerencia no piensa solo en la semana. También se pregunta qué lugar quiere que ocupe su organización frente a los clientes y a la competencia: ser la más conocida del barrio, la más económica, la que tiene los sabores más originales. A ese lugar se lo llama **posición**.\n\nEl camino que elige para llegar es la **estrategia**. Para elegirla bien, primero hay que mirar alrededor: de eso trata la parte 2."
+    },
+    {
+     "t": "revelar",
+     "pregunta": "Juana revisa las ventas el domingo y ve que la promoción de la tarde no funcionó. ¿Qué función sigue ahora?",
+     "respuesta": "Vuelve a planificar, pero con más información que la primera vez. Por eso se habla de un ciclo: lo que descubrió al controlar le sirve para fijar un objetivo mejor o cambiar la promoción."
+    }
+   ],
+   "carpeta": {
+    "titulo": "Anotá en tu carpeta",
+    "instruccion": "Explicá qué es la función gerencial y cuáles son sus cuatro funciones. Después, inventá una organización (un club, un local, un grupo que arma un evento) y contá qué haría quien la gerencia en cada una.",
+    "guia": [
+     "¿Qué es la función gerencial?",
+     "¿Qué se hace al planificar, organizar, dirigir y controlar?",
+     "¿Por qué se dice que las cuatro funciones forman un ciclo?",
+     "En tu organización inventada, ¿qué objetivo se propone quien gerencia?",
+     "¿Qué haría en cada una de las cuatro funciones para alcanzarlo?"
+    ]
+   },
+   "juegos": [
+    {
+     "tipo": "vf",
+     "texto": "La función gerencial es conducir una organización para que alcance sus objetivos.",
+     "respuesta": true,
+     "explicacion": "Se hace con las personas y los recursos que la organización tiene."
+    },
+    {
+     "tipo": "vf",
+     "texto": "Solo las empresas grandes necesitan que alguien cumpla la función gerencial.",
+     "respuesta": false,
+     "explicacion": "También la cumple quien maneja un kiosco, un club o un emprendimiento."
+    },
+    {
+     "tipo": "vf",
+     "texto": "Planificar es fijar objetivos y decidir cómo alcanzarlos.",
+     "respuesta": true,
+     "explicacion": "Es la función que mira hacia adelante."
+    },
+    {
+     "tipo": "vf",
+     "texto": "Controlar es buscar quién tuvo la culpa cuando algo salió mal.",
+     "respuesta": false,
+     "explicacion": "Controlar es comparar lo que pasó con lo planeado, para corregir."
+    },
+    {
+     "tipo": "vf",
+     "texto": "Dirigir incluye comunicar, motivar y acompañar al equipo.",
+     "respuesta": true,
+     "explicacion": "Es la función que conduce a las personas."
+    },
+    {
+     "tipo": "vf",
+     "texto": "Las cuatro funciones forman un ciclo que vuelve a empezar.",
+     "respuesta": true,
+     "explicacion": "Lo que se aprende al controlar sirve para planificar mejor."
+    },
+    {
+     "tipo": "mc",
+     "pregunta": "¿Quién describió en 1916 las tareas de quien administra?",
+     "opciones": [
+      "Michael Porter",
+      "Henri Fayol",
+      "Kurt Lewin",
+      "John Whitmore"
+     ],
+     "correcta": 1,
+     "explicacion": "Nombró cinco: prever, organizar, mandar, coordinar y controlar."
+    },
+    {
+     "tipo": "mc",
+     "pregunta": "¿A qué función corresponde armar los turnos y repartir las tareas?",
+     "opciones": [
+      "Planificar",
+      "Dirigir",
+      "Controlar",
+      "Organizar"
+     ],
+     "correcta": 3,
+     "explicacion": "Organizar es definir quién hace qué, cuándo y con qué recursos."
+    },
+    {
+     "tipo": "mc",
+     "pregunta": "¿Qué se hace al controlar?",
+     "opciones": [
+      "Se compara lo que pasó con lo planeado",
+      "Se decide qué objetivos tendrá la organización",
+      "Se reparten las tareas entre las personas del equipo",
+      "Se motiva al equipo para que cumpla con el plan"
+     ],
+     "correcta": 0,
+     "explicacion": "Así se sabe qué hay que corregir."
+    },
+    {
+     "tipo": "mc",
+     "pregunta": "Juana ayuda a quien se confundió con un pedido. ¿Qué función cumple?",
+     "opciones": [
+      "Controlar",
+      "Planificar",
+      "Dirigir",
+      "Organizar"
+     ],
+     "correcta": 2,
+     "explicacion": "Acompañar a las personas del equipo es parte de dirigir."
+    },
+    {
+     "tipo": "mc",
+     "pregunta": "¿Qué función viene después de controlar?",
+     "opciones": [
+      "Ninguna, porque el trabajo ya terminó",
+      "Dirigir, para dar nuevas indicaciones",
+      "Planificar, porque el ciclo empieza otra vez",
+      "Organizar, porque hay que repartir las tareas"
+     ],
+     "correcta": 2,
+     "explicacion": "Con lo que se aprendió, se planifica mejor."
+    },
+    {
+     "tipo": "mc",
+     "pregunta": "¿Qué es una estrategia?",
+     "opciones": [
+      "La lista de tareas que hace cada persona en la semana",
+      "El camino elegido para llegar a la posición deseada",
+      "El dinero que una organización gana en un año",
+      "El cargo más importante de la organización"
+     ],
+     "correcta": 1,
+     "explicacion": "La posición es el lugar que se quiere ocupar; la estrategia, el camino para llegar."
+    }
+   ],
+   "palabras": [
+    {
+     "palabra": "PLANIFICAR",
+     "pista": "Fijar objetivos y decidir cómo alcanzarlos."
+    },
+    {
+     "palabra": "ORGANIZAR",
+     "pista": "Repartir tareas y recursos: quién hace qué, cuándo y con qué."
+    },
+    {
+     "palabra": "DIRIGIR",
+     "pista": "Conducir a las personas: comunicar, motivar y acompañar."
+    },
+    {
+     "palabra": "CONTROLAR",
+     "pista": "Comparar lo que pasó con lo planeado, para corregir."
+    },
+    {
+     "palabra": "OBJETIVO",
+     "pista": "Lo que una organización se propone lograr."
+    },
+    {
+     "palabra": "ESTRATEGIA",
+     "pista": "Camino que se elige para llegar a la posición deseada."
+    }
+   ],
+   "autoevaluacion": [
+    {
+     "tipo": "mc",
+     "pregunta": "¿Cuál es el orden de las cuatro funciones de quien gerencia?",
+     "opciones": [
+      "Organizar, planificar, controlar y dirigir",
+      "Planificar, organizar, dirigir y controlar",
+      "Dirigir, organizar, planificar y controlar",
+      "Controlar, dirigir, organizar y planificar"
+     ],
+     "correcta": 1,
+     "explicacion": "Y después de controlar, el ciclo vuelve a empezar."
+    },
+    {
+     "tipo": "mc",
+     "pregunta": "Una emprendedora revisa si vendió lo que se había propuesto y cambia lo que no funcionó. ¿Qué función cumple?",
+     "opciones": [
+      "Organizar",
+      "Dirigir",
+      "Planificar",
+      "Controlar"
+     ],
+     "correcta": 3,
+     "explicacion": "Compara el resultado con el objetivo para corregir."
+    },
+    {
+     "tipo": "mc",
+     "pregunta": "¿Por qué se dice que las funciones gerenciales forman un ciclo?",
+     "opciones": [
+      "Porque lo que se aprende al controlar sirve para volver a planificar",
+      "Porque cada función la cumple una persona distinta del equipo por turno",
+      "Porque las cuatro funciones se hacen en el mismo momento del día",
+      "Porque hay que repetir siempre el mismo plan sin hacerle cambios"
+     ],
+     "correcta": 0,
+     "explicacion": "El control da información para el próximo plan."
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "titulo": "Mirar alrededor: el entorno y el negocio",
+   "tiempo": "Aproximadamente 30 min",
+   "bloques": [
+    {
+     "t": "texto",
+     "titulo": "Ningún negocio está solo",
+     "texto": "Un food truck puede cocinar las mejores hamburguesas y, aun así, vender poco: porque subió el precio de la carne, porque abrió otro puesto al lado o porque llovió todo el fin de semana. Lo que pasa afuera también cuenta.\n\nTodo lo que rodea a una organización e influye en ella es su **entorno**. Tiene dos niveles:\n\n- El **microentorno** es lo más cercano: clientes, proveedores y competidores.\n- El **macroentorno** es lo más general: la economía, las leyes, las costumbres y la tecnología. Afecta a todos los negocios a la vez."
+    },
+    {
+     "t": "texto",
+     "titulo": "Lo cercano: las cinco fuerzas de Porter",
+     "texto": "En 1979, Michael **Porter**, profesor de la Universidad de Harvard, explicó que un negocio no compite solo con los que venden lo mismo. Hay **cinco fuerzas** que lo presionan, y cuanto más fuertes son, más difícil es ganar dinero.\n\nEl caso de esta parte es el del food truck violeta, que maneja Bruno en una plaza. Buscá en la ilustración quién ejerce cada fuerza."
+    },
+    {
+     "t": "plaza",
+     "titulo": "Las cinco fuerzas en la plaza",
+     "src": "img/clases/adm-4-03-plaza.webp",
+     "alt": "Ilustración de una plaza. En el centro hay un food truck violeta de hamburguesas. Alrededor se ven una fila de personas, una camioneta de reparto, otro food truck, dos personas que arman un puesto y un carrito con sándwiches y jugos.",
+     "zonas": [
+      {
+       "nombre": "Fila de personas frente al food truck violeta",
+       "caja": [
+        16.5,
+        66,
+        54,
+        34
+       ],
+       "ayuda": "Ahí están las personas que le compran al food truck violeta. Volvé a leer la pista."
+      },
+      {
+       "nombre": "Camioneta de reparto",
+       "caja": [
+        0,
+        38,
+        25,
+        41.5
+       ],
+       "ayuda": "Esa camioneta le trae la mercadería al food truck. Volvé a leer la pista."
+      },
+      {
+       "nombre": "Food truck naranja",
+       "caja": [
+        71.5,
+        36,
+        28.5,
+        47
+       ],
+       "ayuda": "Ese food truck ya está en la plaza y vende hamburguesas, igual que el violeta. Volvé a leer la pista."
+      },
+      {
+       "nombre": "Dos personas que arman un puesto",
+       "caja": [
+        61.5,
+        3,
+        38,
+        33
+       ],
+       "ayuda": "Ese puesto todavía no abrió. Volvé a leer la pista."
+      },
+      {
+       "nombre": "Carrito con sándwiches y jugos",
+       "caja": [
+        1.5,
+        2,
+        30.5,
+        35
+       ],
+       "ayuda": "Ese carrito vende comida, pero no hamburguesas. Volvé a leer la pista."
+      },
+      {
+       "nombre": "Food truck violeta",
+       "caja": [
+        27,
+        31,
+        45,
+        33
+       ],
+       "ayuda": "Ese es el negocio de Bruno, el que estamos analizando. Buscá quién lo presiona."
+      }
+     ],
+     "pistas": [
+      {
+       "zona": 2,
+       "pista": "Vende lo mismo que Bruno, a pocos metros. Si baja sus precios, Bruno lo siente enseguida.",
+       "fuerza": "Rivalidad entre competidores",
+       "explicacion": "Es la fuerza más visible: los negocios que ya venden lo mismo. Compiten por precio, calidad, atención o publicidad."
+      },
+      {
+       "zona": 0,
+       "pista": "Pueden comparar precios, pedir descuentos o irse a comer a otro lado.",
+       "fuerza": "Poder de los clientes",
+       "explicacion": "Cuantas más opciones tienen para elegir, más poder tienen. Bruno no puede subir el precio sin pensar en ellos."
+      },
+      {
+       "zona": 1,
+       "pista": "Si aumenta sus precios o no llega a tiempo, Bruno no puede cocinar.",
+       "fuerza": "Poder de los proveedores",
+       "explicacion": "Tienen más poder cuando son pocos o cuando es difícil reemplazarlos. Si Bruno compra a varios, depende menos de cada uno."
+      },
+      {
+       "zona": 3,
+       "pista": "Todavía no vende nada, pero pronto va a querer una parte de los clientes de la plaza.",
+       "fuerza": "Amenaza de nuevos competidores",
+       "explicacion": "Cuanto más fácil y barato es abrir un negocio parecido, mayor es esta amenaza."
+      },
+      {
+       "zona": 4,
+       "pista": "No vende hamburguesas, pero quien come ahí ya no tiene hambre.",
+       "fuerza": "Amenaza de productos sustitutos",
+       "explicacion": "Un **sustituto** es un producto distinto que resuelve la misma necesidad: en este caso, comer algo rápido."
+      }
+     ],
+     "cierre": "Alrededor de Bruno hay cinco fuerzas: los competidores, los clientes, los proveedores, los nuevos competidores y los productos sustitutos."
+    },
+    {
+     "t": "texto",
+     "titulo": "Lo general: el macroentorno",
+     "texto": "El macroentorno se suele mirar con cuatro factores: el **político-legal** (leyes, permisos, normas), el **económico** (precios, empleo, dinero disponible), el **social** (costumbres, gustos, formas de vida) y el **tecnológico** (nuevas herramientas y maneras de hacer las cosas).\n\nBruno no puede cambiarlos, pero si los conoce puede prepararse."
+    },
+    {
+     "t": "noticias",
+     "titulo": "Lo que cuenta el diario",
+     "consigna": "Bruno lee el diario del barrio cada mañana. ¿A qué factor del macroentorno corresponde cada titular?",
+     "diario": "La Voz de la Plaza",
+     "factores": [
+      "Político-legal",
+      "Económico",
+      "Social",
+      "Tecnológico"
+     ],
+     "noticias": [
+      {
+       "titular": "Los puestos de comida de las plazas van a necesitar un nuevo permiso",
+       "bajada": "El municipio dio tres meses para hacer el trámite.",
+       "factor": 0,
+       "pista": "Fijate quién toma la decisión y de qué tipo es: ¿es un precio, una costumbre o una norma?",
+       "explicacion": "Los permisos y las normas los fijan las autoridades. Bruno tiene que cumplirlos para poder trabajar."
+      },
+      {
+       "titular": "Más familias del barrio eligen comidas sin carne",
+       "bajada": "Los comercios cuentan que cada vez se las piden más.",
+       "factor": 2,
+       "pista": "Pensá si lo que cambió es una ley, un precio o lo que la gente prefiere.",
+       "explicacion": "Cambió un gusto, una costumbre. Bruno podría sumar una hamburguesa de legumbres."
+      },
+      {
+       "titular": "Aumentaron la harina y la carne",
+       "bajada": "Panaderías y puestos de comida revisan sus precios.",
+       "factor": 1,
+       "pista": "Fijate qué es lo que se mueve en esta noticia: ¿normas, gustos o precios?",
+       "explicacion": "Los precios forman parte del factor económico. A Bruno le cuesta más preparar cada hamburguesa."
+      },
+      {
+       "titular": "Una aplicación del barrio permite pedir comida y retirarla sin hacer fila",
+       "bajada": "Ya la usan varios comercios de la zona.",
+       "factor": 3,
+       "pista": "Pensá qué hizo posible esta novedad.",
+       "explicacion": "Apareció una herramienta nueva que cambia la manera de vender. Bruno puede sumarse o quedar atrás."
+      }
+     ],
+     "cierre": "Un mismo hecho puede ser un problema para un negocio y una posibilidad para otro. Eso es lo que se mira con la herramienta que sigue."
+    },
+    {
+     "t": "texto",
+     "titulo": "Juntar todo: el FODA",
+     "texto": "Con tanta información hace falta ordenarla. Para eso sirve el **FODA**, un tablero de cuatro lugares. Cada letra es uno:\n\n- **Fortalezas**: lo que la organización hace bien.\n- **Oportunidades**: lo que pasa afuera y le conviene.\n- **Debilidades**: lo que le falta o hace mal.\n- **Amenazas**: lo que pasa afuera y le trae problemas.\n\nEl secreto para no confundirse es hacerse dos preguntas: ¿es de adentro o de afuera? ¿Ayuda o complica?"
+    },
+    {
+     "t": "foda",
+     "titulo": "El FODA del food truck",
+     "consigna": "Ubicá cada situación con esas dos preguntas.",
+     "items": [
+      {
+       "texto": "La salsa es una receta propia y los clientes vuelven por ella.",
+       "corto": "Salsa propia",
+       "lugar": "F",
+       "explicacion": "Es algo del negocio y lo ayuda a diferenciarse."
+      },
+      {
+       "texto": "Todos los domingos, el municipio va a organizar recitales en la plaza.",
+       "corto": "Recitales los domingos",
+       "lugar": "O",
+       "explicacion": "Bruno no lo decide, pero le conviene: va a pasar más gente."
+      },
+      {
+       "texto": "Hay una sola persona en la cocina y la fila avanza lento.",
+       "corto": "Una sola persona en la cocina",
+       "lugar": "D",
+       "explicacion": "Es algo del negocio que le trae problemas. Bruno puede cambiarlo."
+      },
+      {
+       "texto": "Dos personas están por abrir otro puesto de hamburguesas.",
+       "corto": "Nuevo puesto por abrir",
+       "lugar": "A",
+       "explicacion": "Viene de afuera y puede quitarle clientes. Es una de las cinco fuerzas."
+      },
+      {
+       "texto": "Más familias buscan comidas sin carne, y en la plaza casi nadie las ofrece.",
+       "corto": "Interés por comidas sin carne",
+       "lugar": "O",
+       "explicacion": "Viene de afuera y es una posibilidad: Bruno puede ofrecer algo que falta."
+      },
+      {
+       "texto": "Bruno no lleva un registro de sus gastos.",
+       "corto": "Sin registro de gastos",
+       "lugar": "D",
+       "explicacion": "Es algo de adentro que complica: sin ese registro no puede controlar bien."
+      }
+     ],
+     "cierre": "Las fortalezas y las debilidades son de adentro: se pueden cambiar. Las oportunidades y las amenazas son de afuera: hay que prepararse. Con este tablero, Bruno ya puede pensar una estrategia."
+    },
+    {
+     "t": "destacado",
+     "titulo": "Para recordar",
+     "texto": "El **entorno** es todo lo que rodea a la organización e influye en ella. El **microentorno** se analiza con las **cinco fuerzas** de Porter: competidores, clientes, proveedores, nuevos competidores y sustitutos. El **macroentorno**, con los factores político-legal, económico, social y tecnológico. El **FODA** junta lo de adentro (fortalezas y debilidades) con lo de afuera (oportunidades y amenazas)."
+    },
+    {
+     "t": "revelar",
+     "pregunta": "La aplicación para pedir comida sin hacer fila, ¿es una oportunidad o una amenaza para Bruno?",
+     "respuesta": "Depende de lo que haga. Si se suma, puede ser una oportunidad: vende más y la fila avanza más rápido. Si no se suma y los otros puestos sí, se vuelve una amenaza. El mismo hecho cambia según cómo está preparada la organización, y por eso conviene revisar el FODA cada tanto."
+    }
+   ],
+   "carpeta": {
+    "titulo": "Anotá en tu carpeta",
+    "instruccion": "Explicá qué es el entorno de una organización y cuáles son las cinco fuerzas de Porter. Después, elegí un negocio inventado y armá su FODA, con dos situaciones en cada lugar.",
+    "guia": [
+     "¿Qué diferencia hay entre el microentorno y el macroentorno?",
+     "¿Cuáles son las cinco fuerzas? Da un ejemplo de cada una con tu negocio inventado.",
+     "¿Qué factores forman el macroentorno?",
+     "¿Qué dos preguntas ayudan a ubicar cada situación en el FODA?",
+     "¿Qué le conviene cambiar a tu negocio, según el tablero que armaste?"
+    ]
+   },
+   "juegos": [
+    {
+     "tipo": "vf",
+     "texto": "El entorno es todo lo que rodea a una organización e influye en ella.",
+     "respuesta": true,
+     "explicacion": "Incluye lo más cercano y lo más general."
+    },
+    {
+     "tipo": "vf",
+     "texto": "Los proveedores forman parte del macroentorno.",
+     "respuesta": false,
+     "explicacion": "Son parte del microentorno, junto con los clientes y los competidores."
+    },
+    {
+     "tipo": "vf",
+     "texto": "Un producto sustituto resuelve la misma necesidad de otra manera.",
+     "respuesta": true,
+     "explicacion": "Por ejemplo, un sándwich en lugar de una hamburguesa."
+    },
+    {
+     "tipo": "vf",
+     "texto": "Según Porter, un negocio compite solo con los que venden lo mismo.",
+     "respuesta": false,
+     "explicacion": "Hay cinco fuerzas: también presionan clientes, proveedores, nuevos competidores y sustitutos."
+    },
+    {
+     "tipo": "vf",
+     "texto": "En el FODA, las fortalezas y las debilidades son de adentro de la organización.",
+     "respuesta": true,
+     "explicacion": "Las oportunidades y las amenazas son de afuera."
+    },
+    {
+     "tipo": "vf",
+     "texto": "Una organización puede cambiar por su cuenta los factores del macroentorno.",
+     "respuesta": false,
+     "explicacion": "No puede cambiarlos, pero si los conoce puede prepararse."
+    },
+    {
+     "tipo": "mc",
+     "pregunta": "¿Quién explicó en 1979 las cinco fuerzas que presionan a un negocio?",
+     "opciones": [
+      "Henri Fayol",
+      "Edgar Schein",
+      "Michael Porter",
+      "William Ury"
+     ],
+     "correcta": 2,
+     "explicacion": "Era profesor de la Universidad de Harvard."
+    },
+    {
+     "tipo": "mc",
+     "pregunta": "Sube el precio de la carne. ¿Qué factor del macroentorno cambió?",
+     "opciones": [
+      "El social",
+      "El económico",
+      "El tecnológico",
+      "El político-legal"
+     ],
+     "correcta": 1,
+     "explicacion": "Los precios forman parte del factor económico."
+    },
+    {
+     "tipo": "mc",
+     "pregunta": "Dos personas arman un puesto nuevo al lado del de Bruno. ¿Qué fuerza representan?",
+     "opciones": [
+      "El poder de los clientes",
+      "El poder de los proveedores",
+      "La amenaza de productos sustitutos",
+      "La amenaza de nuevos competidores"
+     ],
+     "correcta": 3,
+     "explicacion": "Todavía no venden, pero pronto van a querer una parte de los clientes."
+    },
+    {
+     "tipo": "mc",
+     "pregunta": "¿Cuándo tienen más poder los clientes?",
+     "opciones": [
+      "Cuando tienen muchas opciones para elegir",
+      "Cuando hay un solo negocio en toda la zona",
+      "Cuando no conocen los precios de los demás",
+      "Cuando el negocio tiene un solo proveedor"
+     ],
+     "correcta": 0,
+     "explicacion": "Si pueden irse a otro lado, el negocio tiene que cuidarlos más."
+    },
+    {
+     "tipo": "mc",
+     "pregunta": "El municipio va a organizar recitales en la plaza todos los domingos. ¿Dónde va en el FODA de Bruno?",
+     "opciones": [
+      "Fortalezas",
+      "Oportunidades",
+      "Debilidades",
+      "Amenazas"
+     ],
+     "correcta": 1,
+     "explicacion": "Viene de afuera y le conviene."
+    },
+    {
+     "tipo": "mc",
+     "pregunta": "¿Qué dos preguntas ayudan a armar un FODA?",
+     "opciones": [
+      "¿Es caro o es barato? ¿Es nuevo o es viejo?",
+      "¿Quién lo hizo? ¿Cuándo va a terminar de hacerlo?",
+      "¿Es de adentro o de afuera? ¿Ayuda o complica?",
+      "¿Le gusta al equipo? ¿Le gusta a los proveedores?"
+     ],
+     "correcta": 2,
+     "explicacion": "Con esas dos respuestas, cada situación tiene un solo lugar."
+    }
+   ],
+   "palabras": [
+    {
+     "palabra": "ENTORNO",
+     "pista": "Todo lo que rodea a una organización e influye en ella."
+    },
+    {
+     "palabra": "PROVEEDOR",
+     "pista": "Quien le vende a la organización lo que necesita para trabajar."
+    },
+    {
+     "palabra": "COMPETIDOR",
+     "pista": "Negocio que busca a los mismos clientes con un producto parecido."
+    },
+    {
+     "palabra": "SUSTITUTO",
+     "pista": "Producto distinto que resuelve la misma necesidad."
+    },
+    {
+     "palabra": "FORTALEZA",
+     "pista": "En el FODA, algo de adentro que ayuda."
+    },
+    {
+     "palabra": "AMENAZA",
+     "pista": "En el FODA, algo de afuera que complica."
+    }
+   ],
+   "autoevaluacion": [
+    {
+     "tipo": "mc",
+     "pregunta": "¿Cuáles son las cinco fuerzas de Porter?",
+     "opciones": [
+      "Competidores, clientes, proveedores, nuevos competidores y sustitutos",
+      "Precio, calidad, atención, publicidad y ubicación del negocio en el barrio",
+      "Fortalezas, oportunidades, debilidades, amenazas y estrategias posibles",
+      "Leyes, economía, costumbres, tecnología y clima de la zona donde trabaja"
+     ],
+     "correcta": 0,
+     "explicacion": "Todas presionan al negocio y forman su microentorno."
+    },
+    {
+     "tipo": "mc",
+     "pregunta": "Una panadería no tiene quien reparta los pedidos. ¿Dónde va en su FODA?",
+     "opciones": [
+      "Amenazas, porque viene de afuera",
+      "Oportunidades, porque puede mejorar",
+      "Fortalezas, porque es algo de adentro",
+      "Debilidades, porque es de adentro y complica"
+     ],
+     "correcta": 3,
+     "explicacion": "Depende de la panadería y le trae un problema."
+    },
+    {
+     "tipo": "mc",
+     "pregunta": "¿Para qué le sirve a un negocio analizar su entorno?",
+     "opciones": [
+      "Para cambiar las leyes y los precios que no le convienen",
+      "Para prepararse y elegir mejor qué estrategia le conviene seguir",
+      "Para evitar que otros negocios abran cerca",
+      "Para no tener que revisar lo que pasa adentro"
+     ],
+     "correcta": 1,
+     "explicacion": "No puede cambiar lo de afuera, pero sí decidir con más información."
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "titulo": "Elegir una estrategia que se pueda sostener",
+   "tiempo": "Aproximadamente 30 min",
+   "bloques": [
+    {
+     "t": "texto",
+     "titulo": "Tres maneras de competir",
+     "texto": "Si dos negocios venden lo mismo, ¿por qué alguien elegiría uno y no el otro? En un libro de 1980, Michael Porter respondió que hay tres caminos generales para competir. Los llamó **estrategias competitivas**: **liderazgo en costos**, **diferenciación** y **enfoque**.\n\nEl caso de esta parte es el de tres heladerías inventadas que están en el mismo barrio. Las tres venden helado, pero cada una eligió un camino distinto."
+    },
+    {
+     "t": "vidrieras",
+     "titulo": "Tres heladerías, tres estrategias",
+     "intro": "Tocá cada local para levantar la persiana y ver cómo compite.",
+     "locales": [
+      {
+       "tipo": "costos",
+       "nombre": "La Esquina",
+       "estrategia": "Liderazgo en costos",
+       "texto": "Trabaja para gastar menos que las demás. Así puede vender más barato y seguir ganando.",
+       "publico": "a todo el barrio.",
+       "motivo": "por el precio. Tiene pocos sabores, los clásicos, y compra en grandes cantidades.",
+       "riesgo": "que otra heladería consiga gastar todavía menos."
+      },
+      {
+       "tipo": "diferenciacion",
+       "nombre": "Copo Violeta",
+       "estrategia": "Diferenciación",
+       "texto": "Ofrece algo que las demás no tienen y que el público valora. Por eso puede cobrar un poco más.",
+       "publico": "a todo el barrio.",
+       "motivo": "por sus sabores originales, que inventa el equipo y cambian cada mes.",
+       "riesgo": "que la copien, o que al público deje de importarle esa diferencia."
+      },
+      {
+       "tipo": "enfoque",
+       "nombre": "Hoja Fría",
+       "estrategia": "Enfoque",
+       "texto": "Se dedica a un grupo particular de clientes y lo atiende mejor que nadie.",
+       "publico": "a quienes no consumen leche.",
+       "motivo": "porque todo lo que vende está hecho sin leche y conoce muy bien lo que necesita ese grupo.",
+       "riesgo": "que ese grupo sea muy chico o que una heladería grande empiece a atenderlo."
+      }
+     ]
+    },
+    {
+     "t": "destacado",
+     "titulo": "Para recordar",
+     "texto": "**Liderazgo en costos**: gastar menos para poder vender más barato. **Diferenciación**: ofrecer algo distinto y valioso. **Enfoque**: atender muy bien a un grupo particular, con mejores precios o con algo pensado para ese grupo."
+    },
+    {
+     "t": "opcion",
+     "etiqueta": "📰 Elegí el titular",
+     "pregunta": "Un diario inventado escribe sobre Copo Violeta. ¿Qué titular muestra mejor su estrategia?",
+     "opciones": [
+      "La heladería más barata del barrio cumple un año",
+      "Una heladería para quienes no toman leche",
+      "La heladería que cada mes inventa un sabor",
+      "Una heladería abre su sexto local en la ciudad"
+     ],
+     "correcta": 2,
+     "explicacion": "Copo Violeta se diferencia por sus sabores originales. El titular del precio describe a La Esquina, y el de la leche, a Hoja Fría.",
+     "pista": "Pensá por qué motivo la gente elige Copo Violeta."
+    },
+    {
+     "t": "texto",
+     "titulo": "La estrategia necesita apoyo",
+     "texto": "Elegir una estrategia es solo el comienzo. Para que funcione, la organización tiene que estar preparada por dentro. Hay dos cosas que la sostienen:\n\n- La **estructura**: cómo se reparten las tareas, quién decide y cómo se coordina el trabajo.\n- La **cultura**: lo que el equipo valora y las costumbres que comparte, como viste en la clase 1.\n\nPensá en una heladería que quiere inventar sabores todos los meses, pero donde nadie puede probar nada sin pedir permiso. La estrategia dice una cosa y la organización hace otra."
+    },
+    {
+     "t": "ejemplo",
+     "titulo": "Pensalo así: el equipo y el plan de juego",
+     "texto": "Imaginá un equipo de fútbol que decide jugar al ataque, pero arma la formación con casi todos defensores y festeja solo cuando no le hacen goles. El plan puede ser bueno, pero la formación (la estructura) y lo que el equipo valora (la cultura) empujan para otro lado."
+    },
+    {
+     "t": "encastre",
+     "titulo": "Las piezas de cada heladería",
+     "consigna": "Elegí la estructura y la cultura que sostienen la estrategia de cada heladería. Si las tres piezas van juntas, encajan.",
+     "estructuras": [
+      {
+       "texto": "Recetas iguales y tareas fijas: cada persona hace un paso, siempre de la misma manera."
+      },
+      {
+       "texto": "Equipos que se juntan a probar ideas y tienen libertad para experimentar."
+      },
+      {
+       "texto": "Un equipo chico que atiende en forma personal y resuelve cada pedido en el momento."
+      }
+     ],
+     "culturas": [
+      {
+       "texto": "Se valora aprovechar todo y no desperdiciar."
+      },
+      {
+       "texto": "Se valora crear, y lo que no sale bien sirve para aprender."
+      },
+      {
+       "texto": "Se valora escuchar y conocer a fondo a cada cliente."
+      }
+     ],
+     "rondas": [
+      {
+       "nombre": "La Esquina",
+       "estrategia": "Liderazgo en costos: gastar menos para vender más barato.",
+       "pista_estructura": "Para gastar menos, ¿conviene hacer cada cosa distinta o repetir una manera rápida y pareja?",
+       "pista_cultura": "Pensá qué costumbre del equipo ayuda a cuidar los gastos.",
+       "explicacion": "Con recetas iguales y tareas fijas se trabaja rápido y se desperdicia poco. Si además el equipo valora cuidar cada gasto, el precio bajo se puede sostener."
+      },
+      {
+       "nombre": "Copo Violeta",
+       "estrategia": "Diferenciación: ofrecer sabores que nadie más tiene.",
+       "pista_estructura": "Para inventar sabores hace falta tiempo y lugar para probar. ¿Qué forma de trabajo lo permite?",
+       "pista_cultura": "Pensá qué tiene que valorar un equipo para animarse a probar cosas nuevas.",
+       "explicacion": "Para crear sabores hay que poder probar. La estructura da libertad y la cultura hace que nadie tema proponer una idea."
+      },
+      {
+       "nombre": "Hoja Fría",
+       "estrategia": "Enfoque: atender mejor que nadie a quienes no consumen leche.",
+       "pista_estructura": "Para atender muy bien a un grupo particular, ¿conviene un trabajo en serie o un trato cercano?",
+       "pista_cultura": "Pensá qué necesita saber el equipo para atender bien a este grupo.",
+       "explicacion": "Un equipo chico y cercano puede responder a cada consulta. Y si valora escuchar, conoce cada vez mejor a ese grupo."
+      }
+     ],
+     "cierre": "Ninguna estructura ni cultura es mejor que las otras: cada una sirve para una estrategia distinta. Lo que importa es que las tres piezas empujen para el mismo lado."
+    },
+    {
+     "t": "dilema",
+     "titulo": "Una decisión difícil",
+     "situacion": "Esta situación es inventada. Gerenciás Copo Violeta, la heladería de los sabores originales. La Esquina bajó sus precios y algunos clientes se fueron. El equipo te pregunta qué van a hacer.",
+     "opciones": [
+      {
+       "texto": "Bajamos los precios hasta igualar a La Esquina y mantenemos todo lo demás como está.",
+       "consecuencia": "Inventar sabores cuesta más que hacer los clásicos. Con precios bajos y gastos altos, el dinero no alcanza. Copo Violeta no llega a ser la más barata y tampoco puede sostener lo que la hacía distinta.",
+       "adecuada": false
+      },
+      {
+       "texto": "Reforzamos lo que nos hace distintos: mostramos cómo se crean los sabores y dejamos que el público vote el próximo.",
+       "consecuencia": "La diferencia se vuelve más clara y le da al público un motivo para volver. Quien busca solo el precio más bajo irá a La Esquina, pero ese no es el público de Copo Violeta.",
+       "adecuada": true
+      },
+      {
+       "texto": "Hacemos un poco de todo: sabores originales, promociones de precio bajo y una línea sin leche.",
+       "consecuencia": "El equipo corre detrás de tres objetivos a la vez y el público ya no sabe por qué elegir Copo Violeta.",
+       "adecuada": false
+      }
+     ],
+     "cierre": "Porter advirtió que una organización que no elige un camino claro puede quedar \"atrapada en el medio\": no es la más económica, ni la más original, ni la que mejor atiende a un grupo."
+    },
+    {
+     "t": "completar",
+     "consigna": "Completá el texto con las palabras que faltan. Si no te acordás, volvé a las tres vidrieras.",
+     "texto": "La heladería que gasta menos para vender más barato sigue la estrategia de liderazgo en [[costos]]. La que ofrece algo que las demás no tienen eligió la [[diferenciación]]. La que atiende a un grupo particular eligió el [[enfoque]]. Para sostener cualquiera de las tres, hacen falta una [[estructura]] y una cultura que la acompañen.",
+     "explicacion": "Son las tres estrategias competitivas de Porter, y dependen de cómo está organizada la organización y de lo que valora su equipo.",
+     "pista": "Buscá qué hace especial a cada heladería: el precio, lo original o el grupo al que atiende."
+    },
+    {
+     "t": "revelar",
+     "pregunta": "Pensá en el food truck de Bruno, de la parte 2. Según su FODA, ¿qué estrategia podría elegir?",
+     "respuesta": "No hay una sola respuesta. Podría elegir la diferenciación y apoyarse en su fortaleza: la salsa propia. O el enfoque, y aprovechar una oportunidad: ofrecer hamburguesas sin carne a un público que en la plaza casi nadie atiende. El liderazgo en costos parece más difícil, porque todavía no lleva un registro de sus gastos. Lo importante es que la elección salga del análisis."
+    }
+   ],
+   "carpeta": {
+    "titulo": "Anotá en tu carpeta",
+    "instruccion": "Explicá las tres estrategias competitivas de Porter y por qué necesitan una estructura y una cultura que las sostengan. Después, elegí una estrategia para el negocio de tu FODA y justificá tu elección.",
+    "guia": [
+     "¿En qué consiste cada una de las tres estrategias?",
+     "¿Qué riesgo corre cada una?",
+     "¿Qué son la estructura y la cultura de una organización?",
+     "¿Qué puede pasar si la estrategia dice una cosa y la organización hace otra?",
+     "¿Qué estrategia elegirías para tu negocio inventado? ¿En qué parte de su FODA te apoyás?"
+    ]
+   },
+   "juegos": [
+    {
+     "tipo": "vf",
+     "texto": "El liderazgo en costos busca gastar menos para poder vender más barato.",
+     "respuesta": true,
+     "explicacion": "Por ejemplo, con pocos sabores y compras en grandes cantidades."
+    },
+    {
+     "tipo": "vf",
+     "texto": "La diferenciación consiste en ofrecer lo mismo que los demás a menor precio.",
+     "respuesta": false,
+     "explicacion": "Consiste en ofrecer algo distinto que el público valora."
+    },
+    {
+     "tipo": "vf",
+     "texto": "El enfoque se dedica a un grupo particular de clientes.",
+     "respuesta": true,
+     "explicacion": "Lo atiende mejor que las organizaciones que le venden a todo el público."
+    },
+    {
+     "tipo": "vf",
+     "texto": "La estructura es cómo se reparten las tareas, quién decide y cómo se coordina.",
+     "respuesta": true,
+     "explicacion": "Es una de las dos cosas que sostienen la estrategia."
+    },
+    {
+     "tipo": "vf",
+     "texto": "La misma estructura y la misma cultura sirven para cualquier estrategia.",
+     "respuesta": false,
+     "explicacion": "Cada estrategia necesita piezas distintas para sostenerse."
+    },
+    {
+     "tipo": "vf",
+     "texto": "Una organización sin un camino claro puede quedar \"atrapada en el medio\".",
+     "respuesta": true,
+     "explicacion": "No se destaca por el precio, ni por ser distinta, ni por atender a un grupo."
+    },
+    {
+     "tipo": "mc",
+     "pregunta": "Una zapatería vende solo calzado para personas con pies muy grandes. ¿Qué estrategia usa?",
+     "opciones": [
+      "Diferenciación",
+      "Enfoque",
+      "Liderazgo en costos",
+      "Ninguna de las tres"
+     ],
+     "correcta": 1,
+     "explicacion": "Se dedica a un grupo particular y lo atiende mejor que nadie."
+    },
+    {
+     "tipo": "mc",
+     "pregunta": "¿Qué riesgo corre una organización que se diferencia?",
+     "opciones": [
+      "Que la copien y deje de ser distinta",
+      "Que tenga demasiados clientes de todo tipo",
+      "Que sus gastos sean los más bajos de la zona",
+      "Que su equipo proponga muchas ideas nuevas"
+     ],
+     "correcta": 0,
+     "explicacion": "También puede pasar que al público ya no le importe esa diferencia."
+    },
+    {
+     "tipo": "mc",
+     "pregunta": "¿Qué cultura ayuda a sostener el liderazgo en costos?",
+     "opciones": [
+      "La que valora inventar algo nuevo cada semana",
+      "La que valora conocer a fondo a cada cliente",
+      "La que valora decidir todo por votación general",
+      "La que valora aprovechar todo y no desperdiciar"
+     ],
+     "correcta": 3,
+     "explicacion": "Cuidar cada gasto permite mantener el precio bajo."
+    },
+    {
+     "tipo": "mc",
+     "pregunta": "¿En qué año publicó Porter su libro sobre estrategias competitivas?",
+     "opciones": [
+      "1916",
+      "1939",
+      "1980",
+      "1992"
+     ],
+     "correcta": 2,
+     "explicacion": "Un año antes, en 1979, había explicado las cinco fuerzas."
+    },
+    {
+     "tipo": "mc",
+     "pregunta": "Una heladería quiere inventar sabores, pero nadie puede probar nada sin permiso. ¿Qué problema tiene?",
+     "opciones": [
+      "Le faltan clientes que quieran probar sabores",
+      "Su estructura no acompaña a su estrategia",
+      "Eligió un barrio con muchas heladerías",
+      "Sus precios son más bajos que los demás"
+     ],
+     "correcta": 1,
+     "explicacion": "La estrategia pide libertad para probar y la forma de trabajo la impide."
+    },
+    {
+     "tipo": "mc",
+     "pregunta": "¿Por qué La Esquina puede vender más barato y seguir ganando?",
+     "opciones": [
+      "Porque inventa sabores que nadie más tiene",
+      "Porque atiende solo a un grupo del barrio",
+      "Porque gasta menos que las demás heladerías",
+      "Porque cambia sus recetas todos los meses"
+     ],
+     "correcta": 2,
+     "explicacion": "Esa es la idea del liderazgo en costos."
+    }
+   ],
+   "palabras": [
+    {
+     "palabra": "COSTOS",
+     "pista": "Lo que una organización gasta para producir y vender."
+    },
+    {
+     "palabra": "DIFERENCIACION",
+     "pista": "Estrategia de ofrecer algo distinto que el público valora."
+    },
+    {
+     "palabra": "ENFOQUE",
+     "pista": "Estrategia de dedicarse a un grupo particular de clientes."
+    },
+    {
+     "palabra": "ESTRUCTURA",
+     "pista": "Cómo se reparten las tareas, quién decide y cómo se coordina."
+    },
+    {
+     "palabra": "CULTURA",
+     "pista": "Lo que el equipo valora y las costumbres que comparte."
+    },
+    {
+     "palabra": "RIESGO",
+     "pista": "Lo que podría salir mal con una estrategia."
+    }
+   ],
+   "autoevaluacion": [
+    {
+     "tipo": "mc",
+     "pregunta": "¿Cuáles son las tres estrategias competitivas de Porter?",
+     "opciones": [
+      "Planificación, organización y control",
+      "Liderazgo en costos, diferenciación y enfoque",
+      "Fortalezas, oportunidades y amenazas externas",
+      "Precio alto, precio medio y precio bajo"
+     ],
+     "correcta": 1,
+     "explicacion": "Son tres caminos generales para competir."
+    },
+    {
+     "tipo": "mc",
+     "pregunta": "Un gimnasio atiende solo a personas mayores, con clases y horarios pensados para ellas. ¿Qué estrategia usa?",
+     "opciones": [
+      "Enfoque",
+      "Diferenciación para todo el público",
+      "Liderazgo en costos",
+      "Queda atrapado en el medio"
+     ],
+     "correcta": 0,
+     "explicacion": "Eligió un grupo particular y armó todo para atenderlo bien."
+    },
+    {
+     "tipo": "mc",
+     "pregunta": "¿Por qué la estrategia depende de la estructura y la cultura?",
+     "opciones": [
+      "Porque la estructura y la cultura reemplazan a la estrategia",
+      "Porque la estructura y la cultura son iguales en todos los negocios",
+      "Porque la estrategia se decide después de atender al público",
+      "Porque la forma de trabajar y lo que se valora la sostienen"
+     ],
+     "correcta": 3,
+     "explicacion": "Si empujan para otro lado, la estrategia queda en palabras."
+    }
+   ]
+  }
+ ],
+ "vocabulario": [
+  {
+   "palabra": "Función gerencial",
+   "definicion": "Tarea de conducir una organización hacia sus objetivos. Incluye planificar, organizar, dirigir y controlar."
+  },
+  {
+   "palabra": "Entorno",
+   "definicion": "Todo lo que rodea a una organización e influye en ella."
+  },
+  {
+   "palabra": "Cinco fuerzas",
+   "definicion": "Lo que presiona a un negocio según Porter: competidores, clientes, proveedores, nuevos competidores y productos sustitutos."
+  },
+  {
+   "palabra": "FODA",
+   "definicion": "Tablero que ordena las fortalezas y debilidades (de adentro) y las oportunidades y amenazas (de afuera)."
+  },
+  {
+   "palabra": "Estrategia competitiva",
+   "definicion": "Camino que elige una organización para que la prefieran frente a la competencia."
+  },
+  {
+   "palabra": "Diferenciación",
+   "definicion": "Estrategia de ofrecer algo distinto que el público valora."
+  },
+  {
+   "palabra": "Estructura",
+   "definicion": "Manera en que se reparten las tareas, se decide y se coordina el trabajo en una organización."
+  }
+ ],
+ "para_ir_mas_alla": {
+  "pregunta": "Hoja Fría eligió atender a quienes no consumen leche. ¿Cómo habrá averiguado cuántas personas son, qué quieren y cuánto pagarían?",
+  "conexion": "Con la clase 4, sobre comercialización e investigación de mercado: ahí vas a ver cómo una organización conoce a sus clientes."
+ }
+}
