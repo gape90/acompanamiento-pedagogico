@@ -714,6 +714,135 @@
    "formas": [
     "plan de marketing"
    ]
+  },
+  {
+   "palabra": "Venta",
+   "definicion": "Acuerdo en el que alguien entrega un producto o presta un servicio y otra persona paga por él.",
+   "formas": [
+    "ventas",
+    "vender"
+   ]
+  },
+  {
+   "palabra": "Pregunta abierta",
+   "definicion": "Pregunta que no se responde con sí o no e invita a contar.",
+   "formas": [
+    "preguntas abiertas",
+    "pregunta cerrada"
+   ]
+  },
+  {
+   "palabra": "Característica",
+   "definicion": "Dato que describe cómo es un producto.",
+   "formas": [
+    "caracteristica",
+    "caracteristicas"
+   ]
+  },
+  {
+   "palabra": "Beneficio",
+   "definicion": "Lo que gana el cliente con una característica del producto.",
+   "formas": [
+    "beneficios"
+   ]
+  },
+  {
+   "palabra": "Objeción",
+   "definicion": "Duda o reparo de un cliente antes de comprar.",
+   "formas": [
+    "objecion",
+    "objeciones"
+   ]
+  },
+  {
+   "palabra": "Cierre",
+   "definicion": "En una venta, etapa en la que se acuerda la compra.",
+   "formas": [
+    "cierre de la venta"
+   ]
+  },
+  {
+   "palabra": "Servicio",
+   "definicion": "Algo que se hace para otra persona y que no se puede tocar ni guardar.",
+   "formas": [
+    "servicios"
+   ]
+  },
+  {
+   "palabra": "Servicio al cliente",
+   "definicion": "Todo lo que hace una organización para ayudar a sus clientes antes, durante y después de la compra.",
+   "formas": [
+    "atencion al cliente",
+    "atencion"
+   ]
+  },
+  {
+   "palabra": "Expectativa",
+   "definicion": "Lo que el cliente espera antes de recibir un producto o un servicio.",
+   "formas": [
+    "expectativas"
+   ]
+  },
+  {
+   "palabra": "Fiabilidad",
+   "definicion": "Dimensión del servicio: cumplir lo prometido, y hacerlo bien.",
+   "formas": [
+    "fiable"
+   ]
+  },
+  {
+   "palabra": "Capacidad de respuesta",
+   "definicion": "Dimensión del servicio: ayudar con rapidez y ganas.",
+   "formas": [
+    "respuesta"
+   ]
+  },
+  {
+   "palabra": "Empatía",
+   "definicion": "Capacidad de ponerse en el lugar de la otra persona.",
+   "formas": [
+    "empatia",
+    "empatico"
+   ]
+  },
+  {
+   "palabra": "Elementos tangibles",
+   "definicion": "Lo que se ve de un servicio: el local, los equipos, la presentación.",
+   "formas": [
+    "tangible",
+    "tangibles"
+   ]
+  },
+  {
+   "palabra": "Cliente interno",
+   "definicion": "Persona de la organización que recibe y necesita el trabajo de otra.",
+   "formas": [
+    "clientes internos"
+   ]
+  },
+  {
+   "palabra": "Cliente externo",
+   "definicion": "Persona de afuera de la organización que compra o usa lo que ofrece.",
+   "formas": [
+    "clientes externos"
+   ]
+  },
+  {
+   "palabra": "Reclamo",
+   "definicion": "Aviso de un cliente que no recibió lo que esperaba.",
+   "formas": [
+    "reclamos",
+    "queja",
+    "quejas"
+   ]
+  },
+  {
+   "palabra": "Fidelidad",
+   "definicion": "Cuando un cliente elige volver.",
+   "formas": [
+    "fidelizar",
+    "fidelizacion"
+   ]
   }
  ],
  "temas": [
@@ -1303,6 +1432,127 @@
     "control",
     "relacion",
     "clientes"
+   ],
+   "parte": "Parte 3"
+  },
+  {
+   "id": "t-a6-1",
+   "clase": "adm-4-06",
+   "capsula": "c1",
+   "boton": "Por qué importan las ventas",
+   "otra_manera": "Pensá en una casa donde entra un solo ingreso. Con él se paga primero lo urgente y, si alcanza, queda algo para otras cosas. En una organización pasa lo mismo: las ventas pagan proveedores, sueldos, alquiler e impuestos, y al final puede quedar ganancia.",
+   "vida_real": "Un quiosco lleno de gente puede ganar poco si casi todo lo que entra se va en pagar la mercadería.",
+   "claves": [
+    "ventas",
+    "venta",
+    "ingresos",
+    "ganancia"
+   ],
+   "parte": "Parte 1"
+  },
+  {
+   "id": "t-a6-2",
+   "clase": "adm-4-06",
+   "capsula": "c1",
+   "boton": "Características y beneficios",
+   "otra_manera": "Después de cada dato del producto, agregá \"y eso te sirve para…\". Lo que va antes es la característica; lo que va después, el beneficio.",
+   "vida_real": "Una mochila tiene tela impermeable, y eso te sirve para que no se mojen los apuntes.",
+   "claves": [
+    "caracteristica",
+    "beneficio"
+   ],
+   "parte": "Parte 1"
+  },
+  {
+   "id": "t-a6-3",
+   "clase": "adm-4-06",
+   "capsula": "c1",
+   "boton": "Las etapas de una venta",
+   "otra_manera": "Es parecido a ayudar a alguien a elegir una película: sabés qué hay, saludás, preguntás qué le gusta, proponés una, aclarás dudas, deciden y después le preguntás qué le pareció.",
+   "vida_real": "En una óptica se ve el recorrido completo, hasta el llamado para saber si te acostumbraste a los anteojos.",
+   "claves": [
+    "etapas",
+    "objecion",
+    "cierre",
+    "seguimiento",
+    "preparacion"
+   ],
+   "parte": "Parte 1"
+  },
+  {
+   "id": "t-a6-4",
+   "clase": "adm-4-06",
+   "capsula": "c2",
+   "boton": "Lo esperado y lo recibido",
+   "otra_manera": "Imaginá una balanza. De un lado está lo que el cliente esperaba; del otro, lo que recibió. Si pesa más lo recibido, queda contento. Si pesa más lo esperado, se decepciona.",
+   "vida_real": "Si te dicen que la pizza tarda una hora y llega en cuarenta minutos, te parece rápida. Si te dijeron veinte, te parece lenta.",
+   "claves": [
+    "expectativa",
+    "percepcion",
+    "calidad",
+    "servicio"
+   ],
+   "parte": "Parte 2"
+  },
+  {
+   "id": "t-a6-5",
+   "clase": "adm-4-06",
+   "capsula": "c2",
+   "boton": "Las cinco dimensiones del servicio",
+   "otra_manera": "Son cinco preguntas que se hace un cliente: ¿cumplieron?, ¿respondieron rápido?, ¿saben del tema?, ¿me entendieron?, ¿cómo se ve el lugar?",
+   "vida_real": "En una peluquería: que respeten el turno, que atiendan enseguida, que sepan cortar, que escuchen lo que querés y que el lugar esté limpio.",
+   "claves": [
+    "fiabilidad",
+    "respuesta",
+    "seguridad",
+    "empatia",
+    "tangibles",
+    "parasuraman"
+   ],
+   "parte": "Parte 2"
+  },
+  {
+   "id": "t-a6-6",
+   "clase": "adm-4-06",
+   "capsula": "c2",
+   "boton": "Cliente interno y cliente externo",
+   "otra_manera": "Pensá en una carrera de postas. Cada corredor recibe el testigo de otro: es su cliente interno. El público, que mira el resultado, es el externo. Si un pase sale mal, lo nota todo el estadio.",
+   "vida_real": "En un hospital, quien hace una placa necesita la orden bien escrita. El paciente recibe el resultado de los dos trabajos.",
+   "claves": [
+    "cliente interno",
+    "cliente externo",
+    "interno",
+    "externo"
+   ],
+   "parte": "Parte 2"
+  },
+  {
+   "id": "t-a6-7",
+   "clase": "adm-4-06",
+   "capsula": "c3",
+   "boton": "Los cinco pasos de un reclamo",
+   "otra_manera": "Pensá en un amigo que está enojado con vos. Primero lo dejás hablar, después reconocés lo que pasó, preguntás qué necesita, lo reparás y tratás de que no se repita. Con un cliente es igual.",
+   "vida_real": "Un comercio que cambia un producto fallado y revisa el resto del lote está completando los cinco pasos.",
+   "claves": [
+    "reclamo",
+    "escuchar",
+    "disculpa",
+    "resolver",
+    "causa"
+   ],
+   "parte": "Parte 3"
+  },
+  {
+   "id": "t-a6-8",
+   "clase": "adm-4-06",
+   "capsula": "c3",
+   "boton": "Responder por escrito",
+   "otra_manera": "Antes de enviar, leé el mensaje como si lo recibieras vos. ¿Saluda? ¿Contesta lo que preguntaron? ¿Dice qué va a pasar después?",
+   "vida_real": "\"No hay\" y \"Hoy no hay, pero mañana a las diez llega\" informan lo mismo y se sienten muy distinto.",
+   "claves": [
+    "mensaje",
+    "escrito",
+    "respuesta"
    ],
    "parte": "Parte 3"
   }

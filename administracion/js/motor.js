@@ -7,6 +7,7 @@ import { bMedidores, bNaranja, bAcuerdo, bRuta, bEscalera, bRuido, bArmar } from
 import { bCiclo, bSemana, bPlaza, bNoticias, bFoda, bVidrieras, bEncastre } from './adm3.js';
 import { bPuesto, bDemanda, bExpediente, bMuestra, bEncuesta, bQuien } from './adm4.js';
 import { bCapas, bCombinador, bCiclovida, bPrecio, bCanal, bAnuncio, bMezcla, bBalde } from './adm5.js';
+import { bCascada, bEntrevista, bPromesa, bEstrella, bPosta, bReclamo, bBandeja } from './adm6.js';
 import { bExperimento, bPerillas, bEscena, bGirar, bDupla } from './adm.js';
 import { leer, guardar, capsula, capHecha, progresoClase, esc, md, norm, consignaHTML, plano, hayLMS } from './estado.js';
 import { AJUSTES, ETIQUETA_OBSERVAR } from './config.js';
@@ -303,6 +304,13 @@ export function renderBloque(w, b, { resuelto, marcar }) {
     case 'anuncio': return bAnuncio(w, b, resuelto, marcar);
     case 'mezcla': return bMezcla(w, b, resuelto, marcar);
     case 'balde': return bBalde(w, b, resuelto, marcar);
+    case 'cascada': return bCascada(w, b, resuelto, marcar);
+    case 'entrevista': return bEntrevista(w, b, resuelto, marcar);
+    case 'promesa': return bPromesa(w, b, resuelto, marcar);
+    case 'estrella': return bEstrella(w, b, resuelto, marcar);
+    case 'posta': return bPosta(w, b, resuelto, marcar);
+    case 'reclamo': return bReclamo(w, b, resuelto, marcar);
+    case 'bandeja': return bBandeja(w, b, resuelto, marcar);
     case 'simulador': return bSimulador(w, b, resuelto, marcar);
     case 'cadena': w.innerHTML = `${b.titulo ? `<h3>${esc(b.titulo)}</h3>` : ''}<ol class="cadena">${b.pasos.map((p, i) => `<li class="cad-paso"><span class="cad-n">${i + 1}</span><div><h4>${esc(p.titulo)}</h4><p>${md(p.texto)}</p></div></li>`).join('<li class="cad-flecha" aria-hidden="true"></li>')}</ol>`; return false;
     case 'vf': return bVF(w, b, resuelto, marcar);

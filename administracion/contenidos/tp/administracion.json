@@ -129,6 +129,32 @@
    "plaza",
    "mezcla",
    "plan"
+  ],
+  "a6": [
+   "venta",
+   "ventas",
+   "necesidad",
+   "pregunta abierta",
+   "caracteristica",
+   "beneficio",
+   "objecion",
+   "cierre",
+   "seguimiento",
+   "servicio",
+   "atencion",
+   "expectativa",
+   "fiabilidad",
+   "respuesta",
+   "seguridad",
+   "empatia",
+   "tangibles",
+   "cliente interno",
+   "cliente externo",
+   "reclamo",
+   "escuchar",
+   "solucion",
+   "causa",
+   "fidelidad"
   ]
  },
  "portada": {
@@ -213,6 +239,20 @@
    "referencia": "Marketing: crear valor para los clientes, comunicarlo y entregarlo para construir relaciones duraderas. Creatividad (pensar cosas nuevas) e innovación (llevarlas a la práctica), según Levitt. Producto básico, real y aumentado. Ciclo de vida: introducción, crecimiento, madurez y declive. Precio: costos, competencia y valor percibido. Canal directo o indirecto, con intermediarios. Cuatro P de McCarthy: producto, precio, plaza y promoción. Plan: analizar, fijar objetivos, elegir segmento y mezcla, actuar y controlar.",
    "minPalabras": 60,
    "modelo": "El marketing es ……. La creatividad consiste en ……, mientras que la innovación ……. Un producto tiene tres capas: ……. Sus ventas pasan por cuatro etapas: ……\n\nPara fijar un precio se miran ……. El producto llega al cliente por un canal, que puede ser directo, cuando ……, o indirecto, cuando ……\n\nLas cuatro P son ……. Tienen que combinar porque ……. Todo se ordena en un plan de marketing, que empieza por …… y termina con ……\n\nPor ejemplo, mi producto inventado es ……, para el segmento de ……. Su mezcla sería ……"
+  },
+  "a6": {
+   "instruccion": "Explicá por qué importan las ventas y cómo se atiende bien a un cliente: las etapas de una venta, la calidad del servicio y los pasos para resolver un reclamo. Usá como ejemplo una organización inventada.",
+   "guia": [
+    "¿Por qué las ventas sostienen a una organización?",
+    "¿Cuáles son las etapas de una venta? ¿Qué diferencia hay entre característica y beneficio?",
+    "¿Cómo juzga un cliente la calidad de un servicio? ¿Cuáles son las cinco dimensiones?",
+    "¿Quiénes son los clientes internos y los externos?",
+    "¿Qué pasos se siguen ante un reclamo? ¿Cómo sería en tu organización inventada?"
+   ],
+   "claves": [],
+   "referencia": "Las ventas pagan proveedores, sueldos, alquiler e impuestos, y traen información. Etapas: preparación, acercamiento, detección de necesidades, presentación, respuesta a objeciones, cierre y seguimiento. Calidad del servicio: comparación entre lo esperado y lo recibido. Dimensiones (Parasuraman, Zeithaml y Berry): fiabilidad, capacidad de respuesta, seguridad, empatía y elementos tangibles. Cliente interno: quien recibe el trabajo de otra persona de la organización. Reclamo: escuchar, reconocer y disculparse, preguntar, resolver y seguir.",
+   "minPalabras": 60,
+   "modelo": "Las ventas son importantes porque ……. Una venta empieza por ……, sigue con …… y termina con el seguimiento, que consiste en ……\n\nEl cliente juzga un servicio comparando …… con ……. Se fija en cinco dimensiones: ……. También hay clientes internos, que son ……\n\nAnte un reclamo, primero hay que ……, después …… y al final ……. Es importante corregir la causa porque ……\n\nPor ejemplo, en mi organización inventada, que se dedica a ……, un cliente reclama porque …… y se lo atiende así: ……"
   }
  },
  "integracion": {
@@ -228,7 +268,12 @@
    "a1|a5": "Una organización quiere innovar, pero su equipo no se anima a proponer ideas. ¿Qué tienen que ver el liderazgo y la cultura organizacional con la innovación?",
    "a2|a5": "Un kiosco y quien le lleva los productos discuten cuánto se queda cada uno. ¿Cómo ayuda lo que viste sobre negociación (clase 2) a sostener un canal de distribución (clase 5)?",
    "a3|a5": "¿Cómo tendrían que ser las cuatro P de un negocio que compite por precio bajo? ¿Y las de uno que elige diferenciarse?",
-   "a4|a5": "¿Por qué conviene investigar el mercado y elegir un segmento antes de decidir las cuatro P?"
+   "a4|a5": "¿Por qué conviene investigar el mercado y elegir un segmento antes de decidir las cuatro P?",
+   "a1|a6": "¿Cómo influyen el liderazgo y la cultura de una organización en la manera en que su equipo atiende a los clientes?",
+   "a2|a6": "¿Qué habilidades de la clase 2 (negociación, empoderamiento, comunicación) hacen falta para resolver un reclamo? Explicá con un ejemplo.",
+   "a3|a6": "¿Puede la atención al cliente ser la estrategia con la que una organización se diferencia? ¿En qué casos te parece que funciona?",
+   "a4|a6": "¿Qué información para la investigación de mercado se puede sacar de las ventas y los reclamos de todos los días?",
+   "a5|a6": "Una publicidad promete algo que el equipo no puede cumplir. ¿Qué pasa con la calidad del servicio y con la relación con el cliente?"
   },
   "individual": {
    "a1": [
@@ -255,6 +300,11 @@
     "¿Por qué las cuatro P tienen que decidirse juntas y no de a una?",
     "¿Cómo cambian las decisiones de precio o de comunicación según la etapa del ciclo de vida del producto?",
     "¿Por qué conviene cuidar a los clientes que ya se tienen, además de buscar otros nuevos?"
+   ],
+   "a6": [
+    "¿Por qué se dice que una venta no termina cuando el cliente paga?",
+    "¿Cómo influye el trato entre quienes trabajan en una organización en la atención que recibe el cliente de afuera?",
+    "¿Por qué un reclamo bien resuelto puede fortalecer la relación con un cliente?"
    ]
   },
   "generales": [
@@ -307,6 +357,14 @@
      "Un producto del supermercado: qué ofrece, cuánto cuesta frente a otros parecidos, en qué estante está y cómo es su envase.",
      "Una feria o un emprendimiento de tu localidad: cómo vende y cómo se da a conocer.",
      "Una publicidad que te haya llamado la atención: a quién le habla y qué promete."
+    ]
+   },
+   "a6": {
+    "pregunta": "¿Dónde ves, fuera de la escuela, una buena manera de atender o de resolver un problema?",
+    "ideas": [
+     "Un comercio de tu localidad: qué preguntan antes de ofrecer y cómo explican los productos.",
+     "Un servicio que usás, como el transporte o una aplicación: qué dimensiones cumple y cuáles podría mejorar.",
+     "Las respuestas de una empresa a los comentarios en internet: si reconocen el problema y proponen una solución."
     ]
    }
   }
@@ -464,6 +522,34 @@
    "nivel": "Integradora",
    "pregunta": "Elegí un segmento y armá una mezcla de marketing para él. ¿Cómo sabrías si el plan funcionó?",
    "orientacion": "Las cuatro P tienen que apuntar a ese segmento. Para saber si funcionó hace falta un objetivo que se pueda medir, con una cantidad y un plazo, y comparar el resultado con lo planificado. También cuenta si los clientes vuelven."
+  },
+  {
+   "id": "q-a6-1",
+   "contenido": "a6",
+   "nivel": "Básica",
+   "pregunta": "¿Qué pasos se siguen para atender un reclamo?",
+   "orientacion": "Escuchar sin interrumpir, reconocer lo que pasó y disculparse, preguntar lo que falta, resolver con algo concreto y con plazo, y seguir: confirmar que quedó bien y corregir la causa."
+  },
+  {
+   "id": "q-a6-2",
+   "contenido": "a6",
+   "nivel": "Media",
+   "pregunta": "¿Qué diferencia hay entre una característica y un beneficio? Da un ejemplo.",
+   "orientacion": "La característica describe el producto y el beneficio dice qué gana el cliente. Por ejemplo: la funda es impermeable (característica) y podés llevar la guitarra aunque llueva (beneficio)."
+  },
+  {
+   "id": "q-a6-3",
+   "contenido": "a6",
+   "nivel": "Media",
+   "pregunta": "¿Cómo juzga un cliente la calidad de un servicio? ¿En qué se fija?",
+   "orientacion": "Compara lo que esperaba con lo que recibió. Se fija en la fiabilidad, la capacidad de respuesta, la seguridad, la empatía y los elementos tangibles."
+  },
+  {
+   "id": "q-a6-4",
+   "contenido": "a6",
+   "nivel": "Integradora",
+   "pregunta": "¿Por qué cuidar al cliente interno ayuda a cuidar al externo? Da un ejemplo.",
+   "orientacion": "Cada persona necesita que otra haga bien su parte. Si algo falla adentro, el cliente de afuera lo nota. En Reset, si recepción anota mal la falla, el arreglo se demora y quien espera su celular recibe un servicio peor."
   }
  ]
 }

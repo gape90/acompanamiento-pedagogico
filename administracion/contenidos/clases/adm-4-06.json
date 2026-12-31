@@ -1,0 +1,1252 @@
+{
+ "id": "adm-4-06",
+ "espacio": "administracion",
+ "eje": "Mercadeo para crear y entregar valor a los clientes internos y externos",
+ "titulo": "Ventas y atención al cliente",
+ "intro": "Ya viste cómo se piensa una propuesta para los clientes. En esta clase vas a estar del otro lado del mostrador: vas a ayudar a elegir, a prestar un buen servicio y a resolver un reclamo.",
+ "objetivos": [
+  "Explicar por qué importan las ventas y reconocer las etapas de una venta.",
+  "Analizar la calidad de un servicio con sus cinco dimensiones y diferenciar cliente interno y externo.",
+  "Atender un reclamo paso a paso, en persona o por escrito."
+ ],
+ "tp_aporte": "Para tu trabajo práctico ya tenés: la importancia de las ventas y sus etapas, la diferencia entre característica y beneficio, las cinco dimensiones de la calidad del servicio, el cliente interno y externo, y los cinco pasos para atender un reclamo.",
+ "capsulas": [
+  {
+   "id": "c1",
+   "titulo": "Vender es ayudar a elegir",
+   "tiempo": "Aproximadamente 30 min",
+   "bloques": [
+    {
+     "t": "texto",
+     "titulo": "Por qué importan las ventas",
+     "texto": "Una **venta** es un acuerdo: alguien entrega un producto o presta un servicio y otra persona paga por él. En casi todas las organizaciones que viven de lo que ofrecen, de ahí sale el dinero para funcionar.\n\nEl caso de esta parte es el de La Púa, una casa de música de barrio. Mirá a dónde va lo que entra cada vez que vende algo."
+    },
+    {
+     "t": "cascada",
+     "titulo": "Un mes en La Púa",
+     "intro": "Ejemplo inventado, con el dinero en fichas. Lo que entra va cubriendo primero lo más urgente.",
+     "por_venta": 20,
+     "vasos": [
+      {
+       "nombre": "Proveedores",
+       "fichas": 40
+      },
+      {
+       "nombre": "Sueldos",
+       "fichas": 30
+      },
+      {
+       "nombre": "Alquiler y servicios",
+       "fichas": 15
+      },
+      {
+       "nombre": "Impuestos",
+       "fichas": 10
+      },
+      {
+       "nombre": "Mejoras y ganancia",
+       "fichas": 5
+      }
+     ],
+     "pasos": [
+      "Todavía no alcanza para pagarles a quienes le vendieron los instrumentos.",
+      "Ya puede pagarles a los proveedores. Si las ventas se frenaran acá, no llegaría a cubrir los sueldos.",
+      "Los sueldos están cubiertos. Falta para seguir con el local abierto.",
+      "Ya cubrió el alquiler, la luz e internet. Falta poco."
+     ],
+     "cierre": "recién al final queda algo para mejorar el local y para quienes son dueños. Por eso las ventas sostienen a toda la organización, aunque no sean lo mismo que la ganancia."
+    },
+    {
+     "t": "texto",
+     "titulo": "Vender no es insistir",
+     "texto": "Las ventas también traen **información**: qué busca la gente, qué pregunta, qué no compra. Quien vende es, muchas veces, la única persona de la organización con la que habla el cliente.\n\nPor eso una buena venta empieza por escuchar. Las **preguntas abiertas**, que no se responden con sí o no, permiten conocer la necesidad. Las **cerradas** sirven para confirmar un dato."
+    },
+    {
+     "t": "entrevista",
+     "titulo": "Teo quiere una guitarra",
+     "consigna": "Atendé a Teo: elegí tres preguntas y, con lo que averigües, recomendale una guitarra.",
+     "max": 3,
+     "img": "img/clases/adm-4-04-teo.webp",
+     "alt": "Ilustración de Teo, un joven con auriculares al cuello.",
+     "saludo": "Hola. Estoy buscando una guitarra.",
+     "gracias": "¡Genial! Es justo lo que necesitaba. La llevo.",
+     "preguntas": [
+      {
+       "texto": "¿Para qué la vas a usar?",
+       "respuesta": "Empiezo clases en el centro cultural. Vamos a tocar folclore y canciones tranquilas.",
+       "dato": "Es para clases, con **folclore y canciones tranquilas**."
+      },
+      {
+       "texto": "¿Qué experiencia tenés con la guitarra?",
+       "respuesta": "Ninguna. Va a ser la primera. Me dijeron que las cuerdas de nailon lastiman menos los dedos.",
+       "dato": "Es **principiante** y le conviene que tenga cuerdas de nailon."
+      },
+      {
+       "texto": "¿Cuánto pensabas gastar?",
+       "respuesta": "Junté 30 fichas. Más que eso no puedo.",
+       "dato": "Tiene **30 fichas**, no más."
+      },
+      {
+       "texto": "¿Te gusta la que está en la vidriera?",
+       "respuesta": "Sí, es linda."
+      },
+      {
+       "texto": "¿La querés llevar ahora?",
+       "respuesta": "Eh… no sé. Todavía no vi ninguna."
+      },
+      {
+       "texto": "¿Sabías que tenemos la mejor marca?",
+       "respuesta": "No, no sabía."
+      }
+     ],
+     "recomendar": "¿Cuál le recomendás?",
+     "productos": [
+      {
+       "nombre": "Criolla de estudio",
+       "detalle": "Cuerdas de nailon. 28 fichas",
+       "dibujo": "criolla",
+       "bien": true
+      },
+      {
+       "nombre": "Eléctrica",
+       "detalle": "Hay que sumarle un amplificador. 60 fichas",
+       "dibujo": "electrica",
+       "nota": "Es la más llamativa, pero ¿sirve para lo que va a tocar? ¿Le alcanza lo que juntó? Si no lo sabés, volvé a preguntar."
+      },
+      {
+       "nombre": "Acústica profesional",
+       "detalle": "Cuerdas de acero. 95 fichas",
+       "dibujo": "acustica",
+       "nota": "Es muy buena, pero está pensada para quien ya toca. Si te falta algún dato de Teo, volvé a preguntar."
+      }
+     ],
+     "explicacion": "Sirve para lo que va a tocar, es cómoda para empezar y entra en lo que tiene. Las preguntas abiertas te dieron los datos; las otras tres se respondían en pocas palabras y no ayudaban a elegir.",
+     "sin_datos": "Acertaste, aunque Teo no llegó a contarte para qué la quiere, si sabe tocar o cuánto tiene. Probá con otras preguntas y vas a poder explicarle por qué se la recomendás."
+    },
+    {
+     "t": "texto",
+     "titulo": "Lo que tiene y para qué le sirve",
+     "texto": "Una **característica** describe el producto: \"tiene cuerdas de nailon\". Un **beneficio** dice qué gana el cliente con eso: \"te van a doler menos los dedos al empezar\". Quien solo enumera características deja al cliente haciendo la traducción. Un buen vendedor o una buena vendedora la hace con honestidad: no promete lo que el producto no da."
+    },
+    {
+     "t": "unir",
+     "consigna": "Uní cada característica con el beneficio que le da al cliente.",
+     "pares": [
+      {
+       "a": "La funda es impermeable",
+       "b": "Podés llevarla a clase aunque llueva"
+      },
+      {
+       "a": "Pesa menos de dos kilos",
+       "b": "No te cansa cargarla en el colectivo"
+      },
+      {
+       "a": "Tiene un año de garantía",
+       "b": "Si falla, no pagás el arreglo"
+      },
+      {
+       "a": "Incluye un afinador",
+       "b": "Suena bien aunque recién empieces"
+      }
+     ],
+     "explicacion": "La característica habla del producto. El beneficio habla de la vida de quien lo va a usar.",
+     "pista": "Preguntate \"¿y eso para qué le sirve a la persona?\"."
+    },
+    {
+     "t": "comparar",
+     "titulo": "Las etapas de una venta",
+     "columnas": [
+      "Etapa",
+      "Qué se hace",
+      "En La Púa"
+     ],
+     "filas": [
+      [
+       "Preparación",
+       "Conocer el producto y a posibles clientes",
+       "Aprender qué guitarra conviene a cada quien"
+      ],
+      [
+       "Acercamiento",
+       "Saludar y generar confianza",
+       "\"Hola, ¿en qué te ayudo?\""
+      ],
+      [
+       "Detección de necesidades",
+       "Preguntar y escuchar",
+       "\"¿Para qué la vas a usar?\""
+      ],
+      [
+       "Presentación",
+       "Mostrar el producto y sus beneficios",
+       "Hacerle probar la criolla"
+      ],
+      [
+       "Respuesta a objeciones",
+       "Aclarar dudas sin discutir",
+       "\"Es cierto, es más chica: por eso es cómoda\""
+      ],
+      [
+       "Cierre",
+       "Acordar la compra",
+       "\"¿Preferís pagar en efectivo o con transferencia?\""
+      ],
+      [
+       "Seguimiento",
+       "Ver cómo le fue después",
+       "Escribirle a la semana para ofrecerle ayuda"
+      ]
+     ]
+    },
+    {
+     "t": "clasificar",
+     "consigna": "¿En qué etapa se dice cada frase?",
+     "categorias": [
+      "Detección de necesidades",
+      "Respuesta a objeciones",
+      "Seguimiento"
+     ],
+     "items": [
+      {
+       "texto": "\"¿Qué música te gusta tocar?\"",
+       "cat": "Detección de necesidades"
+      },
+      {
+       "texto": "\"Contame, ¿dónde la vas a guardar?\"",
+       "cat": "Detección de necesidades"
+      },
+      {
+       "texto": "\"Entiendo que te parezca cara. Te cuento qué incluye\"",
+       "cat": "Respuesta a objeciones"
+      },
+      {
+       "texto": "\"Es una buena duda. Probala y fijate si te resulta pesada\"",
+       "cat": "Respuesta a objeciones"
+      },
+      {
+       "texto": "\"Hola, Teo. ¿Cómo van esas clases?\"",
+       "cat": "Seguimiento"
+      },
+      {
+       "texto": "\"¿Pudiste cambiarle las cuerdas o te damos una mano?\"",
+       "cat": "Seguimiento"
+      }
+     ],
+     "explicacion": "Primero se averigua qué hace falta, después se aclaran las dudas y, cuando la compra ya pasó, se sigue en contacto.",
+     "pista": "Fijate si la persona todavía está contando lo que busca, si duda de comprar o si ya compró."
+    },
+    {
+     "t": "destacado",
+     "titulo": "Para recordar",
+     "texto": "Las **ventas** sostienen a la organización y le traen información sobre sus clientes. Vender bien es **escuchar** la necesidad, mostrar **beneficios** verdaderos y seguir en contacto. Las etapas van de la **preparación** al **seguimiento**."
+    },
+    {
+     "t": "revelar",
+     "pregunta": "Teo se decidió por la criolla. El vendedor sabe que la eléctrica le dejaría más dinero al negocio. ¿Conviene insistirle?",
+     "respuesta": "En esa venta entraría más dinero. Pero Teo se llevaría algo que no le sirve y que no puede pagar, y lo más probable es que no vuelva o que cuente su mala experiencia. Una venta que resuelve la necesidad deja menos ese día y abre la puerta a las siguientes: las cuerdas, la funda y, quizás, otra guitarra."
+    }
+   ],
+   "carpeta": {
+    "titulo": "Anotá en tu carpeta",
+    "instruccion": "Explicá por qué son importantes las ventas y qué se hace en cada etapa de una venta. Después, escribí un diálogo breve en el que alguien vende un producto inventado preguntando antes de ofrecer.",
+    "guia": [
+     "¿Qué se paga con el dinero que entra por las ventas?",
+     "¿Qué diferencia hay entre una pregunta abierta y una cerrada?",
+     "¿Qué diferencia hay entre una característica y un beneficio?",
+     "¿Cuáles son las etapas de una venta?",
+     "En tu diálogo, ¿qué averigua quien vende antes de recomendar?"
+    ]
+   },
+   "juegos": [
+    {
+     "tipo": "vf",
+     "texto": "Todo lo que entra por las ventas es ganancia.",
+     "respuesta": false,
+     "explicacion": "Antes hay que pagar proveedores, sueldos, alquiler, servicios e impuestos."
+    },
+    {
+     "tipo": "vf",
+     "texto": "Las ventas también traen información sobre los clientes.",
+     "respuesta": true,
+     "explicacion": "Muestran qué busca, qué pregunta y qué no compra la gente."
+    },
+    {
+     "tipo": "vf",
+     "texto": "\"¿Para qué lo vas a usar?\" es una pregunta abierta.",
+     "respuesta": true,
+     "explicacion": "No se responde con sí o no: invita a contar."
+    },
+    {
+     "tipo": "vf",
+     "texto": "La venta termina cuando el cliente paga.",
+     "respuesta": false,
+     "explicacion": "Después viene el seguimiento."
+    },
+    {
+     "tipo": "vf",
+     "texto": "Una característica dice qué gana el cliente con el producto.",
+     "respuesta": false,
+     "explicacion": "Eso es un beneficio. La característica describe el producto."
+    },
+    {
+     "tipo": "vf",
+     "texto": "Ante una objeción, conviene escuchar y aclarar la duda sin discutir.",
+     "respuesta": true,
+     "explicacion": "Una objeción es una duda que se puede responder."
+    },
+    {
+     "tipo": "mc",
+     "pregunta": "¿Cuál de estas frases expresa un beneficio?",
+     "opciones": [
+      "Mide cuarenta centímetros de ancho",
+      "Está hecha de aluminio",
+      "Viene en tres colores distintos",
+      "Entra en tu mochila"
+     ],
+     "correcta": 3,
+     "explicacion": "Dice para qué le sirve al cliente."
+    },
+    {
+     "tipo": "mc",
+     "pregunta": "¿Qué se hace en la detección de necesidades?",
+     "opciones": [
+      "Cobrar y entregar",
+      "Preguntar y escuchar",
+      "Mostrar todos los productos del local",
+      "Escribirle al cliente a la semana"
+     ],
+     "correcta": 1,
+     "explicacion": "Primero hay que saber qué hace falta."
+    },
+    {
+     "tipo": "mc",
+     "pregunta": "Un cliente dice: \"Me gusta, pero me parece frágil\". ¿Qué es?",
+     "opciones": [
+      "Una objeción",
+      "Un beneficio",
+      "Un cierre",
+      "Un seguimiento"
+     ],
+     "correcta": 0,
+     "explicacion": "Es una duda que frena la compra y que se puede aclarar."
+    },
+    {
+     "tipo": "mc",
+     "pregunta": "Una zapatería vende poco durante varios meses. ¿Qué pone en riesgo?",
+     "opciones": [
+      "Solo la decoración del local",
+      "Solo la ganancia de los dueños",
+      "Los pagos a proveedores y los sueldos",
+      "Nada, porque los costos bajan solos"
+     ],
+     "correcta": 2,
+     "explicacion": "Las ventas sostienen a toda la organización."
+    },
+    {
+     "tipo": "mc",
+     "pregunta": "¿Cuál es una pregunta cerrada?",
+     "opciones": [
+      "¿Qué te gustaría mejorar?",
+      "¿Cómo la vas a usar?",
+      "¿Qué fue lo que más te gustó?",
+      "¿Lo querés en azul?"
+     ],
+     "correcta": 3,
+     "explicacion": "Se responde con sí o no."
+    },
+    {
+     "tipo": "mc",
+     "pregunta": "¿Qué etapa viene antes de hablar con el cliente?",
+     "opciones": [
+      "El cierre",
+      "La preparación",
+      "La presentación del producto",
+      "La respuesta a las objeciones"
+     ],
+     "correcta": 1,
+     "explicacion": "Se conoce el producto y a quiénes puede servirles."
+    }
+   ],
+   "palabras": [
+    {
+     "palabra": "VENTA",
+     "pista": "Acuerdo en el que alguien entrega algo y otra persona paga."
+    },
+    {
+     "palabra": "BENEFICIO",
+     "pista": "Lo que gana el cliente con un producto."
+    },
+    {
+     "palabra": "OBJECION",
+     "pista": "Duda que frena una compra."
+    },
+    {
+     "palabra": "CIERRE",
+     "pista": "Etapa en la que se acuerda la compra."
+    },
+    {
+     "palabra": "SEGUIMIENTO",
+     "pista": "Contacto con el cliente después de la compra."
+    },
+    {
+     "palabra": "ESCUCHAR",
+     "pista": "Lo primero que hace quien vende bien."
+    }
+   ],
+   "autoevaluacion": [
+    {
+     "tipo": "mc",
+     "pregunta": "¿Por qué las ventas importan a toda la organización?",
+     "opciones": [
+      "Porque sostienen los pagos y muestran qué quieren los clientes",
+      "Porque reemplazan a la investigación de mercado",
+      "Porque todo lo que entra queda para quienes son dueños del negocio",
+      "Porque evitan tener costos"
+     ],
+     "correcta": 0,
+     "explicacion": "Traen dinero e información."
+    },
+    {
+     "tipo": "mc",
+     "pregunta": "Alguien busca un regalo y no sabe qué llevar. ¿Qué conviene decirle primero?",
+     "opciones": [
+      "\"Este es el más caro que tenemos\"",
+      "\"Mirá tranquilo y avisame al final\"",
+      "\"¿Qué le gusta a esa persona?\"",
+      "\"¿Pagás en efectivo o con transferencia?\""
+     ],
+     "correcta": 2,
+     "explicacion": "Es una pregunta abierta que permite conocer la necesidad."
+    },
+    {
+     "tipo": "mc",
+     "pregunta": "\"La batería dura dos días\". ¿Cómo se convierte en un beneficio?",
+     "opciones": [
+      "\"La batería es de última generación\"",
+      "\"Podés viajar sin llevar el cargador\"",
+      "\"La batería dura cuarenta y ocho horas\"",
+      "\"El celular tiene muy buena batería\""
+     ],
+     "correcta": 1,
+     "explicacion": "Dice qué gana la persona que lo usa."
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "titulo": "Un buen servicio se nota",
+   "tiempo": "Aproximadamente 30 min",
+   "bloques": [
+    {
+     "t": "texto",
+     "titulo": "Lo que no se puede guardar en una caja",
+     "texto": "Un **servicio** es algo que se hace para otra persona: cortar el pelo, dar una clase, arreglar un celular. No se puede tocar ni probar antes, y muchas veces se produce delante del cliente. Por eso cuenta tanto **cómo** se lo trata.\n\nA todo lo que hace una organización para ayudar a sus clientes antes, durante y después de la compra se lo llama **servicio al cliente**. La **atención** es el trato directo, cara a cara, por teléfono o por mensaje.\n\nEl caso de esta parte es el de Reset, un taller que arregla celulares."
+    },
+    {
+     "t": "promesa",
+     "titulo": "¿Cuándo va a estar listo?",
+     "consigna": "En Reset saben que el arreglo lleva tres días. Probá qué pasa según lo que le digan al cliente.",
+     "dias": 5,
+     "listo": 3,
+     "alt": "Línea animada de cinco días. El celular avanza hasta el día 3 y una bandera marca el día prometido.",
+     "opciones": [
+      {
+       "texto": "\"En 2 días\"",
+       "dia": 2,
+       "siente": "Se siente decepcionado",
+       "explicacion": "El arreglo salió bien, pero llegó un día después de lo prometido. El cliente fue al taller y tuvo que volver."
+      },
+      {
+       "texto": "\"En 3 días\"",
+       "dia": 3,
+       "siente": "Queda conforme",
+       "explicacion": "Recibió lo que esperaba, el día que esperaba. Puede confiar en la palabra del taller."
+      },
+      {
+       "texto": "\"En 5 días\"",
+       "dia": 5,
+       "siente": "Se lleva una sorpresa",
+       "explicacion": "Estuvo listo antes. Pero cuidado: con un plazo tan largo, otro cliente podría haberse ido a otro taller. Y si siempre exageran, dejan de creerles."
+      }
+     ],
+     "cierre": "el arreglo tardó lo mismo las tres veces. Lo que cambió fue la expectativa. El cliente juzga el servicio comparando lo que esperaba con lo que recibió."
+    },
+    {
+     "t": "destacado",
+     "titulo": "La calidad del servicio",
+     "texto": "Es el resultado de comparar la **expectativa**, lo que el cliente esperaba, con la **percepción**, lo que siente que recibió. Por eso conviene prometer solo lo que se puede cumplir."
+    },
+    {
+     "t": "texto",
+     "titulo": "En qué se fija un cliente",
+     "texto": "En 1988, **Parasuraman**, **Zeithaml** y **Berry** presentaron una forma de medir la calidad de un servicio. Después de estudiar qué miraban los clientes, la ordenaron en cinco dimensiones. Vas a reconocerlas en los comentarios que recibió Reset."
+    },
+    {
+     "t": "estrella",
+     "titulo": "Cinco comentarios sobre Reset",
+     "consigna": "¿De qué dimensión habla cada comentario?",
+     "alt": "Estrella de cinco puntas. Cada punta es una dimensión del servicio y se enciende al reconocerla.",
+     "dimensiones": [
+      {
+       "nombre": "Fiabilidad",
+       "corto": "Fiabilidad",
+       "texto": "Cumplir lo prometido, y hacerlo bien."
+      },
+      {
+       "nombre": "Capacidad de respuesta",
+       "corto": "Respuesta",
+       "texto": "Ayudar con rapidez y ganas."
+      },
+      {
+       "nombre": "Seguridad",
+       "corto": "Seguridad",
+       "texto": "Saber del tema y transmitir confianza."
+      },
+      {
+       "nombre": "Empatía",
+       "corto": "Empatía",
+       "texto": "Ponerse en el lugar de cada cliente."
+      },
+      {
+       "nombre": "Elementos tangibles",
+       "corto": "Elementos|tangibles",
+       "texto": "Lo que se ve: local, equipos, presentación."
+      }
+     ],
+     "casos": [
+      {
+       "texto": "\"El local está limpio y ordenado, y te dan el celular en una bolsita con tu nombre\".",
+       "dim": 4,
+       "pista": "Habla de cosas que se pueden ver y tocar.",
+       "explicacion": "El local y la bolsita son lo que el cliente ve. Son las pistas con las que imagina cómo trabajan."
+      },
+      {
+       "texto": "\"Me dijeron el jueves y el jueves estaba. Además, quedó andando perfecto\".",
+       "dim": 0,
+       "pista": "Compará lo que le dijeron con lo que pasó.",
+       "explicacion": "Cumplieron la fecha y el arreglo salió bien."
+      },
+      {
+       "texto": "\"Les conté que uso el celular para hablar con mi abuela, que vive lejos, y me prestaron uno\".",
+       "dim": 3,
+       "pista": "Fijate en si lo trataron como a uno más o miraron su situación.",
+       "explicacion": "Entendieron qué significaba para esa persona quedarse sin celular."
+      },
+      {
+       "texto": "\"Escribí a la mañana y a los diez minutos ya me habían contestado\".",
+       "dim": 1,
+       "pista": "Pensá qué valora: ¿lo que saben o lo que tardan?",
+       "explicacion": "Respondieron enseguida y con ganas de ayudar."
+      },
+      {
+       "texto": "\"Me explicó qué tenía roto y por qué. Se notaba que sabía\".",
+       "dim": 2,
+       "pista": "¿Qué le dio tranquilidad?",
+       "explicacion": "El conocimiento y la explicación clara generan confianza."
+      }
+     ],
+     "cierre": "Reset encendió las cinco puntas. Si una se apaga, el cliente lo nota, aunque el arreglo haya salido bien."
+    },
+    {
+     "t": "texto",
+     "titulo": "El cliente que trabaja al lado",
+     "texto": "Quien compra es el **cliente externo**. Pero adentro de la organización también hay clientes: cada persona necesita que otra haga bien su parte. A quien recibe el trabajo de un compañero o una compañera se lo llama **cliente interno**.\n\nEn Reset, un celular pasa por cuatro personas antes de volver a su dueño. ¿Qué pasa si una no cumple con la siguiente?"
+    },
+    {
+     "t": "posta",
+     "titulo": "El recorrido de un celular",
+     "consigna": "Tocá cada eslabón para ver qué pasa cuando falla.",
+     "cliente": "Espera su celular",
+     "postas": [
+      {
+       "id": "recepcion",
+       "nombre": "Recepción",
+       "tarea": "Anota la falla",
+       "falla": "Anotó \"no anda\" y nada más. El taller tiene que llamar al cliente para preguntarle qué le pasa, y se pierde un día."
+      },
+      {
+       "id": "repuestos",
+       "nombre": "Repuestos",
+       "tarea": "Consigue la pieza",
+       "falla": "Pidió una pantalla de otro modelo. El técnico no puede empezar y hay que esperar la correcta."
+      },
+      {
+       "id": "taller",
+       "nombre": "Taller",
+       "tarea": "Hace el arreglo",
+       "falla": "Lo arregló, pero no avisó que estaba listo. Quien entrega le dice al cliente que todavía falta."
+      },
+      {
+       "id": "entrega",
+       "nombre": "Entrega",
+       "tarea": "Lo devuelve y explica",
+       "falla": "Entregó el celular sin contar qué se arregló ni qué garantía tiene. El trabajo fue bueno, pero el cliente se va con dudas."
+      }
+     ],
+     "cierre": "cada eslabón es cliente del anterior. Cuando uno falla adentro, el que lo siente es el cliente de afuera. Cuidar a los clientes internos es la forma de cuidar a los externos."
+    },
+    {
+     "t": "opcion",
+     "etiqueta": "🔍 Encontrá el error",
+     "pregunta": "Tres de estas frases son correctas. ¿Cuál tiene un error?",
+     "opciones": [
+      "Quien repara es cliente interno de quien consigue los repuestos.",
+      "La calidad del servicio depende solo de que el arreglo salga bien.",
+      "Un plazo que no se cumple baja la fiabilidad de todo el taller.",
+      "El trato que recibe un cliente forma parte del servicio."
+     ],
+     "correcta": 1,
+     "explicacion": "También cuentan el trato, la rapidez, la confianza y lo que el cliente esperaba.",
+     "pista": "Buscá la frase que deja afuera varias puntas de la estrella."
+    },
+    {
+     "t": "destacado",
+     "titulo": "Para recordar",
+     "texto": "El cliente compara lo que **esperaba** con lo que **recibió**. Se fija en la **fiabilidad**, la **capacidad de respuesta**, la **seguridad**, la **empatía** y los **elementos tangibles**. Y para que el cliente **externo** esté bien atendido, adentro hay que cuidar al cliente **interno**."
+    },
+    {
+     "t": "revelar",
+     "pregunta": "Muchas organizaciones atienden primero con un mensaje automático. ¿Mejora o empeora el servicio?",
+     "respuesta": "Depende de cómo se use. Puede mejorar la capacidad de respuesta, porque contesta a cualquier hora las preguntas frecuentes, como un horario o una dirección. Pero le cuesta la empatía: si el problema es particular y no hay manera de hablar con una persona, el cliente siente que no lo escuchan. Por eso conviene ofrecer siempre una salida hacia alguien del equipo."
+    }
+   ],
+   "carpeta": {
+    "titulo": "Anotá en tu carpeta",
+    "instruccion": "Explicá cómo juzga un cliente la calidad de un servicio y cuáles son sus cinco dimensiones. Después, elegí un servicio que conozcas como usuario o usuaria, o uno inventado, y analizalo con esas cinco dimensiones.",
+    "guia": [
+     "¿Qué es un servicio y en qué se diferencia de un objeto?",
+     "¿Qué se compara para saber si un servicio fue bueno?",
+     "¿Cuáles son las cinco dimensiones?",
+     "¿Quién es el cliente interno y por qué importa?",
+     "En el servicio que elegiste, ¿qué dimensión funciona mejor y cuál mejorarías?"
+    ]
+   },
+   "juegos": [
+    {
+     "tipo": "vf",
+     "texto": "Un servicio se puede tocar y probar antes de comprarlo.",
+     "respuesta": false,
+     "explicacion": "Es algo que se hace para otra persona, y muchas veces en el momento."
+    },
+    {
+     "tipo": "vf",
+     "texto": "El cliente juzga un servicio comparando lo que esperaba con lo que recibió.",
+     "respuesta": true,
+     "explicacion": "Compara su expectativa con su percepción."
+    },
+    {
+     "tipo": "vf",
+     "texto": "Prometer un plazo que no se puede cumplir mejora la atención.",
+     "respuesta": false,
+     "explicacion": "Sube la expectativa y termina en decepción."
+    },
+    {
+     "tipo": "vf",
+     "texto": "El cliente interno es quien recibe el trabajo de otra persona de la organización.",
+     "respuesta": true,
+     "explicacion": "Por ejemplo, el taller recibe lo que anotó recepción."
+    },
+    {
+     "tipo": "vf",
+     "texto": "La empatía consiste en ponerse en el lugar de cada cliente.",
+     "respuesta": true,
+     "explicacion": "Es una de las cinco dimensiones del servicio."
+    },
+    {
+     "tipo": "vf",
+     "texto": "Los elementos tangibles son lo que el cliente imagina, pero no ve.",
+     "respuesta": false,
+     "explicacion": "Son lo que se ve: el local, los equipos, la presentación."
+    },
+    {
+     "tipo": "mc",
+     "pregunta": "\"Dijeron que venían a las diez y a las diez estaban\". ¿Qué dimensión es?",
+     "opciones": [
+      "Elementos tangibles",
+      "Empatía",
+      "Fiabilidad",
+      "Seguridad"
+     ],
+     "correcta": 2,
+     "explicacion": "Cumplieron lo que habían prometido."
+    },
+    {
+     "tipo": "mc",
+     "pregunta": "¿Quién es cliente interno en una pizzería?",
+     "opciones": [
+      "Quien pide una pizza por teléfono",
+      "Quien vende la harina",
+      "Quien vive al lado del local",
+      "Quien reparte y espera la pizza de la cocina"
+     ],
+     "correcta": 3,
+     "explicacion": "Recibe el trabajo de alguien de su organización."
+    },
+    {
+     "tipo": "mc",
+     "pregunta": "Un hotel anuncia \"vista al mar\" y desde la ventana se ve una pared. ¿Qué pasa con el huésped?",
+     "opciones": [
+      "Recibe menos de lo que esperaba",
+      "Recibe justo lo que esperaba",
+      "Recibe más de lo que esperaba",
+      "No tenía ninguna expectativa"
+     ],
+     "correcta": 0,
+     "explicacion": "La promesa subió la expectativa y la realidad quedó por debajo."
+    },
+    {
+     "tipo": "mc",
+     "pregunta": "Una dentista explica cada paso con claridad y su paciente se queda tranquilo. ¿Qué dimensión se nota más?",
+     "opciones": [
+      "Capacidad de respuesta",
+      "Seguridad",
+      "Elementos tangibles",
+      "Ninguna, porque es salud"
+     ],
+     "correcta": 1,
+     "explicacion": "Sabe del tema y transmite confianza."
+    },
+    {
+     "tipo": "mc",
+     "pregunta": "¿Quiénes presentaron las cinco dimensiones de la calidad del servicio?",
+     "opciones": [
+      "Fisher, Ury y Patton",
+      "Mintzberg y Fayol",
+      "Parasuraman, Zeithaml y Berry",
+      "Hersey y Blanchard"
+     ],
+     "correcta": 2,
+     "explicacion": "Fue en 1988."
+    },
+    {
+     "tipo": "mc",
+     "pregunta": "¿Qué diferencia hay entre atención y servicio al cliente?",
+     "opciones": [
+      "La atención es el trato directo; el servicio abarca toda la ayuda",
+      "La atención se paga; el servicio es gratis",
+      "La atención es para clientes internos; el servicio, para los externos y los proveedores",
+      "No hay ninguna diferencia"
+     ],
+     "correcta": 0,
+     "explicacion": "El servicio va desde antes hasta después de la compra."
+    }
+   ],
+   "palabras": [
+    {
+     "palabra": "SERVICIO",
+     "pista": "Algo que se hace para otra persona y no se puede tocar."
+    },
+    {
+     "palabra": "EXPECTATIVA",
+     "pista": "Lo que el cliente espera antes de recibir."
+    },
+    {
+     "palabra": "FIABILIDAD",
+     "pista": "Cumplir lo prometido, y hacerlo bien."
+    },
+    {
+     "palabra": "EMPATIA",
+     "pista": "Ponerse en el lugar de la otra persona."
+    },
+    {
+     "palabra": "TANGIBLES",
+     "pista": "Elementos del servicio que se pueden ver y tocar."
+    },
+    {
+     "palabra": "INTERNO",
+     "pista": "Cliente que trabaja dentro de la organización."
+    }
+   ],
+   "autoevaluacion": [
+    {
+     "tipo": "mc",
+     "pregunta": "Dos personas reciben el mismo servicio. Una queda feliz y la otra, decepcionada. ¿Por qué puede pasar?",
+     "opciones": [
+      "Porque una de las dos no dice la verdad",
+      "Porque esperaban cosas distintas",
+      "Porque el servicio no tiene calidad",
+      "Porque pagaron con medios de pago distintos"
+     ],
+     "correcta": 1,
+     "explicacion": "Cada una compara lo recibido con su propia expectativa."
+    },
+    {
+     "tipo": "mc",
+     "pregunta": "En un club, administración no avisa que cambió el horario y el profesor llega tarde a su clase. ¿Qué falló?",
+     "opciones": [
+      "La relación con un cliente interno",
+      "Los elementos tangibles del club",
+      "El precio de la clase",
+      "La investigación de mercado que hizo el club"
+     ],
+     "correcta": 0,
+     "explicacion": "El profesor necesitaba ese dato de administración."
+    },
+    {
+     "tipo": "mc",
+     "pregunta": "Una empresa contesta rápido, pero siempre con la misma respuesta copiada. ¿Qué dimensión le falta?",
+     "opciones": [
+      "Capacidad de respuesta",
+      "Elementos tangibles",
+      "Rapidez",
+      "Empatía"
+     ],
+     "correcta": 3,
+     "explicacion": "No mira la situación de cada persona."
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "titulo": "Cuando algo sale mal",
+   "tiempo": "Aproximadamente 30 min",
+   "bloques": [
+    {
+     "t": "texto",
+     "titulo": "Un reclamo es una segunda oportunidad",
+     "texto": "Hasta la mejor organización se equivoca. Un **reclamo** es el aviso de un cliente que no recibió lo que esperaba. Es incómodo, pero sirve: muestra una falla que quizás otras personas sufrieron sin decir nada.\n\nEl que reclama todavía está ahí. Quien se va en silencio no da la posibilidad de arreglar nada."
+    },
+    {
+     "t": "cadena",
+     "titulo": "Cinco pasos para atender un reclamo",
+     "pasos": [
+      {
+       "titulo": "Escuchar",
+       "texto": "Dejar que la persona cuente todo, sin interrumpirla ni justificarse."
+      },
+      {
+       "titulo": "Reconocer y disculparse",
+       "texto": "Decir con palabras propias qué le pasó y pedir disculpas."
+      },
+      {
+       "titulo": "Preguntar",
+       "texto": "Averiguar los datos que faltan y qué solución espera."
+      },
+      {
+       "titulo": "Resolver",
+       "texto": "Ofrecer algo concreto, con un plazo que se pueda cumplir."
+      },
+      {
+       "titulo": "Seguir",
+       "texto": "Confirmar que quedó bien y corregir la causa para que no se repita."
+      }
+     ]
+    },
+    {
+     "t": "reclamo",
+     "titulo": "La caja de Bruno",
+     "consigna": "Atendés el puesto de Miga, la panadería de la clase 5. Bruno vuelve con la caja abierta. Elegí qué responderle.",
+     "intro": "Mirá cómo cambia su ánimo con cada respuesta.",
+     "cliente": "Bruno",
+     "caras": [
+      "img/clases/adm-4-06-bruno-1.webp",
+      "img/clases/adm-4-06-bruno-2.webp",
+      "img/clases/adm-4-06-bruno-3.webp",
+      "img/clases/adm-4-06-bruno-4.webp"
+     ],
+     "alt": "Ilustración de Bruno, un estudiante con buzo mostaza y mochila, que sostiene una caja de panadería vacía. Su expresión cambia según las respuestas.",
+     "animos": [
+      "enojado",
+      "desconfiado",
+      "más tranquilo",
+      "contento"
+     ],
+     "turnos": [
+      {
+       "paso": "Escuchar",
+       "animo": 0,
+       "cliente": "¡Compré la caja para compartir y me la dieron vacía! Quedé como un tonto delante de todo el grupo.",
+       "opciones": [
+        {
+         "texto": "Contame bien qué pasó, te escucho.",
+         "bien": true,
+         "nota": "Lo dejaste hablar. Con eso solo, el enojo empieza a bajar."
+        },
+        {
+         "texto": "Imposible. Acá siempre revisamos las cajas.",
+         "nota": "Lo estás tratando de mentiroso. Ahora, además del problema, siente que no le creen."
+        },
+        {
+         "texto": "Bajá la voz, que hay gente.",
+         "nota": "Puede ser cierto, pero le habla de su tono y no de su problema. Suele enojar más."
+        }
+       ]
+      },
+      {
+       "paso": "Reconocer y disculparse",
+       "animo": 1,
+       "cliente": "Pagué, me dieron la caja cerrada y me fui. Cuando la abrimos en la plaza, no había nada.",
+       "opciones": [
+        {
+         "texto": "Es culpa del chico nuevo, siempre se confunde.",
+         "nota": "Culpar a alguien del equipo no resuelve nada, y muestra que adentro no se cuidan."
+        },
+        {
+         "texto": "Te dimos una caja vacía y pasaste un mal momento con tu grupo. Te pido disculpas.",
+         "bien": true,
+         "nota": "Dijiste con tus palabras lo que le pasó. Bruno sabe que lo entendiste."
+        },
+        {
+         "texto": "Bueno, disculpá las molestias ocasionadas.",
+         "nota": "Es una frase hecha: serviría para cualquier persona y cualquier problema. Nombrá lo que le pasó a él."
+        }
+       ]
+      },
+      {
+       "paso": "Preguntar",
+       "animo": 2,
+       "cliente": "Está bien. Pero nos quedamos todos sin merendar.",
+       "opciones": [
+        {
+         "texto": "¿Tenés el ticket? Sin ticket no puedo hacer nada.",
+         "nota": "El ticket puede servir, pero así suena a una traba. Primero averiguá qué necesita."
+        },
+        {
+         "texto": "Te devuelvo el dinero y listo, ¿sí?",
+         "nota": "Puede ser una solución, pero la decidiste sin preguntarle. ¿Y si prefiere las facturas?"
+        },
+        {
+         "texto": "¿Tu grupo sigue en la plaza? ¿Preferís las facturas ahora o que te devuelva el dinero?",
+         "bien": true,
+         "nota": "Averiguaste el dato que faltaba y le diste a elegir."
+        }
+       ]
+      },
+      {
+       "paso": "Resolver",
+       "animo": 2,
+       "cliente": "Siguen ahí. Prefiero las facturas, pero tenemos que irnos en un rato.",
+       "opciones": [
+        {
+         "texto": "Te armo la caja ahora, la revisamos juntos y te sumo dos facturas por la espera.",
+         "bien": true,
+         "nota": "Es una solución concreta, inmediata y con un gesto por el mal rato. Y se puede cumplir."
+        },
+        {
+         "texto": "Pasá mañana y vemos qué podemos hacer.",
+         "nota": "Bruno necesita una solución hoy. \"Vemos\" no es una promesa: es una duda."
+        },
+        {
+         "texto": "Te regalo diez cajas, para que no hables mal de nosotros.",
+         "nota": "Es exagerado y pone el foco en la imagen del negocio. Alcanza con reparar lo que pasó."
+        }
+       ]
+      },
+      {
+       "paso": "Seguir",
+       "animo": 3,
+       "cliente": "¡Buenísimo! Gracias por resolverlo tan rápido.",
+       "opciones": [
+        {
+         "texto": "De nada. ¡El que sigue!",
+         "nota": "Bruno se va bien, pero la causa sigue ahí. Mañana le puede pasar a otra persona."
+        },
+        {
+         "texto": "Gracias a vos por avisarnos. Desde hoy vamos a abrir cada caja delante del cliente antes de entregarla.",
+         "bien": true,
+         "nota": "Cerraste bien y, sobre todo, corregiste la causa."
+        },
+        {
+         "texto": "Pero contalo en las redes, ¿eh?",
+         "nota": "Pedirle un favor en ese momento arruina el gesto. Si quedó conforme, quizás lo cuente solo."
+        }
+       ]
+      }
+     ],
+     "despedida": "¡Listo! Mañana volvemos con el grupo.",
+     "cierre": "Bruno llegó enojado y se fue con ganas de volver. No fue por las dos facturas de más: fue porque lo escuchaste, reconociste lo que pasó y cumpliste."
+    },
+    {
+     "t": "dato",
+     "titulo": "Lo que dice la ley",
+     "texto": "La Ley 24.240 de Defensa del Consumidor obliga a quien vende a dar un trato digno y equitativo (artículo 8 bis). También permite, en general, arrepentirse de una compra a distancia, por ejemplo por internet, dentro de los 10 días corridos y sin dar explicaciones (artículo 34)."
+    },
+    {
+     "t": "texto",
+     "titulo": "Atender por escrito",
+     "texto": "En un mensaje no se ven los gestos ni se oye el tono. Una respuesta corta puede sonar cortante, aunque no sea la intención. Ayuda saludar, nombrar el problema, decir qué se va a hacer y cuándo. También ayuda cambiar el \"no se puede\" por lo que **sí** se puede."
+    },
+    {
+     "t": "bandeja",
+     "titulo": "Los mensajes de Miga",
+     "consigna": "Leé cada borrador antes de que salga. ¿Lo enviás así o hay que escribirlo de otra manera?",
+     "cuenta": "Mensajes de Miga",
+     "mensajes": [
+      {
+       "pregunta": "Hola, ¿tienen facturas sin azúcar?",
+       "borrador": "No.",
+       "sirve": false,
+       "pista": "Imaginá que lo recibís. ¿Sabés qué hacer después?",
+       "mejor": "¡Hola! Por ahora no hacemos facturas sin azúcar. Lo que sí tenemos son panes salados y de salvado. ¿Querés que te cuente cuáles?",
+       "explicacion": "La información es la misma, pero ahora hay un saludo y una alternativa."
+      },
+      {
+       "pregunta": "Hice un pedido para las 5 y son 5 y media.",
+       "borrador": "Hola, Caro. Tenés razón, estamos demorados, y te pido disculpas. Tu pedido sale en diez minutos. Si no te sirve, te devolvemos el dinero.",
+       "sirve": true,
+       "pista": "Fijate si nombra el problema, si pide disculpas y si dice qué va a pasar.",
+       "explicacion": "Reconoce la demora, da un plazo concreto y ofrece una alternativa. No hace falta cambiarle nada."
+      },
+      {
+       "pregunta": "Las medialunas de hoy estaban duras.",
+       "borrador": "Qué raro, sos la única persona que se quejó.",
+       "sirve": false,
+       "pista": "¿Cómo se siente alguien a quien le contestan eso?",
+       "mejor": "Hola. Lamento que hayan llegado así. ¿A qué hora las compraste? Con ese dato revisamos qué pasó con esa tanda, y te las cambiamos hoy mismo.",
+       "explicacion": "El borrador ponía en duda lo que le pasó. La nueva respuesta le cree, pregunta y ofrece una solución."
+      },
+      {
+       "pregunta": "¿Hacen envíos a la escuela?",
+       "borrador": "¡Hola! Sí, de lunes a viernes, desde las 16:30. Decinos cuántas cajas necesitás y te confirmamos la hora.",
+       "sirve": true,
+       "pista": "Fijate si contesta lo que se preguntó y si queda claro cómo seguir.",
+       "explicacion": "Contesta lo que preguntaron y dice cuál es el paso siguiente."
+      }
+     ],
+     "cierre": "Los mensajes que funcionan saludan, responden lo que se preguntó y dejan claro qué va a pasar después. Cuando algo salió mal, primero lo reconocen."
+    },
+    {
+     "t": "completar",
+     "consigna": "Completá el texto con las palabras que faltan.",
+     "texto": "Un [[reclamo]] avisa que alguien no recibió lo que esperaba. Lo primero es [[escuchar]] sin interrumpir. Después se reconoce lo que pasó, se pregunta y se ofrece una [[solución]] con un plazo que se pueda cumplir. Al final se corrige la [[causa]], para que no vuelva a pasar.",
+     "explicacion": "Resolver el caso cuida a ese cliente. Corregir la causa cuida a los que vienen después.",
+     "pista": "Seguí el orden de los cinco pasos: empieza por prestar atención y termina por evitar que se repita."
+    },
+    {
+     "t": "texto",
+     "titulo": "Todo se conecta",
+     "texto": "Mirá todo lo que hizo falta para que Bruno vuelva: alguien que lidera y dejó que el equipo resolviera (clases 1 y 2), una estrategia clara (clase 3), conocer a los clientes (clase 4) y una propuesta pensada para ellos (clase 5). La venta y la atención son el momento en que todo eso se pone a prueba."
+    },
+    {
+     "t": "destacado",
+     "titulo": "Para recordar",
+     "texto": "Un **reclamo** se atiende en cinco pasos: **escuchar**, **reconocer y disculparse**, **preguntar**, **resolver** y **seguir**. Por escrito, conviene decir lo que **sí** se puede hacer. Y un cliente bien atendido después de un problema puede volver: así se construye la **fidelidad**."
+    },
+    {
+     "t": "revelar",
+     "pregunta": "Existe una frase muy repetida: \"El cliente siempre tiene la razón\". ¿Es verdad?",
+     "respuesta": "No siempre. Un cliente puede estar equivocado sobre un precio o pedir algo que no corresponde, y ninguna compra habilita a maltratar a quien atiende. Lo que siempre merece es que lo escuchen, le expliquen y lo traten bien. Se puede decir que no con respeto y ofrecer lo que sí es posible."
+    }
+   ],
+   "carpeta": {
+    "titulo": "Anotá en tu carpeta",
+    "instruccion": "Explicá los cinco pasos para atender un reclamo. Después, inventá un reclamo en una organización de tu localidad (podés cambiarle el nombre) y escribí el diálogo, marcando en qué parte aparece cada paso.",
+    "guia": [
+     "¿Por qué un reclamo le sirve a la organización?",
+     "¿Cuáles son los cinco pasos y qué se hace en cada uno?",
+     "¿Qué respuestas empeoran la situación?",
+     "¿Qué hay que cuidar cuando se contesta por escrito?",
+     "En tu diálogo, ¿cómo se corrige la causa del problema?"
+    ]
+   },
+   "juegos": [
+    {
+     "tipo": "vf",
+     "texto": "Un reclamo le muestra a la organización una falla que puede corregir.",
+     "respuesta": true,
+     "explicacion": "Quizás otras personas la sufrieron y no dijeron nada."
+    },
+    {
+     "tipo": "vf",
+     "texto": "Lo primero ante un reclamo es explicar que no fue culpa nuestra.",
+     "respuesta": false,
+     "explicacion": "Lo primero es escuchar, sin justificarse."
+    },
+    {
+     "tipo": "vf",
+     "texto": "Resolver el caso alcanza: no hace falta buscar la causa.",
+     "respuesta": false,
+     "explicacion": "Si la causa sigue, el problema se repite con otras personas."
+    },
+    {
+     "tipo": "vf",
+     "texto": "Un mensaje muy corto puede sonar cortante aunque no sea la intención.",
+     "respuesta": true,
+     "explicacion": "Por escrito no se ven los gestos ni se oye el tono."
+    },
+    {
+     "tipo": "vf",
+     "texto": "En la Argentina, la ley obliga a quien vende a dar un trato digno.",
+     "respuesta": true,
+     "explicacion": "Lo dice el artículo 8 bis de la Ley 24.240."
+    },
+    {
+     "tipo": "vf",
+     "texto": "Atender bien significa decir que sí a todo.",
+     "respuesta": false,
+     "explicacion": "Se puede decir que no con respeto y ofrecer lo que sí es posible."
+    },
+    {
+     "tipo": "mc",
+     "pregunta": "¿Cuál es el orden de los pasos para atender un reclamo?",
+     "opciones": [
+      "Resolver, escuchar, seguir, preguntar y reconocer",
+      "Escuchar, reconocer, preguntar, resolver y seguir",
+      "Preguntar, resolver, reconocer, seguir y escuchar",
+      "Reconocer, seguir, escuchar, resolver y preguntar"
+     ],
+     "correcta": 1,
+     "explicacion": "Se empieza por escuchar y se termina corrigiendo la causa."
+    },
+    {
+     "tipo": "mc",
+     "pregunta": "¿Qué respuesta reconoce mejor lo que pasó?",
+     "opciones": [
+      "\"Disculpe las molestias ocasionadas\"",
+      "\"Son cosas que pasan\"",
+      "\"Nadie más se quejó de ese producto en todo el mes\"",
+      "\"Esperaste una hora de más, lo siento\""
+     ],
+     "correcta": 3,
+     "explicacion": "Nombra el problema concreto de esa persona."
+    },
+    {
+     "tipo": "mc",
+     "pregunta": "Compraste un juego por internet y te arrepentiste a los cinco días. ¿Qué dice, en general, la Ley 24.240?",
+     "opciones": [
+      "Que podés arrepentirte dentro de los 10 días",
+      "Que ya no podés hacer nada",
+      "Que tenés que explicar el motivo por escrito y con testigos",
+      "Que solo podés cambiarlo por otro"
+     ],
+     "correcta": 0,
+     "explicacion": "Es el artículo 34, para compras a distancia."
+    },
+    {
+     "tipo": "mc",
+     "pregunta": "¿Cómo se dice mejor \"No hay turnos hoy\"?",
+     "opciones": [
+      "\"Hoy es imposible, está todo lleno\"",
+      "\"Tendrías que haber llamado antes\"",
+      "\"Mañana a las diez tengo lugar, ¿te sirve?\"",
+      "\"Probá otro día y fijate si tenés más suerte\""
+     ],
+     "correcta": 2,
+     "explicacion": "Ofrece lo que sí se puede hacer."
+    },
+    {
+     "tipo": "mc",
+     "pregunta": "Un cliente se va sin decir nada y no vuelve. ¿Por qué preocupa más que un reclamo?",
+     "opciones": [
+      "Porque es seguro que va a pedir el dinero",
+      "Porque no da la oportunidad de arreglarlo",
+      "Porque obliga a cambiar el producto",
+      "Porque la ley lo prohíbe"
+     ],
+     "correcta": 1,
+     "explicacion": "Quien reclama todavía está ahí."
+    },
+    {
+     "tipo": "mc",
+     "pregunta": "¿Qué muestra que se corrigió la causa del problema de Bruno?",
+     "opciones": [
+      "Que le sumaron dos facturas",
+      "Que le pidieron disculpas en el momento",
+      "Que él se fue contento con su caja nueva",
+      "Que ahora abren cada caja antes de entregarla"
+     ],
+     "correcta": 3,
+     "explicacion": "Es un cambio que evita que se repita."
+    }
+   ],
+   "palabras": [
+    {
+     "palabra": "RECLAMO",
+     "pista": "Aviso de un cliente que no recibió lo que esperaba."
+    },
+    {
+     "palabra": "DISCULPA",
+     "pista": "Lo que se pide al reconocer lo que pasó."
+    },
+    {
+     "palabra": "SOLUCION",
+     "pista": "Respuesta concreta que se ofrece a un problema."
+    },
+    {
+     "palabra": "CAUSA",
+     "pista": "Lo que hay que corregir para que no se repita."
+    },
+    {
+     "palabra": "FIDELIDAD",
+     "pista": "Cuando un cliente elige volver."
+    },
+    {
+     "palabra": "RESPETO",
+     "pista": "Lo que nunca puede faltar en el trato, de los dos lados."
+    }
+   ],
+   "autoevaluacion": [
+    {
+     "tipo": "mc",
+     "pregunta": "Una clienta cuenta su problema y quien atiende la interrumpe para explicarle el reglamento. ¿Qué paso se salteó?",
+     "opciones": [
+      "Seguir",
+      "Resolver",
+      "Escuchar",
+      "Ninguno: el reglamento va primero"
+     ],
+     "correcta": 2,
+     "explicacion": "Es el primero, y sin él los demás no funcionan."
+    },
+    {
+     "tipo": "mc",
+     "pregunta": "¿Cuál es una solución bien planteada?",
+     "opciones": [
+      "\"Te lo cambio hoy, antes de las seis\"",
+      "\"Vamos a ver qué se puede hacer\"",
+      "\"En algún momento te llamamos nosotros\"",
+      "\"Elegí lo que quieras de todo el local\""
+     ],
+     "correcta": 0,
+     "explicacion": "Es concreta, tiene plazo y se puede cumplir."
+    },
+    {
+     "tipo": "mc",
+     "pregunta": "¿Por qué conviene dejar que el equipo resuelva reclamos sencillos sin pedir permiso?",
+     "opciones": [
+      "Porque así nadie se entera de las fallas",
+      "Porque el cliente recibe una respuesta en el momento",
+      "Porque la organización se ahorra el seguimiento de cada caso",
+      "Porque el reglamento deja de existir"
+     ],
+     "correcta": 1,
+     "explicacion": "Es el empoderamiento que viste en la clase 2."
+    }
+   ]
+  }
+ ],
+ "vocabulario": [
+  {
+   "palabra": "Venta",
+   "definicion": "Acuerdo en el que alguien entrega un producto o presta un servicio y otra persona paga por él."
+  },
+  {
+   "palabra": "Beneficio",
+   "definicion": "Lo que gana el cliente con una característica del producto."
+  },
+  {
+   "palabra": "Objeción",
+   "definicion": "Duda o reparo de un cliente antes de comprar."
+  },
+  {
+   "palabra": "Servicio al cliente",
+   "definicion": "Todo lo que hace una organización para ayudar a sus clientes antes, durante y después de la compra."
+  },
+  {
+   "palabra": "Calidad del servicio",
+   "definicion": "Resultado de comparar lo que el cliente esperaba con lo que siente que recibió."
+  },
+  {
+   "palabra": "Cliente interno",
+   "definicion": "Persona de la organización que recibe y necesita el trabajo de otra."
+  },
+  {
+   "palabra": "Reclamo",
+   "definicion": "Aviso de un cliente que no recibió lo que esperaba."
+  }
+ ],
+ "para_ir_mas_alla": {
+  "pregunta": "Si abrieras una organización, ¿qué te gustaría que dijera un cliente al salir? ¿Qué tendría que pasar adentro para lograrlo?",
+  "conexion": "Con la clase 1, sobre liderazgo y cultura: el trato que recibe un cliente se parece mucho al que se da el equipo entre sí."
+ }
+}

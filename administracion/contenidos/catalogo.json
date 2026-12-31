@@ -79,12 +79,12 @@
     "id": "a6",
     "eje": "Mercadeo para crear y entregar valor a los clientes internos y externos",
     "titulo": "Ventas y atención al cliente",
-    "activo": false,
-    "leyenda": "En construcción",
+    "activo": true,
     "clase": "adm-4-06",
     "desglose": [
-     "La importancia de las ventas",
-     "Técnicas de atención y servicio al cliente"
+     "La importancia de las ventas y sus etapas",
+     "La calidad del servicio y el cliente interno y externo",
+     "Técnicas de atención: resolver un reclamo"
     ]
    }
   ]

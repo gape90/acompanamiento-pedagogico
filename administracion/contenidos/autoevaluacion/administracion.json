@@ -620,6 +620,316 @@
     "correcta": 2,
     "explicacion": "El producto se crea para responder a una necesidad o un deseo."
    }
+  ],
+  "a1|a6": [
+   {
+    "tipo": "mc",
+    "pregunta": "Quien coordina un local trata mal a su equipo delante de la gente. ¿Qué es probable que pase con la atención?",
+    "opciones": [
+     "Mejora, porque el equipo se esfuerza más",
+     "Empeora: el trato de adentro se nota afuera",
+     "Queda igual, porque son dos cosas separadas",
+     "Depende solo del precio"
+    ],
+    "correcta": 1,
+    "explicacion": "El equipo es cliente interno y transmite el trato que recibe."
+   },
+   {
+    "tipo": "mc",
+    "pregunta": "Un cartel dice \"El cliente es lo primero\", pero nadie contesta los reclamos. ¿Qué muestra eso sobre la cultura?",
+    "opciones": [
+     "Que el valor está declarado, pero no se practica",
+     "Que la cultura es fuerte y está bien instalada",
+     "Que el liderazgo es democrático",
+     "Que hace falta poner un cartel más grande y más visible"
+    ],
+    "correcta": 0,
+    "explicacion": "Lo que se dice no coincide con lo que se hace."
+   },
+   {
+    "tipo": "mc",
+    "pregunta": "Un empleado nuevo atiende su primer reclamo. Según el liderazgo situacional, ¿qué le sirve?",
+    "opciones": [
+     "Que lo dejen solo para que aprenda",
+     "Que le quiten la tarea ese día",
+     "Que lo reten si se demora con el cliente",
+     "Que le muestren los pasos y lo acompañen"
+    ],
+    "correcta": 3,
+    "explicacion": "Quien recién empieza necesita más guía."
+   },
+   {
+    "tipo": "mc",
+    "pregunta": "¿Cómo se construye una cultura de buen servicio?",
+    "opciones": [
+     "Con una publicidad que hable del servicio",
+     "Con un premio al empleado que más vende en el año",
+     "Con ejemplos de todos los días de quien lidera",
+     "Con uniformes nuevos"
+    ],
+    "correcta": 2,
+    "explicacion": "El equipo copia lo que ve hacer."
+   },
+   {
+    "tipo": "mc",
+    "pregunta": "El equipo se reúne para proponer cómo atender mejor y quien coordina escucha y orienta. ¿Qué estilo es?",
+    "opciones": [
+     "Autoritario",
+     "Democrático",
+     "Liberal",
+     "Ninguno de los tres"
+    ],
+    "correcta": 1,
+    "explicacion": "El grupo participa y quien coordina orienta."
+   }
+  ],
+  "a2|a6": [
+   {
+    "tipo": "mc",
+    "pregunta": "Ante un reclamo, preguntar qué necesita el cliente se parece a…",
+    "opciones": [
+     "buscar el interés detrás de una posición",
+     "evitar el conflicto para que se resuelva solo",
+     "delegar la tarea en otra persona",
+     "contar con un equipo diverso"
+    ],
+    "correcta": 0,
+    "explicacion": "Detrás del enojo hay una necesidad que se puede resolver."
+   },
+   {
+    "tipo": "mc",
+    "pregunta": "¿Cómo ayuda el empoderamiento a resolver reclamos?",
+    "opciones": [
+     "Hace que haya menos clientes",
+     "Obliga a consultar cada caso con la gerencia",
+     "Reemplaza la necesidad de pedirle disculpas al cliente",
+     "Permite dar una solución en el momento"
+    ],
+    "correcta": 3,
+    "explicacion": "Quien atiende puede decidir sin hacer esperar."
+   },
+   {
+    "tipo": "mc",
+    "pregunta": "Un cliente grita y quien atiende le contesta gritando. ¿Qué pasa con el conflicto?",
+    "opciones": [
+     "Se resuelve más rápido",
+     "Escala y se aleja la solución",
+     "Desaparece, porque los dos se descargaron",
+     "Se convierte en una negociación por intereses"
+    ],
+    "correcta": 1,
+    "explicacion": "Escuchar y bajar el tono ayuda a volver al problema."
+   },
+   {
+    "tipo": "mc",
+    "pregunta": "Una clienta sorda quiere hacer una consulta. ¿Qué muestra una buena gestión de la diversidad?",
+    "opciones": [
+     "Pedirle que vuelva con alguien que la ayude",
+     "Hablarle más fuerte y más lento",
+     "Ofrecerle escribir la consulta y mirarla al hablar",
+     "Atenderla igual que al resto, sin cambiar nada"
+    ],
+    "correcta": 2,
+    "explicacion": "Adaptar la comunicación es parte de la empatía."
+   },
+   {
+    "tipo": "mc",
+    "pregunta": "¿Qué tienen en común el coaching y una buena venta?",
+    "opciones": [
+     "Los dos se apoyan en buenas preguntas",
+     "Los dos terminan con un pago",
+     "Los dos dan la respuesta desde el primer minuto",
+     "Los dos evitan las dudas de la otra persona"
+    ],
+    "correcta": 0,
+    "explicacion": "Preguntar ayuda a la otra persona a ver qué necesita."
+   }
+  ],
+  "a3|a6": [
+   {
+    "tipo": "mc",
+    "pregunta": "Dos farmacias tienen los mismos precios. Una se destaca porque explica cada remedio con paciencia. ¿Qué estrategia usa?",
+    "opciones": [
+     "Liderazgo en costos",
+     "Ninguna, porque vende los mismos remedios",
+     "Enfoque en un solo cliente",
+     "Diferenciación por el servicio"
+    ],
+    "correcta": 3,
+    "explicacion": "El trato es lo que la hace distinta."
+   },
+   {
+    "tipo": "mc",
+    "pregunta": "En un FODA, muchos reclamos por demoras son…",
+    "opciones": [
+     "una oportunidad",
+     "una debilidad",
+     "una amenaza",
+     "una fortaleza"
+    ],
+    "correcta": 1,
+    "explicacion": "Es un problema interno que la organización puede corregir."
+   },
+   {
+    "tipo": "mc",
+    "pregunta": "Un negocio que compite por precio bajo, ¿puede descuidar el trato?",
+    "opciones": [
+     "No: puede ser simple, pero tiene que cumplir y ser respetuoso",
+     "Sí, porque el cliente solo mira el precio",
+     "Sí, porque la ley no se aplica a los productos baratos",
+     "No, porque tiene que ofrecer el servicio más completo de todos"
+    ],
+    "correcta": 0,
+    "explicacion": "El precio bajo no justifica el maltrato ni las promesas sin cumplir."
+   },
+   {
+    "tipo": "mc",
+    "pregunta": "¿Qué función de la gerencia se cumple al revisar cuántos reclamos hubo en el mes?",
+    "opciones": [
+     "Planificar",
+     "Organizar",
+     "Controlar",
+     "Dirigir"
+    ],
+    "correcta": 2,
+    "explicacion": "Se miden resultados para corregir."
+   },
+   {
+    "tipo": "mc",
+    "pregunta": "Un competidor nuevo abre enfrente. ¿Cómo ayuda la relación con los clientes?",
+    "opciones": [
+     "Impide por ley que el otro abra",
+     "Hace que quienes confían tengan motivos para quedarse",
+     "Obliga a bajar los precios desde el primer día de competencia",
+     "Vuelve innecesario mirar el entorno"
+    ],
+    "correcta": 1,
+    "explicacion": "La confianza construida no se copia de un día para el otro."
+   }
+  ],
+  "a4|a6": [
+   {
+    "tipo": "mc",
+    "pregunta": "Muchos clientes preguntan por un producto que no hay. ¿Qué es ese dato para la organización?",
+    "opciones": [
+     "Una pérdida de tiempo para quien atiende el local",
+     "Una falla en la muestra de la encuesta",
+     "Información sobre una demanda sin atender",
+     "Un reclamo que hay que resolver"
+    ],
+    "correcta": 2,
+    "explicacion": "Las ventas de todos los días también informan sobre el mercado."
+   },
+   {
+    "tipo": "mc",
+    "pregunta": "Un local anota cada reclamo con fecha y motivo. ¿Qué tipo de datos junta?",
+    "opciones": [
+     "Primarios, porque los reúne para su propio fin",
+     "Secundarios, porque ya existían",
+     "Ninguno, porque no es una encuesta",
+     "Psicográficos, porque hablan de la forma de vida"
+    ],
+    "correcta": 0,
+    "explicacion": "Los obtiene directamente, para conocer su propio servicio."
+   },
+   {
+    "tipo": "mc",
+    "pregunta": "Alguien entra y dice \"Quiero algo para no mojarme\". ¿Qué está expresando?",
+    "opciones": [
+     "Una demanda de un producto exacto",
+     "Un segmento de mercado",
+     "Una objeción al precio de los paraguas del local",
+     "Una necesidad que hay que interpretar"
+    ],
+    "correcta": 3,
+    "explicacion": "Quien vende ayuda a encontrar qué producto la resuelve."
+   },
+   {
+    "tipo": "mc",
+    "pregunta": "¿Por qué no conviene atender igual a todos los segmentos?",
+    "opciones": [
+     "Porque algunos no merecen buena atención",
+     "Porque pueden necesitar trato y canales distintos",
+     "Porque la ley obliga a separarlos en filas distintas",
+     "Porque sale más barato"
+    ],
+    "correcta": 1,
+    "explicacion": "Una persona mayor y un adolescente pueden preferir formas distintas de comunicarse."
+   },
+   {
+    "tipo": "mc",
+    "pregunta": "Quien se fue sin reclamar no aparece en el registro de quejas. ¿Qué riesgo tiene mirar solo ese registro?",
+    "opciones": [
+     "Creer que todo anda bien",
+     "Tener demasiados datos",
+     "Gastar mucho dinero en encuestas",
+     "Atender a clientes que no existen"
+    ],
+    "correcta": 0,
+    "explicacion": "Es una muestra incompleta: falta la voz de quienes no volvieron."
+   }
+  ],
+  "a5|a6": [
+   {
+    "tipo": "mc",
+    "pregunta": "Un aviso promete \"entrega en 24 horas\" y el pedido tarda una semana. ¿Qué dimensión del servicio falla?",
+    "opciones": [
+     "Elementos tangibles",
+     "Empatía",
+     "Fiabilidad",
+     "Seguridad"
+    ],
+    "correcta": 2,
+    "explicacion": "No se cumplió lo prometido en la publicidad."
+   },
+   {
+    "tipo": "mc",
+    "pregunta": "Una garantía con arreglos gratis, ¿a qué capa del producto pertenece y para qué sirve?",
+    "opciones": [
+     "Al básico: resuelve la necesidad principal",
+     "Al aumentado: da un servicio después de la compra",
+     "Al real: es parte del diseño y de los materiales",
+     "A ninguna: es solo publicidad"
+    ],
+    "correcta": 1,
+    "explicacion": "Es un servicio que acompaña al producto y ayuda a que el cliente vuelva."
+   },
+   {
+    "tipo": "mc",
+    "pregunta": "¿Cómo se tapan los agujeros del balde de la clase 5?",
+    "opciones": [
+     "Atrayendo más clientes nuevos",
+     "Subiendo los precios a quienes ya compran",
+     "Cambiando de producto cada mes",
+     "Con buena atención y seguimiento"
+    ],
+    "correcta": 3,
+    "explicacion": "Los clientes que se cuidan son los que vuelven."
+   },
+   {
+    "tipo": "mc",
+    "pregunta": "La venta personal es una herramienta de comunicación. ¿Qué ventaja tiene sobre un aviso?",
+    "opciones": [
+     "Permite escuchar y responder a cada persona",
+     "Llega a miles de personas al mismo tiempo",
+     "No necesita preparación",
+     "Evita que el cliente tenga dudas"
+    ],
+    "correcta": 0,
+    "explicacion": "Es una conversación: el mensaje se adapta a quien está enfrente."
+   },
+   {
+    "tipo": "mc",
+    "pregunta": "Un reclamo se repite: \"La caja es difícil de abrir\". ¿Qué P conviene revisar?",
+    "opciones": [
+     "Plaza",
+     "Promoción",
+     "Producto",
+     "Precio"
+    ],
+    "correcta": 2,
+    "explicacion": "El envase es parte del producto. El reclamo ayuda a mejorarlo."
+   }
   ]
  },
  "individual": {
@@ -1003,6 +1313,80 @@
     ],
     "correcta": 0,
     "explicacion": "Medir permite corregir y armar mejor el plan siguiente."
+   }
+  ],
+  "a6": [
+   {
+    "tipo": "mc",
+    "pregunta": "Una vendedora ofrece el producto más caro sin preguntar nada. ¿Qué etapa se salteó?",
+    "opciones": [
+     "El cierre de la venta",
+     "El seguimiento al cliente una semana después",
+     "La detección de necesidades",
+     "La preparación del local"
+    ],
+    "correcta": 2,
+    "explicacion": "Sin preguntar, no puede saber qué le sirve al cliente."
+   },
+   {
+    "tipo": "mc",
+    "pregunta": "¿Qué frase habla de un beneficio?",
+    "opciones": [
+     "Con estas zapatillas no vas a resbalar cuando llueva",
+     "Estas zapatillas tienen suela de goma con dibujo profundo",
+     "Estas zapatillas vienen en doce talles",
+     "Estas zapatillas son de este año"
+    ],
+    "correcta": 0,
+    "explicacion": "Dice qué gana quien las usa."
+   },
+   {
+    "tipo": "mc",
+    "pregunta": "Un taller de bicis termina bien cada arreglo, pero nunca cumple la fecha. ¿Qué dimensión tiene que mejorar?",
+    "opciones": [
+     "La empatía",
+     "Los elementos tangibles",
+     "La seguridad que transmite el equipo",
+     "La fiabilidad"
+    ],
+    "correcta": 3,
+    "explicacion": "Fiabilidad es cumplir lo prometido, y eso incluye el plazo."
+   },
+   {
+    "tipo": "mc",
+    "pregunta": "En una cocina, el mozo anota mal un pedido y el cocinero prepara otro plato. ¿Quién es el cliente interno del mozo?",
+    "opciones": [
+     "La persona que está sentada a la mesa",
+     "El cocinero, que necesita el pedido bien anotado",
+     "El dueño, porque paga los sueldos de todo el equipo",
+     "Nadie, porque es un restaurante"
+    ],
+    "correcta": 1,
+    "explicacion": "El cocinero recibe el trabajo del mozo. Quien come es el cliente externo."
+   },
+   {
+    "tipo": "mc",
+    "pregunta": "Un negocio devuelve el dinero de un producto fallado, pero sigue vendiendo el mismo lote. ¿Qué le faltó?",
+    "opciones": [
+     "Corregir la causa",
+     "Pedir disculpas",
+     "Escuchar al cliente",
+     "Ofrecer una solución"
+    ],
+    "correcta": 0,
+    "explicacion": "El problema se va a repetir con otras personas."
+   },
+   {
+    "tipo": "mc",
+    "pregunta": "¿Por qué una venta que se fuerza puede salir cara?",
+    "opciones": [
+     "Porque la ley prohíbe vender dos veces a la misma persona",
+     "Porque sube los impuestos",
+     "Porque el cliente puede no volver y contar su mala experiencia",
+     "Porque baja la calidad del producto"
+    ],
+    "correcta": 2,
+    "explicacion": "Se gana una venta y se pierde la relación."
    }
   ]
  }
