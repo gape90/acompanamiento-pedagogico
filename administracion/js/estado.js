@@ -114,7 +114,7 @@ export const norm = s => (s || '').toString().toLowerCase()
 export const esc = s => (s ?? '').toString().replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 // **negrita** y _cursiva_ mínimos, sobre texto ya escapado
 // **negrita** y _cursiva_
-export const md = s => esc(s).replace(/\*\*(.+?)\*\*/g, '<b>$1</b>').replace(/(^|[\s(])_(.+?)_(?=[\s).,;:]|$)/g, '$1<i>$2</i>')
+export const md = s => esc(s).replace(/\[([^\]]+)\]\((https?:\/\/[^)\s]+)\)/g, '<a href="$2" target="_blank" rel="noopener">$1</a>').replace(/\*\*(.+?)\*\*/g, '<b>$1</b>').replace(/(^|[\s(])_(.+?)_(?=[\s).,;:]|$)/g, '$1<i>$2</i>')
   .replace(/\n/g, '<br>');
 // Texto plano (sin marcas): para lugares donde no van botones, como las fichas para arrastrar
 export const plano = s => (s || '').toString().replace(/\*\*(.+?)\*\*/g, '$1');

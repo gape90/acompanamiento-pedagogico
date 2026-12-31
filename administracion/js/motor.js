@@ -1,6 +1,9 @@
 // TUTORÍAS VIRTUALES · motor de cápsulas
 // Cada cápsula: enseña, hace practicar, pide hacer la actividad en la carpeta de papel (la corrige el docente)
 // y, al terminar, habilita los juegos de práctica. Nada se envía al docente.
+import { confirmarAvance } from './aviso.js';
+import { bConversacion } from './conversacion.js';
+import { bExperimento, bPerillas, bEscena, bGirar, bDupla } from './adm.js';
 import { leer, guardar, capsula, capHecha, progresoClase, esc, md, norm, consignaHTML, plano, hayLMS } from './estado.js';
 import { AJUSTES, ETIQUETA_OBSERVAR } from './config.js';
 import { montarSim } from './simulaciones.js';
@@ -10,8 +13,6 @@ import { bViaje } from './viaje.js';
 import { bTocar } from './tocar.js';
 import { bMarcar, bBrazo, bEtapas, bDilema, bHistorieta, bSimulador } from './actividades2.js';
 import { pantallaCompleta } from './pantalla.js';
-import { bConversacion } from './conversacion.js';
-import { bExperimento, bPerillas, bEscena, bGirar, bDupla } from './adm.js';
 
 const parr = s => (s || '').split(/\n\n+/).map(p => `<p>${md(p)}</p>`).join('');
 const mezclar = a => { const b = [...a]; for (let i = b.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [b[i], b[j]] = [b[j], b[i]]; } return b; };
@@ -52,8 +53,7 @@ export function montarClase(root, clase) {
   const guardarE = () => guardar(e);
   // Avisa al asistente qué parte se ve en pantalla, para que solo ofrezca los temas de esa parte
   const contexto = parte => { document.body.dataset.capsula = `${clase.id}|${parte}`; document.dispatchEvent(new Event('capsula')); };
-  const LIBRE = !!AJUSTES.AVANCE_LIBRE;
-  const disponible = i => LIBRE || i === 0 || capHecha(e, clase.id, clase.capsulas[i - 1].id);
+  const disponible = () => true; // nada queda bloqueado: al avanzar con actividades pendientes aparece un aviso
 
   function pintar() {
     e = leer();
@@ -65,8 +65,8 @@ export function montarClase(root, clase) {
         <div class="barra" style="background:rgba(255,255,255,.35);max-width:100%"><i style="width:${p.pct}%;background:#fff"></i></div></div>
       <div class="tabs-caps" role="tablist">${clase.capsulas.map((c, i) => {
         const h = capHecha(e, clase.id, c.id), d = disponible(i);
-        return `<button class="tab-cap ${i === actual ? 'activa' : ''} ${h ? 'hecha' : ''} ${d ? '' : 'bloq'}" data-i="${i}" ${d ? '' : 'disabled'} role="tab">${h ? '✓' : d ? (i + 1) : '🔒'} ${esc(c.titulo)}</button>`;
-      }).join('')}${p.partesListas || LIBRE ? `<button class="tab-cap ${actual === 'cierre' ? 'activa' : ''} ${p.autoev ? 'hecha' : ''}" data-i="cierre">${p.autoev ? '✓' : '🎓'} Cierre</button>` : ''}</div>
+        return `<button class="tab-cap ${i === actual ? 'activa' : ''} ${h ? 'hecha' : ''} ${d ? '' : 'bloq'}" data-i="${i}" ${d ? '' : 'disabled'} role="tab">${h ? '✓' : (i + 1)} ${esc(c.titulo)}</button>`;
+      }).join('')}<button class="tab-cap ${actual === 'cierre' ? 'activa' : ''} ${p.autoev ? 'hecha' : ''}" data-i="cierre">${p.autoev ? '✓' : '🎓'} Cierre</button></div>
       <div id="cap"></div>`;
     root.querySelectorAll('.tab-cap').forEach(b => b.onclick = () => { actual = b.dataset.i === 'cierre' ? 'cierre' : +b.dataset.i; pintar(); window.scrollTo({ top: 0, behavior: 'smooth' }); });
     if (actual === 'cierre') cierre(root.querySelector('#cap')); else capsulaUI(root.querySelector('#cap'), actual);
@@ -107,22 +107,21 @@ export function montarClase(root, clase) {
     function pintarFinales() {
       const e2 = leer();
       const hecha = capHecha(e2, clase.id, cap.id);
-      juegosUI(host.querySelector('.juegos-zona'), cap, i, hecha || !!AJUSTES.JUEGOS_LIBRES);
+      juegosUI(host.querySelector('.juegos-zona'), cap, i, hecha);
       const nav = host.querySelector('.nav-zona');
-      if (hecha || LIBRE) {
-        const ult = i === clase.capsulas.length - 1;
-        nav.innerHTML = `<div class="acciones no-print">${ult
-          ? `<button class="btn" id="sig">Ir al cierre de la clase →</button>`
-          : `<button class="btn" id="sig">Siguiente parte →</button>`}</div>`;
-        nav.querySelector('#sig').onclick = () => { actual = ult ? 'cierre' : i + 1; pintar(); window.scrollTo({ top: 0, behavior: 'smooth' }); };
-        const tabs = root.querySelectorAll('.tab-cap');
-        tabs.forEach((t, n) => { if (n === i) { t.classList.add('hecha'); t.textContent = '✓ ' + cap.titulo; } if (n === i + 1 && !ult) { t.disabled = false; t.classList.remove('bloq'); if (!capHecha(e2, clase.id, clase.capsulas[n].id)) t.textContent = (n + 1) + ' ' + clase.capsulas[n].titulo; } });
-        const p = progresoClase(e2, clase); root.querySelector('.clase-cab .barra i').style.width = p.pct + '%';
-        if (ult && !root.querySelector('[data-i="cierre"]')) {
-          const b = document.createElement('button'); b.className = 'tab-cap'; b.dataset.i = 'cierre'; b.textContent = '🎓 Cierre';
-          b.onclick = () => { actual = 'cierre'; pintar(); }; root.querySelector('.tabs-caps').appendChild(b);
-        }
-      } else nav.innerHTML = '';
+      const ult = i === clase.capsulas.length - 1;
+      nav.innerHTML = `<div class="acciones no-print"><button class="btn" id="sig">${ult ? 'Ir al cierre de la clase →' : 'Siguiente parte →'}</button></div>`;
+      nav.querySelector('#sig').onclick = async () => {
+        const c2 = capsula(leer(), clase.id, cap.id);
+        const falta = interactivos.filter(k => !c2.bloques?.[k]).length;
+        if (!(await confirmarAvance(falta))) return;
+        actual = ult ? 'cierre' : i + 1; pintar(); window.scrollTo({ top: 0, behavior: 'smooth' });
+      };
+      if (hecha) {
+        const t = root.querySelector(`.tab-cap[data-i="${i}"]`);
+        if (t) { t.classList.add('hecha'); t.textContent = '✓ ' + cap.titulo; }
+      }
+      const p = progresoClase(e2, clase); root.querySelector('.clase-cab .barra i').style.width = p.pct + '%';
     }
     actualizarCandado(); pintarFinales();
   }
@@ -132,10 +131,6 @@ export function montarClase(root, clase) {
   function carpetaUI(host, cap, falta, alCambiar) {
     const cp = cap.carpeta; if (!cp) { host.innerHTML = ''; return; }
     e = leer(); const est = capsula(e, clase.id, cap.id);
-    if (falta > 0 && !AJUSTES.AVANCE_LIBRE) {
-      host.innerHTML = `<div class="carpeta bloqueada"><p class="aviso-bloqueo"><span>🔒</span><span>Para desbloquear la última sección, "Tu carpeta", resolvé las actividades propuestas.<small>Te ${falta === 1 ? 'falta 1 actividad' : `faltan ${falta} actividades`}: están arriba, con fondo blanco. Las que ya resolviste quedan en verde.</small></span></p></div>`;
-      return;
-    }
     host.innerHTML = `<div class="carpeta">
       <h3>📒 Tu carpeta</h3>
       <p class="carpeta-intro">Esta actividad la hacés en tu carpeta, con tus palabras. Tu profesor o profesora la va a corregir.</p>
@@ -149,9 +144,9 @@ export function montarClase(root, clase) {
   function juegosUI(host, cap, i, hecha) {
     const lista = juegosPara(cap, clase.id, i);
     if (!lista.length) { host.innerHTML = ''; return; }
-    host.innerHTML = `<div class="juegos-panel ${hecha ? '' : 'bloq'}"><h3>🎮 Practicá con juegos</h3>
-      <p class="ayuda" style="margin:0">${hecha ? (AJUSTES.JUEGOS_LIBRES ? 'Jugá para repasar lo que viste en esta parte.' : 'Terminaste esta parte: jugá para fijar lo aprendido.') + ' No es obligatorio, pero ayuda mucho.' : 'Los juegos se habilitan cuando terminás esta parte: actividades resueltas y la casilla "Ya lo escribí en mi carpeta" marcada.'}</p>
-      <div class="juegos-grid">${lista.map(j => `<button class="juego-card" data-j="${j.id}" ${hecha ? '' : 'disabled'}><span class="ic">${hecha ? j.icono : '🔒'}</span>${j.nombre}<small>${j.desc}</small></button>`).join('')}</div></div>`;
+    host.innerHTML = `<div class="juegos-panel"><h3>🎮 Practicá con juegos</h3>
+      <p class="ayuda" style="margin:0">Jugá para fijar lo aprendido. No es obligatorio, pero ayuda mucho.</p>
+      <div class="juegos-grid">${lista.map(j => `<button class="juego-card" data-j="${j.id}"><span class="ic">${j.icono}</span>${j.nombre}<small>${j.desc}</small></button>`).join('')}</div></div>`;
     host.querySelectorAll('.juego-card').forEach(b => b.onclick = () => {
       abrirJuego(b.dataset.j, cap, {
         onFin: (t, p) => { e = leer(); const c = capsula(e, clase.id, cap.id); c.juegos ??= {}; c.juegos[t] = Math.max(c.juegos[t] || 0, p); guardarE(); },
@@ -166,7 +161,6 @@ export function montarClase(root, clase) {
     host.innerHTML = `<div class="tarjeta"><div class="titulo-seccion"><div class="chip-icono">🎓</div><h2>Cierre de la clase</h2></div><div class="subrayado"></div>
       <p><b>¡Terminaste "${esc(clase.titulo)}"!</b> ${esc(clase.tp_aporte || '')}</p>
       ${(clase.vocabulario || []).length ? `<h3>🔑 Mis palabras clave</h3><p class="ayuda">Copialas en tu carpeta, con su significado.</p><div class="tabla-wrap"><table class="tabla-comp"><tr><th>Palabra</th><th>Qué significa</th></tr>${clase.vocabulario.map(v => `<tr><td><b>${md(v.palabra)}</b></td><td>${md(v.definicion)}</td></tr>`).join('')}</table></div>` : ''}
-      ${(clase.errores_frecuentes || []).length ? `<h3 style="margin-top:20px">Errores frecuentes</h3>${clase.errores_frecuentes.map(x => `<div class="fb mal" style="margin-bottom:8px"><b>✗ ${md(x.error)}</b><br>✓ ${md(x.aclaracion)}</div>`).join('')}` : ''}
       ${clase.para_ir_mas_alla ? `<div class="destacado" style="margin-top:20px"><h4>Para ir más allá</h4><p>${md(clase.para_ir_mas_alla.pregunta)}</p>${clase.para_ir_mas_alla.conexion ? `<p class="ayuda">${md(clase.para_ir_mas_alla.conexion)}</p>` : ''}</div>` : ''}
     </div>
     <div class="tarjeta"><h3>📒 Revisá tu carpeta</h3><p class="ayuda">Antes de seguir, fijate que en tu carpeta tengas:</p>
@@ -249,7 +243,7 @@ export function renderBloque(w, b, { resuelto, marcar }) {
     case 'cita': w.innerHTML = `<div class="cita"><div class="etq">${esc(b.etiqueta || 'Fuente')}</div><blockquote>"${md(b.texto)}"</blockquote><cite>${md(b.autor || '')}${b.contexto ? ' · ' + md(b.contexto) : ''}</cite></div>`; return false;
     case 'ecuacion': w.innerHTML = `${b.titulo ? `<div class="etq">${esc(b.titulo)}</div>` : ''}<div class="ecuacion">${esc(b.formula)}</div>${b.texto ? `<p class="ayuda">${md(b.texto)}</p>` : ''}`; return false;
     case 'comparar': w.innerHTML = `${b.titulo ? `<h3>${esc(b.titulo)}</h3>` : ''}<div class="tabla-wrap"><table class="tabla-comp"><tr>${b.columnas.map(c => `<th>${esc(c)}</th>`).join('')}</tr>${b.filas.map(f => `<tr>${f.map((c, i) => `<td data-col="${esc(b.columnas[i] || '')}">${md(c)}</td>`).join('')}</tr>`).join('')}</table></div>`; return false;
-    case 'fichas': w.innerHTML = `${b.titulo ? `<h3>${esc(b.titulo)}</h3>` : ''}${b.intro ? `<p>${md(b.intro)}</p>` : ''}<div class="fichas-grid">${b.items.map(f => `<article class="ficha-info${f.img ? ' con-retrato' : ''}">${f.img ? `<img class="fi-retrato" src="${esc(f.img)}" alt="${esc(f.alt || f.titulo + ', personaje inventado')}" loading="lazy" onerror="this.remove()">` : ''}<h4>${esc(f.titulo)}</h4>${(b.rotulos || []).map((r, i) => `<div class="fi-fila"><span class="fi-rot">${esc(r)}</span><span>${md(f.filas[i] || '')}</span></div>`).join('')}</article>`).join('')}</div>`; return false;
+    case 'fichas': w.innerHTML = `${b.titulo ? `<h3>${esc(b.titulo)}</h3>` : ''}${b.intro ? `<p>${md(b.intro)}</p>` : ''}<div class="fichas-grid">${b.items.map(f => `<article class="ficha-info${f.img ? ' con-retrato' : ''}">${f.img ? `<img class="fi-retrato" src="${esc(f.img)}" alt="${esc(f.alt || '')}" loading="lazy" onerror="this.remove()">` : ''}<h4>${esc(f.titulo)}</h4>${(b.rotulos || []).map((r, i) => `<div class="fi-fila"><span class="fi-rot">${esc(r)}</span><span>${md(f.filas[i] || '')}</span></div>`).join('')}</article>`).join('')}</div>`; return false;
     case 'linea': w.innerHTML = `${b.titulo ? `<h3>${esc(b.titulo)}</h3>` : ''}<div class="linea">${b.eventos.map(v => `<div class="ev"><div class="anio">${esc(v.anio)}</div><h4>${esc(v.titulo)}</h4><p>${md(v.texto)}</p></div>`).join('')}</div>`; return false;
     case 'sim': w.innerHTML = ''; montarSim(w, b); return false;
     case 'pasos': return bPasos(w, b, resuelto, marcar);
@@ -271,15 +265,15 @@ export function renderBloque(w, b, { resuelto, marcar }) {
     case 'etapas': return bEtapas(w, b, resuelto, marcar);
     case 'dilema': return bDilema(w, b, resuelto, marcar);
     case 'historieta': return bHistorieta(w, b, resuelto, marcar);
-    case 'simulador': return bSimulador(w, b, resuelto, marcar);
-    case 'cadena': w.innerHTML = `${b.titulo ? `<h3>${esc(b.titulo)}</h3>` : ''}<ol class="cadena">${b.pasos.map((p, i) => `<li class="cad-paso"><span class="cad-n">${i + 1}</span><div><h4>${esc(p.titulo)}</h4><p>${md(p.texto)}</p></div></li>`).join('<li class="cad-flecha" aria-hidden="true"></li>')}</ol>`; return false;
-    case 'vf': return bVF(w, b, resuelto, marcar);
     case 'conversacion': return bConversacion(w, b, resuelto, marcar);
     case 'experimento': return bExperimento(w, b, resuelto, marcar);
     case 'perillas': return bPerillas(w, b, resuelto, marcar);
     case 'escena': return bEscena(w, b, resuelto, marcar);
     case 'girar': return bGirar(w, b, resuelto, marcar);
     case 'dupla': return bDupla(w, b);
+    case 'simulador': return bSimulador(w, b, resuelto, marcar);
+    case 'cadena': w.innerHTML = `${b.titulo ? `<h3>${esc(b.titulo)}</h3>` : ''}<ol class="cadena">${b.pasos.map((p, i) => `<li class="cad-paso"><span class="cad-n">${i + 1}</span><div><h4>${esc(p.titulo)}</h4><p>${md(p.texto)}</p></div></li>`).join('<li class="cad-flecha" aria-hidden="true"></li>')}</ol>`; return false;
+    case 'vf': return bVF(w, b, resuelto, marcar);
     default: w.innerHTML = ''; return false;
   }
 }
@@ -341,7 +335,7 @@ function bVerificar(w, b, resuelto, marcar) {
   const esRadical = String(b.respuesta).includes('√');
   w.innerHTML = `<div class="interactivo ${resuelto ? 'resuelto' : ''}"><div class="etq">${esc(b.etiqueta || 'Resolvé')}</div><div class="consigna">${md(b.consigna)}</div>
     <p class="formato-resp">✏️ ${esc(formatoDe(b))}</p>
-    <div class="inline">${esRadical ? '<button class="btn chico suave" id="raiz" type="button" title="Escribir el símbolo de raíz">√</button>' : ''}<input type="text" id="r" placeholder="${esc(b.placeholder || 'Tu respuesta')}" autocomplete="off" ${resuelto ? 'disabled' : ''}><button class="btn chico" id="ok" ${resuelto ? 'disabled' : ''}>Corregir</button></div><div class="fbz"></div></div>`;
+    <div class="inline">${esRadical ? '<button class="btn chico suave" id="raiz" type="button" title="Escribir el símbolo de raíz">√</button>' : ''}<input type="text" id="r" placeholder="${esc(b.placeholder || 'Tu respuesta')}" autocomplete="off" ${resuelto ? 'disabled' : ''}><button class="btn chico" id="ok" ${resuelto ? 'disabled' : ''}>Comprobar</button></div><div class="fbz"></div></div>`;
   const fb = w.querySelector('.fbz'), inp = w.querySelector('#r');
   w.querySelector('#raiz')?.addEventListener('click', () => { const p = inp.selectionStart ?? inp.value.length; inp.value = inp.value.slice(0, p) + '√' + inp.value.slice(p); inp.focus(); inp.setSelectionRange(p + 1, p + 1); });
   if (resuelto) { inp.value = String(b.acepta?.[0] && isNaN(num(b.respuesta)) ? b.respuesta : b.respuesta).replace(/^(-?\d+)\.(\d+)$/, '$1,$2'); fb.innerHTML = `<div class="fb ok">${md(b.explicacion || '')}</div>`; w.querySelector('#raiz')?.setAttribute('disabled', ''); }
@@ -415,8 +409,8 @@ function bClasificar(w, b, resuelto, marcar) {
   const asign = {};
   w.innerHTML = `<div class="interactivo ${b.estilo === 'semaforo' ? 'semaforo' : ''} ${resuelto ? 'resuelto' : ''}"><div class="etq">${b.estilo === 'semaforo' ? '🚦 Semáforo' : 'Clasificá'}</div><div class="consigna">${md(b.consigna)}</div>
     <p class="instr-act">✋ Arrastrá cada ficha hasta el recuadro que corresponde. Podés cambiar una ficha de recuadro todas las veces que quieras.</p>
-    <div class="banco-fichas" data-drop="banco"></div>${b.estilo === 'plano' ? `<div class="plano-wrap"><div class="plano-y">${esc(b.ejes?.y || '')}</div><div class="clasif plano">${b.categorias.map((c, k) => `<div class="zona" data-drop="${k}"><h5>${esc(c)}</h5>${b.subtitulos?.[k] ? `<p class="zona-sub">${esc(b.subtitulos[k])}</p>` : ''}<div class="cont"></div></div>`).join('')}</div><div class="plano-x">${esc(b.ejes?.x || '')}</div></div>` : `<div class="clasif">${b.categorias.map((c, k) => `<div class="zona" data-drop="${k}"><h5>${esc(c)}</h5><div class="cont"></div></div>`).join('')}</div>`}
-    <div class="acciones"><button class="btn chico" id="cmp">Corregir</button></div><div class="fbz"></div></div>`;
+    <div class="banco-fichas" data-drop="banco"></div><div class="clasif">${b.categorias.map((c, k) => `<div class="zona" data-drop="${k}"><h5>${esc(c)}</h5><div class="cont"></div></div>`).join('')}</div>
+    <div class="acciones"><button class="btn chico" id="cmp">Comprobar</button></div><div class="fbz"></div></div>`;
   w.firstElementChild.classList.add('pant-scroll'); pantallaCompleta(w.firstElementChild);
   const banco = w.querySelector('.banco-fichas'), fb = w.querySelector('.fbz');
   let fallosCl = 0;
@@ -436,10 +430,10 @@ function bClasificar(w, b, resuelto, marcar) {
       });
       (asign[f.i] === undefined ? banco : w.querySelector(`.zona[data-drop="${asign[f.i]}"] .cont`)).appendChild(s);
     });
-    if (!banco.children.length && !bloqueado) banco.innerHTML = '<span class="ayuda" style="padding:6px">¡Ubicaste todas! Ahora tocá "Corregir".</span>';
+    if (!banco.children.length && !bloqueado) banco.innerHTML = '<span class="ayuda" style="padding:6px">¡Ubicaste todas! Ahora tocá "Comprobar".</span>';
   };
   w.querySelector('#cmp').onclick = () => {
-    if (Object.keys(asign).length < fichas.length) { fb.innerHTML = '<div class="fb aviso">Todavía quedan fichas arriba: arrastralas todas a un recuadro antes de corregir.</div>'; return; }
+    if (Object.keys(asign).length < fichas.length) { fb.innerHTML = '<div class="fb aviso">Todavía quedan fichas arriba: arrastralas todas a un recuadro antes de comprobar.</div>'; return; }
     const marcas = {}; let mal = 0;
     fichas.forEach(f => { const ok = b.categorias[asign[f.i]] === f.cat; marcas[f.i] = ok ? 'bien' : 'mal'; if (!ok) mal++; });
     if (!mal) { bloqueado = true; pintar(marcas); w.firstChild.classList.add('resuelto'); w.querySelector('#cmp').disabled = true; fb.innerHTML = `<div class="fb ok"><b>¡Todo bien!</b> ${md(b.explicacion || '')}</div>`; marcar(); }
@@ -454,7 +448,7 @@ function bOrdenar(w, b, resuelto, marcar) {
   if (!resuelto) { do lista = mezclar(lista); while (lista.every((x, k) => x.i === k) && lista.length > 1); }
   w.innerHTML = `<div class="interactivo ${resuelto ? 'resuelto' : ''}"><div class="etq">Ordená</div><div class="consigna">${md(b.consigna)}</div>
     <p class="instr-act">↕ Movés cada elemento con las flechas ↑ y ↓. Si no te acordás, volvé a leer el material.</p><div class="lista"></div>
-    <div class="acciones"><button class="btn chico" id="cmp" ${resuelto ? 'disabled' : ''}>Corregir orden</button></div><div class="fbz"></div></div>`;
+    <div class="acciones"><button class="btn chico" id="cmp" ${resuelto ? 'disabled' : ''}>Comprobar orden</button></div><div class="fbz"></div></div>`;
   w.firstElementChild.classList.add('pant-scroll'); pantallaCompleta(w.firstElementChild);
   const cont = w.querySelector('.lista'), fb = w.querySelector('.fbz');
   let fallos = 0, marcas = null;   // marcas: después de comprobar, true/false según si cada posición está bien ubicada
@@ -487,12 +481,12 @@ function bUnir(w, b, resuelto, marcar) {
     <p class="instr-act">🔗 Para cada elemento de la izquierda, elegí en la lista de la derecha el que le corresponde.</p>
     <div class="unir">${b.pares.map((x, i) => `<div class="unir-fila" data-i="${i}"><div class="unir-a">${md(x.a)}</div><div class="unir-flecha" aria-hidden="true">→</div>
       <select aria-label="Pareja de ${esc(plano(x.a))}" ${resuelto ? 'disabled' : ''}><option value="">Elegí…</option>${derecha.map(d => `<option value="${d.i}" ${resuelto && d.i === i ? 'selected' : ''}>${esc(plano(d.t))}</option>`).join('')}</select></div>`).join('')}</div>
-    <div class="acciones"><button class="btn chico" id="cmp" ${resuelto ? 'disabled' : ''}>Corregir</button></div><div class="fbz"></div></div>`;
+    <div class="acciones"><button class="btn chico" id="cmp" ${resuelto ? 'disabled' : ''}>Comprobar</button></div><div class="fbz"></div></div>`;
   const fb = w.querySelector('.fbz'); let fallos = 0;
   w.querySelectorAll('.unir select').forEach(sel => sel.onchange = () => sel.closest('.unir-fila').classList.remove('bien', 'mal'));
   w.querySelector('#cmp').onclick = () => {
     const filas = [...w.querySelectorAll('.unir-fila')];
-    if (filas.some(f => f.querySelector('select').value === '')) { fb.innerHTML = '<div class="fb aviso">Elegí una pareja para cada elemento antes de corregir.</div>'; return; }
+    if (filas.some(f => f.querySelector('select').value === '')) { fb.innerHTML = '<div class="fb aviso">Elegí una pareja para cada elemento antes de comprobar.</div>'; return; }
     let mal = 0;
     filas.forEach(f => { const ok = +f.querySelector('select').value === +f.dataset.i; f.classList.toggle('bien', ok); f.classList.toggle('mal', !ok); if (!ok) mal++; });
     if (!mal) { w.querySelectorAll('.unir select').forEach(x => x.disabled = true); w.querySelector('#cmp').disabled = true; w.firstChild.classList.add('resuelto'); fb.innerHTML = `<div class="fb ok"><b>¡Todo unido!</b> ${md(b.explicacion || '')}</div>`; marcar(); }
@@ -511,12 +505,12 @@ function bCompletar(w, b, resuelto, marcar) {
     .replace(/\*\*(.+?)\*\*/g, '<b>$1</b>').split(/\n\n+/).map(x => `<p>${x}</p>`).join('');
   w.innerHTML = `<div class="interactivo ${resuelto ? 'resuelto' : ''}"><div class="etq">${esc(b.etiqueta || 'Completá')}</div><div class="consigna">${md(b.consigna)}</div>
     <p class="instr-act">✍️ En cada espacio, elegí la palabra que corresponde.${b.distractores?.length ? ' Ojo: sobran algunas.' : ''}</p><div class="completar">${html}</div>
-    <div class="acciones"><button class="btn chico" id="cmp" ${resuelto ? 'disabled' : ''}>Corregir</button></div><div class="fbz"></div></div>`;
+    <div class="acciones"><button class="btn chico" id="cmp" ${resuelto ? 'disabled' : ''}>Comprobar</button></div><div class="fbz"></div></div>`;
   const fb = w.querySelector('.fbz'); let fallos = 0;
   w.querySelectorAll('.hueco').forEach(sel => sel.onchange = () => sel.classList.remove('bien', 'mal'));
   w.querySelector('#cmp').onclick = () => {
     const sels = [...w.querySelectorAll('.hueco')];
-    if (sels.some(x => !x.value)) { fb.innerHTML = '<div class="fb aviso">Completá todos los espacios antes de corregir.</div>'; return; }
+    if (sels.some(x => !x.value)) { fb.innerHTML = '<div class="fb aviso">Completá todos los espacios antes de comprobar.</div>'; return; }
     let mal = 0;
     sels.forEach(x => { const ok = x.value === huecos[+x.dataset.k]; x.classList.toggle('bien', ok); x.classList.toggle('mal', !ok); if (!ok) mal++; });
     if (!mal) { sels.forEach(x => x.disabled = true); w.querySelector('#cmp').disabled = true; w.firstChild.classList.add('resuelto'); fb.innerHTML = `<div class="fb ok"><b>¡Texto completo!</b> ${md(b.explicacion || '')}</div>`; marcar(); }
@@ -646,7 +640,7 @@ function bEsquema(w, b, resuelto, marcar) {
     <p class="instr-act">👆 Tocá una etiqueta y después el casillero donde va. También podés arrastrarla. ${b.distractores?.length ? 'Ojo: sobran algunas.' : ''}</p>
     <div class="esq-cols"><div class="esq-izq">${figuraHTML({ ...b.imagen, tipo: b.imagen.tipo || 'grafico' }, { zoom: false })}</div>
     <div class="esq-der"><div class="banco-fichas esq-banco" data-drop="banco"></div>
-    <div class="acciones"><button class="btn chico" id="cmp">Corregir</button></div><div class="fbz"></div></div></div></div>`;
+    <div class="acciones"><button class="btn chico" id="cmp">Comprobar</button></div><div class="fbz"></div></div></div></div>`;
   const media = w.querySelector('.fig-media'), banco = w.querySelector('.esq-banco'), fb = w.querySelector('.fbz');
   media.classList.add('esq');
   const lugar = h => (angosto() && h.movil) || h;
@@ -675,7 +669,7 @@ function bEsquema(w, b, resuelto, marcar) {
       if (k === undefined) banco.appendChild(s);
       else { const h = huecos[+k]; h.appendChild(s); h.classList.add('lleno'); if (marcas[k]) h.classList.add(marcas[k]); }
     });
-    if (!banco.children.length && !bloqueado) banco.innerHTML = '<span class="ayuda" style="padding:6px">¡Ubicaste todas! Ahora tocá "Corregir".</span>';
+    if (!banco.children.length && !bloqueado) banco.innerHTML = '<span class="ayuda" style="padding:6px">¡Ubicaste todas! Ahora tocá "Comprobar".</span>';
     banco.style.display = bloqueado && !banco.children.length ? 'none' : '';   // resuelto y sin etiquetas de más: no queda una caja vacía
   };
   huecos.forEach((h, k) => {
@@ -685,7 +679,7 @@ function bEsquema(w, b, resuelto, marcar) {
   });
   banco.addEventListener('click', ev => { if (ev.target !== banco) return; if (!bloqueado && elegida !== null && Object.values(asign).includes(elegida)) ubicar(elegida, null); });
   w.querySelector('#cmp').onclick = () => {
-    if (libres.some(k => asign[k] === undefined)) { fb.innerHTML = '<div class="fb aviso">Todavía hay casilleros vacíos: completalos todos antes de corregir.</div>'; return; }
+    if (libres.some(k => asign[k] === undefined)) { fb.innerHTML = '<div class="fb aviso">Todavía hay casilleros vacíos: completalos todos antes de comprobar.</div>'; return; }
     const marcas = {}; let mal = 0;
     libres.forEach(k => { const ok = fichas.find(f => f.i === asign[k]).t === b.huecos[k].respuesta; marcas[k] = ok ? 'bien' : 'mal'; if (!ok) mal++; });
     if (!mal) { bloqueado = true; pintar(marcas); w.querySelector('#cmp').disabled = true; w.firstChild.classList.add('resuelto'); fb.innerHTML = `<div class="fb ok"><b>¡Esquema completo!</b> ${md(b.explicacion || '')}</div>`; marcar(); }

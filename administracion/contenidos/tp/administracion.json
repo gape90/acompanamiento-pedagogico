@@ -70,7 +70,9 @@
    "¿Qué concepto de tu trabajo explica por qué un equipo funciona como funciona?"
   ],
   "modelo": "Los temas de mi trabajo se relacionan entre sí. Por ejemplo, …… y …… se conectan porque …….\n\nAdemás, …… explica por qué ……, y …… se complementa con …… porque …….",
-  "modelo_uno": "Las partes de este tema se relacionan entre sí. Primero ……, y eso lleva a ……. Por eso, …….\n\nAdemás, …… se conecta con …… porque ……."
+  "modelo_uno": "Las partes de este tema se relacionan entre sí. Primero ……, y eso lleva a ……. Por eso, …….\n\nAdemás, …… se conecta con …… porque …….",
+  "minPalabras": 60,
+  "referencia": "Texto que relaciona las partes de la clase: cómo la manera de liderar influye en la cultura del equipo y en el sentido de pertenencia."
  },
  "realidad": {
   "intro": "Relacionar con la realidad es mostrar dónde aparece lo que estudiaste fuera de la carpeta. Para cada contenido que elegiste tenés una pregunta y algunas ideas: elegí un ejemplo concreto de un club, un emprendimiento, un comercio o una institución que conozcas, sin contar datos personales.",

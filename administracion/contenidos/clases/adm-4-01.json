@@ -1244,20 +1244,6 @@
    "definicion": "Sensación de ser parte de una organización y de que también es propia."
   }
  ],
- "errores_frecuentes": [
-  {
-   "error": "Liderar es lo mismo que tener un cargo.",
-   "aclaracion": "El cargo da autoridad. El liderazgo es influencia, y se puede tener sin un puesto."
-  },
-  {
-   "error": "Hay un estilo de liderazgo que es el mejor para cualquier situación.",
-   "aclaracion": "Según el liderazgo situacional, el estilo conviene elegirlo según la persona y la tarea."
-  },
-  {
-   "error": "La cultura de una organización es lo que dicen sus carteles y su reglamento.",
-   "aclaracion": "Eso son los valores declarados, un solo nivel. La cultura también incluye lo que se ve y lo que se da por hecho."
-  }
- ],
  "para_ir_mas_alla": {
   "pregunta": "Si en un equipo dos personas no se ponen de acuerdo y la discusión empieza a afectar a todos, ¿qué podría hacer quien lidera?",
   "conexion": "Con la clase 2, sobre las nuevas habilidades gerenciales: ahí vas a ver la negociación, el manejo del conflicto y la comunicación."

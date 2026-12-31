@@ -1689,7 +1689,26 @@ html.vis-baja .modal.juego.jg-antes .ad-pie{min-height:30px;padding-bottom:6px}
 }
 @media (prefers-reduced-motion:reduce){.hi-retrato{transition:none}}
 .simulador .sm-resumen{margin:12px 0 0;padding:12px 14px;border-radius:12px;background:#fff;border:1px solid #E4DDF2;line-height:1.5}
-
+/* ---- TP: menú de partes (en el celular, plegado) ---- */
+.tp-menu-toggle{display:none}
+.tp-menu-lista button{display:flex;gap:10px;align-items:center;width:100%;border:0;background:transparent;text-align:left;padding:10px 12px;border-radius:12px;font-weight:700;color:var(--tinta)}
+.tp-titulo{margin:0 0 14px}
+.hueco-modelo.corto{width:2.6em}
+.sim-tandas{align-items:center;gap:12px;flex-wrap:wrap;margin-top:6px}
+@media(max-width:860px){
+  .tp-menu{position:relative;top:0;padding:8px}
+  .tp-menu-toggle{display:flex;flex-direction:column;align-items:flex-start;gap:2px;width:100%;border:0;background:transparent;text-align:left;padding:10px 12px;border-radius:12px;cursor:pointer}
+  .tp-menu-toggle .tp-menu-tit{font-weight:800;color:var(--sf-violeta)}
+  .tp-menu-toggle .tp-menu-actual{font-size:.9rem;color:var(--tinta);font-weight:700}
+  .tp-menu .tp-menu-lista{display:none}
+  .tp-menu.abierto .tp-menu-lista{display:block;border-top:1px solid var(--lavanda-2);margin-top:6px;padding-top:6px}
+}
+/* ---- aviso al avanzar con actividades pendientes ---- */
+.aviso-modal{max-width:440px;text-align:center;padding:26px 24px}
+.aviso-modal h3{margin:6px 0 10px;color:var(--sf-violeta)}
+.aviso-modal .aviso-icono{font-size:2rem}
+.aviso-botones{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:16px}
+@media(max-width:480px){.aviso-botones .btn{flex:1 1 100%;justify-content:center}}
 /* ---- ADMINISTRACIÓN · conversación ramificada, plano de estilos y fichas con retrato ---- */
 .conv-aviso{margin:0 0 8px;font-size:.82rem;font-weight:700;color:var(--sf-magenta)}
 .conv-contexto{background:var(--lavanda);border-radius:16px;padding:12px 16px;margin-bottom:12px}
@@ -1873,6 +1892,16 @@ html.vis-baja .modal.juego.jg-antes .ad-pie{min-height:30px;padding-bottom:6px}
 @media (prefers-reduced-motion: reduce){.au.sonando .au-play{animation:none}.au-barra i{transition:none}}
 .esc-panel .au-fila{flex-wrap:wrap}.esc-panel .au-barra{order:3;flex-basis:100%}.au-ic{font-size:.8em}
 
+/* aviso antes de avanzar con actividades pendientes */
+.aviso-fondo{position:fixed;inset:0;background:rgba(27,26,74,.45);display:flex;align-items:center;justify-content:center;padding:18px;z-index:1000;animation:aviso-in .2s ease}
+.aviso-caja{background:#fff;border-radius:22px;max-width:440px;width:100%;padding:24px 22px 20px;text-align:center;box-shadow:0 20px 50px rgba(27,26,74,.25);animation:aviso-sube .25s ease}
+.aviso-ic{font-size:2.2rem;line-height:1}
+.aviso-caja h3{margin:10px 0 8px;color:var(--sf-violeta);font-size:1.2rem}
+.aviso-caja p{margin:0 0 18px;color:var(--tinta)}
+.aviso-bts{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
+.aviso-bts .btn{min-width:130px}
+@keyframes aviso-in{from{opacity:0}}@keyframes aviso-sube{from{transform:translateY(14px);opacity:0}}
+@media (prefers-reduced-motion: reduce){.aviso-fondo,.aviso-caja{animation:none}}
 
 /* Sitio acompanamiento-pedagogico: botón a la página de inicio */
 .barra-inicio{background:#E4E4EA;padding:8px 22px;display:flex;justify-content:flex-start}
