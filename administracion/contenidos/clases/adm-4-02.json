@@ -852,7 +852,7 @@
     {
      "t": "ruido",
      "titulo": "El mensaje y el ruido",
-     "intro": "Tocá \"Enviar el mensaje\". Después activá cada ruido y mirá qué le llega a Bruno.",
+     "intro": "Primero tocá \"Enviar el mensaje\". Después vas a poder activar cada ruido y ver qué le llega a Bruno.",
      "alt": "Esquema animado: el emisor, Sofía, envía un mensaje por un canal hacia el receptor, Bruno. Sobre el canal puede aparecer ruido. Una flecha de retroalimentación vuelve del receptor al emisor.",
      "emisor": "Sofía",
      "receptor": "Bruno",
@@ -1005,14 +1005,6 @@
      ],
      "pista": "Un mensaje asertivo empieza por el hecho, sigue con cómo afecta y termina con una propuesta.",
      "explicacion": "Primero el hecho (\"cuando cambiás el orden sin avisarme\"), después cómo afecta (\"no llego a preparar la presentación\") y al final una propuesta concreta (\"¿podemos acordar que me avises el viernes?\")."
-    },
-    {
-     "t": "marcar",
-     "unidad": "frase",
-     "consigna": "En esta reunión de la radio, marcá las frases que muestran **escucha activa**.",
-     "texto": "Bruno explica que le cuesta llegar a las 8 los sábados porque trabaja hasta tarde el viernes. Sofía responde: [[Entonces, si entendí bien, el problema es el horario de llegada, no el programa.]] Lucas mira el celular y dice: {{Bueno, sigamos con otro tema.}} Ana pregunta: [[¿Te serviría llegar a las 9 si otra persona prende los equipos?]] Lucas agrega: {{A mí me pasaba lo mismo y lo resolví solo.}}",
-     "pista": "La escucha activa muestra que se entendió lo que dijo la otra persona o pregunta para entenderlo mejor.",
-     "explicacion": "Sofía repite con sus palabras lo que entendió, y Ana hace una pregunta a partir de lo que dijo Bruno. Lucas, en cambio, cambia de tema o habla de sí mismo."
     },
     {
      "t": "opcion",

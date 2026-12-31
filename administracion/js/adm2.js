@@ -115,7 +115,8 @@ const ESTILOS = `
 .rd-ruidos{display:flex;flex-wrap:wrap;gap:10px;margin:14px 0 18px}
 .rd-r{display:inline-flex;align-items:center;gap:8px;font:inherit;font-size:.93rem;font-weight:700;color:var(--tinta);background:#fff;border:1.5px solid var(--lavanda-2);border-radius:12px;padding:9px 14px 9px 11px;cursor:pointer;transition:border-color .2s,box-shadow .2s,background .2s,color .2s}
 .rd-r i{display:grid}.rd-r svg{width:22px;height:22px;color:#9C93BD}
-.rd-r:hover{border-color:#B9A3DC;box-shadow:var(--sombra-s)}
+.rd-r:disabled{opacity:.45;cursor:not-allowed}
+.rd-r:not(:disabled):hover{border-color:#B9A3DC;box-shadow:var(--sombra-s)}
 .rd-r .rd-on,.rd-r.on .rd-off{display:none}.rd-r.on .rd-on{display:grid}
 .rd-r.on{background:var(--mal-fondo);border-color:var(--mal);color:#9A2B2B}.rd-r.on svg{color:var(--mal)}
 .recurso2 .rd-svg{max-width:700px;margin:0 auto 14px}
@@ -430,7 +431,7 @@ export function bEscalera(w, b) {
 // y ver qué le llega a quien recibe. La flecha de retroalimentación vuelve al emisor.
 // En la computadora el recorrido es horizontal; en el celular, de arriba hacia abajo.
 export function bRuido(w, b) {
-  let activo = null;
+  let activo = null, enviado = false; // los ruidos se habilitan cuando llega el primer mensaje
   segunPantalla(w, () => {
     const mov = esMovil();
     // Íconos de quien envía (micrófono) y de quien recibe (auriculares), dibujados alrededor del punto 0 0
@@ -453,7 +454,7 @@ export function bRuido(w, b) {
           desde: [218, 86], hasta: [462, 86], retro: 'M589 158 V194 Q589 210 573 210 H107 Q91 210 91 194 V170',
           retroTx: '<rect x="124" y="192" width="432" height="36" rx="18" fill="#E4F6EE"/><text x="340" y="215" text-anchor="middle" class="rd-t4"><tspan class="rd-t5">Retroalimentación:</tspan> la respuesta muestra cómo se entendió</text>' };
     const parl = on => `<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9.5v5h3.5L12 18.5v-13L7.5 9.5z" fill="currentColor"/>${on ? '<path d="M15 9.2a4 4 0 0 1 0 5.6M17.6 6.6a7.6 7.6 0 0 1 0 10.8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>' : '<path d="M15.5 9.5l5 5m0-5l-5 5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>'}</svg>`;
-    w.innerHTML = recurso('ruido', b, `<div class="rd-ruidos" role="group" aria-label="Ruidos">${b.ruidos.map(x => `<button type="button" class="rd-r" data-id="${x.id}" aria-pressed="false"><i class="rd-off">${parl(false)}</i><i class="rd-on">${parl(true)}</i><span>${esc(x.nombre)}</span></button>`).join('')}</div>
+    w.innerHTML = recurso('ruido', b, `<div class="rd-ruidos" role="group" aria-label="Ruidos">${b.ruidos.map(x => `<button type="button" class="rd-r" data-id="${x.id}" aria-pressed="false" ${enviado ? '' : 'disabled'}><i class="rd-off">${parl(false)}</i><i class="rd-on">${parl(true)}</i><span>${esc(x.nombre)}</span></button>`).join('')}</div>
       <svg class="rd-svg ${mov ? 'movil' : ''}" viewBox="${G.vb}" role="img" aria-label="${esc(b.alt || '')}">
         <defs><linearGradient id="rdG" x1="0" x2="1" y2="1"><stop offset="0" stop-color="#7A45AE"/><stop offset="1" stop-color="#5B2A86"/></linearGradient><linearGradient id="rdH" x1="0" x2="1" y2="1"><stop offset="0" stop-color="#F78B45"/><stop offset="1" stop-color="#D9580A"/></linearGradient>
           <marker id="rdF" markerUnits="userSpaceOnUse" viewBox="0 0 12 12" refX="8" refY="6" markerWidth="15" markerHeight="15" orient="auto"><path d="M2 2 L10 6 L2 10z" fill="#3E8E7E" stroke="#3E8E7E" stroke-width="1.5" stroke-linejoin="round"/></marker></defs>
@@ -469,6 +470,7 @@ export function bRuido(w, b) {
     const r = w.firstElementChild, sobre = r.querySelector('.rd-sobre'); let anim;
     const pos = k => sobre.setAttribute('transform', `translate(${G.desde[0] + k * (G.hasta[0] - G.desde[0])} ${G.desde[1] + k * (G.hasta[1] - G.desde[1])})`);
     const llegar = () => {
+      enviado = true; r.querySelectorAll('.rd-r').forEach(y => { y.disabled = false; });
       const x = b.ruidos.find(y => y.id === activo);
       r.querySelector('.rd-rt').textContent = x ? x.recibe : b.mensaje;
       r.querySelector('.rd-rec').classList.toggle('distinto', !!x);
