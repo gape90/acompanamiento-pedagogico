@@ -100,9 +100,10 @@
      "quiere_a": "Quiere el jugo para tomar.",
      "persona_b": "La otra hermana",
      "quiere_b": "Quiere la cáscara para una torta.",
+     "recibe_mitad": "Recibe media naranja.",
      "boton_mitad": "Partirla al medio",
      "boton_interes": "Preguntar para qué la quiere cada una",
-     "texto_inicio": "Las dos piden lo mismo: \"Quiero la naranja\". Esa es su **posición**. Elegí cómo resolverlo.",
+     "texto_inicio": "Las dos piden lo mismo: \"Quiero la naranja\". Esa es su **posición**. Elegí arriba cómo resolverlo.",
      "texto_mitad": "Partirla parece justo, pero cada una se queda con **la mitad** de lo que necesitaba: media naranja da poco jugo y poca cáscara.",
      "texto_interes": "Al preguntar, aparecen los **intereses**: una quería el jugo y la otra, la cáscara para una torta. Las dos consiguen **todo** lo que necesitaban."
     },
@@ -493,7 +494,7 @@
     {
      "t": "ruta",
      "titulo": "El modelo GROW",
-     "alt": "Esquema animado de un camino con cuatro paradas: G, meta; R, realidad; O, opciones; W, voluntad. Una bandera avanza de parada en parada.",
+     "alt": "Esquema animado de un camino con cuatro paradas: G, meta; R, realidad; O, opciones; W, voluntad. Un anillo naranja avanza de parada en parada.",
      "quien_pregunta": "Tomás le pregunta a Ailén",
      "paradas": [
       {
