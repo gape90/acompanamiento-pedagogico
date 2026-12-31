@@ -11,6 +11,7 @@ En esta materia no se usan fotos ni láminas de terceros. Las ilustraciones .web
 | Clase 1, parte 3 | adm-4-01-iceberg.webp dentro de adm-4-01-iceberg.svg | Ilustración elaborada para esta clase, a partir de los tres niveles de la cultura que propuso Edgar Schein. |
 | Clase 1, parte 3 | adm-4-01-escena.webp dentro de adm-4-01-escena.svg, adm-4-01-org-*.webp | (actividades, sin epígrafe) |
 | Clase 3, parte 2 | adm-4-03-plaza.webp | (actividad, sin epígrafe). Ilustración de Gabi con ChatGPT |
+| Clase 4, parte 3 | adm-4-04-lola/teo/cami/ramiro/julia/dario/norma/hugo.webp | (actividad, sin epígrafe). Ilustración de Gabi con ChatGPT, recortada en ocho retratos |
 
 ## Audios
 

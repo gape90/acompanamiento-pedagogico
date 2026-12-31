@@ -55,8 +55,7 @@
     "id": "a4",
     "eje": "Mercadeo para crear y entregar valor a los clientes internos y externos",
     "titulo": "Comercialización e investigación de mercado",
-    "activo": false,
-    "leyenda": "En construcción",
+    "activo": true,
     "clase": "adm-4-04",
     "desglose": [
      "El subsistema de comercialización",

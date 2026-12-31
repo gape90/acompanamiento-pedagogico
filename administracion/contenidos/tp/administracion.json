@@ -80,6 +80,28 @@
    "enfoque",
    "estructura",
    "cultura"
+  ],
+  "a4": [
+   "comercializacion",
+   "necesidad",
+   "deseo",
+   "demanda",
+   "mercado",
+   "investigacion",
+   "problema",
+   "plan",
+   "datos",
+   "primarios",
+   "secundarios",
+   "muestra",
+   "encuesta",
+   "segmento",
+   "segmentar",
+   "geografico",
+   "demografico",
+   "psicografico",
+   "conducta",
+   "mercado meta"
   ]
  },
  "portada": {
@@ -136,6 +158,20 @@
    "referencia": "Función gerencial: planificar, organizar, dirigir y controlar, en un ciclo. Entorno: microentorno (cinco fuerzas: competidores, clientes, proveedores, nuevos competidores y sustitutos) y macroentorno (factores político-legal, económico, social y tecnológico). FODA: fortalezas y debilidades de adentro; oportunidades y amenazas de afuera. Estrategias de Porter: liderazgo en costos, diferenciación y enfoque. La estructura y la cultura tienen que sostener la estrategia.",
    "minPalabras": 60,
    "modelo": "La función gerencial consiste en ……. Se cumple con cuatro funciones: ……. Forman un ciclo porque ……\n\nPara decidir, quien gerencia mira el entorno. El microentorno incluye …… y se analiza con ……. El macroentorno incluye …… Con el FODA se ordena ……. En mi negocio inventado, por ejemplo, ……\n\nLas estrategias competitivas son ……. Para mi negocio elegiría ……, porque ……. Para sostenerla, el trabajo se organizaría …… y el equipo valoraría ……"
+  },
+  "a4": {
+   "instruccion": "Explicá cómo una organización conoce a sus clientes: qué hace el subsistema de comercialización, cómo se investiga un mercado y cómo se lo segmenta. Usá como ejemplo un negocio inventado.",
+   "guia": [
+    "¿Qué tareas cumple el subsistema de comercialización?",
+    "¿Qué diferencia hay entre necesidad, deseo y demanda? Da un ejemplo.",
+    "¿Cuáles son las cinco etapas de una investigación de mercado?",
+    "¿Qué son los datos primarios y secundarios? ¿Cómo tiene que ser la muestra?",
+    "¿Con qué criterios se segmenta un mercado? ¿Qué segmentos tendría tu negocio inventado?"
+   ],
+   "claves": [],
+   "referencia": "Subsistema de comercialización: conecta a la organización con sus clientes. Necesidad (lo que falta), deseo (forma que toma) y demanda (deseo que se puede y se quiere pagar). Investigación: definir el problema y los objetivos, armar el plan, reunir los datos, analizarlos y presentar los resultados. Datos primarios y secundarios. La muestra tiene que parecerse al grupo completo. Segmentación: criterios geográficos, demográficos, psicográficos y de conducta; mercado meta.",
+   "minPalabras": 60,
+   "modelo": "El subsistema de comercialización se ocupa de ……. Para entender a los clientes hay que distinguir la necesidad, que es ……, del deseo, que es ……, y de la demanda, que aparece cuando ……\n\nUna investigación de mercado tiene cinco etapas: ……. Los datos pueden ser primarios, como ……, o secundarios, como ……. La muestra tiene que ……\n\nSegmentar es ……. Se puede hacer con criterios ……. En mi negocio inventado, los segmentos serían …… y elegiría …… porque ……"
   }
  },
  "integracion": {
@@ -144,7 +180,10 @@
   "pares": {
    "a1|a2": "¿Qué estilo de liderazgo de la clase 1 se parece más al coaching y al empoderamiento? ¿Y en qué se diferencia empoderar del estilo liberal?",
    "a1|a3": "En la clase 1 viste la cultura organizacional. ¿Por qué una estrategia puede fallar si la cultura del equipo no la acompaña?",
-   "a2|a3": "Dirigir es una de las cuatro funciones de quien gerencia. ¿Qué habilidades de la clase 2 hacen falta para cumplirla bien?"
+   "a2|a3": "Dirigir es una de las cuatro funciones de quien gerencia. ¿Qué habilidades de la clase 2 hacen falta para cumplirla bien?",
+   "a1|a4": "Una organización hace una encuesta y descubre que sus clientes quieren un cambio. ¿Qué tiene que ver la cultura organizacional con que ese cambio se haga o no?",
+   "a2|a4": "¿En qué se parecen buscar el interés detrás de un pedido (clase 2) y averiguar la necesidad detrás de un deseo (clase 4)?",
+   "a3|a4": "¿Cómo ayuda la investigación de mercado a elegir una estrategia competitiva? Relacioná la segmentación con la estrategia de enfoque."
   },
   "individual": {
    "a1": [
@@ -161,6 +200,11 @@
     "¿Por qué conviene analizar el entorno antes de elegir una estrategia?",
     "¿Qué relación hay entre controlar, la cuarta función, y volver a armar el FODA cada tanto?",
     "¿Cómo ayudan la estructura y la cultura a que una estrategia funcione?"
+   ],
+   "a4": [
+    "¿Por qué hay que conocer las necesidades y los deseos antes de decidir qué ofrecer?",
+    "¿Cómo ayuda una investigación de mercado a segmentar mejor?",
+    "¿Qué puede pasar si la muestra de una encuesta representa a un solo segmento?"
    ]
   },
   "generales": [
@@ -197,6 +241,14 @@
      "Un comercio del barrio: por qué lo elige la gente y con quiénes compite.",
      "Una plataforma de videojuegos, música o series: qué la hace distinta y qué sustitutos tiene.",
      "Un club o un grupo que tuvo que adaptarse a un cambio de su entorno."
+    ]
+   },
+   "a4": {
+    "pregunta": "¿Dónde ves, fuera de la escuela, que una organización investigue a sus clientes o piense propuestas para grupos distintos?",
+    "ideas": [
+     "Una encuesta de satisfacción de un comercio, un club o una aplicación: qué pregunta y a quiénes.",
+     "Una plataforma de música o de series: qué ofrece a grupos con gustos distintos.",
+     "Un club del barrio: qué actividades tiene para cada edad u horario."
     ]
    }
   }
@@ -298,6 +350,34 @@
    "nivel": "Integradora",
    "pregunta": "¿Cuáles son las tres estrategias competitivas y por qué dependen de la estructura y la cultura?",
    "orientacion": "Liderazgo en costos, diferenciación y enfoque. La estructura es cómo se reparte y coordina el trabajo; la cultura, lo que el equipo valora. Si no acompañan, la estrategia no se cumple: por ejemplo, no se pueden inventar sabores nuevos si nadie tiene libertad para probar."
+  },
+  {
+   "id": "q-a4-1",
+   "contenido": "a4",
+   "nivel": "Básica",
+   "pregunta": "¿Qué diferencia hay entre necesidad, deseo y demanda? Da un ejemplo.",
+   "orientacion": "La necesidad es algo que falta; el deseo, la forma que toma según cada persona; la demanda, un deseo que se puede y se está dispuesto a pagar. Por ejemplo: tener sed, querer un jugo de naranja y comprarlo."
+  },
+  {
+   "id": "q-a4-2",
+   "contenido": "a4",
+   "nivel": "Media",
+   "pregunta": "¿Cuáles son las etapas de una investigación de mercado?",
+   "orientacion": "Definir el problema y los objetivos, armar el plan, reunir los datos, analizarlos y presentar los resultados. La primera es la que orienta a todas las demás."
+  },
+  {
+   "id": "q-a4-3",
+   "contenido": "a4",
+   "nivel": "Media",
+   "pregunta": "¿Qué es una muestra? ¿Por qué no sirve preguntar solo en la puerta de una escuela?",
+   "orientacion": "Es la parte del grupo a la que se le pregunta, y tiene que parecerse al grupo completo. En la puerta de una escuela responden sobre todo estudiantes: el resultado no dice qué piensa el resto del barrio."
+  },
+  {
+   "id": "q-a4-4",
+   "contenido": "a4",
+   "nivel": "Integradora",
+   "pregunta": "¿Qué es segmentar y con qué criterios se hace? ¿Por qué ayuda a responder mejor a las necesidades y los deseos?",
+   "orientacion": "Es dividir el mercado en grupos parecidos, con criterios geográficos, demográficos, psicográficos y de conducta. Como cada grupo necesita o desea cosas distintas, la organización puede elegir un mercado meta y pensar una propuesta para esas personas."
   }
  ]
 }

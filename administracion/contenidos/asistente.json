@@ -1,7 +1,7 @@
 {
  "descripcion": "Contenido del asistente de Administración (sin IA). Revisar con docente de Administración antes de usar con estudiantes.",
  "materia": "Administración",
- "ejemplos": "\"liderazgo\", \"negociación\" o \"estrategia\"",
+ "ejemplos": "\"liderazgo\", \"estrategia\" o \"segmento\"",
  "palabras": [
   {
    "palabra": "Autoridad",
@@ -463,6 +463,139 @@
    "formas": [
     "estructura organizacional"
    ]
+  },
+  {
+   "palabra": "Subsistema",
+   "definicion": "Cada parte de una organización que cumple una tarea y depende de las demás.",
+   "formas": [
+    "subsistemas"
+   ]
+  },
+  {
+   "palabra": "Comercialización",
+   "definicion": "Subsistema que conecta a la organización con sus clientes: averigua qué necesitan, ayuda a decidir qué ofrecer y cuida la relación.",
+   "formas": [
+    "comercializacion",
+    "comercializar"
+   ]
+  },
+  {
+   "palabra": "Necesidad",
+   "definicion": "Algo que a una persona le falta, como comida, abrigo o compañía.",
+   "formas": [
+    "necesidades"
+   ]
+  },
+  {
+   "palabra": "Deseo",
+   "definicion": "Forma que toma una necesidad según la cultura, los gustos y la historia de cada persona.",
+   "formas": [
+    "deseos"
+   ]
+  },
+  {
+   "palabra": "Demanda",
+   "definicion": "Deseo que la persona puede y está dispuesta a pagar.",
+   "formas": [
+    "demandas"
+   ]
+  },
+  {
+   "palabra": "Mercado",
+   "definicion": "Conjunto de personas y organizaciones que compran o podrían comprar un producto.",
+   "formas": [
+    "mercados"
+   ]
+  },
+  {
+   "palabra": "Investigación de mercado",
+   "definicion": "Manera ordenada de reunir y analizar información sobre los clientes y el mercado para decidir mejor.",
+   "formas": [
+    "investigacion",
+    "investigacion de mercados",
+    "estudio de mercado"
+   ]
+  },
+  {
+   "palabra": "Encuesta",
+   "definicion": "Conjunto de preguntas iguales que se hace a muchas personas.",
+   "formas": [
+    "encuestas",
+    "encuestar"
+   ]
+  },
+  {
+   "palabra": "Datos primarios",
+   "definicion": "Datos que se reúnen por primera vez para una investigación.",
+   "formas": [
+    "dato primario",
+    "primarios"
+   ]
+  },
+  {
+   "palabra": "Datos secundarios",
+   "definicion": "Datos que ya existían y que alguien reunió antes con otro fin.",
+   "formas": [
+    "dato secundario",
+    "secundarios",
+    "censo"
+   ]
+  },
+  {
+   "palabra": "Muestra",
+   "definicion": "Parte de un grupo a la que se le pregunta. Tiene que parecerse al grupo completo.",
+   "formas": [
+    "muestras"
+   ]
+  },
+  {
+   "palabra": "Segmento",
+   "definicion": "Grupo de clientes con características, necesidades o deseos parecidos.",
+   "formas": [
+    "segmentos",
+    "segmentar",
+    "segmentacion"
+   ]
+  },
+  {
+   "palabra": "Geográfico",
+   "definicion": "Criterio para armar segmentos según el lugar donde viven o trabajan las personas.",
+   "formas": [
+    "geografico",
+    "geografica"
+   ]
+  },
+  {
+   "palabra": "Demográfico",
+   "definicion": "Criterio para armar segmentos según datos como la edad, la ocupación o la familia.",
+   "formas": [
+    "demografico",
+    "demografica"
+   ]
+  },
+  {
+   "palabra": "Psicográfico",
+   "definicion": "Criterio para armar segmentos según la forma de vida, los intereses y lo que cada persona valora.",
+   "formas": [
+    "psicografico",
+    "psicografica"
+   ]
+  },
+  {
+   "palabra": "Conducta",
+   "definicion": "En esta materia, criterio para armar segmentos según cómo se compra y se usa un producto.",
+   "formas": [
+    "de conducta",
+    "conductual"
+   ]
+  },
+  {
+   "palabra": "Mercado meta",
+   "definicion": "Segmento que una organización elige atender.",
+   "formas": [
+    "publico objetivo",
+    "mercado objetivo"
+   ]
   }
  ],
  "temas": [
@@ -811,6 +944,118 @@
     "cultura",
     "encajan",
     "sostener"
+   ],
+   "parte": "Parte 3"
+  },
+  {
+   "id": "t-a4-1",
+   "clase": "adm-4-04",
+   "capsula": "c1",
+   "boton": "El subsistema de comercialización",
+   "otra_manera": "Imaginá un puente. De un lado está la organización, con lo que sabe hacer. Del otro, las personas, con lo que necesitan. La comercialización es ese puente, y funciona en los dos sentidos: escucha y también ofrece.",
+   "vida_real": "En una feria, quien pregunta qué buscás antes de mostrarte algo está haciendo ese trabajo.",
+   "claves": [
+    "comercializacion",
+    "subsistema",
+    "clientes",
+    "vision estrategica"
+   ],
+   "parte": "Parte 1"
+  },
+  {
+   "id": "t-a4-2",
+   "clase": "adm-4-04",
+   "capsula": "c1",
+   "boton": "Necesidad, deseo y demanda",
+   "otra_manera": "Hacete tres preguntas. ¿Qué me falta? Es la necesidad. ¿Qué quiero para resolverlo? Es el deseo. ¿Puedo y quiero pagarlo? Si la respuesta es sí, hay demanda.",
+   "vida_real": "Tener frío es una necesidad; querer un buzo de tu club, un deseo; ir a comprarlo, una demanda.",
+   "claves": [
+    "necesidad",
+    "deseo",
+    "demanda",
+    "kotler",
+    "mercado"
+   ],
+   "parte": "Parte 1"
+  },
+  {
+   "id": "t-a4-3",
+   "clase": "adm-4-04",
+   "capsula": "c2",
+   "boton": "Las etapas de una investigación",
+   "otra_manera": "Es como preparar un viaje: primero decidís a dónde y para qué, después armás el recorrido, viajás, ordenás lo que viste y al volver lo contás.",
+   "vida_real": "Para elegir el destino de un viaje de estudios, un curso puede definir qué quiere saber, encuestar a las familias, contar las respuestas y mostrar el resultado.",
+   "claves": [
+    "etapas",
+    "investigacion",
+    "problema",
+    "plan",
+    "datos",
+    "analizar",
+    "presentar"
+   ],
+   "parte": "Parte 2"
+  },
+  {
+   "id": "t-a4-4",
+   "clase": "adm-4-04",
+   "capsula": "c2",
+   "boton": "Datos primarios y secundarios",
+   "otra_manera": "Preguntate quién juntó el dato y para qué. Si lo juntaste vos para esta investigación, es primario. Si ya estaba hecho, es secundario.",
+   "vida_real": "El pronóstico que consultás en el celular es un dato secundario; medir la temperatura con tu termómetro, uno primario.",
+   "claves": [
+    "primarios",
+    "secundarios",
+    "datos",
+    "censo",
+    "encuesta"
+   ],
+   "parte": "Parte 2"
+  },
+  {
+   "id": "t-a4-5",
+   "clase": "adm-4-04",
+   "capsula": "c2",
+   "boton": "La muestra y las preguntas",
+   "otra_manera": "La muestra es como probar una cucharada de sopa: sirve si antes se revolvió la olla. Y una buena pregunta no empuja a una respuesta, habla de una sola cosa y se entiende igual siempre.",
+   "vida_real": "Si querés saber qué música prefiere la escuela, no alcanza con preguntar en tu grupo de amistades.",
+   "claves": [
+    "muestra",
+    "preguntas",
+    "encuesta",
+    "neutral"
+   ],
+   "parte": "Parte 2"
+  },
+  {
+   "id": "t-a4-6",
+   "clase": "adm-4-04",
+   "capsula": "c3",
+   "boton": "Segmentar un mercado",
+   "otra_manera": "Segmentar es ordenar a los clientes en grupos, como quien ordena una biblioteca. Los mismos libros se pueden ordenar por tema, por tamaño o por autor: depende de para qué se los necesita.",
+   "vida_real": "Una radio piensa un programa para quienes viajan temprano y otro para quienes escuchan de noche.",
+   "claves": [
+    "segmento",
+    "segmentar",
+    "segmentacion",
+    "mercado meta"
+   ],
+   "parte": "Parte 3"
+  },
+  {
+   "id": "t-a4-7",
+   "clase": "adm-4-04",
+   "capsula": "c3",
+   "boton": "Los cuatro criterios",
+   "otra_manera": "Geográfico: dónde está. Demográfico: qué edad tiene, a qué se dedica, cómo es su familia. Psicográfico: qué le interesa y qué valora. De conducta: cuándo, cuánto y cómo compra.",
+   "vida_real": "Para vender bicicletas se puede mirar la zona, la edad, el gusto por el deporte o cuántas veces por semana se usa.",
+   "claves": [
+    "geografico",
+    "demografico",
+    "psicografico",
+    "conducta",
+    "criterio",
+    "criterios"
    ],
    "parte": "Parte 3"
   }

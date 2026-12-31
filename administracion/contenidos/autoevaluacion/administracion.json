@@ -186,6 +186,192 @@
     "correcta": 2,
     "explicacion": "Cada persona puede notar oportunidades o amenazas que el resto no vio."
    }
+  ],
+  "a1|a4": [
+   {
+    "tipo": "mc",
+    "pregunta": "Los clientes piden atención más rápida, pero en la tienda \"siempre se hizo así\". ¿Qué idea de la clase 1 aparece?",
+    "opciones": [
+     "La cultura: algo que el equipo da por hecho",
+     "El estilo de liderazgo democrático del equipo",
+     "La autoridad que da un cargo en la tienda",
+     "El liderazgo situacional de quien dirige"
+    ],
+    "correcta": 0,
+    "explicacion": "Un supuesto que nadie discute puede frenar el cambio que piden los clientes."
+   },
+   {
+    "tipo": "mc",
+    "pregunta": "¿Qué puede hacer quien lidera para que el equipo piense en los clientes?",
+    "opciones": [
+     "Pegar un cartel que diga que el cliente es lo primero",
+     "Prohibir que el equipo hable de las quejas que recibe",
+     "Dejar que cada persona atienda como le parezca",
+     "Escuchar a los clientes y mostrarlo con su ejemplo"
+    ],
+    "correcta": 3,
+    "explicacion": "El equipo aprende de lo que ve hacer a quien lidera."
+   },
+   {
+    "tipo": "mc",
+    "pregunta": "Un equipo participa al planear una encuesta y propone preguntas. ¿Qué estilo de liderazgo se nota?",
+    "opciones": [
+     "El autoritario",
+     "El democrático",
+     "El liberal",
+     "Ninguno, porque es una tarea técnica"
+    ],
+    "correcta": 1,
+    "explicacion": "El grupo participa y quien coordina orienta."
+   },
+   {
+    "tipo": "mc",
+    "pregunta": "¿Qué tienen en común segmentar clientes y el liderazgo situacional?",
+    "opciones": [
+     "En los dos casos se trata a todas las personas igual",
+     "En los dos casos decide una sola persona",
+     "En los dos casos se mira qué necesita cada quien",
+     "En los dos casos se empieza por el producto"
+    ],
+    "correcta": 2,
+    "explicacion": "Reconocen que no todas las personas necesitan lo mismo."
+   },
+   {
+    "tipo": "mc",
+    "pregunta": "Una organización dice que escucha a sus clientes, pero nunca lee las encuestas. ¿Qué muestra esa diferencia?",
+    "opciones": [
+     "Lo que se dice no coincide con lo que se hace",
+     "La muestra de la encuesta es demasiado chica",
+     "Los clientes no saben explicar qué necesitan",
+     "El mercado meta está mal elegido"
+    ],
+    "correcta": 0,
+    "explicacion": "Es la distancia entre los valores declarados y lo que pasa todos los días."
+   }
+  ],
+  "a2|a4": [
+   {
+    "tipo": "mc",
+    "pregunta": "¿Qué se parece más a buscar el interés detrás de una posición?",
+    "opciones": [
+     "Contar cuántos productos se vendieron en el mes",
+     "Averiguar la necesidad que hay detrás de un deseo",
+     "Bajar el precio hasta que el cliente acepte",
+     "Elegir el segmento con más personas"
+    ],
+    "correcta": 1,
+    "explicacion": "En los dos casos se pregunta para qué quiere algo la otra persona."
+   },
+   {
+    "tipo": "mc",
+    "pregunta": "¿Qué habilidad de la clase 2 ayuda más a hacer una buena entrevista a clientes?",
+    "opciones": [
+     "Competir",
+     "Evitar",
+     "Delegar",
+     "La escucha activa"
+    ],
+    "correcta": 3,
+    "explicacion": "Permite entender lo que la persona cuenta, sin apurar una respuesta."
+   },
+   {
+    "tipo": "mc",
+    "pregunta": "\"¿Comprás seguido?\" se entiende de distintas maneras. ¿Con qué idea de la comunicación se relaciona?",
+    "opciones": [
+     "Con el ruido: el mensaje se interpreta distinto",
+     "Con el canal: la encuesta se hizo por celular",
+     "Con la posición: cada quien pide algo diferente",
+     "Con la autonomía: cada persona decide sola"
+    ],
+    "correcta": 0,
+    "explicacion": "Una palabra que cada quien entiende a su modo deforma el mensaje."
+   },
+   {
+    "tipo": "mc",
+    "pregunta": "¿Cómo ayuda un equipo diverso a segmentar mejor?",
+    "opciones": [
+     "Logra que todos los clientes quieran lo mismo",
+     "Hace innecesaria la investigación de mercado",
+     "Aporta miradas sobre distintos grupos de clientes",
+     "Permite elegir más rápido y sin conversar"
+    ],
+    "correcta": 2,
+    "explicacion": "Cada integrante puede reconocer necesidades que el resto no ve."
+   },
+   {
+    "tipo": "mc",
+    "pregunta": "Una encuesta termina con \"Contanos con tus palabras qué mejorarías\". ¿Qué elemento de la comunicación busca?",
+    "opciones": [
+     "El ruido",
+     "La retroalimentación",
+     "El emisor",
+     "El canal"
+    ],
+    "correcta": 1,
+    "explicacion": "La respuesta de los clientes muestra cómo reciben lo que la organización hace."
+   }
+  ],
+  "a3|a4": [
+   {
+    "tipo": "mc",
+    "pregunta": "¿Qué estrategia competitiva se apoya directamente en elegir un segmento?",
+    "opciones": [
+     "El liderazgo en costos",
+     "Ninguna de las tres",
+     "El enfoque",
+     "Quedar atrapado en el medio"
+    ],
+    "correcta": 2,
+    "explicacion": "El enfoque atiende a un grupo particular mejor que nadie."
+   },
+   {
+    "tipo": "mc",
+    "pregunta": "Una investigación muestra que muchas familias buscan comidas sin carne. ¿Dónde lo anotaría Bruno en su FODA?",
+    "opciones": [
+     "En oportunidades",
+     "En debilidades",
+     "En amenazas",
+     "En fortalezas"
+    ],
+    "correcta": 0,
+    "explicacion": "Viene de afuera y le conviene: puede ofrecer algo que falta."
+   },
+   {
+    "tipo": "mc",
+    "pregunta": "¿En qué función gerencial se usan los resultados de una investigación de mercado para fijar objetivos?",
+    "opciones": [
+     "Dirigir",
+     "Organizar",
+     "Controlar",
+     "Planificar"
+    ],
+    "correcta": 3,
+    "explicacion": "Con información sobre los clientes se planifica mejor."
+   },
+   {
+    "tipo": "mc",
+    "pregunta": "Un videojuego y una serie compiten por el tiempo libre. ¿Qué idea lo explica?",
+    "opciones": [
+     "Son competidores directos que venden lo mismo",
+     "Son sustitutos: responden a la misma necesidad",
+     "Son proveedores del mismo segmento de clientes",
+     "Son dos etapas de la misma investigación"
+    ],
+    "correcta": 1,
+    "explicacion": "Los dos resuelven la necesidad de entretenerse."
+   },
+   {
+    "tipo": "mc",
+    "pregunta": "¿Qué fuerza de Porter se entiende mejor al investigar qué quieren los clientes?",
+    "opciones": [
+     "El poder de los clientes",
+     "El poder de los proveedores",
+     "La amenaza de nuevos competidores",
+     "La rivalidad entre las leyes y los precios"
+    ],
+    "correcta": 0,
+    "explicacion": "Conocerlos ayuda a saber por qué elegirían a otra organización."
+   }
   ]
  },
  "individual": {
@@ -421,6 +607,80 @@
     ],
     "correcta": 2,
     "explicacion": "Primero se entiende el cambio y después se decide."
+   }
+  ],
+  "a4": [
+   {
+    "tipo": "mc",
+    "pregunta": "¿Qué relación hay entre investigar el mercado y segmentarlo?",
+    "opciones": [
+     "Segmentar reemplaza a la investigación y la vuelve innecesaria",
+     "Los datos de la investigación muestran qué grupos hay",
+     "La investigación solo sirve después de elegir el segmento",
+     "No se relacionan: una es de números y la otra, de personas"
+    ],
+    "correcta": 1,
+    "explicacion": "Sin datos sobre los clientes, los grupos se arman por suposiciones."
+   },
+   {
+    "tipo": "mc",
+    "pregunta": "Una encuesta llega solo a personas jubiladas. ¿Qué pasa con los otros segmentos?",
+    "opciones": [
+     "Quedan sin representar en el resultado",
+     "Aparecen igual, porque piensan parecido",
+     "Pasan a ser el mercado meta de la organización",
+     "Se convierten en datos secundarios"
+    ],
+    "correcta": 0,
+    "explicacion": "La muestra tiene que parecerse al grupo completo."
+   },
+   {
+    "tipo": "mc",
+    "pregunta": "Dos segmentos tienen la misma necesidad de moverse, pero uno quiere bailar y el otro, correr. ¿Qué cambia?",
+    "opciones": [
+     "La demanda",
+     "El mercado",
+     "El deseo",
+     "La muestra"
+    ],
+    "correcta": 2,
+    "explicacion": "La necesidad toma una forma distinta en cada grupo."
+   },
+   {
+    "tipo": "mc",
+    "pregunta": "¿En qué etapa de la investigación se decide a qué segmentos preguntar?",
+    "opciones": [
+     "Al analizar los datos",
+     "Al presentar los resultados",
+     "Al definir el nombre del negocio",
+     "Al armar el plan"
+    ],
+    "correcta": 3,
+    "explicacion": "El plan incluye elegir la muestra."
+   },
+   {
+    "tipo": "mc",
+    "pregunta": "¿Por qué una tienda debería empezar por el cliente y no por el producto?",
+    "opciones": [
+     "Porque así evita tener que fabricar o comprar mercadería",
+     "Porque ofrece algo que esas personas necesitan o desean",
+     "Porque el producto no tiene ninguna importancia",
+     "Porque los clientes deciden todo lo que hace la tienda"
+    ],
+    "correcta": 1,
+    "explicacion": "Es la idea de comercializar con visión estratégica."
+   },
+   {
+    "tipo": "mc",
+    "pregunta": "Un club cuenta cuántas personas entrenan en cada horario. ¿Qué dato reúne y para qué criterio le sirve?",
+    "opciones": [
+     "Secundario, para el criterio geográfico",
+     "Secundario, para el criterio demográfico",
+     "Primario, para el criterio de conducta",
+     "Primario, para el criterio psicográfico"
+    ],
+    "correcta": 2,
+    "explicacion": "Lo reúne por primera vez y muestra cómo usan el club."
    }
   ]
  }

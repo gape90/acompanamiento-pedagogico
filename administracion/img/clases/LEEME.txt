@@ -21,3 +21,6 @@ Clase 1. Ilustraciones de Gabi (ChatGPT), en .webp, y esquemas propios en .svg:
 Clase 2. No lleva ilustraciones: usa esquemas animados propios, dibujados por la plataforma (js/adm2.js).
 Clase 3. Ilustración de Gabi (ChatGPT), en .webp:
   adm-4-03-plaza.webp                      plaza con food trucks, para ubicar las cinco fuerzas de Porter (parte 2)
+
+Clase 4. Ilustración de Gabi (ChatGPT), recortada en ocho retratos .webp:
+  adm-4-04-lola/teo/cami/ramiro/julia/dario/norma/hugo.webp   personas del tablero para armar segmentos (parte 3)

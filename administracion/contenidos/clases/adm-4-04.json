@@ -1,0 +1,1257 @@
+{
+ "id": "adm-4-04",
+ "espacio": "administracion",
+ "eje": "Mercadeo para crear y entregar valor a los clientes internos y externos",
+ "titulo": "Comercialización e investigación de mercado",
+ "intro": "Antes de vender hay que entender a quién. En esta clase vas a ver qué necesitan y desean los clientes, cómo se investiga un mercado y cómo se lo divide en grupos para ofrecerle a cada uno algo que le sirva.",
+ "objetivos": [
+  "Explicar qué hace el subsistema de comercialización y diferenciar necesidad, deseo y demanda.",
+  "Ordenar las etapas de una investigación de mercado y reconocer una muestra y unas preguntas bien elegidas.",
+  "Segmentar un mercado con criterios geográficos, demográficos, psicográficos y de conducta."
+ ],
+ "tp_aporte": "Para tu trabajo práctico ya tenés: el subsistema de comercialización, la diferencia entre necesidad, deseo y demanda, las cinco etapas de una investigación de mercado, los datos primarios y secundarios, la muestra y los criterios para segmentar.",
+ "capsulas": [
+  {
+   "id": "c1",
+   "titulo": "Entender qué necesita y qué quiere el cliente",
+   "tiempo": "Aproximadamente 30 min",
+   "bloques": [
+    {
+     "t": "texto",
+     "titulo": "Una organización, varias partes",
+     "texto": "Una organización funciona como un sistema: tiene partes que cumplen tareas distintas y dependen unas de otras. A cada una se la llama **subsistema**. Uno produce, otro maneja el dinero, otro se ocupa de las personas que trabajan ahí.\n\nEl **subsistema de comercialización** es el que conecta a la organización con sus clientes. Averigua qué necesitan, ayuda a decidir qué ofrecer y a qué precio, lo da a conocer, lo hace llegar y cuida la relación después de la venta."
+    },
+    {
+     "t": "texto",
+     "titulo": "Dos maneras de empezar",
+     "texto": "Mucha gente cree que comercializar es vender lo que ya se tiene. Con una **visión estratégica**, el orden es otro: primero se mira a los clientes y después se decide qué ofrecerles, pensando también en que quieran volver.\n\nEl caso de esta parte es el de un puesto de bebidas en un torneo de fútbol del barrio, un día de mucho calor."
+    },
+    {
+     "t": "puesto",
+     "titulo": "El mismo puesto, dos miradas",
+     "intro": "Tocá los dos botones y compará qué ofrece el puesto y cuánta gente se acerca.",
+     "alt": "Esquema animado de un puesto de bebidas junto a una cancha, un día de sol. Al cambiar la mirada, cambian los productos del mostrador y la cantidad de personas en la fila.",
+     "rotulos": [
+      "Cómo se decide qué vender",
+      "Qué se ofrece",
+      "Qué pasa"
+     ],
+     "miradas": [
+      {
+       "nombre": "Empezar por el producto",
+       "fila": 1,
+       "textos": [
+        "\"Nos sobró café y chocolate. Vendamos eso.\"",
+        "Bebidas calientes, un día de mucho calor.",
+        "Casi nadie se acerca. El producto puede ser muy bueno, pero no es lo que esas personas necesitan ese día."
+       ]
+      },
+      {
+       "nombre": "Empezar por el cliente",
+       "fila": 6,
+       "textos": [
+        "\"¿Quiénes van a venir y qué van a necesitar?\"",
+        "Agua y jugos bien fríos.",
+        "Se arma fila y muchos vuelven en el segundo tiempo. La decisión empezó por mirar a los clientes."
+       ]
+      }
+     ]
+    },
+    {
+     "t": "texto",
+     "titulo": "Necesidad, deseo y demanda",
+     "texto": "Para entender a los clientes conviene distinguir tres palabras que se parecen. Las explica Philip **Kotler**, uno de los autores más conocidos en estos temas:\n\n- La **necesidad** es algo que a la persona le falta: comida, abrigo, descanso, compañía. No la inventa ningún negocio.\n- El **deseo** es la forma que toma esa necesidad en cada persona. Depende de su cultura, sus gustos y su historia.\n- La **demanda** es un deseo que la persona puede y está dispuesta a pagar.\n\nMirá cómo pasa de una a otra con Nahuel, que termina de jugar el partido."
+    },
+    {
+     "t": "demanda",
+     "titulo": "Nahuel tiene sed",
+     "intro": "En el torneo se paga con fichas.",
+     "tiene": 3,
+     "tiene_texto": "Nahuel tiene",
+     "necesidad": "Tiene sed después de jugar.",
+     "pregunta": "¿Qué quiere tomar? Elegí una bebida.",
+     "bebidas": [
+      {
+       "tipo": "agua",
+       "nombre": "Agua",
+       "precio": 1,
+       "deseo": "Quiere agua fresca.",
+       "explicacion": "Nahuel quiere agua y le alcanzan las fichas. Su deseo se convierte en demanda."
+      },
+      {
+       "tipo": "jugo",
+       "nombre": "Jugo de naranja",
+       "precio": 3,
+       "deseo": "Quiere un jugo de naranja.",
+       "explicacion": "Usa todas sus fichas, pero le alcanza. Si está dispuesto a gastarlas, hay demanda."
+      },
+      {
+       "tipo": "licuado",
+       "nombre": "Licuado",
+       "precio": 5,
+       "deseo": "Quiere un licuado de frutilla.",
+       "explicacion": "Tiene muchas ganas, pero le faltan dos fichas. El deseo existe, aunque hoy no se convierte en demanda."
+      }
+     ],
+     "cierre": "la necesidad fue siempre la misma, la sed. Cambió el deseo, y solo hubo demanda cuando Nahuel podía pagar lo que quería."
+    },
+    {
+     "t": "destacado",
+     "titulo": "Para recordar",
+     "texto": "El **subsistema de comercialización** conecta a la organización con sus clientes. La **necesidad** es lo que falta; el **deseo**, la forma que toma según cada persona; la **demanda**, un deseo que se puede y se está dispuesto a pagar. Al conjunto de personas y organizaciones que compran o podrían comprar un producto se lo llama **mercado**."
+    },
+    {
+     "t": "clasificar",
+     "consigna": "Leé cada situación y decidí si muestra una necesidad, un deseo o una demanda.",
+     "categorias": [
+      "Necesidad",
+      "Deseo",
+      "Demanda"
+     ],
+     "items": [
+      {
+       "texto": "Hace frío y Lara necesita abrigarse",
+       "cat": "Necesidad"
+      },
+      {
+       "texto": "A Lara le encantaría una campera como la de su cantante favorita",
+       "cat": "Deseo"
+      },
+      {
+       "texto": "Lara juntó el dinero y está por comprar la campera",
+       "cat": "Demanda"
+      },
+      {
+       "texto": "Después de un día largo, Joaquín necesita descansar",
+       "cat": "Necesidad"
+      },
+      {
+       "texto": "Joaquín sueña con unas vacaciones en la montaña",
+       "cat": "Deseo"
+      },
+      {
+       "texto": "Joaquín pagó la seña de una cabaña para enero",
+       "cat": "Demanda"
+      }
+     ],
+     "pista": "Preguntate si a la persona le falta algo, si imagina algo concreto o si además puede pagarlo y está por hacerlo.",
+     "explicacion": "Abrigarse y descansar son necesidades. La campera y las vacaciones son la forma que toman para Lara y Joaquín. Cuando las pueden y las quieren pagar, hay demanda."
+    },
+    {
+     "t": "dato",
+     "titulo": "Lo que hoy ves en tu celular",
+     "texto": "Una misma necesidad puede tener muchas respuestas. Para no aburrirse en un viaje, alguien elige un juego, otra persona escucha música y otra mira videos. Quienes hacen esas aplicaciones compiten por la misma necesidad: entretenerse."
+    },
+    {
+     "t": "revelar",
+     "pregunta": "Un negocio, ¿puede crear una necesidad?",
+     "respuesta": "Según la explicación de Kotler, las necesidades básicas ya están en las personas: nadie inventó la sed. Lo que un negocio sí puede hacer es influir en los deseos, es decir, en la forma que elegimos para resolver esa necesidad. Hay quienes piensan que la publicidad llega a hacernos sentir que nos falta algo que antes no necesitábamos. Es un buen tema para conversar en tu curso."
+    }
+   ],
+   "carpeta": {
+    "titulo": "Anotá en tu carpeta",
+    "instruccion": "Explicá qué hace el subsistema de comercialización y qué diferencia hay entre necesidad, deseo y demanda. Después, elegí un producto y mostrá las tres ideas con una persona inventada.",
+    "guia": [
+     "¿Qué es un subsistema? ¿Qué tareas cumple el de comercialización?",
+     "¿Qué cambia cuando se empieza por el cliente y no por el producto?",
+     "¿Qué diferencia hay entre una necesidad y un deseo?",
+     "¿Cuándo un deseo se convierte en demanda?",
+     "En tu ejemplo, ¿cuál es la necesidad, cuál el deseo y cuándo hay demanda?"
+    ]
+   },
+   "juegos": [
+    {
+     "tipo": "vf",
+     "texto": "El subsistema de comercialización conecta a la organización con sus clientes.",
+     "respuesta": true,
+     "explicacion": "Averigua qué necesitan, ayuda a decidir qué ofrecer y cuida la relación."
+    },
+    {
+     "tipo": "vf",
+     "texto": "Con una visión estratégica, primero se fabrica y después se busca a quién venderle.",
+     "respuesta": false,
+     "explicacion": "Primero se mira a los clientes y después se decide qué ofrecer."
+    },
+    {
+     "tipo": "vf",
+     "texto": "La sed es una necesidad; un jugo de naranja frío, un deseo.",
+     "respuesta": true,
+     "explicacion": "El deseo es la forma que toma la necesidad en cada persona."
+    },
+    {
+     "tipo": "vf",
+     "texto": "Todos los deseos son también demanda.",
+     "respuesta": false,
+     "explicacion": "Hay demanda cuando la persona puede y está dispuesta a pagar lo que desea."
+    },
+    {
+     "tipo": "vf",
+     "texto": "Una misma necesidad puede dar lugar a deseos distintos.",
+     "respuesta": true,
+     "explicacion": "Depende de la cultura, los gustos y la historia de cada persona."
+    },
+    {
+     "tipo": "vf",
+     "texto": "El mercado es solamente el lugar donde se venden frutas y verduras.",
+     "respuesta": false,
+     "explicacion": "También es el conjunto de quienes compran o podrían comprar un producto."
+    },
+    {
+     "tipo": "mc",
+     "pregunta": "¿Qué es una demanda?",
+     "opciones": [
+      "Algo que a la persona le falta para vivir",
+      "Un deseo que se puede y se quiere pagar",
+      "El lugar donde se venden los productos",
+      "La forma que toma una necesidad según la cultura"
+     ],
+     "correcta": 1,
+     "explicacion": "Sin posibilidad de pagar, el deseo existe, pero no hay demanda."
+    },
+    {
+     "tipo": "mc",
+     "pregunta": "El puesto ofrecía café un día de mucho calor. ¿Por dónde había empezado a decidir?",
+     "opciones": [
+      "Por el cliente",
+      "Por la competencia",
+      "Por el clima",
+      "Por el producto"
+     ],
+     "correcta": 3,
+     "explicacion": "Vendía lo que le había sobrado, sin mirar qué necesitaba la gente."
+    },
+    {
+     "tipo": "mc",
+     "pregunta": "¿Qué tarea corresponde al subsistema de comercialización?",
+     "opciones": [
+      "Averiguar qué necesitan los clientes",
+      "Reparar las máquinas que usa el taller",
+      "Pagar los sueldos del personal",
+      "Fabricar el producto en serie"
+     ],
+     "correcta": 0,
+     "explicacion": "Es el que conecta a la organización con el mercado."
+    },
+    {
+     "tipo": "mc",
+     "pregunta": "Dos amigas tienen hambre. Una quiere una ensalada y la otra, una pizza. ¿Qué cambia?",
+     "opciones": [
+      "La necesidad",
+      "El mercado",
+      "El deseo",
+      "La demanda"
+     ],
+     "correcta": 2,
+     "explicacion": "La necesidad es la misma, el hambre. Cambia la forma que toma en cada una."
+    },
+    {
+     "tipo": "mc",
+     "pregunta": "¿Qué autor explica la diferencia entre necesidad, deseo y demanda?",
+     "opciones": [
+      "Henri Fayol",
+      "Philip Kotler",
+      "Kurt Lewin",
+      "Roger Fisher"
+     ],
+     "correcta": 1,
+     "explicacion": "Es uno de los autores más conocidos sobre comercialización."
+    },
+    {
+     "tipo": "mc",
+     "pregunta": "¿Qué es el mercado de un producto?",
+     "opciones": [
+      "El negocio que más vende ese producto en la ciudad",
+      "El precio promedio que se paga por ese producto",
+      "Quienes lo compran o podrían comprarlo",
+      "La publicidad que se hace para darlo a conocer"
+     ],
+     "correcta": 2,
+     "explicacion": "Incluye a los clientes actuales y a los posibles."
+    }
+   ],
+   "palabras": [
+    {
+     "palabra": "NECESIDAD",
+     "pista": "Algo que a la persona le falta: comida, abrigo, descanso."
+    },
+    {
+     "palabra": "DESEO",
+     "pista": "Forma que toma una necesidad según cada persona."
+    },
+    {
+     "palabra": "DEMANDA",
+     "pista": "Deseo que se puede y se está dispuesto a pagar."
+    },
+    {
+     "palabra": "MERCADO",
+     "pista": "Conjunto de quienes compran o podrían comprar un producto."
+    },
+    {
+     "palabra": "CLIENTE",
+     "pista": "Persona u organización que compra."
+    },
+    {
+     "palabra": "SUBSISTEMA",
+     "pista": "Cada parte de una organización que cumple una tarea."
+    }
+   ],
+   "autoevaluacion": [
+    {
+     "tipo": "mc",
+     "pregunta": "¿Qué significa comercializar con visión estratégica?",
+     "opciones": [
+      "Vender lo más rápido posible lo que se tiene",
+      "Empezar por conocer a los clientes",
+      "Bajar los precios cada vez que alguien no compra",
+      "Hacer mucha publicidad de un producto ya terminado"
+     ],
+     "correcta": 1,
+     "explicacion": "La decisión sobre qué ofrecer viene después de mirar a los clientes."
+    },
+    {
+     "tipo": "mc",
+     "pregunta": "Camila quiere una guitarra, pero todavía no puede pagarla. ¿Qué hay?",
+     "opciones": [
+      "Una demanda, porque sabe qué quiere",
+      "Una necesidad, porque le falta dinero",
+      "Un mercado, porque hay guitarras a la venta",
+      "Un deseo que todavía no es demanda"
+     ],
+     "correcta": 3,
+     "explicacion": "Para que haya demanda, tiene que poder y estar dispuesta a pagarla."
+    },
+    {
+     "tipo": "mc",
+     "pregunta": "¿Qué ejemplo muestra una necesidad?",
+     "opciones": [
+      "Estar con otras personas",
+      "Tener el último celular",
+      "Comer en un lugar de moda",
+      "Viajar a la playa en enero"
+     ],
+     "correcta": 0,
+     "explicacion": "La compañía es una necesidad. Los otros ejemplos son formas concretas que puede tomar un deseo."
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "titulo": "Investigar antes de decidir",
+   "tiempo": "Aproximadamente 30 min",
+   "bloques": [
+    {
+     "t": "texto",
+     "titulo": "Preguntar en lugar de suponer",
+     "texto": "\"A la gente le va a encantar.\" Esa frase está detrás de muchos negocios que cerraron pronto. Creer que se sabe lo que quieren los demás es fácil; averiguarlo lleva trabajo.\n\nUna **investigación de mercado** es una manera ordenada de reunir y analizar información sobre los clientes y el mercado, para decidir con menos riesgo.\n\nEl caso de esta parte es el de Segunda Vuelta, una tienda de ropa usada que Rocío y Tadeo manejan por redes. Quieren abrir un local en el barrio y tienen muchas dudas."
+    },
+    {
+     "t": "expediente",
+     "titulo": "Las cinco etapas de una investigación de mercado",
+     "rotulo_ejemplo": "En Segunda Vuelta",
+     "etapas": [
+      {
+       "nombre": "Definir el problema y los objetivos",
+       "texto": "Se escribe qué se quiere averiguar y para qué decisión sirve. Si esta etapa sale mal, el resto no ayuda.",
+       "ejemplo": "Rocío y Tadeo tienen que decidir en qué horario abrir. Objetivo: saber cuándo prefiere comprar la gente del barrio."
+      },
+      {
+       "nombre": "Armar el plan",
+       "texto": "Se decide qué información hace falta, dónde conseguirla, a quiénes preguntar y con qué herramienta: encuesta, entrevista u observación.",
+       "ejemplo": "Van a hacer una encuesta corta en distintos lugares del barrio."
+      },
+      {
+       "nombre": "Reunir los datos",
+       "texto": "Se sale a buscar la información, tal como se planeó.",
+       "ejemplo": "Encuestan a vecinos y vecinas de distintas edades durante una semana."
+      },
+      {
+       "nombre": "Analizar los datos",
+       "texto": "Se ordenan las respuestas, se cuentan y se buscan relaciones entre ellas.",
+       "ejemplo": "Pasan todo a una tabla y ven que la mayoría prefiere la tarde."
+      },
+      {
+       "nombre": "Presentar los resultados",
+       "texto": "Se comunica lo que se encontró, de manera clara, para que se pueda decidir.",
+       "ejemplo": "Arman un resumen con un gráfico y deciden abrir de tarde, con una mañana por semana."
+      }
+     ]
+    },
+    {
+     "t": "ordenar",
+     "consigna": "Un club quiere saber si conviene abrir una escuela de vóley. Ordená lo que hizo.",
+     "items": [
+      "Escribió qué quería averiguar: cuántas familias anotarían a alguien",
+      "Eligió hacer una encuesta y a quiénes preguntar",
+      "Encuestó a las familias a la salida de dos escuelas",
+      "Contó las respuestas y las pasó a un gráfico",
+      "Mostró el informe en la reunión donde se iba a decidir"
+     ],
+     "pista": "Antes de salir a preguntar hay que saber qué se busca y cómo se va a hacer.",
+     "explicacion": "Primero el problema, después el plan, luego los datos, el análisis y, por último, la presentación para decidir."
+    },
+    {
+     "t": "texto",
+     "titulo": "¿De dónde salen los datos?",
+     "texto": "Hay dos clases de datos. Los **primarios** se reúnen por primera vez para esa investigación: una encuesta propia, una entrevista, contar cuánta gente pasa por una vereda. Los **secundarios** ya existen porque alguien los juntó antes con otro fin: el censo, un informe de la municipalidad, las ventas del año pasado.\n\nConviene empezar por los secundarios: suelen ser más rápidos y económicos. Después se sale a buscar lo que falta."
+    },
+    {
+     "t": "opcion",
+     "pregunta": "Rocío y Tadeo juntaron información de cuatro maneras. ¿Cuál es un dato **secundario**?",
+     "opciones": [
+      "Contaron cuántas personas pasan por la esquina el sábado",
+      "Entrevistaron a cinco clientas de la tienda",
+      "Leyeron en el censo cuántos jóvenes viven en el barrio",
+      "Hicieron una encuesta en la plaza"
+     ],
+     "correcta": 2,
+     "explicacion": "El censo ya existía y se hizo con otro fin. Los otros tres datos los reunieron por primera vez para su investigación.",
+     "pista": "Buscá el dato que ya había juntado otra persona u organismo."
+    },
+    {
+     "t": "texto",
+     "titulo": "A quiénes preguntarles",
+     "texto": "Casi nunca se puede preguntar a todas las personas. Por eso se elige una parte, que se llama **muestra**. Para que sirva, tiene que parecerse al grupo completo.\n\nProbalo con el barrio de Segunda Vuelta, que tiene 60 personas. La pregunta es si prefieren que la tienda abra de tarde."
+    },
+    {
+     "t": "muestra",
+     "titulo": "Tres maneras de encuestar",
+     "intro": "Tocá cada opción para ver a quiénes se les pregunta y qué resultado da. Los datos son inventados.",
+     "alt": "Esquema animado con 60 figuras de personas de tres colores: estudiantes, personas adultas que trabajan y personas jubiladas. Al elegir una manera de encuestar, se destacan las doce personas consultadas.",
+     "grupos": [
+      {
+       "nombre": "Estudiantes",
+       "cantidad": 20,
+       "a_favor": 18
+      },
+      {
+       "nombre": "Personas que trabajan",
+       "cantidad": 25,
+       "a_favor": 15
+      },
+      {
+       "nombre": "Personas jubiladas",
+       "cantidad": 15,
+       "a_favor": 3
+      }
+     ],
+     "rotulo_encuesta": "Prefiere la tarde, según la encuesta",
+     "rotulo_real": "Prefiere la tarde, en todo el barrio",
+     "opciones": [
+      {
+       "texto": "Solo en la puerta de la escuela",
+       "muestra": [
+        12,
+        0,
+        0
+       ],
+       "a_favor": 11,
+       "texto_resultado": "Casi todos prefieren la tarde. Fijate en los colores: solo respondió un grupo."
+      },
+      {
+       "texto": "Solo en la plaza, un martes a la mañana",
+       "muestra": [
+        0,
+        0,
+        12
+       ],
+       "a_favor": 2,
+       "texto_resultado": "Ahora parece que casi nadie quiere la tarde. Otra vez, respondió un solo grupo."
+      },
+      {
+       "texto": "En varios lugares y horarios",
+       "muestra": [
+        4,
+        5,
+        3
+       ],
+       "a_favor": 7,
+       "correcta": true,
+       "texto_resultado": "Más de la mitad prefiere la tarde. Esta vez respondieron personas de los tres grupos."
+      }
+     ],
+     "pregunta": "¿Con cuál de las tres conviene decidir?",
+     "pista": "Compará los colores de quienes respondieron con los de todo el barrio.",
+     "explicacion": "En todo el barrio, el 60 % prefiere la tarde. La encuesta en varios lugares dio 58 %, muy cerca, y lo logró con la misma cantidad de personas que las otras dos. Lo que cambió fue a quiénes se les preguntó."
+    },
+    {
+     "t": "encuesta",
+     "titulo": "Las preguntas de Rocío y Tadeo",
+     "consigna": "La muestra está bien elegida, pero a las preguntas les falta trabajo. Encontrá qué problema tiene cada una y elegí cómo mejorarla.",
+     "problemas": [
+      "Empuja a una respuesta",
+      "Pregunta dos cosas a la vez",
+      "Cada persona la puede entender distinto"
+     ],
+     "preguntas": [
+      {
+       "texto": "¿No te parece genial que por fin abra una tienda de ropa usada en el barrio?",
+       "problema": 0,
+       "pista_problema": "Leela en voz alta. ¿Sería fácil responder que no?",
+       "explica_problema": "Con palabras como \"genial\" y \"por fin\", quien pregunta ya está dando su opinión.",
+       "arreglos": [
+        "¿Verdad que te gustaría tener una tienda de ropa usada cerca?",
+        "¿Comprarías ropa usada en una tienda del barrio? Sí / No / Tal vez",
+        "¿Por qué te parece buena idea una tienda de ropa usada?"
+       ],
+       "arreglo": 1,
+       "pista_arreglo": "Buscá la que permite responder que no con la misma facilidad que sí.",
+       "explica_arreglo": "Es neutral y ofrece opciones: cualquier respuesta vale lo mismo."
+      },
+      {
+       "texto": "¿Te parecen buenos los precios y la atención de la tienda?",
+       "problema": 1,
+       "pista_problema": "Pensá qué respondería alguien conforme con la atención, pero no con los precios.",
+       "explica_problema": "Si alguien responde \"no\", no se sabe si habla de los precios o de la atención.",
+       "arreglos": [
+        "¿Qué te parecen los precios, la atención y la ropa de la tienda?",
+        "¿Te gusta la tienda en general, con sus precios y su atención?",
+        "¿Cómo te parecen los precios de la tienda? Altos / Adecuados / Bajos"
+       ],
+       "arreglo": 2,
+       "pista_arreglo": "Conviene que cada pregunta hable de un solo tema.",
+       "explica_arreglo": "Pregunta una sola cosa. La atención puede ir en otra pregunta."
+      },
+      {
+       "texto": "¿Comprás ropa seguido?",
+       "problema": 2,
+       "pista_problema": "¿\"Seguido\" significa lo mismo para todas las personas?",
+       "explica_problema": "Para alguien, \"seguido\" es una vez por semana; para otra persona, una vez por año.",
+       "arreglos": [
+        "¿Cuántas veces compraste ropa en los últimos tres meses?",
+        "¿Comprás ropa bastante, poco o casi nunca?",
+        "¿Te considerás una persona que compra mucha ropa?"
+       ],
+       "arreglo": 0,
+       "pista_arreglo": "Buscá la que dos personas distintas entenderían igual.",
+       "explica_arreglo": "Pide un número y un período concreto. Las respuestas se pueden comparar."
+      }
+     ],
+     "cierre": "Una buena pregunta es neutral, habla de un solo tema y todas las personas la entienden igual."
+    },
+    {
+     "t": "destacado",
+     "titulo": "Para recordar",
+     "texto": "Una **investigación de mercado** tiene cinco etapas: definir el problema y los objetivos, armar el plan, reunir los datos, analizarlos y presentar los resultados. Los datos **primarios** se reúnen por primera vez; los **secundarios** ya existían. La **muestra** tiene que parecerse al grupo que se quiere conocer."
+    },
+    {
+     "t": "revelar",
+     "pregunta": "Una cuenta con muchos seguidores hace una encuesta: \"¿Te gusta mi contenido?\". El 95 % responde que sí. ¿Qué se puede concluir?",
+     "respuesta": "Que a quienes siguen esa cuenta y quisieron responder les gusta el contenido. No sirve para saber qué piensa el resto, porque a quien no le gusta probablemente ni la sigue. Es el mismo problema que preguntar solo en la puerta de la escuela: la muestra no se parece al grupo completo."
+    }
+   ],
+   "carpeta": {
+    "titulo": "Anotá en tu carpeta",
+    "instruccion": "Explicá las cinco etapas de una investigación de mercado. Después, planificá una para un negocio inventado: escribí qué querés averiguar, a quiénes les preguntarías y tres preguntas bien hechas.",
+    "guia": [
+     "¿Para qué sirve una investigación de mercado?",
+     "¿Qué se hace en cada una de las cinco etapas?",
+     "¿Qué diferencia hay entre datos primarios y secundarios?",
+     "¿Cómo elegirías la muestra para que se parezca al grupo completo?",
+     "¿Tus tres preguntas son neutrales, hablan de un solo tema y se entienden igual?"
+    ]
+   },
+   "juegos": [
+    {
+     "tipo": "vf",
+     "texto": "Una investigación de mercado reúne y analiza información para decidir con menos riesgo.",
+     "respuesta": true,
+     "explicacion": "Es una manera ordenada de averiguar en lugar de suponer."
+    },
+    {
+     "tipo": "vf",
+     "texto": "La primera etapa es salir a hacer encuestas.",
+     "respuesta": false,
+     "explicacion": "Primero se definen el problema y los objetivos."
+    },
+    {
+     "tipo": "vf",
+     "texto": "Los datos del censo son secundarios para un negocio que los consulta.",
+     "respuesta": true,
+     "explicacion": "Ya existían y se reunieron con otro fin."
+    },
+    {
+     "tipo": "vf",
+     "texto": "Una muestra sirve aunque todas las personas sean del mismo grupo.",
+     "respuesta": false,
+     "explicacion": "Tiene que parecerse al grupo completo que se quiere conocer."
+    },
+    {
+     "tipo": "vf",
+     "texto": "Una buena pregunta de encuesta habla de un solo tema.",
+     "respuesta": true,
+     "explicacion": "Si pregunta dos cosas, no se sabe a cuál responde la persona."
+    },
+    {
+     "tipo": "vf",
+     "texto": "La última etapa es presentar los resultados para que se pueda decidir.",
+     "respuesta": true,
+     "explicacion": "De nada sirve investigar si nadie usa lo que se encontró."
+    },
+    {
+     "tipo": "mc",
+     "pregunta": "¿Qué se hace al armar el plan de una investigación?",
+     "opciones": [
+      "Se cuentan las respuestas y se hace un gráfico",
+      "Se muestra el informe a quienes van a decidir",
+      "Se abre el negocio para ver qué pasa",
+      "Se decide qué buscar y a quiénes preguntar"
+     ],
+     "correcta": 3,
+     "explicacion": "El plan viene después de definir el problema y antes de reunir los datos."
+    },
+    {
+     "tipo": "mc",
+     "pregunta": "¿Cuál es un dato primario?",
+     "opciones": [
+      "Una encuesta que hace el propio negocio",
+      "Un informe publicado por la municipalidad",
+      "Las estadísticas de un censo nacional",
+      "Un artículo de una revista del año pasado"
+     ],
+     "correcta": 0,
+     "explicacion": "Se reúne por primera vez para esa investigación."
+    },
+    {
+     "tipo": "mc",
+     "pregunta": "¿Qué es una muestra?",
+     "opciones": [
+      "Un producto que se regala para que lo prueben",
+      "La primera pregunta de cada encuesta",
+      "La parte del grupo a la que se le pregunta",
+      "El gráfico que resume las respuestas"
+     ],
+     "correcta": 2,
+     "explicacion": "Tiene que parecerse al grupo completo."
+    },
+    {
+     "tipo": "mc",
+     "pregunta": "\"¿Te gustan el precio y el color?\" ¿Qué problema tiene esta pregunta?",
+     "opciones": [
+      "Empuja a una respuesta",
+      "Pregunta dos cosas a la vez",
+      "Es demasiado corta",
+      "No tiene signos de pregunta"
+     ],
+     "correcta": 1,
+     "explicacion": "Conviene separarla en dos."
+    },
+    {
+     "tipo": "mc",
+     "pregunta": "¿Por qué \"¿Comprás seguido?\" no es una buena pregunta?",
+     "opciones": [
+      "Porque cada persona entiende \"seguido\" a su manera",
+      "Porque tiene muy pocas palabras para ponerla en una encuesta",
+      "Porque nadie quiere contar qué compra",
+      "Porque habla de dos temas al mismo tiempo"
+     ],
+     "correcta": 0,
+     "explicacion": "Es mejor pedir una cantidad en un período concreto."
+    },
+    {
+     "tipo": "mc",
+     "pregunta": "Una heladería quiere saber qué prefiere todo el barrio. ¿A quiénes conviene preguntar?",
+     "opciones": [
+      "Solo a quienes ya son clientes",
+      "Solo a las familias del equipo",
+      "A personas de distintas edades y zonas",
+      "A las primeras diez que pasen por la puerta"
+     ],
+     "correcta": 2,
+     "explicacion": "Así la muestra se parece más al barrio."
+    }
+   ],
+   "palabras": [
+    {
+     "palabra": "ENCUESTA",
+     "pista": "Conjunto de preguntas iguales que se hace a muchas personas."
+    },
+    {
+     "palabra": "MUESTRA",
+     "pista": "Parte del grupo a la que se le pregunta."
+    },
+    {
+     "palabra": "PRIMARIOS",
+     "pista": "Datos que se reúnen por primera vez para la investigación."
+    },
+    {
+     "palabra": "SECUNDARIOS",
+     "pista": "Datos que ya existían y se juntaron con otro fin."
+    },
+    {
+     "palabra": "ANALIZAR",
+     "pista": "Ordenar las respuestas, contarlas y buscar relaciones."
+    },
+    {
+     "palabra": "PLAN",
+     "pista": "Segunda etapa: qué información buscar, dónde y a quiénes preguntar."
+    }
+   ],
+   "autoevaluacion": [
+    {
+     "tipo": "mc",
+     "pregunta": "¿Cuál es el orden de las etapas de una investigación de mercado?",
+     "opciones": [
+      "Plan, problema, análisis, datos y presentación",
+      "Datos, análisis, problema, plan y presentación",
+      "Problema, plan, datos, análisis y presentación",
+      "Problema, datos, plan, presentación y análisis"
+     ],
+     "correcta": 2,
+     "explicacion": "Primero se define qué averiguar; al final se comunica lo que se encontró."
+    },
+    {
+     "tipo": "mc",
+     "pregunta": "Un cine pregunta solo a jóvenes de 15 años qué películas pasar para todo público. ¿Qué falla?",
+     "opciones": [
+      "La muestra no se parece a todo su público",
+      "Los datos son secundarios en lugar de primarios",
+      "Falta hacer publicidad de las películas",
+      "Los jóvenes no saben elegir películas"
+     ],
+     "correcta": 0,
+     "explicacion": "Tendría que preguntar también a personas de otras edades."
+    },
+    {
+     "tipo": "mc",
+     "pregunta": "¿Cuál de estas preguntas está mejor hecha?",
+     "opciones": [
+      "¿No es cierto que nuestro local es el más lindo?",
+      "¿Te gustan la música y los horarios del local?",
+      "¿Venís mucho al local?",
+      "¿Cuántas veces viniste al local este mes?"
+     ],
+     "correcta": 3,
+     "explicacion": "Es neutral, habla de un solo tema y todas las personas la entienden igual."
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "titulo": "Dividir el mercado para conocerlo mejor",
+   "tiempo": "Aproximadamente 30 min",
+   "bloques": [
+    {
+     "t": "texto",
+     "titulo": "No todos los clientes quieren lo mismo",
+     "texto": "Un gimnasio pone música fuerte y clases a las diez de la noche. A algunas personas les encanta; otras ni entran. No hay una propuesta que le guste a todo el mundo.\n\nPor eso conviene dividir el mercado en grupos de personas parecidas entre sí, con necesidades o deseos en común. Cada grupo es un **segmento**, y la tarea de dividir se llama **segmentar**. Así, la organización puede elegir a quiénes atender y pensar algo hecho para esas personas."
+    },
+    {
+     "t": "fichas",
+     "titulo": "Cuatro criterios para segmentar",
+     "intro": "Un **criterio** es aquello en lo que nos fijamos para armar los grupos.",
+     "rotulos": [
+      "En qué se fija",
+      "Ejemplo"
+     ],
+     "items": [
+      {
+       "titulo": "Geográfico",
+       "filas": [
+        "En dónde viven o trabajan las personas.",
+        "Quienes viven a pocas cuadras del gimnasio."
+       ]
+      },
+      {
+       "titulo": "Demográfico",
+       "filas": [
+        "En datos como la edad, la ocupación o cómo está formada la familia.",
+        "Estudiantes de secundaria, o personas jubiladas."
+       ]
+      },
+      {
+       "titulo": "Psicográfico",
+       "filas": [
+        "En la forma de vida, los intereses y lo que cada persona valora.",
+        "Quienes van para compartir con otras personas."
+       ]
+      },
+      {
+       "titulo": "De conducta",
+       "filas": [
+        "En cómo compran y usan el producto.",
+        "Quienes van siempre a la mañana."
+       ]
+      }
+     ]
+    },
+    {
+     "t": "unir",
+     "consigna": "Una plataforma de música armó cuatro grupos. Uní cada uno con el criterio que usó.",
+     "pares": [
+      {
+       "a": "Quienes viven en Santa Fe y Entre Ríos",
+       "b": "Geográfico"
+      },
+      {
+       "a": "Personas de 13 a 19 años",
+       "b": "Demográfico"
+      },
+      {
+       "a": "Quienes valoran descubrir bandas nuevas",
+       "b": "Psicográfico"
+      },
+      {
+       "a": "Quienes escuchan música más de tres horas por día",
+       "b": "De conducta"
+      }
+     ],
+     "explicacion": "El lugar es geográfico; la edad, demográfico; lo que cada persona valora, psicográfico; y cuánto usa la plataforma, de conducta.",
+     "pista": "Preguntate si el grupo se armó por el lugar, por un dato de las personas, por sus intereses o por cómo usan el producto."
+    },
+    {
+     "t": "texto",
+     "titulo": "Un caso para trabajar",
+     "texto": "El Galpón es un gimnasio de barrio. Lo maneja Valeria, que quiere sumar propuestas nuevas. Antes hizo una investigación y reunió datos de ocho personas que van o quieren empezar a ir.\n\nCada propuesta es para un segmento. Tu tarea es encontrarlo."
+    },
+    {
+     "t": "quien",
+     "titulo": "El tablero de El Galpón",
+     "consigna": "Combiná los criterios hasta que queden a la vista **solo** las personas a las que les sirve la propuesta.",
+     "intro": "Personajes y datos inventados. Podés elegir una opción de cada criterio, o de algunos.",
+     "criterios": [
+      {
+       "nombre": "Demográfico: edad",
+       "opciones": [
+        {
+         "texto": "Hasta 18 años",
+         "min": 0,
+         "max": 18
+        },
+        {
+         "texto": "De 19 a 59",
+         "min": 19,
+         "max": 59
+        },
+        {
+         "texto": "60 o más",
+         "min": 60,
+         "max": 120
+        }
+       ]
+      },
+      {
+       "nombre": "Geográfico: dónde vive",
+       "opciones": [
+        {
+         "texto": "Cerca",
+         "campo": "zona",
+         "valor": "Vive cerca"
+        },
+        {
+         "texto": "Lejos",
+         "campo": "zona",
+         "valor": "Vive lejos"
+        }
+       ]
+      },
+      {
+       "nombre": "De conducta: cuándo va",
+       "opciones": [
+        {
+         "texto": "Mañana",
+         "campo": "turno",
+         "valor": "Va a la mañana"
+        },
+        {
+         "texto": "Tarde",
+         "campo": "turno",
+         "valor": "Va a la tarde"
+        },
+        {
+         "texto": "Noche",
+         "campo": "turno",
+         "valor": "Va a la noche"
+        }
+       ]
+      },
+      {
+       "nombre": "Psicográfico: qué busca",
+       "opciones": [
+        {
+         "texto": "Compartir",
+         "campo": "busca",
+         "valor": "Quiere compartir"
+        },
+        {
+         "texto": "Superarse",
+         "campo": "busca",
+         "valor": "Quiere superarse"
+        },
+        {
+         "texto": "Sentirse bien",
+         "campo": "busca",
+         "valor": "Quiere sentirse bien"
+        }
+       ]
+      }
+     ],
+     "personas": [
+      {
+       "id": "lola",
+       "nombre": "Lola",
+       "edad": 16,
+       "zona": "Vive cerca",
+       "turno": "Va a la tarde",
+       "busca": "Quiere compartir",
+       "img": "img/clases/adm-4-04-lola.webp"
+      },
+      {
+       "id": "teo",
+       "nombre": "Teo",
+       "edad": 17,
+       "zona": "Vive lejos",
+       "turno": "Va a la tarde",
+       "busca": "Quiere superarse",
+       "img": "img/clases/adm-4-04-teo.webp"
+      },
+      {
+       "id": "cami",
+       "nombre": "Cami",
+       "edad": 25,
+       "zona": "Vive lejos",
+       "turno": "Va a la mañana",
+       "busca": "Quiere superarse",
+       "img": "img/clases/adm-4-04-cami.webp"
+      },
+      {
+       "id": "ramiro",
+       "nombre": "Ramiro",
+       "edad": 28,
+       "zona": "Vive cerca",
+       "turno": "Va a la noche",
+       "busca": "Quiere compartir",
+       "img": "img/clases/adm-4-04-ramiro.webp"
+      },
+      {
+       "id": "julia",
+       "nombre": "Julia",
+       "edad": 38,
+       "zona": "Vive cerca",
+       "turno": "Va a la mañana",
+       "busca": "Quiere sentirse bien",
+       "img": "img/clases/adm-4-04-julia.webp"
+      },
+      {
+       "id": "dario",
+       "nombre": "Darío",
+       "edad": 42,
+       "zona": "Vive lejos",
+       "turno": "Va a la noche",
+       "busca": "Quiere sentirse bien",
+       "img": "img/clases/adm-4-04-dario.webp"
+      },
+      {
+       "id": "norma",
+       "nombre": "Norma",
+       "edad": 67,
+       "zona": "Vive cerca",
+       "turno": "Va a la mañana",
+       "busca": "Quiere compartir",
+       "img": "img/clases/adm-4-04-norma.webp"
+      },
+      {
+       "id": "hugo",
+       "nombre": "Hugo",
+       "edad": 72,
+       "zona": "Vive cerca",
+       "turno": "Va a la mañana",
+       "busca": "Quiere sentirse bien",
+       "img": "img/clases/adm-4-04-hugo.webp"
+      }
+     ],
+     "rondas": [
+      {
+       "propuesta": "\"Una clase para estudiantes de secundaria, a la salida de la escuela.\"",
+       "segmento": [
+        "lola",
+        "teo"
+       ],
+       "pista": "Con un solo criterio alcanza. ¿Qué dato distingue a quienes van a la secundaria?",
+       "explicacion": "Alcanzaba con un criterio demográfico: la edad. Lola y Teo buscan cosas distintas, pero comparten la etapa y el horario."
+      },
+      {
+       "propuesta": "\"Caminatas por el barrio, de mañana, para personas mayores de 60.\"",
+       "segmento": [
+        "norma",
+        "hugo"
+       ],
+       "pista": "La propuesta nombra una edad, un horario y un lugar.",
+       "explicacion": "Norma y Hugo comparten la edad, el horario y la zona. Uno busca compartir y el otro sentirse bien: la caminata les sirve a los dos."
+      },
+      {
+       "propuesta": "\"Un plan de entrenamiento exigente, con seguimiento por celular, para quienes viven lejos y quieren mejorar sus marcas.\"",
+       "segmento": [
+        "teo",
+        "cami"
+       ],
+       "pista": "Fijate en lo que buscan. La edad, esta vez, no ayuda.",
+       "explicacion": "Teo tiene 17 y Cami, 25. La edad los separa, pero quieren lo mismo: superarse. Por eso a veces conviene mirar los intereses."
+      },
+      {
+       "propuesta": "\"Clases tranquilas de mañana, para vecinos y vecinas que quieren sentirse bien.\"",
+       "segmento": [
+        "julia",
+        "hugo"
+       ],
+       "pista": "Combiná lo que buscan con el horario.",
+       "explicacion": "Julia tiene 38 y Hugo, 72. Con criterios de conducta y psicográficos aparece un segmento que la edad escondía."
+      }
+     ],
+     "cierre": "Un mismo cliente puede estar en más de un segmento: Teo y Hugo aparecieron dos veces. Todo depende del criterio con que se mire."
+    },
+    {
+     "t": "destacado",
+     "titulo": "Para recordar",
+     "texto": "**Segmentar** es dividir el mercado en grupos de personas con características, necesidades o deseos parecidos. Los criterios pueden ser **geográficos**, **demográficos**, **psicográficos** o **de conducta**, y se pueden combinar. El segmento que la organización elige atender es su **mercado meta**."
+    },
+    {
+     "t": "dilema",
+     "titulo": "¿A quiénes elegir?",
+     "situacion": "Esta situación es inventada. Valeria tiene una sala libre de mañana y un presupuesto chico. En la investigación aparecieron tres segmentos interesados. Te pide un consejo.",
+     "opciones": [
+      {
+       "texto": "Que haga una clase única para todo el mundo, así nadie queda afuera.",
+       "consecuencia": "La clase resulta lenta para quienes buscan superarse y muy exigente para quienes recién empiezan. Al querer servirle a todo el mundo, no termina de servirle a nadie.",
+       "adecuada": false
+      },
+      {
+       "texto": "Que elija el segmento que puede ir de mañana y al que hoy nadie atiende bien en el barrio, y piense algo para ese grupo.",
+       "consecuencia": "La sala se usa en el horario en que ese grupo puede ir y la propuesta responde a lo que busca. Con lo que aprenda, más adelante puede sumar otro segmento.",
+       "adecuada": true
+      },
+      {
+       "texto": "Que elija el segmento con más personas, aunque solo puedan ir a la noche.",
+       "consecuencia": "Es el grupo más grande, pero no puede ir en el horario que está libre. El tamaño solo no alcanza para elegir.",
+       "adecuada": false
+      }
+     ],
+     "cierre": "Para elegir un mercado meta se mira si el segmento tiene suficientes personas, si se puede llegar a ellas y si la organización tiene cómo atenderlas bien. Se parece a la estrategia de enfoque que viste en la clase 3."
+    },
+    {
+     "t": "revelar",
+     "pregunta": "Segmentar por edad, ¿alcanza para saber qué quiere una persona?",
+     "respuesta": "No siempre. Teo y Cami tienen edades distintas y buscan lo mismo; Lola y Teo tienen casi la misma edad y buscan cosas diferentes. La edad da una pista, pero quedarse solo con ella puede llevar a prejuicios, como creer que a todas las personas mayores les gusta lo mismo. Por eso se combinan criterios y se investiga."
+    }
+   ],
+   "carpeta": {
+    "titulo": "Anotá en tu carpeta",
+    "instruccion": "Explicá qué es segmentar un mercado y cuáles son los cuatro criterios. Después, elegí un negocio inventado, describí dos segmentos distintos y contá qué le ofrecerías a cada uno.",
+    "guia": [
+     "¿Qué es un segmento de mercado y para qué sirve segmentar?",
+     "¿En qué se fija cada uno de los cuatro criterios?",
+     "¿Qué criterios usaste para armar tus dos segmentos?",
+     "¿Qué necesita o desea cada segmento?",
+     "¿Cuál elegirías como mercado meta? ¿Por qué?"
+    ]
+   },
+   "juegos": [
+    {
+     "tipo": "vf",
+     "texto": "Segmentar es dividir el mercado en grupos de personas parecidas entre sí.",
+     "respuesta": true,
+     "explicacion": "Comparten características, necesidades o deseos."
+    },
+    {
+     "tipo": "vf",
+     "texto": "La edad es un criterio psicográfico.",
+     "respuesta": false,
+     "explicacion": "Es demográfico. El psicográfico se fija en la forma de vida y los intereses."
+    },
+    {
+     "tipo": "vf",
+     "texto": "Una misma persona puede estar en más de un segmento.",
+     "respuesta": true,
+     "explicacion": "Depende del criterio con que se mire."
+    },
+    {
+     "tipo": "vf",
+     "texto": "Los criterios de segmentación se pueden combinar.",
+     "respuesta": true,
+     "explicacion": "Por ejemplo, la edad con el horario en que va al gimnasio."
+    },
+    {
+     "tipo": "vf",
+     "texto": "El mercado meta es siempre el segmento con más personas.",
+     "respuesta": false,
+     "explicacion": "También importa si se puede llegar a él y atenderlo bien."
+    },
+    {
+     "tipo": "vf",
+     "texto": "Agrupar a quienes viven en el mismo barrio es usar un criterio geográfico.",
+     "respuesta": true,
+     "explicacion": "Se fija en el lugar."
+    },
+    {
+     "tipo": "mc",
+     "pregunta": "¿Qué criterio agrupa a las personas según sus intereses y lo que valoran?",
+     "opciones": [
+      "El geográfico",
+      "El demográfico",
+      "El psicográfico",
+      "El de conducta"
+     ],
+     "correcta": 2,
+     "explicacion": "Mira la forma de vida."
+    },
+    {
+     "tipo": "mc",
+     "pregunta": "Una panadería ofrece descuentos a quienes compran todos los días. ¿Qué criterio usa?",
+     "opciones": [
+      "De conducta",
+      "Geográfico",
+      "Demográfico",
+      "Psicográfico"
+     ],
+     "correcta": 0,
+     "explicacion": "Se fija en cómo y cuánto compran."
+    },
+    {
+     "tipo": "mc",
+     "pregunta": "¿Qué es el mercado meta?",
+     "opciones": [
+      "El grupo que compra en la competencia",
+      "El segmento que se elige atender",
+      "El total de personas que viven en una ciudad",
+      "La cantidad que se quiere vender en un año"
+     ],
+     "correcta": 1,
+     "explicacion": "Para ese grupo se piensa la propuesta."
+    },
+    {
+     "tipo": "mc",
+     "pregunta": "Una marca hace ropa para bebés. ¿Qué criterio es el más evidente?",
+     "opciones": [
+      "De conducta",
+      "Geográfico",
+      "Psicográfico",
+      "Demográfico"
+     ],
+     "correcta": 3,
+     "explicacion": "Se fija en la edad y en cómo está formada la familia."
+    },
+    {
+     "tipo": "mc",
+     "pregunta": "¿Por qué conviene segmentar?",
+     "opciones": [
+      "Porque permite pensar propuestas para cada grupo",
+      "Porque así todos los clientes pasan a querer lo mismo",
+      "Porque evita tener que investigar el mercado",
+      "Porque obliga a la competencia a cambiar"
+     ],
+     "correcta": 0,
+     "explicacion": "No hay una propuesta que le guste a todo el mundo."
+    },
+    {
+     "tipo": "mc",
+     "pregunta": "Teo y Cami tienen edades distintas, pero buscan superarse. ¿Qué criterio los reúne?",
+     "opciones": [
+      "El demográfico, por la edad",
+      "El geográfico, por la zona donde viven",
+      "El de conducta, por el horario",
+      "El psicográfico, por lo que buscan"
+     ],
+     "correcta": 3,
+     "explicacion": "Comparten un interés, aunque no la edad."
+    }
+   ],
+   "palabras": [
+    {
+     "palabra": "SEGMENTO",
+     "pista": "Grupo de clientes parecidos entre sí."
+    },
+    {
+     "palabra": "CRITERIO",
+     "pista": "Aquello en lo que nos fijamos para armar los grupos."
+    },
+    {
+     "palabra": "GEOGRAFICO",
+     "pista": "Criterio que se fija en el lugar donde viven las personas."
+    },
+    {
+     "palabra": "DEMOGRAFICO",
+     "pista": "Criterio que se fija en datos como la edad o la ocupación."
+    },
+    {
+     "palabra": "PSICOGRAFICO",
+     "pista": "Criterio que se fija en la forma de vida y los intereses."
+    },
+    {
+     "palabra": "CONDUCTA",
+     "pista": "Criterio que se fija en cómo se compra y se usa el producto."
+    }
+   ],
+   "autoevaluacion": [
+    {
+     "tipo": "mc",
+     "pregunta": "¿Qué es segmentar un mercado?",
+     "opciones": [
+      "Bajar los precios para que compren más personas",
+      "Dividirlo en grupos de personas parecidas",
+      "Repartir los productos en varios locales de la ciudad",
+      "Elegir a los clientes que gastan más dinero en el año"
+     ],
+     "correcta": 1,
+     "explicacion": "Así se puede pensar una propuesta para cada grupo."
+    },
+    {
+     "tipo": "mc",
+     "pregunta": "Una librería agrupa a sus clientes en \"quienes valoran los libros antiguos\" y \"quienes siguen las novedades\". ¿Qué criterio usa?",
+     "opciones": [
+      "El demográfico",
+      "El geográfico",
+      "El psicográfico",
+      "Ninguno de los cuatro"
+     ],
+     "correcta": 2,
+     "explicacion": "Se fija en los intereses y en lo que cada grupo valora."
+    },
+    {
+     "tipo": "mc",
+     "pregunta": "¿Qué conviene mirar para elegir un mercado meta?",
+     "opciones": [
+      "Que tenga suficientes personas y se lo pueda atender bien",
+      "Que sea el más parecido a las personas que trabajan en el negocio",
+      "Que ya compre en todos los negocios de la zona",
+      "Que no haga falta investigar qué quiere"
+     ],
+     "correcta": 0,
+     "explicacion": "El tamaño importa, pero también si se puede llegar a ese grupo."
+    }
+   ]
+  }
+ ],
+ "vocabulario": [
+  {
+   "palabra": "Comercialización",
+   "definicion": "Subsistema que conecta a la organización con sus clientes: averigua qué necesitan, ayuda a decidir qué ofrecer y cuida la relación."
+  },
+  {
+   "palabra": "Necesidad",
+   "definicion": "Algo que a una persona le falta, como comida, abrigo o compañía."
+  },
+  {
+   "palabra": "Deseo",
+   "definicion": "Forma que toma una necesidad según la cultura, los gustos y la historia de cada persona."
+  },
+  {
+   "palabra": "Demanda",
+   "definicion": "Deseo que la persona puede y está dispuesta a pagar."
+  },
+  {
+   "palabra": "Investigación de mercado",
+   "definicion": "Manera ordenada de reunir y analizar información sobre los clientes y el mercado para decidir mejor."
+  },
+  {
+   "palabra": "Muestra",
+   "definicion": "Parte de un grupo a la que se le pregunta. Tiene que parecerse al grupo completo."
+  },
+  {
+   "palabra": "Segmento",
+   "definicion": "Grupo de clientes con características, necesidades o deseos parecidos."
+  }
+ ],
+ "para_ir_mas_alla": {
+  "pregunta": "Valeria ya sabe a qué segmento quiere llegar. ¿Qué tendría que decidir ahora sobre la clase, el precio, el lugar y la manera de darla a conocer?",
+  "conexion": "Con la clase 5, sobre el marketing y su planificación: ahí vas a ver cómo se combinan esas decisiones."
+ }
+}
