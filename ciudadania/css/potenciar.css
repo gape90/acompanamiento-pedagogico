@@ -221,7 +221,7 @@ textarea{min-height:130px;resize:vertical;line-height:1.55}
 .ordenar-item .ord-marca{flex:0 0 auto;font-style:normal;font-size:.78rem;font-weight:700;white-space:nowrap}
 .ordenar-item.bien .ord-marca{color:#0E5B3C}
 .ordenar-item.mal .ord-marca{color:#7D2222}
-@media(max-width:480px){.ordenar-item{flex-wrap:wrap}.ordenar-item span{flex:1 1 60%}.ordenar-item .ord-marca{order:3;flex-basis:100%}}
+@media(max-width:480px){.ordenar-item{flex-wrap:wrap}.ordenar-item span{flex:1 1 calc(100% - 84px);min-width:0}.ordenar-item .ord-marca{order:3;flex-basis:100%}}
 .ordenar-item button{border:0;background:var(--lavanda);border-radius:8px;width:32px;height:32px;font-weight:800;color:var(--sf-violeta)}
 
 .sim{background:#fff;border:2px solid var(--sf-azul);border-radius:18px;padding:18px 20px}
